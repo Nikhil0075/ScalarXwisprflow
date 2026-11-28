@@ -2,6 +2,8 @@
 
 **Issue (from the voice-UX research, §15.4):** Google's Gemini API Additional Terms restrict using the API in applications directed toward, or likely to be accessed by, people under 18. Sahayak Setu has journeys about children (UDID for a child, pre/post-matric scholarships).
 
+**Scope (29 Nov 2026):** Sahayak Setu is a hackathon entry (Scaler x Wispr Flow) and is not planned for public release. The steps under "Before a public launch" only apply if that changes.
+
 ## What the app does today (28–29 Nov 2026)
 
 | Safeguard | Where |
