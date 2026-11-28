@@ -1,7 +1,7 @@
 import { extract, type Extracted } from "./extract";
 import { FIELDS, T, fieldLabel, type Choice } from "./fields";
 import { pick, tr } from "./i18n";
-import { detectLang, parseCertificate, parseClass, parseIncome, parseNumber, parseYesNo, isUnknown } from "./normalize";
+import { detectLang, findNumbers, parseCertificate, parseClass, parseIncome, parseNumber, parseYesNo, isUnknown, tokenize } from "./normalize";
 import { incomeDisplay, requiredFields } from "./rules";
 import type { Fact, FactValue, Facts, FieldId, Lang, Need } from "./types";
 import { mentionsOdisha, parseFarmerType, parseLand } from "./farm";
@@ -75,15 +75,21 @@ export function ageDisplay(n: number, lang: Lang) {
   return pick(lang)(`${n} साल`, `${n} years`, `${n} ବର୍ଷ`);
 }
 
+/** One number, or null when the answer holds two different numbers ("chalis paar, pure bayalis") — ambiguous, so never guess. */
+function singleNumber(text: string): number | null {
+  const values = new Set(findNumbers(tokenize(text)).map((x) => x.value));
+  return values.size > 1 ? null : parseNumber(text);
+}
+
 /** Parse a direct answer to one question. Returns null when not understood. */
 export function parseField(field: FieldId, text: string, lang: Lang): { value: FactValue; display: string } | null {
   switch (field) {
     case "age": {
-      const n = parseNumber(text);
+      const n = singleNumber(text);
       return n !== null && n >= 0 && n <= 120 ? { value: Math.round(n), display: ageDisplay(Math.round(n), lang) } : null;
     }
     case "disabilityPercent": {
-      const n = parseNumber(text);
+      const n = singleNumber(text);
       return n !== null && n >= 0 && n <= 100 ? { value: n, display: `${n}%` } : null;
     }
     case "studyClass": {

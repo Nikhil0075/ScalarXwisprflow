@@ -305,10 +305,17 @@ export async function runAgentTurn(input: { session: Session; text: string; hist
   let said = await withTimeout(run(), Number(process.env.AGENT_TIMEOUT_MS) || 9000);
   // Wrong script (e.g. Roman Hindi for a Hindi session) → one retry with an explicit reminder.
   if (lang !== "en" && said && !SCRIPT[lang].test(said)) {
-    const retry = await withTimeout(run(`${message}
-
-IMPORTANT: write your reply in ${lang === "hi" ? "Devanagari (Hindi)" : "Odia"} script only.`), 6000).catch(() => "");
+    const script = lang === "hi" ? "Devanagari (Hindi)" : "Odia";
+    const retry = await withTimeout(
+      run(`Rewrite this exact answer in ${script} script. Keep the meaning and every number; do not add anything, do not call tools unless needed, no question at the end:\n\n${said}`),
+      6000,
+    ).catch(() => "");
+    // Never show or speak a reply in the wrong script: fall back to the honest pre-recorded line.
     if (retry && SCRIPT[lang].test(retry)) said = retry;
+    else {
+      said = UNSURE[lang];
+      state.used.push("script:unsure");
+    }
   }
   said = said.replace(/[*_#`]/g, "").replace(/\s+/g, " ").trim();
   // The model never asks questions: drop any trailing question it wrote anyway…

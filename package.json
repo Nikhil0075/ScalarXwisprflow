@@ -14,7 +14,8 @@
     "audio:build": "node --env-file=.env ./node_modules/jiti/lib/jiti-cli.mjs scripts/build-audio.ts",
     "stt:gateway": "node --env-file=.env ./node_modules/jiti/lib/jiti-cli.mjs scripts/stt-gateway.ts",
     "odia:review": "node ./node_modules/jiti/lib/jiti-cli.mjs scripts/odia-review.ts",
-    "odia:apply": "node ./node_modules/jiti/lib/jiti-cli.mjs scripts/odia-apply.ts"
+    "odia:apply": "node ./node_modules/jiti/lib/jiti-cli.mjs scripts/odia-apply.ts",
+    "live:check": "node --env-file=.env ./node_modules/jiti/lib/jiti-cli.mjs scripts/live-check.ts"
   },
   "dependencies": {
     "@google/adk": "^2.5.0",
