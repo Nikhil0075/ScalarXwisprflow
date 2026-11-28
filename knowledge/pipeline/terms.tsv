@@ -1,0 +1,136 @@
+# id | record kind | category | acceptable source IDs | matching evidence | English | Hindi | Hinglish | Odia | English aliases / optional plain definition
+udid|document|certificate|src_udid_rules_2024,src_udid_project|Unique Disability Identity|UDID card|यूडीआईडी कार्ड|you di aai di card|ୟୁଡିଆଇଡି କାର୍ଡ|unique disability ID,disability ID / A government identity card linked to a disability certificate.
+certificate|document|certificate|src_udid_rules_2024,src_udid_project|disability certificate|Disability certificate|दिव्यांगता प्रमाणपत्र|divyang praman patra|ଦିବ୍ୟାଙ୍ଗ ପ୍ରମାଣପତ୍ର|handicap certificate,disability paper / Government paperwork recording a certified disability.
+photo|document|certificate|src_udid_rules_2024,src_udid_project,src_adip_revision_2024|photograph|Recent photograph|हाल की फ़ोटो|nayi photo|ବର୍ତ୍ତମାନର ଫଟୋ|passport photo,passport size photo
+aadhaar|document|certificate|src_udid_aadhaar_notice_a,src_udid_rules_2024,src_adip_revision_2024|Aadhaar|Aadhaar card|आधार कार्ड|aadhaar card|ଆଧାର କାର୍ଡ|Aadhar,UID
+aadhaar_enrolment|document|certificate|src_udid_aadhaar_notice_a,src_udid_aadhaar_notice_c|Aadhaar enrolment|Aadhaar enrolment slip|आधार नामांकन की पर्ची|aadhaar enrolment slip|ଆଧାର ପଞ୍ଜୀକରଣ ରସିଦ|EID,UID enrolment receipt
+address|document|certificate|src_udid_rules_2024,src_udid_project|proof of residence|Proof of address|पते का प्रमाण|pate ka proof|ଠିକଣା ପ୍ରମାଣ|residence proof,address proof
+income|document|financial_aid|src_adip_revision_2024,src_od_banishree_resolution,src_scholarship_revision_2025|income certificate|Income certificate|आय प्रमाणपत्र|aay praman patra|ଆୟ ପ୍ରମାଣପତ୍ର|salary proof,earnings certificate / A document showing income for an application.
+bpl|document|pension|src_nsap_lok_sabha,src_nsap_pib,src_nsap_od_pdf|BPL category|BPL proof|बीपीएल का प्रमाण|BPL ka kagaz|ବିପିଏଲ୍ ପ୍ରମାଣ|below poverty line proof,poverty line documentation
+bpl_card|document|pension|src_adip_revision_2024,src_nsap_od_pdf|BPL card|BPL card|बीपीएल कार्ड|BPL card|ବିପିଏଲ୍ କାର୍ଡ|poverty line card
+ration_card|document|pension|src_adip_revision_2024,src_nsap_od_pdf|ration card|Ration card|राशन कार्ड|ration card|ରାସନ କାର୍ଡ|household ration card
+bank|document|financial_aid|src_adip_revision_2024,src_scholarship_revision_2025,src_nsap_od_pdf|bank passbook|Bank passbook|बैंक पासबुक|bank ki passbook|ବ୍ୟାଙ୍କ ପାସବୁକ୍|bank book
+bank_account|concept|financial_aid|src_scholarship_revision_2025,src_nsap_pib,src_nsap_od_pdf|bank account|Bank account|बैंक खाता|bank khata|ବ୍ୟାଙ୍କ ଖାତା|account at a bank
+bank_transfer|concept|financial_aid|src_nsap_pib,src_scholarship_revision_2025|direct benefit transfer|Direct benefit transfer|सीधे खाते में लाभ|khate mein seedha paisa|ସିଧାସଳଖ ଲାଭ ହସ୍ତାନ୍ତର|DBT,direct deposit / A benefit payment sent directly to the recipient's account.
+age|document|general|src_nsap_od_pdf,src_udid_rules_2024|age proof|Proof of age|उम्र का प्रमाण|umar ka proof|ବୟସ ପ୍ରମାଣ|date of birth proof
+birth|document|general|src_udid_rules_2024,src_nsap_od_pdf|birth certificate|Birth certificate|जन्म प्रमाणपत्र|janm ka certificate|ଜନ୍ମ ପ୍ରମାଣପତ୍ର|DOB certificate
+school|document|education|src_scholarship_revision_2025,src_scholarship_umbrella_2024|bonafide|School study certificate|विद्यालय का अध्ययन प्रमाणपत्र|school ka bonafide|ସ୍କୁଲରେ ପଢ଼ିବା ପ୍ରମାଣପତ୍ର|bonafide certificate
+marksheet|document|education|src_scholarship_revision_2025,src_scholarship_umbrella_2024|marksheet|Mark sheet|अंकपत्र|marksheet|ମାର୍କସିଟ୍|grade sheet,report card
+fee_receipt|document|education|src_scholarship_revision_2025,src_scholarship_umbrella_2024|fee receipt|Fee receipt|फ़ीस की रसीद|fees ki raseed|ଫିସ୍ ରସିଦ|receipt for fees
+self_declaration|document|general|src_udid_rules_2024,src_scholarship_revision_2025,src_adip_revision_2024|self[ -]declaration|Self-declaration|स्वघोषणा|khud ki ghoshna|ସ୍ୱଘୋଷଣା|signed declaration
+consent|document|general|src_udid_kyc,src_udid_aadhaar_children|consent|Consent|सहमति|raza mandi|ସମ୍ମତି|authorization,permission
+prescription|document|devices|src_adip_revision_2024,src_adip_device_schedule|prescription|Medical prescription|डॉक्टर की पर्ची|doctor ki parchi|ଡାକ୍ତରଙ୍କ ପ୍ରେସକ୍ରିପସନ୍|doctor's note
+application_form|document|general|src_udid_rules_2024,src_adip_revision_2024,src_nsap_od_pdf|application form|Application form|आवेदन पत्र|application form|ଆବେଦନ ଫର୍ମ|application paperwork
+medical_report|document|certificate|src_udid_rules_2024,src_udid_appeal,src_udid_assessment|medical report|Medical report|मेडिकल रिपोर्ट|medical report|ଡାକ୍ତରୀ ରିପୋର୍ଟ|clinical report
+certifying_authority|office|certificate|src_rpwd_act_cdn,src_udid_rules_2024|certifying authority|Certifying authority|प्रमाणपत्र जारी करने वाला प्राधिकारी|certificate dene wala office|ପ୍ରମାଣପତ୍ର ଜାରି କରୁଥିବା ପ୍ରାଧିକାରୀ|certificate office
+medical_board|office|certificate|src_udid_medical_board,src_udid_appeal,src_udid_rules_2024|medical board|Medical board|मेडिकल बोर्ड|medical board|ମେଡିକାଲ୍ ବୋର୍ଡ|disability assessment board
+district_hospital|office|certificate|src_udid_project,src_udid_self_service,src_udid_rules_2024|district hospital|District hospital|ज़िला अस्पताल|zila aspatal|ଜିଲ୍ଲା ଡାକ୍ତରଖାନା|government district hospital
+dsso|office|general|src_od_gajapati,src_od_bbsa_cdn,src_od_madhu_cdn,src_od_banishree_resolution|district social security offic|District Social Security Office|ज़िला सामाजिक सुरक्षा कार्यालय|DSSO office|ଜିଲ୍ଲା ସାମାଜିକ ସୁରକ୍ଷା କାର୍ଯ୍ୟାଳୟ|DSSO,district social security officer
+ddrc|office|devices|src_adip_revision_2024,src_adip_scheme,src_od_bbsa_cdn|DDRC|District Disability Rehabilitation Centre|ज़िला दिव्यांग पुनर्वास केंद्र|DDRC kendra|ଜିଲ୍ଲା ଦିବ୍ୟାଙ୍ଗ ପୁନର୍ବାସ କେନ୍ଦ୍ର|DDRC
+gram_panchayat|office|pension|src_nsap_pib,src_nsap_od_pdf,src_od_madhu_cdn|Gram Panchayat|Gram panchayat|ग्राम पंचायत|gaon ki panchayat|ଗ୍ରାମ ପଞ୍ଚାୟତ|village council,panchayat office
+municipality|office|pension|src_nsap_pib,src_rpwd_act_cdn,src_nsap_od_pdf|municipalit|Municipality|नगर पालिका|nagar palika|ପୌରପାଳିକା|municipal office
+block_office|office|pension|src_nsap_od_pdf,src_od_gajapati,src_od_madhu_rules|block development office|Block development office|खंड विकास कार्यालय|block office|ବ୍ଲକ୍ କାର୍ଯ୍ୟାଳୟ|BDO office,block office
+csc|office|education|src_scholarship_csc,src_udid_self_service|common service cent|Common Service Centre|सामान्य सेवा केंद्र|CSC jan seva kendra|ସାଧାରଣ ସେବା କେନ୍ଦ୍ର|CSC,Jan Seva Kendra
+district_collector|office|general|src_od_bbsa_cdn,src_od_madhu_cdn,src_nsap_od_pdf|district collector|District collector’s office|ज़िला कलेक्टर कार्यालय|zila collector office|ଜିଲ୍ଲାପାଳ କାର୍ଯ୍ୟାଳୟ|district magistrate office
+commissioner|office|grievance|src_ccpd_complaints,src_rpwd_act_cdn|Chief Commissioner for Persons|Chief Commissioner for Persons with Disabilities|दिव्यांगजन के मुख्य आयुक्त|disability chief commissioner|ଦିବ୍ୟାଙ୍ଗଙ୍କ ମୁଖ୍ୟ ଆୟୁକ୍ତ|CCPD,chief commissioner
+state_commissioner|office|grievance|src_rpwd_act_cdn,src_ccpd_complaints,src_od_bbsa_cdn|state commissioner|State Commissioner for Persons with Disabilities|दिव्यांगजन के राज्य आयुक्त|state disability commissioner|ଦିବ୍ୟାଙ୍ଗଙ୍କ ରାଜ୍ୟ ଆୟୁକ୍ତ|SCPD,disability commissioner
+nodal_officer|office|education|src_scholarship_revision_2025,src_scholarship_umbrella_2024,src_nsap_od_pdf|nodal officer|Nodal officer|नोडल अधिकारी|nodal officer|ନୋଡାଲ୍ ଅଧିକାରୀ|designated officer
+school_office|office|education|src_scholarship_revision_2025,src_scholarship_umbrella_2024|school.{0,30}(?:verify|authority|principal)|School office|स्कूल कार्यालय|school office|ସ୍କୁଲ କାର୍ଯ୍ୟାଳୟ|principal's office
+employment_exchange|office|employment|src_rpwd_act_cdn|employment exchange|Special employment exchange|विशेष रोजगार कार्यालय|rozgar daftar|ସ୍ୱତନ୍ତ୍ର ନିଯୁକ୍ତି କାର୍ଯ୍ୟାଳୟ|employment bureau
+special_court|office|legal_rights|src_rpwd_act_cdn|special court|Special Court|विशेष न्यायालय|special court|ସ୍ୱତନ୍ତ୍ର ଅଦାଲତ|designated special court
+local_authority|office|legal_rights|src_rpwd_act_cdn|local authority|Local authority|स्थानीय प्राधिकरण|local sarkari office|ସ୍ଥାନୀୟ କର୍ତ୍ତୃପକ୍ଷ|local governing body
+appellate_board|office|grievance|src_udid_appeal,src_od_bbsa_cdn|appellate|Appellate medical authority|अपीलीय चिकित्सा प्राधिकारी|appeal medical board|ଅପିଲ୍ ଡାକ୍ତରୀ ପ୍ରାଧିକାରୀ|appeal authority
+disability_percent|concept|certificate|src_udid_below_40,src_udid_appeal|per cent|Disability percentage|दिव्यांगता का प्रतिशत|disability kitne percent|ଦିବ୍ୟାଙ୍ଗତା ପ୍ରତିଶତ|disability percent,assessment percent / The percentage of disability recorded in an official assessment.
+benchmark|concept|legal_rights|src_rpwd_act_cdn,src_adip_revision_2024|benchmark disability|Benchmark disability|बेंचमार्क दिव्यांगता|benchmark divyangta|ମାନଦଣ୍ଡ ଦିବ୍ୟାଙ୍ଗତା|PwBD,benchmark level disability
+permanent_certificate|concept|certificate|src_udid_rules_2024,src_udid_renewal|permanent disability|Permanent disability certificate|स्थायी दिव्यांगता प्रमाणपत्र|permanent disability certificate|ସ୍ଥାୟୀ ଦିବ୍ୟାଙ୍ଗ ପ୍ରମାଣପତ୍ର|permanent card
+temporary_certificate|concept|certificate|src_udid_renewal,src_udid_rules_2024|temporary|Time-limited disability certificate|अस्थायी दिव्यांगता प्रमाणपत्र|temporary certificate|ଅସ୍ଥାୟୀ ଦିବ୍ୟାଙ୍ଗ ପ୍ରମାଣପତ୍ର|temporary card
+child_applicant|concept|certificate|src_udid_aadhaar_children,src_udid_aadhaar_notice_c|child|Child applicant|बाल आवेदक|bacche ka application|ଶିଶୁ ଆବେଦକ|minor applicant
+adult_applicant|concept|certificate|src_udid_aadhaar_adults,src_udid_aadhaar_notice_a|adult|Adult applicant|वयस्क आवेदक|bade ka application|ବୟସ୍କ ଆବେଦକ|adult with a disability
+assessment|concept|certificate|src_udid_assessment,src_udid_appeal|assessment|Disability assessment|दिव्यांगता का आकलन|disability ki janch|ଦିବ୍ୟାଙ୍ଗତା ମୂଲ୍ୟାୟନ|medical evaluation / An examination used to assess a disability.
+reassessment|concept|certificate|src_udid_appeal,src_udid_change|re.assessment|Disability reassessment|दिव्यांगता की दोबारा जाँच|dobara medical janch|ପୁନଃ ମୂଲ୍ୟାୟନ|fresh assessment
+appeal|process|grievance|src_udid_appeal,src_rpwd_act_cdn|appeal|Appeal|अपील|appeal karna|ଅପିଲ୍|request review / A formal request to review a decision.
+complaint|process|grievance|src_ccpd_complaints,src_rpwd_act_cdn|complaint|Complaint|शिकायत|shikayat|ଅଭିଯୋଗ|grievance
+redressal|process|grievance|src_ccpd_complaints,src_rpwd_act_cdn|redressal|Grievance redress|शिकायत निवारण|shikayat ka hal|ଅଭିଯୋଗ ସମାଧାନ|complaint resolution
+apply|process|general|src_udid_self_service,src_adip_revision_2024|application|Apply for a benefit|आवेदन करना|apply karna|ଆବେଦନ କରିବା|submit a form
+register|process|general|src_udid_self_service,src_scholarship_revision_2025|registration|Register|पंजीकरण करना|registration karna|ପଞ୍ଜୀକରଣ କରିବା|sign up,enrol
+renew|process|certificate|src_udid_renewal|renewal|Renew a card|कार्ड का नवीकरण|card renew karna|କାର୍ଡ ନବୀକରଣ କରିବା|extend validity / Apply to keep a time-limited card valid.
+track|process|general|src_udid_self_service,src_od_services|track|Track an application|आवेदन की स्थिति देखना|status dekhna|ଆବେଦନ ସ୍ଥିତି ଦେଖିବା|check status
+rejection|process|general|src_udid_rejections|rejection|Application rejection|आवेदन खारिज होना|form reject hona|ଆବେଦନ ଖାରଜ|denied,turned down
+resubmit|process|general|src_udid_rejections,src_udid_self_service|resubmit|Resubmit an application|आवेदन फिर से जमा करना|application dobara dena|ପୁଣି ଆବେଦନ ଦାଖଲ|apply again
+correction|process|general|src_udid_self_service,src_udid_change|correct|Correct application details|आवेदन में सुधार|details theek karna|ଆବେଦନ ତଥ୍ୟ ସଂଶୋଧନ|change a detail
+deactivation|process|certificate|src_udid_deactivate|deactivat|Deactivate a card|कार्ड निष्क्रिय करना|card deactivate karna|କାର୍ଡ ନିଷ୍କ୍ରିୟ କରିବା|cancel card
+online|process|general|src_udid_self_service,src_adip_revision_2024|online|Apply online|ऑनलाइन आवेदन|online apply|ଅନଲାଇନ୍ ଆବେଦନ|web application
+offline_application|process|general|src_adip_revision_2024,src_nsap_od_pdf|offline|Apply offline|ऑफ़लाइन आवेदन|offline form dena|ଅଫଲାଇନ୍ ଆବେଦନ|paper application
+assisted|process|general|src_udid_self_service|assisted|Assisted application|मदद लेकर आवेदन|madad se apply|ସହାୟତାରେ ଆବେଦନ|assisted service
+self_service|process|general|src_udid_self_service|self.service|Self-service application|खुद आवेदन करना|khud se apply|ନିଜେ ଆବେଦନ|apply on your own
+ekyc|process|certificate|src_udid_kyc,src_udid_self_service|e.KYC|Electronic identity verification|ऑनलाइन पहचान की जाँच|e KYC|ଅନଲାଇନ୍ ପରିଚୟ ଯାଞ୍ଚ|eKYC,Aadhaar verification
+sanction|process|financial_aid|src_nsap_od_pdf,src_adip_revision_2024,src_scholarship_revision_2025|sanction|Benefit sanction|लाभ की मंज़ूरी|pension manzoor|ଲାଭ ମଞ୍ଜୁରି|benefit approval
+beneficiary|concept|general|src_nsap_pib,src_adip_revision_2024|beneficiar|Beneficiary|लाभार्थी|jise scheme ka labh mile|ହିତାଧିକାରୀ|recipient
+eligibility|concept|general|src_nsap_pib,src_adip_revision_2024|eligibility|Eligibility|पात्रता|kaun le sakta hai|ଯୋଗ୍ୟତା|qualification
+annual_income|concept|financial_aid|src_scholarship_revision_2025,src_scholarship_umbrella_2024|annual income|Annual income|सालाना आय|saal ki kamai|ବାର୍ଷିକ ଆୟ|yearly earnings / Money earned in a year.
+monthly_income|concept|financial_aid|src_adip_revision_2024,src_adip_guidelines_en|monthly income|Monthly income|मासिक आय|mahine ki kamai|ମାସିକ ଆୟ|monthly earnings / Money earned in a month.
+family_income|concept|financial_aid|src_scholarship_revision_2025,src_adip_revision_2024|family income|Family income|परिवार की आय|ghar ki kul kamai|ପରିବାରର ଆୟ|household earnings
+income_ceiling|concept|financial_aid|src_adip_revision_2024,src_scholarship_revision_2025|income ceiling|Income limit|आय सीमा|kamai ki seema|ଆୟ ସୀମା|income ceiling
+subsidy|concept|financial_aid|src_adip_revision_2024,src_ndfdc|subsid|Subsidy|सब्सिडी|sarkari chhoot|ସରକାରୀ ରିହାତି|financial assistance
+monthly_pension|concept|pension|src_nsap_pib,src_nsap_lok_sabha|per month|Monthly pension|महीने की पेंशन|mahine ki pension|ମାସିକ ପେନସନ|pension per month
+central_assistance|concept|pension|src_nsap_pib,src_nsap_od_pdf|central assistance|Central assistance|केंद्र की सहायता|kendra ki madad|କେନ୍ଦ୍ରୀୟ ସହାୟତା|central government share
+state_top_up|concept|pension|src_nsap_pib,src_nsap_od_pdf|top.up|State pension top-up|राज्य की अतिरिक्त पेंशन राशि|state ki extra pension|ରାଜ୍ୟର ଅତିରିକ୍ତ ପେନସନ|state supplement
+disbursement|process|financial_aid|src_nsap_pib,src_nsap_od_pdf,src_adip_revision_2024|disburs|Disbursement|राशि का भुगतान|paisa jari hona|ଟଙ୍କା ପ୍ରଦାନ|payment release
+installment|concept|financial_aid|src_nsap_od_pdf,src_adip_revision_2024|instal+ment|Installment|किस्त|kisht|କିସ୍ତି|partial payment
+means_test|concept|financial_aid|src_nsap_pib,src_nsap_lok_sabha|poverty line|Poverty line condition|गरीबी रेखा की शर्त|garibi rekha ki shart|ଦାରିଦ୍ର୍ୟ ସୀମା ସର୍ତ୍ତ|below poverty line
+hosteller|concept|education|src_scholarship_revision_2025,src_scholarship_umbrella_2024|hostell?er|Hostel student|छात्रावास में रहने वाला विद्यार्थी|hostel me rehne wala student|ଛାତ୍ରାବାସରେ ରହୁଥିବା ଛାତ୍ରଛାତ୍ରୀ|hosteller
+day_scholar|concept|education|src_scholarship_revision_2025,src_scholarship_umbrella_2024|day scholar|Day scholar|घर से पढ़ने आने वाला विद्यार्थी|ghar se school jane wala|ଘରୁ ପଢ଼ିବାକୁ ଆସୁଥିବା ଛାତ୍ରଛାତ୍ରୀ|non-residential student
+book_grant|concept|education|src_scholarship_revision_2025,src_scholarship_umbrella_2024|book grant|Book grant|किताबों का अनुदान|kitabon ka paisa|ବହି ଅନୁଦାନ|book allowance
+maintenance_allowance|concept|education|src_scholarship_revision_2025,src_scholarship_umbrella_2024|maintenance allowance|Maintenance allowance|गुज़ारा भत्ता|rehne ka bhatta|ରହଣି ଭତ୍ତା|living allowance
+disability_allowance|concept|education|src_scholarship_revision_2025,src_scholarship_umbrella_2024|disability allowance|Disability allowance|दिव्यांगता भत्ता|divyang bhatta|ଦିବ୍ୟାଙ୍ଗତା ଭତ୍ତା|disability support allowance
+tuition_fee|concept|education|src_scholarship_revision_2025,src_scholarship_umbrella_2024|tuition fee|Tuition fee|पढ़ाई की फ़ीस|padhai ki fees|ପଢ଼ା ଫିସ୍|course fee
+academic_year|concept|education|src_scholarship_revision_2025,src_scholarship_umbrella_2024|academic year|Academic year|शैक्षणिक वर्ष|padhai ka saal|ଶିକ୍ଷାବର୍ଷ|school year
+study_class|concept|education|src_scholarship_revision_2025,src_scholarship_umbrella_2024|class IX|School class|स्कूल की कक्षा|school ki class|ବିଦ୍ୟାଳୟ ଶ୍ରେଣୀ|grade,standard
+wheelchair|device|devices|src_adip_device_schedule,src_adip_revision_2024|wheel\s*chair|Wheelchair|व्हीलचेयर|pahiye wali kursi|ହ୍ୱିଲଚେୟାର|wheel chair
+motor_wheelchair|device|devices|src_adip_device_schedule,src_adip_revision_2024|motor.{0,14}wheel\s*chair|Motorised wheelchair|मोटर वाली व्हीलचेयर|motor wali wheelchair|ମୋଟରଚାଳିତ ହ୍ୱିଲଚେୟାର|powered wheelchair,electric wheelchair
+tricycle|device|devices|src_adip_device_schedule,src_adip_revision_2024|tricycle|Tricycle|तिपहिया साइकिल|teen pahiye ki cycle|ତିନିଚକିଆ ସାଇକେଲ୍|three-wheel cycle
+motor_tricycle|device|devices|src_adip_device_schedule,src_adip_revision_2024|motor.{0,16}tri[ -]?cycle|Motorised tricycle|मोटर वाली तिपहिया साइकिल|battery wali tricycle|ମୋଟର ଚାଳିତ ତିନିଚକିଆ ସାଇକେଲ୍|battery tricycle,motor tricycle
+hearing_aid|device|devices|src_adip_device_schedule,src_adip_revision_2024|hearing aid|Hearing aid|सुनने की मशीन|sunne ki machine|ଶ୍ରବଣ ଯନ୍ତ୍ର|ear machine
+cochlear_implant|device|devices|src_adip_implant_hospitals,src_adip_revision_2024|cochlear implant|Cochlear implant|कॉक्लियर इम्प्लांट|cochlear implant|କକ୍ଲିଆର୍ ଇମ୍ପ୍ଲାଣ୍ଟ|hearing implant
+crutches|device|devices|src_adip_device_schedule|crutch|Crutches|बैसाखी|baisakhi|ବୈଶାଖୀ|walking crutch
+calipers|device|devices|src_adip_device_schedule|caliper|Calipers|कैलिपर|pair ka caliper|କ୍ୟାଲିପର୍|leg caliper
+braille_kit|device|devices|src_adip_device_schedule|braille.{0,15}kit|Braille kit|ब्रेल किट|braille kit|ବ୍ରେଲ୍ କିଟ୍|Braille learning kit
+white_cane|device|devices|src_adip_device_schedule|white cane|White mobility cane|सफ़ेद छड़ी|safed chhadi|ଧଳା ବାଡ଼ି|white cane
+smart_cane|device|devices|src_adip_device_schedule|smart cane|Smart cane|स्मार्ट छड़ी|smart chhadi|ସ୍ମାର୍ଟ ବାଡ଼ି|electronic mobility cane
+prosthesis|device|devices|src_adip_device_schedule,src_adip_revision_2024|prosthes|Artificial limb|कृत्रिम अंग|nakli haath pair|କୃତ୍ରିମ ଅଙ୍ଗ|prosthetic limb
+orthosis|device|devices|src_adip_device_schedule,src_adip_revision_2024|orthos|Orthosis|ऑर्थोसिस|body support brace|ଅର୍ଥୋସିସ୍|support brace
+walking_stick|device|devices|src_adip_device_schedule|walking stick|Walking stick|चलने की छड़ी|chalne ki lathi|ଚାଲିବା ବାଡ଼ି|cane
+walker|device|devices|src_adip_device_schedule|walker|Walker|वॉकर|chalne ka walker|ୱାକର୍|walking frame
+magnifier|device|devices|src_adip_device_schedule,src_adip_revision_2024|magnifier|Magnifier|बड़ा दिखाने वाला लेंस|bada dikhane ka lens|ବଡ଼ ଦେଖାଇବା ଲେନ୍ସ|magnifying lens
+smartphone|device|devices|src_adip_device_schedule,src_adip_revision_2024|smart.?phone|Accessible smartphone|सुलभ स्मार्टफ़ोन|accessible phone|ସୁଗମ ସ୍ମାର୍ଟଫୋନ୍|assistive phone
+braille_display|device|devices|src_adip_device_schedule|braille display|Braille display|ब्रेल डिस्प्ले|braille display|ବ୍ରେଲ୍ ଡିସପ୍ଲେ|refreshable braille
+tactile_watch|device|devices|src_adip_device_schedule|tactile watch|Tactile watch|छूकर समय बताने वाली घड़ी|chhu kar time dekhne ki ghadi|ଛୁଇଁ ସମୟ ଜାଣିବା ଘଡ଼ି|touch watch
+talking_watch|device|devices|src_adip_device_schedule|talking watch|Talking watch|बोलने वाली घड़ी|bolne wali ghadi|କଥା କହୁଥିବା ଘଡ଼ି|audio watch
+tlm_kit|device|devices|src_adip_device_schedule,src_adip_revision_2024|TLM kit|Teaching and learning kit|शिक्षण और सीखने की किट|padhai ki TLM kit|ଶିକ୍ଷା ଓ ଶିଖଣ କିଟ୍|TLM,learning kit
+device_fitting|process|devices|src_adip_revision_2024,src_adip_device_schedule|fitting|Device fitting|उपकरण की फिटिंग|device fit karana|ଉପକରଣ ଫିଟିଂ|fit an appliance
+priority_queue|concept|accessibility|src_rpwd_act_cdn|priority in attendance|Priority service|सेवा में प्राथमिकता|pehle seva ki bari|ସେବାରେ ପ୍ରାଥମିକତା|priority attendance
+reasonable_accommodation|concept|legal_rights|src_rpwd_act_cdn|reasonable accommodation|Reasonable accommodation|ज़रूरी उचित सुविधा|zaroori sahulat|ଯୁକ୍ତିସଙ୍ଗତ ସୁବିଧା|work adjustment,school adjustment
+universal_design|concept|accessibility|src_rpwd_act_cdn|universal design|Universal design|सभी के लिए सुलभ डिज़ाइन|sabke liye design|ସମସ୍ତଙ୍କ ପାଇଁ ସୁଗମ ଡିଜାଇନ୍|inclusive design
+inclusive_education|concept|education|src_rpwd_act_cdn|inclusive education|Inclusive education|समावेशी शिक्षा|sab bachchon ke saath padhai|ସମାବେଶୀ ଶିକ୍ଷା|inclusive school
+non_discrimination|concept|legal_rights|src_rpwd_act_cdn|non.discrimination|Non-discrimination|भेदभाव नहीं करना|bhedbhav na karna|ଭେଦଭାବ ନକରିବା|no discrimination
+access_to_justice|concept|legal_rights|src_rpwd_act_cdn|access to justice|Access to justice|न्याय तक पहुँच|nyay tak pahunch|ନ୍ୟାୟ ପାଇବାର ସୁଯୋଗ|legal access
+legal_aid|concept|legal_rights|src_rpwd_act_cdn|legal aid|Legal aid|कानूनी सहायता|kanooni madad|ଆଇନଗତ ସହାୟତା|legal assistance
+legal_capacity|concept|legal_rights|src_rpwd_act_cdn|legal capacity|Legal capacity|कानूनी क्षमता|kanooni adhikar ki kshamta|ଆଇନଗତ କ୍ଷମତା|capacity in law
+limited_guardianship|concept|legal_rights|src_rpwd_act_cdn|limited guardianship|Limited guardianship|सीमित संरक्षकता|seemit sanrakshan|ସୀମିତ ଅଭିଭାବକତ୍ୱ|limited guardian
+accessibility|concept|accessibility|src_rpwd_act_cdn,src_rpwd_access_education|accessibility|Accessibility|सुगमता|aasaan pahunch|ସୁଗମ୍ୟତା|accessible facilities
+barrier|concept|accessibility|src_rpwd_act_cdn|barrier|Accessibility barrier|पहुँच में रुकावट|pahunch ki rukawat|ପହଞ୍ଚରେ ବାଧା|access barrier
+braille|concept|accessibility|src_rpwd_act_cdn,src_adip_device_schedule|braille|Braille|ब्रेल|braille lipi|ବ୍ରେଲ୍|tactile writing
+sign_language|concept|accessibility|src_rpwd_act_cdn|sign language|Sign language|सांकेतिक भाषा|isharon ki bhasha|ସାଙ୍କେତିକ ଭାଷା|signing
+large_print|concept|accessibility|src_rpwd_act_cdn|large print|Large print|बड़े अक्षर|bade akshar|ବଡ଼ ଅକ୍ଷର|large type
+caregiver|concept|general|src_rpwd_act_cdn|care.giver|Caregiver|देखभाल करने वाला|dekhbhal karne wala|ଯତ୍ନ ନେଉଥିବା ବ୍ୟକ୍ତି|carer / A person who provides care or daily support.
+rehabilitation|concept|health|src_rpwd_act_cdn,src_adip_revision_2024|rehabilitation|Rehabilitation|पुनर्वास|punarvas|ପୁନର୍ବାସ|rehab
+high_support|concept|legal_rights|src_rpwd_act_cdn|high support|High support needs|गहन सहायता की ज़रूरत|zyada madad ki zarurat|ଅଧିକ ସହାୟତାର ଆବଶ୍ୟକତା|intensive support
+skill_training|concept|employment|src_rpwd_act_cdn,src_od_skill_training|skill development|Skill development training|कौशल विकास प्रशिक्षण|kaam ka hunar training|ଦକ୍ଷତା ବିକାଶ ପ୍ରଶିକ୍ଷଣ|vocational skills
+employment_reservation|concept|employment|src_rpwd_act_cdn|reservation|Employment reservation|नौकरी में आरक्षण|naukri me arakshan|ଚାକିରିରେ ସଂରକ୍ଷଣ|reserved posts
+travel_concession|concept|travel|src_railway_concession,src_od_schemes_2016|concession|Concessional fare|किराये में रियायत|kiraye me chhoot|ଭଡ଼ାରେ ରିହାତି|discounted fare
+access_bus|concept|travel|src_rpwd_access_bus|bus|Accessible bus|सुलभ बस|pahunch wali bus|ସୁଗମ ବସ୍|accessible public bus
+niramaya_renewal|process|health|src_niramaya|renewal|Health insurance renewal|स्वास्थ्य बीमा नवीकरण|health beema renew|ସ୍ୱାସ୍ଥ୍ୟ ବୀମା ନବୀକରଣ|renew health insurance
+health_claim|process|health|src_niramaya|claim|Insurance claim|बीमा दावा|beema claim|ବୀମା ଦାବି|claim reimbursement
+insurance_cover|concept|health|src_niramaya|cover|Insurance cover|बीमा सुरक्षा|beema cover|ବୀମା ସୁରକ୍ଷା|coverage
+local_level_committee|office|legal_rights|src_niramaya,src_rpwd_act_cdn|local level committee|Local Level Committee|स्थानीय स्तर की समिति|local committee|ସ୍ଥାନୀୟ ସ୍ତରୀୟ କମିଟି|LLC
+

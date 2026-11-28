@@ -1,0 +1,31 @@
+# Every explainer is emitted only when an L2/L3 parent contains the pinned evidence.
+# Rows are English, Hindi, and Odia. Translated variants are drafts.
+- sources: [src_udid_self_service, src_udid_scheme, src_udid_project]
+  evidence: 'UDID Portal|Disability Certificate'
+  text: [The UDID portal is for applying for a disability certificate and disability ID card. Keep your application details so you can check what happened to it., दिव्यांगता प्रमाणपत्र और यूडीआईडी कार्ड के लिए यूडीआईडी पोर्टल पर आवेदन करें। आवेदन की जानकारी रख लें ताकि बाद में स्थिति देख सकें।, ଦିବ୍ୟାଙ୍ଗ ପ୍ରମାଣପତ୍ର ଓ ୟୁଡିଆଇଡି କାର୍ଡ ପାଇଁ ପୋର୍ଟାଲରେ ଆବେଦନ କରନ୍ତୁ। ପରେ ସ୍ଥିତି ଦେଖିବାକୁ ଆବେଦନର ତଥ୍ୟ ରଖନ୍ତୁ।]
+- sources: [src_udid_renewal]
+  evidence: 'renewal'
+  text: [If your disability certificate or UDID card needs renewal. Follow the renewal process on the UDID portal., अगर दिव्यांगता प्रमाणपत्र या यूडीआईडी कार्ड की अवधि बढ़ानी है तो यूडीआईडी पोर्टल पर नवीकरण की प्रक्रिया देखें।, ଦିବ୍ୟାଙ୍ଗ ପ୍ରମାଣପତ୍ର କିମ୍ବା ୟୁଡିଆଇଡି କାର୍ଡ ନବୀକରଣ ପାଇଁ ୟୁଡିଆଇଡି ପୋର୍ଟାଲରେ ପ୍ରକ୍ରିୟା ଦେଖନ୍ତୁ।]
+- sources: [src_udid_appeal]
+  evidence: 're.assessment|appeal'
+  text: [If you disagree with your disability assessment. Ask how to appeal for another assessment. The official procedure explains how to do this., अगर आप दिव्यांगता की जाँच के नतीजे से सहमत नहीं हैं तो दोबारा जाँच के लिए अपील का तरीका पूछें। सरकारी प्रक्रिया में इसके कदम दिए हैं।, ଦିବ୍ୟାଙ୍ଗତା ମୂଲ୍ୟାୟନର ଫଳରେ ଆପଣ ସହମତ ନଥିଲେ ପୁଣି ମୂଲ୍ୟାୟନ ପାଇଁ କିପରି ଅପିଲ୍ କରିବେ ପଚାରନ୍ତୁ।]
+- sources: [src_adip_revision_2024, src_adip_guidelines_en, src_adip_scheme]
+  evidence: 'aids and appliances|aids and assistive devices|assistive devices'
+  text: [ADIP helps people with disabilities get approved assistive devices. Check the scheme's device list and the application process for the equipment you need., एडीआईपी से दिव्यांग लोगों को स्वीकृत सहायक उपकरण पाने में मदद मिलती है। जिस उपकरण की ज़रूरत है उसे सूची में देखें और आवेदन का तरीका पूछें।, ଏଡିଆଇପି ଯୋଜନାରେ ଦିବ୍ୟାଙ୍ଗ ଲୋକଙ୍କୁ ଅନୁମୋଦିତ ସହାୟକ ଉପକରଣ ମିଳିବାରେ ସାହାଯ୍ୟ ମିଳେ। ଦରକାରୀ ଉପକରଣ ପାଇଁ ତାଲିକା ଓ ଆବେଦନ ପ୍ରକ୍ରିୟା ଦେଖନ୍ତୁ।]
+- sources: [src_adip_revision_2024, src_adip_guidelines_en, src_adip_scheme]
+  evidence: 'income.{0,48}(?:certificate|proof)|income certificate'
+  text: [Check which income proof the ADIP application asks for. The guidelines explain how income affects the assistance you can receive., एडीआईपी आवेदन में माँगा गया आय का प्रमाण देखें। नियमों में बताया है कि आय के आधार पर कितनी मदद मिल सकती है।, ଏଡିଆଇପି ଆବେଦନରେ ଦରକାର ହେଉଥିବା ଆୟ ପ୍ରମାଣ ଦେଖନ୍ତୁ। ଆୟ ଅନୁସାରେ ମିଳୁଥିବା ସହାୟତା ବିଷୟରେ ନିୟମରେ ଲେଖାଅଛି।]
+- sources: [src_nsap_pib]
+  evidence: 'revised guidelines.{0,180}(?:issued|implemented)'
+  text: [The government approved changes to central disability pension. Ask your local pension office which rules are in use where you live., सरकार ने केंद्रीय दिव्यांग पेंशन में बदलाव मंज़ूर किया है। कौन से नियम लागू हैं यह अपने इलाके के पेंशन कार्यालय से पूछें।, କେନ୍ଦ୍ରୀୟ ଦିବ୍ୟାଙ୍ଗ ପେନସନରେ ପରିବର୍ତ୍ତନ ଅନୁମୋଦିତ ହୋଇଛି। ଆପଣଙ୍କ ଅଞ୍ଚଳରେ କେଉଁ ନିୟମ ଚାଲିଛି ପେନସନ କାର୍ଯ୍ୟାଳୟରୁ ପଚାରନ୍ତୁ।]
+- sources: [src_nsap_lok_sabha, src_nsap_guidelines]
+  evidence: 'BPL category|poverty line'
+  text: [The older central disability pension rules use a poverty-line condition. Ask the pension office which proof and current rules apply to you., पुरानी केंद्रीय दिव्यांग पेंशन में गरीबी रेखा की शर्त है। आप पर लागू नियम और ज़रूरी कागज़ के बारे में कार्यालय से पूछें।, ପୁରୁଣା କେନ୍ଦ୍ରୀୟ ଦିବ୍ୟାଙ୍ଗ ପେନସନରେ ଦାରିଦ୍ର୍ୟ ସୀମାର ସର୍ତ୍ତ ଅଛି। ଆପଣଙ୍କ ପାଇଁ ଲାଗୁ ନିୟମ ଓ ଦରକାରୀ କାଗଜ ବିଷୟରେ କାର୍ଯ୍ୟାଳୟରୁ ପଚାରନ୍ତୁ।]
+- sources: [src_pre_matric, src_scholarship_revision_2025, src_scholarship_umbrella_2024]
+  evidence: 'pre[\s-]*matric.*(?:IX|class|scholarship)'
+  scheme: pre_matric
+  text: [The pre-matric scholarship supports eligible students with disabilities. Check the scheme and application dates for your school year on the National Scholarship Portal., प्री-मैट्रिक छात्रवृत्ति पात्र दिव्यांग विद्यार्थियों की मदद करती है। अपने स्कूल वर्ष की योजना और आवेदन की तारीख राष्ट्रीय छात्रवृत्ति पोर्टल पर देखें।, ପ୍ରି-ମାଟ୍ରିକ୍ ଛାତ୍ରବୃତ୍ତି ଯୋଗ୍ୟ ଦିବ୍ୟାଙ୍ଗ ଛାତ୍ରଛାତ୍ରୀଙ୍କୁ ସହାୟତା ଦିଏ। ନିଜ ସ୍କୁଲ ବର୍ଷର ଆବେଦନ ତାରିଖ ଜାତୀୟ ଛାତ୍ରବୃତ୍ତି ପୋର୍ଟାଲରେ ଦେଖନ୍ତୁ।]
+- sources: [src_post_matric, src_scholarship_revision_2025, src_scholarship_umbrella_2024]
+  evidence: 'post[\s-]*matric.*(?:XI|class|scholarship)'
+  scheme: post_matric
+  text: [Students with disabilities studying after matriculation can check the post-matric scholarship. Use the National Scholarship Portal to find the application for your academic year., मैट्रिक के बाद पढ़ रहे दिव्यांग विद्यार्थी पोस्ट-मैट्रिक छात्रवृत्ति देख सकते हैं। अपने शैक्षणिक वर्ष का आवेदन राष्ट्रीय छात्रवृत्ति पोर्टल पर खोजें।, ମାଟ୍ରିକ୍ ପରେ ପଢ଼ୁଥିବା ଦିବ୍ୟାଙ୍ଗ ଛାତ୍ରଛାତ୍ରୀ ପୋଷ୍ଟ-ମାଟ୍ରିକ୍ ଛାତ୍ରବୃତ୍ତି ବିଷୟରେ ଦେଖିପାରିବେ। ନିଜ ଶିକ୍ଷାବର୍ଷର ଆବେଦନ ଜାତୀୟ ଛାତ୍ରବୃତ୍ତି ପୋର୍ଟାଲରେ ଖୋଜନ୍ତୁ।]

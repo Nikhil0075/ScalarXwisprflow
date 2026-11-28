@@ -1,0 +1,133 @@
+# Retrieval smoke test
+
+A local lexical baseline scored the five highest-ranked chunks after glossary expansion.
+Scores measure whether a cited source appears in the top five. They do not measure answer accuracy.
+
+| Domain | Language | Before (source hits / answerable) | After (source hits / answerable) |
+| --- | --- | ---: | ---: |
+| agriculture | en | — | 20/32 |
+| agriculture | hi | — | 12/32 |
+| agriculture | hinglish | — | 17/32 |
+| agriculture | or | — | 14/32 |
+| disability | en | 16/26 | 16/26 |
+| disability | hi | 7/26 | 6/26 |
+| disability | hinglish | 16/26 | 16/26 |
+| disability | or | 18/26 | 16/26 |
+
+## Answerable queries to improve
+
+- en · My son can't walk. How do we get his disability card?
+- hi · मेरा बेटा चल नहीं पाता। उसका दिव्यांग कार्ड कैसे बनेगा?
+- en · Which papers should I take for the disability certificate?
+- or · ଦିବ୍ୟାଙ୍ଗ ପ୍ରମାଣପତ୍ର ପାଇଁ କେଉଁ କାଗଜ ନେବି?
+- en · I applied for UDID. Where do I check the status?
+- hinglish · UDID apply kiya tha, status kaise dekhun?
+- hi · दिव्यांग कार्ड की तारीख निकल गई। नया कैसे कराऊँ?
+- hi · मेरा दिव्यांग कार्ड आवेदन खारिज हुआ। अब क्या करूँ?
+- hinglish · Card ka form reject ho gaya, ab kya karun?
+- en · They said my disability is under forty percent. Can I still get a card?
+- hi · मेरी दिव्यांगता चालीस प्रतिशत से कम है। कार्ड बन सकता है?
+- hinglish · Chalis percent se kam hai, phir bhi UDID milega kya?
+- or · ମୋର ଅକ୍ଷମତା ଚାଳିଶ ପ୍ରତିଶତରୁ କମ୍। ତଥାପି କାର୍ଡ ହେବ କି?
+- hi · दिव्यांग कार्ड के लिए आधार की जाँच कैसे होती है?
+- or · ଦିବ୍ୟାଙ୍ଗ କାର୍ଡ ପାଇଁ ଆଧାର ଯାଞ୍ଚ କଣ?
+- en · My mother needs a wheelchair. Where can we ask for help?
+- hi · मेरी माँ को व्हीलचेयर चाहिए। मदद कहाँ मिलेगी?
+- hinglish · Mummy ke liye wheelchair chahiye, kahan jana hai?
+- en · Does my family's income affect help with the wheelchair?
+- hi · क्या घर की कमाई से व्हीलचेयर की मदद पर असर पड़ेगा?
+- hinglish · Ghar ki kamai se wheelchair ki help badalti hai kya?
+- en · What papers do I need before applying for an assistive device?
+- hi · सहायक उपकरण के लिए आवेदन से पहले कौन से कागज़ चाहिए?
+- hinglish · ADIP device apply karne se pehle kaunse documents ready rakhu?
+- hi · बैटरी वाली तिपहिया साइकिल के लिए पूछ सकता हूँ?
+- or · ବ୍ୟାଟେରୀ ଚାଳିତ ତିନିଚକିଆ ସାଇକେଲ୍ ପାଇଁ କେମିତି କହିବି?
+- or · ପେନସନ ପାଇଁ ବିପିଏଲ୍‌ର ପ୍ରମାଣ ଦରକାର କି?
+- hinglish · Nayi divyang pension approve hui, lagu bhi hui kya?
+- hi · केंद्र की दिव्यांग पेंशन महीने में कितनी मिलती है?
+- hi · मेरी बेटी नौवीं में है। कौन सी दिव्यांग छात्रवृत्ति देखूँ?
+- hi · बच्चे के लिए प्री-मैट्रिक का मतलब क्या है?
+- hi · स्कूल की छात्रवृत्ति का फॉर्म भरने में कौन मदद करेगा?
+- hinglish · School scholarship ka form bharne me help kahan milegi?
+- or · ସ୍କୁଲ ଛାତ୍ରବୃତ୍ତି ଫର୍ମ ଭରିବାରେ କିଏ ସାହାଯ୍ୟ କରିବ?
+- hi · मैं ग्यारहवीं में हूँ। मेरे लिए कोई दिव्यांग छात्रवृत्ति है?
+- en · Can I check the disability scholarship for college?
+- hi · कॉलेज के लिए दिव्यांग छात्रवृत्ति कैसे देखूँ?
+- hinglish · College ki disability scholarship kaise check karun?
+- hi · अगर मैं हॉस्टल में रहता हूँ तो छात्रवृत्ति की रकम अलग है?
+- hi · मैं ओडिशा में हूँ। मधु बाबू दिव्यांग पेंशन कहाँ देखूँ?
+- or · ମୁଁ ଓଡ଼ିଶାରେ ରହେ। ମଧୁ ବାବୁ ଦିବ୍ୟାଙ୍ଗ ପେନସନ କେଉଁଠି ଦେଖିବି?
+- hi · ओडिशा में बाणीश्री छात्रवृत्ति का आवेदन कैसे करूँ?
+- or · ଓଡ଼ିଶାର ବାଣୀଶ୍ରୀ ଛାତ୍ରବୃତ୍ତି ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
+- en · Where can I complain if a disability office does not help me?
+- hi · दिव्यांग कार्यालय में मदद न मिले तो शिकायत कहाँ करूँ?
+- or · ଦିବ୍ୟାଙ୍ଗ କାର୍ଯ୍ୟାଳୟରେ ସାହାଯ୍ୟ ନମିଳିଲେ କେଉଁଠି ଅଭିଯୋଗ କରିବି?
+- en · Can I ask my college to make classes accessible?
+- hi · क्या मैं कॉलेज से कक्षा में पहुँच की सुविधा माँग सकता हूँ?
+- hinglish · College me accessible class ke liye bol sakta hu?
+- or · କଲେଜରେ ଶ୍ରେଣୀକକ୍ଷକୁ ସୁଗମ କରିବାକୁ ମୁଁ କହିପାରିବି କି?
+- en · The status says land seeding is incomplete. What can I do?
+- hinglish · Land seeding no bol raha, ab kya karun?
+- or · ଜମି ରେକର୍ଡ ଯାଞ୍ଚ ବାକି ଦେଖାଉଛି। କଣ କରିବି?
+- en · How do I check if my bank linked Aadhaar?
+- hinglish · Bank mein Aadhaar link hua kaise pata chale?
+- or · ବ୍ୟାଙ୍କରେ ଆଧାର ଲିଙ୍କ ହୋଇଛି କି କେମିତି ଜାଣିବି?
+- en · Who can I complain to about a failed payment?
+- hi · भुगतान फेल हुआ है। शिकायत कहाँ करूँ?
+- hinglish · Payment fail hai, shikayat kahan karun?
+- or · ଟଙ୍କା ଆସିଲାନି। କେଉଁଠି ଅଭିଯୋଗ କରିବି?
+- en · My details are wrong in PM-KISAN. Where do I ask for help?
+- hinglish · PM Kisan details galat hain, kahan sudhar karu?
+- or · ପିଏମ୍ କିଷାନରେ ମୋ ତଥ୍ୟ ଭୁଲ୍। କେଉଁଠି ସୁଧାରିବି?
+- en · How can I check whether my crop claim has moved?
+- hi · फसल बीमा दावे की स्थिति कैसे देखूँ?
+- hinglish · Fasal bima claim status kaise dekhu?
+- en · My Odisha farmer payment stopped. Where do I check?
+- hi · ओडिशा किसान योजना की किस्त रुकी। कहाँ देखें?
+- or · ମୁଁ ଭଡ଼ା ଜମିରେ ଚାଷ କରେ। ପିଏମ୍ କିଷାନ ପାଇଁ ଯୋଗ୍ୟତା କଣ?
+- hi · आयकर देने वाले को पीएम-किसान मिलता है?
+- or · ଆୟକର ଦେଉଥିବା ଲୋକ ପିଏମ୍ କିଷାନ ପାଇପାରିବେ କି?
+- hi · पीएम-किसान का पैसा कितनी बार मिलता है?
+- or · ପିଏମ୍ କିଷାନ ଟଙ୍କା କେତେ ଥର ଆସେ?
+- hi · दूसरे की ज़मीन पर धान उगाता हूँ। बीमा करा सकता हूँ?
+- hinglish · Bataidar hun, dhan ka bima karwa sakta hun?
+- hinglish · Barish ne bima wali fasal kharab ki, kisko bataun?
+- hi · फसल का नुकसान कितनी जल्दी बताना है?
+- hinglish · Fasal loss kitne time mein report karna hai?
+- en · Do I have to buy crop insurance if I borrow from a bank?
+- hi · बैंक से कर्ज लिया है। फसल बीमा ज़रूरी है क्या?
+- hinglish · Bank loan liya hai, fasal bima compulsory hai kya?
+- hi · इस मौसम में कौन सी फसल बीमा में है, कहाँ देखूँ?
+- hinglish · Is season kaunsi fasal cover hai, kahan dekhu?
+- or · ଏହି ଋତୁରେ କେଉଁ ଫସଲର ବୀମା ହେଉଛି, କେଉଁଠି ଦେଖିବି?
+- en · What part of the premium does the farmer pay?
+- hi · किसान कितना बीमा प्रीमियम देता है?
+- hi · किसान क्रेडिट कार्ड के लिए बैंक को कौन से कागज़ दूँ?
+- hinglish · KCC ke liye bank mein kaunse kagaz doon?
+- or · କିଷାନ କ୍ରେଡିଟ୍ କାର୍ଡ ପାଇଁ ବ୍ୟାଙ୍କକୁ କେଉଁ କାଗଜ ଦେବି?
+- en · I keep cows. Can I look into KCC?
+- hi · मैं गाय पालता हूँ। क्या मैं केसीसी के लिए पूछ सकता हूँ?
+- or · ମୁଁ ଗାଈ ପାଳେ। କେସିସି ପାଇଁ ପଚାରିପାରିବି କି?
+- en · What is the interest benefit if I repay on time?
+- hi · समय पर कर्ज चुकाऊँ तो ब्याज में क्या फायदा है?
+- hinglish · Time pe loan chukau to byaj mein kya fayda?
+- or · ସମୟରେ ଋଣ ଶୋଧିଲେ ସୁଧରେ କଣ ଲାଭ ଅଛି?
+- hi · हमारे समूह ने तालाब पट्टे पर लिया है। केसीसी के लिए पूछें?
+- hinglish · Group ka talab lease par hai, KCC ke liye puche?
+- or · ଆମ ଦଳ ପୋଖରୀ ଲିଜ୍ ନେଇଛି। କେସିସି ପାଇଁ ପଚାରିବୁ କି?
+- hi · किस उम्र में किसान मानधन में नाम लिखवा सकता हूँ?
+- or · କେଉଁ ବୟସରେ କିଷାନ ମାନଧନରେ ଯୋଗ ଦେଇପାରିବି?
+- hinglish · Kisan pension mein kitna jama karna hai?
+- hi · ओडिशा में कालिया का नाम अब सीएम-किसान है?
+- or · ଓଡ଼ିଶାରେ କାଳିଆକୁ ଏବେ ସିଏମ୍ କିଷାନ କୁହନ୍ତି କି?
+- hi · ओडिशा में बिना जमीन वाला खेती का परिवार आवेदन कर सकता है?
+- or · ଓଡ଼ିଶାର ଭୂମିହୀନ ଚାଷୀ ପରିବାର ଆବେଦନ କରିପାରିବ କି?
+- hi · खेत की मिट्टी की जाँच कैसे कराऊँ?
+- or · ମୋ ଜମିର ମାଟି ପରୀକ୍ଷା କେମିତି କରିବି?
+- en · Where can I find help to buy farm equipment?
+- hi · खेती के यंत्र लेने में मदद कहाँ मिलेगी?
+- hinglish · Kheti ki machine kharidne mein sahayata kahan milegi?
+- or · ଚାଷ ଯନ୍ତ୍ର କିଣିବା ପାଇଁ ସହାୟତା କେଉଁଠି ମିଳିବ?
+- en · Flood ruined my field. Where can I read about relief?
+- hi · बाढ़ में खेत खराब हुआ। राहत की जानकारी कहाँ मिलेगी?
+- or · ବନ୍ୟାରେ ଫସଲ ନଷ୍ଟ। ରିଲିଫ ବିଷୟରେ କେଉଁଠି ଜାଣିବି?

@@ -1,0 +1,138 @@
+# Names are search labels. Numeric rules require separate pinned source quotations.
+schemes:
+  udid:
+    name: [Disability certificate and Unique Disability ID, दिव्यांगता प्रमाणपत्र और यूडीआईडी कार्ड, ଦିବ୍ୟାଙ୍ଗ ପ୍ରମାଣପତ୍ର ଓ ୟୁଡିଆଇଡି କାର୍ଡ]
+    department: DEPwD
+    portal: https://swavlambancard.gov.in/
+    sources: [src_udid_scheme, src_udid_renewal, src_udid_portal, src_udid_rules_2024, src_udid_self_service, src_udid_appeal]
+    summary: [Disability certification and an official disability ID., दिव्यांगता का सरकारी प्रमाणपत्र और पहचान कार्ड।, ଦିବ୍ୟାଙ୍ଗତାର ସରକାରୀ ପ୍ରମାଣପତ୍ର ଓ ପରିଚୟ କାର୍ଡ।]
+    where: [UDID portal, यूडीआईडी पोर्टल, ୟୁଡିଆଇଡି ପୋର୍ଟାଲ୍]
+    docs: [photo, aadhaar, address]
+    status: active
+  adip:
+    name: [ADIP assistive devices, एडीआईपी सहायक उपकरण योजना, ଏଡିଆଇପି ସହାୟକ ଉପକରଣ ଯୋଜନା]
+    department: DEPwD
+    portal: https://adip.depwd.gov.in/
+    sources: [src_adip_revision_2024, src_adip_guidelines_en, src_adip_portal, src_adip_device_schedule]
+    summary: [Assistance with approved assistive aids and appliances., स्वीकृत सहायक उपकरण पाने में मदद।, ଅନୁମୋଦିତ ସହାୟକ ଉପକରଣ ପାଇବାରେ ସହାୟତା।]
+    where: [ARJUN portal and implementing agencies, अर्जुन पोर्टल और योजना लागू करने वाली संस्थाएँ, ଅର୍ଜୁନ ପୋର୍ଟାଲ୍ ଓ ଯୋଜନା କାର୍ଯ୍ୟକାରୀ ସଂସ୍ଥା]
+    docs: [udid, aadhaar, income]
+    status: unclear
+  pension:
+    name: [Central disability pension (IGNDPS / PM Divyangjan Pension Yojana), केंद्रीय दिव्यांग पेंशन, କେନ୍ଦ୍ରୀୟ ଦିବ୍ୟାଙ୍ଗ ପେନସନ]
+    department: Ministry of Rural Development
+    portal: https://nsap.nic.in/
+    sources: [src_nsap_guidelines, src_nsap_lok_sabha, src_nsap_pib, src_nsap_approval]
+    summary: [Central monthly disability pension. Confirm the applicable rules with the scheme office., हर महीने की केंद्रीय दिव्यांग पेंशन। लागू नियम कार्यालय से पूछें।, ମାସିକ କେନ୍ଦ୍ରୀୟ ଦିବ୍ୟାଙ୍ଗ ପେନସନ। ଲାଗୁ ନିୟମ କାର୍ଯ୍ୟାଳୟରୁ ପଚାରନ୍ତୁ।]
+    where: [Local pension office or government application channel, स्थानीय पेंशन कार्यालय या सरकारी आवेदन माध्यम, ସ୍ଥାନୀୟ ପେନସନ କାର୍ଯ୍ୟାଳୟ କିମ୍ବା ସରକାରୀ ଆବେଦନ ମାଧ୍ୟମ]
+    docs: []
+    status: unclear
+  pre_matric:
+    name: [Pre-matric disability scholarship, प्री-मैट्रिक दिव्यांग छात्रवृत्ति, ପ୍ରି-ମାଟ୍ରିକ୍ ଦିବ୍ୟାଙ୍ଗ ଛାତ୍ରବୃତ୍ତି]
+    department: DEPwD
+    portal: https://scholarships.gov.in/
+    sources: [src_pre_matric, src_scholarship_revision_2025, src_scholarship_umbrella_2024, src_scholarship_2023]
+    summary: [Support for eligible students with disabilities at pre-matric level., प्री-मैट्रिक स्तर पर पात्र दिव्यांग विद्यार्थियों की पढ़ाई के लिए सहायता।, ପ୍ରି-ମାଟ୍ରିକ୍ ସ୍ତରର ଯୋଗ୍ୟ ଦିବ୍ୟାଙ୍ଗ ଛାତ୍ରଛାତ୍ରୀଙ୍କ ପଢ଼ା ପାଇଁ ସହାୟତା।]
+    where: [National Scholarship Portal, राष्ट्रीय छात्रवृत्ति पोर्टल, ଜାତୀୟ ଛାତ୍ରବୃତ୍ତି ପୋର୍ଟାଲ୍]
+    docs: [udid, aadhaar]
+    status: active
+  post_matric:
+    name: [Post-matric disability scholarship, पोस्ट-मैट्रिक दिव्यांग छात्रवृत्ति, ପୋଷ୍ଟ-ମାଟ୍ରିକ୍ ଦିବ୍ୟାଙ୍ଗ ଛାତ୍ରବୃତ୍ତି]
+    department: DEPwD
+    portal: https://scholarships.gov.in/
+    sources: [src_post_matric, src_scholarship_revision_2025, src_scholarship_umbrella_2024, src_scholarship_2023]
+    summary: [Support for eligible students with disabilities studying beyond matriculation., मैट्रिक के बाद पढ़ रहे पात्र दिव्यांग विद्यार्थियों के लिए सहायता।, ମାଟ୍ରିକ୍ ପରେ ପଢ଼ୁଥିବା ଯୋଗ୍ୟ ଦିବ୍ୟାଙ୍ଗ ଛାତ୍ରଛାତ୍ରୀଙ୍କ ପାଇଁ ସହାୟତା।]
+    where: [National Scholarship Portal, राष्ट्रीय छात्रवृत्ति पोर्टल, ଜାତୀୟ ଛାତ୍ରବୃତ୍ତି ପୋର୍ଟାଲ୍]
+    docs: [udid, aadhaar]
+    status: active
+  od_madhu_babu_pension:
+    name: [Madhu Babu Pension Yojana, मधु बाबू पेंशन योजना, ମଧୁ ବାବୁ ପେନସନ ଯୋଜନା]
+    sources: [src_od_madhu_current, src_od_madhu_amend, src_od_madhu_web, src_od_madhu_or, src_od_madhu_cdn]
+    department: Odisha SSEPD
+    portal: https://ssepd.odisha.gov.in/en/ssedp-beneficiary-services
+    summary: [Odisha social security pension with a disability category., ओडिशा की सामाजिक सुरक्षा पेंशन में दिव्यांगता की एक श्रेणी है।, ଓଡ଼ିଶାର ସାମାଜିକ ସୁରକ୍ଷା ପେନସନରେ ଦିବ୍ୟାଙ୍ଗତା ପାଇଁ ଏକ ଶ୍ରେଣୀ ଅଛି।]
+    where: [SSEPD application services, एसएसईपीडी आवेदन सेवा, ଏସ୍ଏସ୍ଇପିଡି ଆବେଦନ ସେବା]
+    status: active
+  od_banishree:
+    name: [Banishree scholarship, बाणीश्री छात्रवृत्ति, ବାଣୀଶ୍ରୀ ଛାତ୍ରବୃତ୍ତି]
+    sources: [src_od_banishree_resolution, src_od_banishree_cdn]
+    department: Odisha SSEPD
+    portal: https://ssepd.odisha.gov.in/en/ssedp-beneficiary-services
+    status: unclear
+  od_bhima_bhoi:
+    name: [Bhima Bhoi Bhinnakshyama Samarthya Abhiyan, भीम भोई दिव्यांग सशक्तिकरण अभियान, ଭୀମ ଭୋଇ ଭିନ୍ନକ୍ଷମ ସାମର୍ଥ୍ୟ ଅଭିଯାନ]
+    sources: [src_od_bbsa, src_od_bbsa_cdn]
+    department: Odisha SSEPD
+    status: unclear
+  od_travel_concession:
+    name: [Odisha disability travel concession, ओडिशा दिव्यांग यात्रा रियायत, ଓଡ଼ିଶା ଦିବ୍ୟାଙ୍ଗ ଯାତ୍ରା ରିହାତି]
+    sources: [src_od_schemes_2016, src_od_access_bus]
+    department: Odisha SSEPD
+    status: unclear
+  od_marriage_incentive:
+    name: [Odisha disability marriage incentive, ओडिशा दिव्यांग विवाह प्रोत्साहन, ଓଡ଼ିଶା ଦିବ୍ୟାଙ୍ଗ ବିବାହ ପ୍ରୋତ୍ସାହନ]
+    sources: [src_od_marriage_current, src_od_marriage_2021]
+    department: Odisha SSEPD
+    status: revised
+  ddrs:
+    name: [Deendayal Divyangjan Rehabilitation Scheme, दीनदयाल दिव्यांगजन पुनर्वास योजना, ଦୀନଦୟାଲ ଦିବ୍ୟାଙ୍ଗ ପୁନର୍ବାସ ଯୋଜନା]
+    sources: [src_ddrs, src_ddrs_guidelines]
+    status: active
+  sipda:
+    name: [Scheme for Implementation of the RPwD Act, दिव्यांगजन अधिकार अधिनियम कार्यान्वयन योजना, ଦିବ୍ୟାଙ୍ଗ ଅଧିକାର ଆଇନ କାର୍ଯ୍ୟାନ୍ୱୟନ ଯୋଜନା]
+    sources: [src_sipda, src_sipda_cdn]
+    status: active
+  top_class:
+    name: [Top Class Education Scholarship, उच्च श्रेणी शिक्षा छात्रवृत्ति, ଉଚ୍ଚଶ୍ରେଣୀ ଶିକ୍ଷା ଛାତ୍ରବୃତ୍ତି]
+    sources: [src_top_class_fellowship, src_scholarship_revision_2025]
+    portal: https://scholarships.gov.in/
+    status: active
+  national_fellowship:
+    name: [National Fellowship for Persons with Disabilities, दिव्यांगजनों के लिए राष्ट्रीय फेलोशिप, ଦିବ୍ୟାଙ୍ଗଙ୍କ ପାଇଁ ଜାତୀୟ ଫେଲୋସିପ୍]
+    sources: [src_top_class_fellowship]
+    status: active
+  ndfdc_loans:
+    name: [NDFDC concessional loans, एनडीएफडीसी रियायती ऋण, ଏନ୍‌ଡିଏଫ୍‌ଡିସି ରିହାତି ଋଣ]
+    sources: [src_ndfdc]
+    status: active
+  railway_concession:
+    name: [Railway disability concession, रेल यात्रा में दिव्यांग रियायत, ରେଳ ଯାତ୍ରାରେ ଦିବ୍ୟାଙ୍ଗ ରିହାତି]
+    sources: [src_railway_concession, src_railway_portal]
+    status: active
+  niramaya:
+    name: [Niramaya health insurance, निरामया स्वास्थ्य बीमा, ନିରାମୟ ସ୍ୱାସ୍ଥ୍ୟ ବୀମା]
+    sources: [src_niramaya]
+    status: active
+  adip_camps:
+    name: [ADIP device assessment and distribution camps, एडीआईपी उपकरण जाँच और वितरण शिविर, ଏଡିଆଇପି ଉପକରଣ ମୂଲ୍ୟାୟନ ଓ ବଣ୍ଟନ ଶିବିର]
+    sources: [src_alimco_distribution, src_adip_revision_2024, src_adip_guidelines_en]
+    status: unclear
+  dalm:
+    name: [Development of Accessible Learning Materials, सुलभ शिक्षण सामग्री का विकास, ସୁଗମ ଶିକ୍ଷା ସାମଗ୍ରୀ ବିକାଶ]
+    sources: [src_depwd_materials]
+    status: active
+  national_disability_fund:
+    name: [National Fund for Persons with Disabilities, दिव्यांगजनों के लिए राष्ट्रीय निधि, ଦିବ୍ୟାଙ୍ଗଙ୍କ ପାଇଁ ଜାତୀୟ ପାଣ୍ଠି]
+    sources: [src_depwd_fund, src_national_disability_fund_pdf]
+    status: active
+# A value is emitted only when its complete matching quote is found in the extracted page.
+rules:
+  - [adip, disability_percent, '>=', 40, [src_adip_revision_2024, src_adip_guidelines_en], 'Disability Certificate with at\s*least 40\s*% disability', dated_baseline]
+  - [adip, monthly_income, '<=', 30000, [src_adip_revision_2024, src_adip_guidelines_en], 'monthly income (?:of individual )?from all sources not exceeding Rs\.?\s*30,000/- per month', dated_baseline]
+  - [pension, age, '>=', 18, [src_nsap_lok_sabha, src_nsap_guidelines], '18 years and above|aged 18 years or above', dated_baseline]
+  - [pension, disability_percent, '>=', 80, [src_nsap_lok_sabha, src_nsap_guidelines], 'criteria of 80% as disability level|80% (?:and above|or more)', dated_baseline]
+  - [pension, bpl, '==', true, [src_nsap_lok_sabha, src_nsap_guidelines], 'belonging to BPL category|households? below the poverty line', dated_baseline]
+  - [pension, disability_percent, '>=', 40, [src_nsap_pib, src_nsap_approval], 'benchmark disability of 40 per cent|benchmark disability.*?40 per cent', approved_pending_implementation]
+  - [pre_matric, disability_percent, '>=', 40, [src_pre_matric], 'benchmark disability of 40\s*% or more', operational]
+  - [post_matric, disability_percent, '>=', 40, [src_post_matric], 'benchmark disability of 40\s*% or more', operational]
+  - [pre_matric, annual_income, '<=', 250000, [src_pre_matric], 'Family income up to Rs\.?\s*2\.5 lakh per year', operational]
+  - [post_matric, annual_income, '<=', 250000, [src_post_matric], 'Family income up to Rs\.?\s*2\.5 lakh per year', operational]
+  - [pre_matric, study_class, in, [9, 10], [src_pre_matric, src_scholarship_2023], 'Students studying in Class IX or X', operational]
+  - [od_madhu_babu_pension, residence_state, '==', Odisha, [src_od_madhu_or, src_od_madhu_rules], 'permanent resident\s*/\s*domicile of Odisha|permanent resident of Odisha', dated_baseline]
+  - [pre_matric, has_certificate, '==', true, [src_pre_matric], 'Must have UDID Card', operational]
+  - [post_matric, has_certificate, '==', true, [src_post_matric], 'Must have UDID Card', operational]
+conflicts:
+  - [pension, disability_percent, [src_nsap_lok_sabha, 'criteria of 80% as disability level'], [src_nsap_pib, 'benchmark disability of 40 per cent'], Cabinet revision announced and implementation guidelines tracked separately]
+  - [pension, age, [src_nsap_lok_sabha, '18 years and above'], [src_nsap_pib, 'removed the minimum age requirement'], Cabinet revision announced and implementation guidelines tracked separately]
+  - [pension, monthly_central_assistance, [src_nsap_lok_sabha, '₹300.{0,25}per month'], [src_nsap_pib, 'Rs 375 a month'], Cabinet revision announced and implementation guidelines tracked separately]
+  - [od_madhu_babu_pension, monthly_assistance, [src_od_madhu_or, 'Rs\.?\s*500.{0,45}Rs\.?\s*700'], [src_od_madhu_current, '3,500.{0,15}per month'], Historical scheme page and subsequent Odisha resolution use different amounts and covered groups]

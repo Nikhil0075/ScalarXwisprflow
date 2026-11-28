@@ -1,0 +1,420 @@
+{
+  "_note": "Screening seed from official sources as recorded on last_verified. Not a legal determination. Re-verify before real use. Rules marked verified:false are shown as 'confirm with office', never as a definite answer.",
+  "documents": {
+    "photo": {
+      "icon": "📷",
+      "hi": "हाल की फ़ोटो",
+      "en": "Recent photo",
+      "or": "ସଦ୍ୟ ଫଟୋ",
+      "where_hi": "फ़ोटो स्टूडियो",
+      "where_en": "Photo studio",
+      "where_or": "ଫଟୋ ଷ୍ଟୁଡିଓ"
+    },
+    "aadhaar": {
+      "icon": "🪪",
+      "hi": "आधार कार्ड",
+      "en": "Aadhaar card",
+      "or": "ଆଧାର କାର୍ଡ",
+      "where_hi": "आधार केंद्र",
+      "where_en": "Aadhaar centre",
+      "where_or": "ଆଧାର କେନ୍ଦ୍ର"
+    },
+    "address": {
+      "icon": "🏠",
+      "hi": "पते का सबूत (राशन कार्ड, बिजली बिल)",
+      "en": "Address proof (ration card, electricity bill)",
+      "or": "ଠିକଣା ପ୍ରମାଣ (ରାସନ କାର୍ଡ, ବିଜୁଳି ବିଲ୍)",
+      "where_hi": "घर के कागज़",
+      "where_en": "Household papers",
+      "where_or": "ଘରର କାଗଜପତ୍ର"
+    },
+    "medical": {
+      "icon": "🩺",
+      "hi": "इलाज के पुराने कागज़ (अगर हों)",
+      "en": "Old medical papers (if any)",
+      "or": "ଚିକିତ୍ସାର ପୁରୁଣା କାଗଜ (ଯଦି ଥାଏ)",
+      "where_hi": "जहाँ इलाज हुआ",
+      "where_en": "Where treatment was taken",
+      "where_or": "ଯେଉଁଠି ଚିକିତ୍ସା ହୋଇଥିଲା"
+    },
+    "udid": {
+      "icon": "💳",
+      "hi": "दिव्यांग प्रमाण पत्र / UDID कार्ड",
+      "en": "Disability certificate / UDID card",
+      "or": "ଦିବ୍ୟାଙ୍ଗ ପ୍ରମାଣପତ୍ର / UDID କାର୍ଡ",
+      "where_hi": "ज़िला अस्पताल (मेडिकल बोर्ड) या CSC से ऑनलाइन",
+      "where_en": "District hospital (medical board) or online via CSC",
+      "where_or": "ଜିଲ୍ଲା ହସ୍ପିଟାଲ (ମେଡିକାଲ ବୋର୍ଡ) କିମ୍ବା CSC ରୁ ଅନଲାଇନ"
+    },
+    "income": {
+      "icon": "💰",
+      "hi": "आय प्रमाण पत्र",
+      "en": "Income certificate",
+      "or": "ଆୟ ପ୍ରମାଣପତ୍ର",
+      "where_hi": "तहसील ऑफ़िस या CSC",
+      "where_en": "Tehsil office or CSC",
+      "where_or": "ତହସିଲ ଅଫିସ କିମ୍ବା CSC"
+    },
+    "bpl": {
+      "icon": "📒",
+      "hi": "BPL / गरीबी रेखा कार्ड",
+      "en": "BPL card",
+      "or": "BPL କାର୍ଡ",
+      "where_hi": "ग्राम पंचायत या नगर पालिका",
+      "where_en": "Gram panchayat or municipality",
+      "where_or": "ଗ୍ରାମ ପଞ୍ଚାୟତ କିମ୍ବା ପୌରପାଳିକା"
+    },
+    "bank": {
+      "icon": "🏦",
+      "hi": "बैंक पासबुक",
+      "en": "Bank passbook",
+      "or": "ବ୍ୟାଙ୍କ ପାସବୁକ",
+      "where_hi": "बैंक शाखा",
+      "where_en": "Bank branch",
+      "where_or": "ବ୍ୟାଙ୍କ ଶାଖା"
+    },
+    "age": {
+      "icon": "📅",
+      "hi": "उम्र का सबूत (जन्म प्रमाण पत्र)",
+      "en": "Age proof (birth certificate)",
+      "or": "ବୟସ ପ୍ରମାଣ (ଜନ୍ମ ପ୍ରମାଣପତ୍ର)",
+      "where_hi": "पंचायत या नगर पालिका",
+      "where_en": "Panchayat or municipality",
+      "where_or": "ପଞ୍ଚାୟତ କିମ୍ବା ପୌରପାଳିକା"
+    },
+    "school": {
+      "icon": "🏫",
+      "hi": "स्कूल/कॉलेज की पर्ची (एडमिशन, फ़ीस)",
+      "en": "School/college slip (admission, fees)",
+      "or": "ସ୍କୁଲ/କଲେଜ ରସିଦ (ଆଡମିସନ, ଫି)",
+      "where_hi": "स्कूल ऑफ़िस",
+      "where_en": "School office",
+      "where_or": "ସ୍କୁଲ ଅଫିସ"
+    },
+    "prescription": {
+      "icon": "📝",
+      "hi": "डॉक्टर की पर्ची (कौन सा उपकरण चाहिए)",
+      "en": "Doctor's note (which device is needed)",
+      "or": "ଡାକ୍ତରଙ୍କ ପ୍ରେସକ୍ରିପସନ (କେଉଁ ଉପକରଣ ଦରକାର)",
+      "where_hi": "DDRC या ज़िला अस्पताल",
+      "where_en": "DDRC or district hospital",
+      "where_or": "DDRC କିମ୍ବା ଜିଲ୍ଲା ହସ୍ପିଟାଲ"
+    }
+  },
+  "schemes": [
+    {
+      "id": "udid",
+      "needs": [
+        "udid",
+        "device",
+        "pension",
+        "education"
+      ],
+      "icon": "🪪",
+      "name_hi": "दिव्यांग प्रमाण पत्र और UDID कार्ड",
+      "name_en": "Disability certificate & UDID card",
+      "name_or": "ଦିବ୍ୟାଙ୍ଗ ପ୍ରମାଣପତ୍ର ଓ UDID କାର୍ଡ",
+      "rules": [],
+      "documentRules": [],
+      "benefit_hi": "बाकी सरकारी मदद की चाबी। कोई फ़ीस नहीं।",
+      "benefit_en": "The key to most other support. No fee.",
+      "benefit_or": "ଅଧିକାଂଶ ସରକାରୀ ସାହାଯ୍ୟର ଚାବି। କୌଣସି ଫି ନାହିଁ।",
+      "documents": [
+        "photo",
+        "aadhaar",
+        "address",
+        "medical"
+      ],
+      "where_hi": "ज़िला अस्पताल का मेडिकल बोर्ड, या CSC से ऑनलाइन आवेदन",
+      "where_en": "District hospital medical board, or apply online via a CSC",
+      "where_or": "ଜିଲ୍ଲା ହସ୍ପିଟାଲର ମେଡିକାଲ ବୋର୍ଡ, କିମ୍ବା CSC ରୁ ଅନଲାଇନ ଆବେଦନ",
+      "portal": "https://swavlambancard.gov.in/",
+      "source_url": "https://depwd.gov.in/en/udid-scheme/",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "adip",
+      "needs": [
+        "device"
+      ],
+      "icon": "♿",
+      "name_hi": "सहायक उपकरण योजना (ADIP)",
+      "name_en": "Assistive devices scheme (ADIP)",
+      "name_or": "ସହାୟକ ଉପକରଣ ଯୋଜନା (ADIP)",
+      "rules": [
+        {
+          "field": "disabilityPercent",
+          "op": "gte",
+          "value": 40,
+          "fail_hi": "दिव्यांगता 40% से कम है",
+          "fail_en": "disability is below 40%",
+          "fail_or": "ଦିବ୍ୟାଙ୍ଗତା 40% ରୁ କମ୍"
+        },
+        {
+          "field": "monthlyIncome",
+          "op": "lte",
+          "value": 30000,
+          "fail_hi": "घर की कमाई ₹30,000 महीने से ज़्यादा है",
+          "fail_en": "family income is above ₹30,000 a month",
+          "fail_or": "ଘରର ରୋଜଗାର ମାସକୁ ₹30,000 ରୁ ଅଧିକ"
+        }
+      ],
+      "documentRules": [
+        {
+          "field": "certificate",
+          "op": "eq",
+          "value": "yes",
+          "fail_hi": "पहले दिव्यांग प्रमाण पत्र चाहिए",
+          "fail_en": "a disability certificate is needed first",
+          "fail_or": "ପ୍ରଥମେ ଦିବ୍ୟାଙ୍ଗ ପ୍ରମାଣପତ୍ର ଦରକାର"
+        }
+      ],
+      "benefit_hi": "व्हीलचेयर, सुनने की मशीन, कृत्रिम हाथ-पैर जैसे उपकरण — मुफ़्त या आधे दाम पर।",
+      "benefit_en": "Wheelchair, hearing aid, artificial limbs and other devices — free or at half cost.",
+      "benefit_or": "ହୁଇଲଚେୟାର, ଶ୍ରବଣ ଯନ୍ତ୍ର, କୃତ୍ରିମ ହାତଗୋଡ଼ ଭଳି ଉପକରଣ — ମାଗଣା ବା ଅଧା ଦାମରେ।",
+      "documents": [
+        "udid",
+        "aadhaar",
+        "income",
+        "prescription"
+      ],
+      "where_hi": "ALIMCO कैंप, DDRC या ज़िला समाज कल्याण ऑफ़िस",
+      "where_en": "ALIMCO camp, DDRC or district social welfare office",
+      "where_or": "ALIMCO କ୍ୟାମ୍ପ, DDRC କିମ୍ବା ଜିଲ୍ଲା ସମାଜ କଲ୍ୟାଣ ଅଫିସ",
+      "portal": "https://adip.depwd.gov.in/",
+      "helpline": "1800 180 5129",
+      "source_url": "https://depwd.gov.in/en/adip-scheme/",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "pension",
+      "needs": [
+        "pension"
+      ],
+      "icon": "💰",
+      "name_hi": "दिव्यांग पेंशन (IGNDPS)",
+      "name_en": "Disability pension (IGNDPS)",
+      "name_or": "ଦିବ୍ୟାଙ୍ଗ ପେନସନ (IGNDPS)",
+      "rules": [
+        {
+          "field": "age",
+          "op": "gte",
+          "value": 18,
+          "fail_hi": "उम्र 18 साल से कम है",
+          "fail_en": "age is below 18",
+          "fail_or": "ବୟସ 18 ବର୍ଷରୁ କମ୍"
+        },
+        {
+          "field": "disabilityPercent",
+          "op": "gte",
+          "value": 80,
+          "fail_hi": "दिव्यांगता 80% से कम है",
+          "fail_en": "disability is below 80%",
+          "fail_or": "ଦିବ୍ୟାଙ୍ଗତା 80% ରୁ କମ୍"
+        },
+        {
+          "field": "bpl",
+          "op": "eq",
+          "value": true,
+          "fail_hi": "BPL कार्ड नहीं है",
+          "fail_en": "no BPL card",
+          "fail_or": "BPL କାର୍ଡ ନାହିଁ"
+        }
+      ],
+      "documentRules": [
+        {
+          "field": "certificate",
+          "op": "eq",
+          "value": "yes",
+          "fail_hi": "पहले दिव्यांग प्रमाण पत्र चाहिए",
+          "fail_en": "a disability certificate is needed first",
+          "fail_or": "ପ୍ରଥମେ ଦିବ୍ୟାଙ୍ଗ ପ୍ରମାଣପତ୍ର ଦରକାର"
+        }
+      ],
+      "policyVersions": [
+        {
+          "id": "pm_divyangjan_2026",
+          "verified": false,
+          "rules": [
+            {
+              "field": "disabilityPercent",
+              "op": "gte",
+              "value": 40,
+              "fail_hi": "दिव्यांगता 40% से कम है",
+              "fail_en": "disability is below 40%",
+              "fail_or": "ଦିବ୍ୟାଙ୍ଗତା 40% ରୁ କମ୍"
+            },
+            {
+              "field": "bpl",
+              "op": "eq",
+              "value": true,
+              "fail_hi": "BPL कार्ड नहीं है",
+              "fail_en": "no BPL card",
+              "fail_or": "BPL କାର୍ଡ ନାହିଁ"
+            }
+          ],
+          "note_hi": "नए नियम (40% से ऊपर, कोई उम्र सीमा नहीं) मंज़ूर होने की खबर है — लागू हुए या नहीं, पंचायत/ब्लॉक ऑफ़िस से पक्का करें।",
+          "note_en": "A revision (40%+, no age limit) is reported as approved — confirm with the panchayat/block office whether it is in force.",
+          "note_or": "ନୂଆ ନିୟମ (40% ରୁ ଅଧିକ, ବୟସ ସୀମା ନାହିଁ) ମଞ୍ଜୁର ହେବା ଖବର ଅଛି — ଲାଗୁ ହୋଇଛି କି ନାହିଁ, ପଞ୍ଚାୟତ/ବ୍ଲକ ଅଫିସରୁ ନିଶ୍ଚିତ କରନ୍ତୁ।",
+          "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323264"
+        }
+      ],
+      "benefit_hi": "हर महीने पेंशन — केंद्र से ₹300 (80 साल के बाद ₹500), राज्य अलग से जोड़ सकता है।",
+      "benefit_en": "Monthly pension — ₹300 from the Centre (₹500 after 80); states may add more.",
+      "benefit_or": "ପ୍ରତି ମାସ ପେନସନ — କେନ୍ଦ୍ରରୁ ₹300 (80 ବର୍ଷ ପରେ ₹500), ରାଜ୍ୟ ଅଲଗା ଯୋଡ଼ିପାରେ।",
+      "documents": [
+        "udid",
+        "bpl",
+        "aadhaar",
+        "bank",
+        "age"
+      ],
+      "where_hi": "ग्राम पंचायत, ब्लॉक ऑफ़िस या नगर पालिका (समाज कल्याण विभाग)",
+      "where_en": "Gram panchayat, block office or municipality (social welfare dept.)",
+      "where_or": "ଗ୍ରାମ ପଞ୍ଚାୟତ, ବ୍ଲକ ଅଫିସ କିମ୍ବା ପୌରପାଳିକା (ସମାଜ କଲ୍ୟାଣ ବିଭାଗ)",
+      "portal": "https://nsap.nic.in/",
+      "source_url": "https://nsap.nic.in/",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "pre_matric",
+      "needs": [
+        "education"
+      ],
+      "icon": "🎓",
+      "name_hi": "प्री-मैट्रिक छात्रवृत्ति (कक्षा 9–10)",
+      "name_en": "Pre-matric scholarship (class 9–10)",
+      "name_or": "ପ୍ରି-ମାଟ୍ରିକ ଛାତ୍ରବୃତ୍ତି (ଶ୍ରେଣୀ 9–10)",
+      "group": {
+        "id": "scholarship",
+        "field": "studyClass"
+      },
+      "rules": [
+        {
+          "field": "studyClass",
+          "op": "in",
+          "value": [
+            9,
+            10
+          ],
+          "fail_hi": "यह कक्षा 9–10 के लिए है",
+          "fail_en": "this is for class 9–10",
+          "fail_or": "ଏହା ଶ୍ରେଣୀ 9–10 ପାଇଁ"
+        },
+        {
+          "field": "disabilityPercent",
+          "op": "gte",
+          "value": 40,
+          "fail_hi": "दिव्यांगता 40% से कम है",
+          "fail_en": "disability is below 40%",
+          "fail_or": "ଦିବ୍ୟାଙ୍ଗତା 40% ରୁ କମ୍"
+        },
+        {
+          "field": "annualIncome",
+          "op": "lte",
+          "value": 250000,
+          "fail_hi": "घर की सालाना कमाई ₹2.5 लाख से ज़्यादा है",
+          "fail_en": "family income is above ₹2.5 lakh a year",
+          "fail_or": "ଘରର ବାର୍ଷିକ ରୋଜଗାର ₹2.5 ଲକ୍ଷରୁ ଅଧିକ"
+        }
+      ],
+      "documentRules": [
+        {
+          "field": "certificate",
+          "op": "eq",
+          "value": "yes",
+          "fail_hi": "पहले दिव्यांग प्रमाण पत्र चाहिए",
+          "fail_en": "a disability certificate is needed first",
+          "fail_or": "ପ୍ରଥମେ ଦିବ୍ୟାଙ୍ଗ ପ୍ରମାଣପତ୍ର ଦରକାର"
+        }
+      ],
+      "benefit_hi": "पढ़ाई के लिए ₹500–800 महीना, किताबों के ₹1,000, और ₹2,000–4,000 दिव्यांग भत्ता साल का।",
+      "benefit_en": "₹500–800 a month, ₹1,000 for books, and ₹2,000–4,000 disability allowance a year.",
+      "benefit_or": "ପଢ଼ା ପାଇଁ ମାସକୁ ₹500–800, ବହି ପାଇଁ ₹1,000, ଓ ବର୍ଷକୁ ₹2,000–4,000 ଦିବ୍ୟାଙ୍ଗ ଭତ୍ତା।",
+      "documents": [
+        "udid",
+        "aadhaar",
+        "income",
+        "school",
+        "bank"
+      ],
+      "where_hi": "स्कूल के छात्रवृत्ति (नोडल) अधिकारी",
+      "where_en": "School scholarship nodal officer",
+      "where_or": "ସ୍କୁଲର ଛାତ୍ରବୃତ୍ତି (ନୋଡାଲ) ଅଧିକାରୀ",
+      "portal": "https://scholarships.gov.in/",
+      "source_url": "https://depwd.gov.in/en/scholership-schemes-pre-matric/",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "post_matric",
+      "needs": [
+        "education"
+      ],
+      "icon": "🎓",
+      "name_hi": "पोस्ट-मैट्रिक छात्रवृत्ति (कक्षा 11 से कॉलेज)",
+      "name_en": "Post-matric scholarship (class 11 to college)",
+      "name_or": "ପୋଷ୍ଟ-ମାଟ୍ରିକ ଛାତ୍ରବୃତ୍ତି (ଶ୍ରେଣୀ 11 ରୁ କଲେଜ)",
+      "group": {
+        "id": "scholarship",
+        "field": "studyClass"
+      },
+      "rules": [
+        {
+          "field": "studyClass",
+          "op": "in",
+          "value": [
+            11,
+            12,
+            13
+          ],
+          "fail_hi": "यह कक्षा 11 से कॉलेज तक के लिए है",
+          "fail_en": "this is for class 11 to college",
+          "fail_or": "ଏହା ଶ୍ରେଣୀ 11 ରୁ କଲେଜ ପର୍ଯ୍ୟନ୍ତ ପାଇଁ"
+        },
+        {
+          "field": "disabilityPercent",
+          "op": "gte",
+          "value": 40,
+          "fail_hi": "दिव्यांगता 40% से कम है",
+          "fail_en": "disability is below 40%",
+          "fail_or": "ଦିବ୍ୟାଙ୍ଗତା 40% ରୁ କମ୍"
+        },
+        {
+          "field": "annualIncome",
+          "op": "lte",
+          "value": 250000,
+          "fail_hi": "घर की सालाना कमाई ₹2.5 लाख से ज़्यादा है",
+          "fail_en": "family income is above ₹2.5 lakh a year",
+          "fail_or": "ଘରର ବାର୍ଷିକ ରୋଜଗାର ₹2.5 ଲକ୍ଷରୁ ଅଧିକ"
+        }
+      ],
+      "documentRules": [
+        {
+          "field": "certificate",
+          "op": "eq",
+          "value": "yes",
+          "fail_hi": "पहले दिव्यांग प्रमाण पत्र चाहिए",
+          "fail_en": "a disability certificate is needed first",
+          "fail_or": "ପ୍ରଥମେ ଦିବ୍ୟାଙ୍ଗ ପ୍ରମାଣପତ୍ର ଦରକାର"
+        }
+      ],
+      "benefit_hi": "₹650–1,200 महीना, फ़ीस (₹1.4 लाख तक), किताबें और दिव्यांग भत्ता।",
+      "benefit_en": "₹650–1,200 a month, fees (up to ₹1.4 lakh), books and disability allowance.",
+      "benefit_or": "ମାସକୁ ₹650–1,200, ଫି (₹1.4 ଲକ୍ଷ ପର୍ଯ୍ୟନ୍ତ), ବହି ଓ ଦିବ୍ୟାଙ୍ଗ ଭତ୍ତା।",
+      "documents": [
+        "udid",
+        "aadhaar",
+        "income",
+        "school",
+        "bank"
+      ],
+      "where_hi": "स्कूल/कॉलेज का छात्रवृत्ति ऑफ़िस",
+      "where_en": "School/college scholarship office",
+      "where_or": "ସ୍କୁଲ/କଲେଜର ଛାତ୍ରବୃତ୍ତି ଅଫିସ",
+      "portal": "https://scholarships.gov.in/",
+      "source_url": "https://depwd.gov.in/en/scholarship-post-matric/",
+      "last_verified": "2026-11-28"
+    }
+  ],
+  "_note_or": "Odia (or) strings are drafts pending native-speaker review."
+}

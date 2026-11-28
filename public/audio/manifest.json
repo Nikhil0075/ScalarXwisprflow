@@ -1,0 +1,1721 @@
+{
+ "voice": {
+  "model": "bulbul:v3",
+  "speaker": "priya"
+ },
+ "entries": [
+  {
+   "key": "hi|एक पल रुकिए।",
+   "lang": "hi",
+   "id": "filler-short-1",
+   "kind": "filler",
+   "filler": "short",
+   "text": "एक पल रुकिए।",
+   "file": "hi/filler-short-1.mp3",
+   "hash": "c3be8045c7b9",
+   "bytes": 33854
+  },
+  {
+   "key": "hi|समझ रही हूँ, बस एक सेकंड।",
+   "lang": "hi",
+   "id": "filler-short-2",
+   "kind": "filler",
+   "filler": "short",
+   "text": "समझ रही हूँ, बस एक सेकंड।",
+   "file": "hi/filler-short-2.mp3",
+   "hash": "356f23778198",
+   "bytes": 45975
+  },
+  {
+   "key": "hi|अच्छा, ज़रा देखने दीजिए।",
+   "lang": "hi",
+   "id": "filler-short-3",
+   "kind": "filler",
+   "filler": "short",
+   "text": "अच्छा, ज़रा देखने दीजिए।",
+   "file": "hi/filler-short-3.mp3",
+   "hash": "4112ef9382de",
+   "bytes": 43049
+  },
+  {
+   "key": "hi|ठीक है, एक पल।",
+   "lang": "hi",
+   "id": "filler-short-4",
+   "kind": "filler",
+   "filler": "short",
+   "text": "ठीक है, एक पल।",
+   "file": "hi/filler-short-4.mp3",
+   "hash": "6fb9e6b5b12e",
+   "bytes": 59768
+  },
+  {
+   "key": "hi|हम्म, देख रही हूँ।",
+   "lang": "hi",
+   "id": "filler-short-5",
+   "kind": "filler",
+   "filler": "short",
+   "text": "हम्म, देख रही हूँ।",
+   "file": "hi/filler-short-5.mp3",
+   "hash": "324b71af0e08",
+   "bytes": 32600
+  },
+  {
+   "key": "hi|मैं सरकारी जानकारी देख रही हूँ।",
+   "lang": "hi",
+   "id": "filler-search-1",
+   "kind": "filler",
+   "filler": "search",
+   "text": "मैं सरकारी जानकारी देख रही हूँ।",
+   "file": "hi/filler-search-1.mp3",
+   "hash": "2a3753af24f1",
+   "bytes": 50573
+  },
+  {
+   "key": "hi|जानकारी ढूँढ रही हूँ, बस एक पल।",
+   "lang": "hi",
+   "id": "filler-search-2",
+   "kind": "filler",
+   "filler": "search",
+   "text": "जानकारी ढूँढ रही हूँ, बस एक पल।",
+   "file": "hi/filler-search-2.mp3",
+   "hash": "c608c5d9f53c",
+   "bytes": 55170
+  },
+  {
+   "key": "hi|नियम देख रही हूँ, रुकिए।",
+   "lang": "hi",
+   "id": "filler-search-3",
+   "kind": "filler",
+   "filler": "search",
+   "text": "नियम देख रही हूँ, रुकिए।",
+   "file": "hi/filler-search-3.mp3",
+   "hash": "4fd7e1400167",
+   "bytes": 47647
+  },
+  {
+   "key": "hi|मुझे थोड़ा सा समय लग रहा है, मैं जानकारी देख रही हूँ।",
+   "lang": "hi",
+   "id": "filler-long-1",
+   "kind": "filler",
+   "filler": "long",
+   "text": "मुझे थोड़ा सा समय लग रहा है, मैं जानकारी देख रही हूँ।",
+   "file": "hi/filler-long-1.mp3",
+   "hash": "ce793d8edc4f",
+   "bytes": 75232
+  },
+  {
+   "key": "hi|बस थोड़ी देर और, मैं सही जानकारी ढूँढ रही हूँ।",
+   "lang": "hi",
+   "id": "filler-long-2",
+   "kind": "filler",
+   "filler": "long",
+   "text": "बस थोड़ी देर और, मैं सही जानकारी ढूँढ रही हूँ।",
+   "file": "hi/filler-long-2.mp3",
+   "hash": "a447c7e7d642",
+   "bytes": 62693
+  },
+  {
+   "key": "hi|रुकिए, नेटवर्क थोड़ा धीमा है, मैं कोशिश कर रही हूँ।",
+   "lang": "hi",
+   "id": "filler-long-3",
+   "kind": "filler",
+   "filler": "long",
+   "text": "रुकिए, नेटवर्क थोड़ा धीमा है, मैं कोशिश कर रही हूँ।",
+   "file": "hi/filler-long-3.mp3",
+   "hash": "d602634e923f",
+   "bytes": 79412
+  },
+  {
+   "key": "en|One moment.",
+   "lang": "en",
+   "id": "filler-short-1",
+   "kind": "filler",
+   "filler": "short",
+   "text": "One moment.",
+   "file": "en/filler-short-1.mp3",
+   "hash": "1020efa6ebd4",
+   "bytes": 17554
+  },
+  {
+   "key": "en|Got it, just a second.",
+   "lang": "en",
+   "id": "filler-short-2",
+   "kind": "filler",
+   "filler": "short",
+   "text": "Got it, just a second.",
+   "file": "en/filler-short-2.mp3",
+   "hash": "44626f217b8e",
+   "bytes": 24659
+  },
+  {
+   "key": "en|Okay, let me see.",
+   "lang": "en",
+   "id": "filler-short-3",
+   "kind": "filler",
+   "filler": "short",
+   "text": "Okay, let me see.",
+   "file": "en/filler-short-3.mp3",
+   "hash": "27c4100030e4",
+   "bytes": 43049
+  },
+  {
+   "key": "en|Right, one moment.",
+   "lang": "en",
+   "id": "filler-short-4",
+   "kind": "filler",
+   "filler": "short",
+   "text": "Right, one moment.",
+   "file": "en/filler-short-4.mp3",
+   "hash": "d5c0bbc7d6fb",
+   "bytes": 20062
+  },
+  {
+   "key": "en|Hmm, checking.",
+   "lang": "en",
+   "id": "filler-short-5",
+   "kind": "filler",
+   "filler": "short",
+   "text": "Hmm, checking.",
+   "file": "en/filler-short-5.mp3",
+   "hash": "7718b3facee7",
+   "bytes": 32600
+  },
+  {
+   "key": "en|I'm checking the official information.",
+   "lang": "en",
+   "id": "filler-search-1",
+   "kind": "filler",
+   "filler": "search",
+   "text": "I'm checking the official information.",
+   "file": "en/filler-search-1.mp3",
+   "hash": "77673776b6e4",
+   "bytes": 43049
+  },
+  {
+   "key": "en|Let me look that up for you.",
+   "lang": "en",
+   "id": "filler-search-2",
+   "kind": "filler",
+   "filler": "search",
+   "text": "Let me look that up for you.",
+   "file": "en/filler-search-2.mp3",
+   "hash": "0b7654b66f5b",
+   "bytes": 28003
+  },
+  {
+   "key": "en|Checking the rules, one moment.",
+   "lang": "en",
+   "id": "filler-search-3",
+   "kind": "filler",
+   "filler": "search",
+   "text": "Checking the rules, one moment.",
+   "file": "en/filler-search-3.mp3",
+   "hash": "669acfeeddeb",
+   "bytes": 35526
+  },
+  {
+   "key": "en|This is taking a little time, I'm still looking.",
+   "lang": "en",
+   "id": "filler-long-1",
+   "kind": "filler",
+   "filler": "long",
+   "text": "This is taking a little time, I'm still looking.",
+   "file": "en/filler-long-1.mp3",
+   "hash": "62eadf4cbb50",
+   "bytes": 47647
+  },
+  {
+   "key": "en|Just a bit longer, I'm finding the right information.",
+   "lang": "en",
+   "id": "filler-long-2",
+   "kind": "filler",
+   "filler": "long",
+   "text": "Just a bit longer, I'm finding the right information.",
+   "file": "en/filler-long-2.mp3",
+   "hash": "f4396b746fb1",
+   "bytes": 66037
+  },
+  {
+   "key": "en|The network is a little slow, I'm still trying.",
+   "lang": "en",
+   "id": "filler-long-3",
+   "kind": "filler",
+   "filler": "long",
+   "text": "The network is a little slow, I'm still trying.",
+   "file": "en/filler-long-3.mp3",
+   "hash": "a311290c7671",
+   "bytes": 56842
+  },
+  {
+   "key": "or|ଟିକେ ଅପେକ୍ଷା କରନ୍ତୁ।",
+   "lang": "or",
+   "id": "filler-short-1",
+   "kind": "filler",
+   "filler": "short",
+   "text": "ଟିକେ ଅପେକ୍ଷା କରନ୍ତୁ।",
+   "file": "or/filler-short-1.mp3",
+   "hash": "97b0573bc21a",
+   "bytes": 32600
+  },
+  {
+   "key": "or|ବୁଝିଲି, ଗୋଟେ ସେକେଣ୍ଡ।",
+   "lang": "or",
+   "id": "filler-short-2",
+   "kind": "filler",
+   "filler": "short",
+   "text": "ବୁଝିଲି, ଗୋଟେ ସେକେଣ୍ଡ।",
+   "file": "or/filler-short-2.mp3",
+   "hash": "c4af27be58ad",
+   "bytes": 38452
+  },
+  {
+   "key": "or|ଆଚ୍ଛା, ଟିକେ ଦେଖେ।",
+   "lang": "or",
+   "id": "filler-short-3",
+   "kind": "filler",
+   "filler": "short",
+   "text": "ଆଚ୍ଛା, ଟିକେ ଦେଖେ।",
+   "file": "or/filler-short-3.mp3",
+   "hash": "b356a8b413d5",
+   "bytes": 33854
+  },
+  {
+   "key": "or|ଠିକ୍ ଅଛି, ଟିକେ ରୁହନ୍ତୁ।",
+   "lang": "or",
+   "id": "filler-short-4",
+   "kind": "filler",
+   "filler": "short",
+   "text": "ଠିକ୍ ଅଛି, ଟିକେ ରୁହନ୍ତୁ।",
+   "file": "or/filler-short-4.mp3",
+   "hash": "e116bd681559",
+   "bytes": 38452
+  },
+  {
+   "key": "or|ହଁ, ଦେଖୁଛି।",
+   "lang": "or",
+   "id": "filler-short-5",
+   "kind": "filler",
+   "filler": "short",
+   "text": "ହଁ, ଦେଖୁଛି।",
+   "file": "or/filler-short-5.mp3",
+   "hash": "d2fdf6731783",
+   "bytes": 29675
+  },
+  {
+   "key": "or|ମୁଁ ସରକାରୀ ତଥ୍ୟ ଦେଖୁଛି।",
+   "lang": "or",
+   "id": "filler-search-1",
+   "kind": "filler",
+   "filler": "search",
+   "text": "ମୁଁ ସରକାରୀ ତଥ୍ୟ ଦେଖୁଛି।",
+   "file": "or/filler-search-1.mp3",
+   "hash": "3a9cf2a3ff70",
+   "bytes": 41377
+  },
+  {
+   "key": "or|ତଥ୍ୟ ଖୋଜୁଛି, ଟିକେ ରୁହନ୍ତୁ।",
+   "lang": "or",
+   "id": "filler-search-2",
+   "kind": "filler",
+   "filler": "search",
+   "text": "ତଥ୍ୟ ଖୋଜୁଛି, ଟିକେ ରୁହନ୍ତୁ।",
+   "file": "or/filler-search-2.mp3",
+   "hash": "9aafd7101946",
+   "bytes": 49319
+  },
+  {
+   "key": "or|ନିୟମ ଦେଖୁଛି, ଅପେକ୍ଷା କରନ୍ତୁ।",
+   "lang": "or",
+   "id": "filler-search-3",
+   "kind": "filler",
+   "filler": "search",
+   "text": "ନିୟମ ଦେଖୁଛି, ଅପେକ୍ଷା କରନ୍ତୁ।",
+   "file": "or/filler-search-3.mp3",
+   "hash": "d0e86abda0d4",
+   "bytes": 47647
+  },
+  {
+   "key": "or|ଟିକେ ସମୟ ଲାଗୁଛି, ମୁଁ ତଥ୍ୟ ଦେଖୁଛି।",
+   "lang": "or",
+   "id": "filler-long-1",
+   "kind": "filler",
+   "filler": "long",
+   "text": "ଟିକେ ସମୟ ଲାଗୁଛି, ମୁଁ ତଥ୍ୟ ଦେଖୁଛି।",
+   "file": "or/filler-long-1.mp3",
+   "hash": "3885b0e69086",
+   "bytes": 64365
+  },
+  {
+   "key": "or|ଆଉ ଟିକେ, ମୁଁ ଠିକ୍ ତଥ୍ୟ ଖୋଜୁଛି।",
+   "lang": "or",
+   "id": "filler-long-2",
+   "kind": "filler",
+   "filler": "long",
+   "text": "ଆଉ ଟିକେ, ମୁଁ ଠିକ୍ ତଥ୍ୟ ଖୋଜୁଛି।",
+   "file": "or/filler-long-2.mp3",
+   "hash": "623df3eae96c",
+   "bytes": 58096
+  },
+  {
+   "key": "or|ନେଟୱର୍କ ଟିକେ ଧୀର, ମୁଁ ଚେଷ୍ଟା କରୁଛି।",
+   "lang": "or",
+   "id": "filler-long-3",
+   "kind": "filler",
+   "filler": "long",
+   "text": "ନେଟୱର୍କ ଟିକେ ଧୀର, ମୁଁ ଚେଷ୍ଟା କରୁଛି।",
+   "file": "or/filler-long-3.mp3",
+   "hash": "584e6e3265f8",
+   "bytes": 58096
+  },
+  {
+   "key": "hi|नमस्ते! मैं सहायक सेतु हूँ। अपनी परेशानी बोलिए, या नीचे तस्वीर दबाइए।",
+   "lang": "hi",
+   "id": "t-greet",
+   "kind": "prompt",
+   "text": "नमस्ते! मैं सहायक सेतु हूँ। अपनी परेशानी बोलिए, या नीचे तस्वीर दबाइए।",
+   "file": "hi/t-greet.mp3",
+   "hash": "8d09cea494cc",
+   "bytes": 112849
+  },
+  {
+   "key": "hi|किस चीज़ में मदद चाहिए? दिव्यांग सहायता या किसान योजना — बोलिए या नीचे तस्वीर दबाइए।",
+   "lang": "hi",
+   "id": "t-askNeed",
+   "kind": "prompt",
+   "text": "किस चीज़ में मदद चाहिए? दिव्यांग सहायता या किसान योजना — बोलिए या नीचे तस्वीर दबाइए।",
+   "file": "hi/t-askNeed.mp3",
+   "hash": "6f14e0623b7c",
+   "bytes": 124969
+  },
+  {
+   "key": "hi|माफ़ कीजिए, समझ नहीं आया। फिर से बोलिए, या नीचे बटन दबाइए।",
+   "lang": "hi",
+   "id": "t-notUnderstood",
+   "kind": "prompt",
+   "text": "माफ़ कीजिए, समझ नहीं आया। फिर से बोलिए, या नीचे बटन दबाइए।",
+   "file": "hi/t-notUnderstood.mp3",
+   "hash": "bbd0590eb1a2",
+   "bytes": 112849
+  },
+  {
+   "key": "hi|आवाज़ साफ़ नहीं आई। फ़ोन पास रखकर फिर बोलिए।",
+   "lang": "hi",
+   "id": "t-noHear",
+   "kind": "prompt",
+   "text": "आवाज़ साफ़ नहीं आई। फ़ोन पास रखकर फिर बोलिए।",
+   "file": "hi/t-noHear.mp3",
+   "hash": "0525bd3b6cfe",
+   "bytes": 71889
+  },
+  {
+   "key": "hi|आपके लिए यह जानकारी है।",
+   "lang": "hi",
+   "id": "t-resultsIntro",
+   "kind": "prompt",
+   "text": "आपके लिए यह जानकारी है।",
+   "file": "hi/t-resultsIntro.mp3",
+   "hash": "2a8706253f1d",
+   "bytes": 30929
+  },
+  {
+   "key": "hi|सहायक सेतु बड़ों और अभिभावकों के लिए है। बच्चे किसी बड़े के साथ इस्तेमाल करें।",
+   "lang": "hi",
+   "id": "t-adults",
+   "kind": "prompt",
+   "text": "सहायक सेतु बड़ों और अभिभावकों के लिए है। बच्चे किसी बड़े के साथ इस्तेमाल करें।",
+   "file": "hi/t-adults.mp3",
+   "hash": "0bc21a3e420f",
+   "bytes": 122044
+  },
+  {
+   "key": "hi|आपकी आवाज़ समझने के लिए ऑनलाइन सेवा का इस्तेमाल होगा। कृपया आधार नंबर, बैंक की पूरी जानकारी या OTP न बताएँ। आप जब चाहें बातचीत रोक सकते हैं। यह सेवा बड़ों और अभिभावकों के लिए है।",
+   "lang": "hi",
+   "id": "t-consent",
+   "kind": "prompt",
+   "text": "आपकी आवाज़ समझने के लिए ऑनलाइन सेवा का इस्तेमाल होगा। कृपया आधार नंबर, बैंक की पूरी जानकारी या OTP न बताएँ। आप जब चाहें बातचीत रोक सकते हैं। यह सेवा बड़ों और अभिभावकों के लिए है।",
+   "file": "hi/t-consent.mp3",
+   "hash": "9af6092e2a7b",
+   "bytes": 246595
+  },
+  {
+   "key": "hi|जिनके लिए मदद चाहिए, उनकी उम्र कितनी है?",
+   "lang": "hi",
+   "id": "q-age",
+   "kind": "prompt",
+   "text": "जिनके लिए मदद चाहिए, उनकी उम्र कितनी है?",
+   "file": "hi/q-age.mp3",
+   "hash": "c0f46e344847",
+   "bytes": 68963
+  },
+  {
+   "key": "hi|क्या दिव्यांग प्रमाण पत्र या UDID कार्ड बना हुआ है?",
+   "lang": "hi",
+   "id": "q-certificate",
+   "kind": "prompt",
+   "text": "क्या दिव्यांग प्रमाण पत्र या UDID कार्ड बना हुआ है?",
+   "file": "hi/q-certificate.mp3",
+   "hash": "4e3a67580875",
+   "bytes": 81084
+  },
+  {
+   "key": "hi|प्रमाण पत्र पर कितने प्रतिशत दिव्यांगता लिखी है?",
+   "lang": "hi",
+   "id": "q-disabilityPercent",
+   "kind": "prompt",
+   "text": "प्रमाण पत्र पर कितने प्रतिशत दिव्यांगता लिखी है?",
+   "file": "hi/q-disabilityPercent.mp3",
+   "hash": "9f1aef0a56d9",
+   "bytes": 68963
+  },
+  {
+   "key": "hi|कौन सी कक्षा में पढ़ते हैं?",
+   "lang": "hi",
+   "id": "q-studyClass",
+   "kind": "prompt",
+   "text": "कौन सी कक्षा में पढ़ते हैं?",
+   "file": "hi/q-studyClass.mp3",
+   "hash": "89ad76c76374",
+   "bytes": 29675
+  },
+  {
+   "key": "hi|क्या आपके घर का BPL या गरीबी रेखा कार्ड है?",
+   "lang": "hi",
+   "id": "q-bpl",
+   "kind": "prompt",
+   "text": "क्या आपके घर का BPL या गरीबी रेखा कार्ड है?",
+   "file": "hi/q-bpl.mp3",
+   "hash": "678ca79ee15b",
+   "bytes": 64365
+  },
+  {
+   "key": "hi|पूरे घर की कमाई महीने में लगभग कितनी है?",
+   "lang": "hi",
+   "id": "q-monthlyIncome",
+   "kind": "prompt",
+   "text": "पूरे घर की कमाई महीने में लगभग कितनी है?",
+   "file": "hi/q-monthlyIncome.mp3",
+   "hash": "90b0bb2f31c8",
+   "bytes": 56842
+  },
+  {
+   "key": "hi|आप खेती कैसे करते हैं?",
+   "lang": "hi",
+   "id": "q-farmerType",
+   "kind": "prompt",
+   "text": "आप खेती कैसे करते हैं?",
+   "file": "hi/q-farmerType.mp3",
+   "hash": "fec296349f6c",
+   "bytes": 38452
+  },
+  {
+   "key": "hi|आपके नाम पर कितनी खेती की ज़मीन है?",
+   "lang": "hi",
+   "id": "q-landHectares",
+   "kind": "prompt",
+   "text": "आपके नाम पर कितनी खेती की ज़मीन है?",
+   "file": "hi/q-landHectares.mp3",
+   "hash": "99d24e67c48b",
+   "bytes": 50573
+  },
+  {
+   "key": "hi|क्या आप ओडिशा में रहते हैं?",
+   "lang": "hi",
+   "id": "q-inOdisha",
+   "kind": "prompt",
+   "text": "क्या आप ओडिशा में रहते हैं?",
+   "file": "hi/q-inOdisha.mp3",
+   "hash": "d95abfb17fc1",
+   "bytes": 41377
+  },
+  {
+   "key": "hi|क्या पिछले साल घर में किसी ने इनकम टैक्स भरा था?",
+   "lang": "hi",
+   "id": "q-incomeTaxPayer",
+   "kind": "prompt",
+   "text": "क्या पिछले साल घर में किसी ने इनकम टैक्स भरा था?",
+   "file": "hi/q-incomeTaxPayer.mp3",
+   "hash": "92fa936ff5b9",
+   "bytes": 82755
+  },
+  {
+   "key": "hi|क्या आपके पास पहले से किसान क्रेडिट कार्ड (KCC) है?",
+   "lang": "hi",
+   "id": "q-hasKcc",
+   "kind": "prompt",
+   "text": "क्या आपके पास पहले से किसान क्रेडिट कार्ड (KCC) है?",
+   "file": "hi/q-hasKcc.mp3",
+   "hash": "6b6d7542d328",
+   "bytes": 67709
+  },
+  {
+   "key": "en|Hello! I'm Sahayak Setu. Tell me what help you need, or tap a picture below.",
+   "lang": "en",
+   "id": "t-greet",
+   "kind": "prompt",
+   "text": "Hello! I'm Sahayak Setu. Tell me what help you need, or tap a picture below.",
+   "file": "en/t-greet.mp3",
+   "hash": "1a5347f6dca2",
+   "bytes": 97802
+  },
+  {
+   "key": "en|What do you need help with? Disability support or farmer schemes — speak, or tap a picture below.",
+   "lang": "en",
+   "id": "t-askNeed",
+   "kind": "prompt",
+   "text": "What do you need help with? Disability support or farmer schemes — speak, or tap a picture below.",
+   "file": "en/t-askNeed.mp3",
+   "hash": "c9f76cb2b65c",
+   "bytes": 103653
+  },
+  {
+   "key": "en|Sorry, I didn't catch that. Please say it again, or tap a button below.",
+   "lang": "en",
+   "id": "t-notUnderstood",
+   "kind": "prompt",
+   "text": "Sorry, I didn't catch that. Please say it again, or tap a button below.",
+   "file": "en/t-notUnderstood.mp3",
+   "hash": "b98f3395b9c3",
+   "bytes": 59768
+  },
+  {
+   "key": "en|I couldn't hear clearly. Hold the phone closer and try again.",
+   "lang": "en",
+   "id": "t-noHear",
+   "kind": "prompt",
+   "text": "I couldn't hear clearly. Hold the phone closer and try again.",
+   "file": "en/t-noHear.mp3",
+   "hash": "2945ca92a25f",
+   "bytes": 73560
+  },
+  {
+   "key": "en|Here is what I found for you.",
+   "lang": "en",
+   "id": "t-resultsIntro",
+   "kind": "prompt",
+   "text": "Here is what I found for you.",
+   "file": "en/t-resultsIntro.mp3",
+   "hash": "3314fb1f8458",
+   "bytes": 26331
+  },
+  {
+   "key": "en|Sahayak Setu is for adults, parents and caregivers. Children should use it with an adult.",
+   "lang": "en",
+   "id": "t-adults",
+   "kind": "prompt",
+   "text": "Sahayak Setu is for adults, parents and caregivers. Children should use it with an adult.",
+   "file": "en/t-adults.mp3",
+   "hash": "b66b7c163956",
+   "bytes": 134164
+  },
+  {
+   "key": "en|An online service will be used to understand your voice. Please don't say your Aadhaar number, full bank details or any OTP. You can stop any time. This service is for adults and caregivers.",
+   "lang": "en",
+   "id": "t-consent",
+   "kind": "prompt",
+   "text": "An online service will be used to understand your voice. Please don't say your Aadhaar number, full bank details or any OTP. You can stop any time. This service is for adults and caregivers.",
+   "file": "en/t-consent.mp3",
+   "hash": "3e3497d00fea",
+   "bytes": 220682
+  },
+  {
+   "key": "en|How old is the person who needs help?",
+   "lang": "en",
+   "id": "q-age",
+   "kind": "prompt",
+   "text": "How old is the person who needs help?",
+   "file": "en/q-age.mp3",
+   "hash": "9808d86b92ae",
+   "bytes": 40124
+  },
+  {
+   "key": "en|Is there a disability certificate or UDID card?",
+   "lang": "en",
+   "id": "q-certificate",
+   "kind": "prompt",
+   "text": "Is there a disability certificate or UDID card?",
+   "file": "en/q-certificate.mp3",
+   "hash": "d15fc3307f2d",
+   "bytes": 63111
+  },
+  {
+   "key": "en|What disability percentage is written on the certificate?",
+   "lang": "en",
+   "id": "q-disabilityPercent",
+   "kind": "prompt",
+   "text": "What disability percentage is written on the certificate?",
+   "file": "en/q-disabilityPercent.mp3",
+   "hash": "98533c38ba19",
+   "bytes": 58096
+  },
+  {
+   "key": "en|Which class are they studying in?",
+   "lang": "en",
+   "id": "q-studyClass",
+   "kind": "prompt",
+   "text": "Which class are they studying in?",
+   "file": "en/q-studyClass.mp3",
+   "hash": "af89c940f071",
+   "bytes": 37198
+  },
+  {
+   "key": "en|Does your household have a BPL card?",
+   "lang": "en",
+   "id": "q-bpl",
+   "kind": "prompt",
+   "text": "Does your household have a BPL card?",
+   "file": "en/q-bpl.mp3",
+   "hash": "1c4d3f7c8a82",
+   "bytes": 50573
+  },
+  {
+   "key": "en|Roughly how much does the whole household earn per month?",
+   "lang": "en",
+   "id": "q-monthlyIncome",
+   "kind": "prompt",
+   "text": "Roughly how much does the whole household earn per month?",
+   "file": "en/q-monthlyIncome.mp3",
+   "hash": "abf1e4a255e4",
+   "bytes": 64365
+  },
+  {
+   "key": "en|How do you farm?",
+   "lang": "en",
+   "id": "q-farmerType",
+   "kind": "prompt",
+   "text": "How do you farm?",
+   "file": "en/q-farmerType.mp3",
+   "hash": "7525dca4799f",
+   "bytes": 32600
+  },
+  {
+   "key": "en|How much farm land is in your name?",
+   "lang": "en",
+   "id": "q-landHectares",
+   "kind": "prompt",
+   "text": "How much farm land is in your name?",
+   "file": "en/q-landHectares.mp3",
+   "hash": "e5453bc79aa8",
+   "bytes": 33854
+  },
+  {
+   "key": "en|Do you live in Odisha?",
+   "lang": "en",
+   "id": "q-inOdisha",
+   "kind": "prompt",
+   "text": "Do you live in Odisha?",
+   "file": "en/q-inOdisha.mp3",
+   "hash": "e7a0e2dc10e0",
+   "bytes": 38452
+  },
+  {
+   "key": "en|Did anyone in your family pay income tax last year?",
+   "lang": "en",
+   "id": "q-incomeTaxPayer",
+   "kind": "prompt",
+   "text": "Did anyone in your family pay income tax last year?",
+   "file": "en/q-incomeTaxPayer.mp3",
+   "hash": "5a10d8da75b9",
+   "bytes": 56842
+  },
+  {
+   "key": "en|Do you already have a Kisan Credit Card (KCC)?",
+   "lang": "en",
+   "id": "q-hasKcc",
+   "kind": "prompt",
+   "text": "Do you already have a Kisan Credit Card (KCC)?",
+   "file": "en/q-hasKcc.mp3",
+   "hash": "d5b983e911b5",
+   "bytes": 64365
+  },
+  {
+   "key": "or|ନମସ୍କାର! ମୁଁ ସହାୟକ ସେତୁ। ଆପଣଙ୍କ ଅସୁବିଧା କୁହନ୍ତୁ, କିମ୍ବା ତଳେ ଥିବା ଛବି ଦବାନ୍ତୁ।",
+   "lang": "or",
+   "id": "t-greet",
+   "kind": "prompt",
+   "text": "ନମସ୍କାର! ମୁଁ ସହାୟକ ସେତୁ। ଆପଣଙ୍କ ଅସୁବିଧା କୁହନ୍ତୁ, କିମ୍ବା ତଳେ ଥିବା ଛବି ଦବାନ୍ତୁ।",
+   "file": "or/t-greet.mp3",
+   "hash": "9560ee92fbb0",
+   "bytes": 123715
+  },
+  {
+   "key": "or|କେଉଁଥିରେ ସାହାଯ୍ୟ ଦରକାର? ଦିବ୍ୟାଙ୍ଗ ସହାୟତା ନା କୃଷକ ଯୋଜନା — କୁହନ୍ତୁ କିମ୍ବା ତଳେ ଛବି ଦବାନ୍ତୁ।",
+   "lang": "or",
+   "id": "t-askNeed",
+   "kind": "prompt",
+   "text": "କେଉଁଥିରେ ସାହାଯ୍ୟ ଦରକାର? ଦିବ୍ୟାଙ୍ଗ ସହାୟତା ନା କୃଷକ ଯୋଜନା — କୁହନ୍ତୁ କିମ୍ବା ତଳେ ଛବି ଦବାନ୍ତୁ।",
+   "file": "or/t-askNeed.mp3",
+   "hash": "56761aa4c287",
+   "bytes": 146285
+  },
+  {
+   "key": "or|କ୍ଷମା କରିବେ, ବୁଝିପାରିଲି ନାହିଁ। ପୁଣି କୁହନ୍ତୁ, କିମ୍ବା ତଳେ ବଟନ ଦବାନ୍ତୁ।",
+   "lang": "or",
+   "id": "t-notUnderstood",
+   "kind": "prompt",
+   "text": "କ୍ଷମା କରିବେ, ବୁଝିପାରିଲି ନାହିଁ। ପୁଣି କୁହନ୍ତୁ, କିମ୍ବା ତଳେ ବଟନ ଦବାନ୍ତୁ।",
+   "file": "or/t-notUnderstood.mp3",
+   "hash": "e10bcdf8fb7b",
+   "bytes": 120790
+  },
+  {
+   "key": "or|ସ୍ୱର ସ୍ପଷ୍ଟ ଶୁଭିଲା ନାହିଁ। ଫୋନକୁ ପାଖରେ ରଖି ପୁଣି କୁହନ୍ତୁ।",
+   "lang": "or",
+   "id": "t-noHear",
+   "kind": "prompt",
+   "text": "ସ୍ୱର ସ୍ପଷ୍ଟ ଶୁଭିଲା ନାହିଁ। ଫୋନକୁ ପାଖରେ ରଖି ପୁଣି କୁହନ୍ତୁ।",
+   "file": "or/t-noHear.mp3",
+   "hash": "0d67cd7421d1",
+   "bytes": 96130
+  },
+  {
+   "key": "or|ଆପଣଙ୍କ ପାଇଁ ଏହି ତଥ୍ୟ ଅଛି।",
+   "lang": "or",
+   "id": "t-resultsIntro",
+   "kind": "prompt",
+   "text": "ଆପଣଙ୍କ ପାଇଁ ଏହି ତଥ୍ୟ ଅଛି।",
+   "file": "or/t-resultsIntro.mp3",
+   "hash": "5924dc0a760b",
+   "bytes": 45975
+  },
+  {
+   "key": "or|ସହାୟକ ସେତୁ ବଡ଼ ଓ ଅଭିଭାବକଙ୍କ ପାଇଁ। ପିଲାମାନେ କୌଣସି ବଡ଼ଙ୍କ ସହ ବ୍ୟବହାର କରନ୍ତୁ।",
+   "lang": "or",
+   "id": "t-adults",
+   "kind": "prompt",
+   "text": "ସହାୟକ ସେତୁ ବଡ଼ ଓ ଅଭିଭାବକଙ୍କ ପାଇଁ। ପିଲାମାନେ କୌଣସି ବଡ଼ଙ୍କ ସହ ବ୍ୟବହାର କରନ୍ତୁ।",
+   "file": "or/t-adults.mp3",
+   "hash": "814e2d27ae79",
+   "bytes": 135836
+  },
+  {
+   "key": "or|ଆପଣଙ୍କ କଥା ବୁଝିବା ପାଇଁ ଅନଲାଇନ ସେବା ବ୍ୟବହାର ହେବ। ଦୟାକରି ଆଧାର ନମ୍ବର, ବ୍ୟାଙ୍କର ସମ୍ପୂର୍ଣ୍ଣ ତଥ୍ୟ କିମ୍ବା OTP କୁହନ୍ତୁ ନାହିଁ। ଆପଣ ଯେତେବେଳେ ଚାହିଁବେ କଥାବାର୍ତ୍ତା ବନ୍ଦ କରିପାରିବେ। ଏହି ସେବା ବଡ଼ ଓ ଅଭିଭାବକଙ୍କ ପାଇଁ।",
+   "lang": "or",
+   "id": "t-consent",
+   "kind": "prompt",
+   "text": "ଆପଣଙ୍କ କଥା ବୁଝିବା ପାଇଁ ଅନଲାଇନ ସେବା ବ୍ୟବହାର ହେବ। ଦୟାକରି ଆଧାର ନମ୍ବର, ବ୍ୟାଙ୍କର ସମ୍ପୂର୍ଣ୍ଣ ତଥ୍ୟ କିମ୍ବା OTP କୁହନ୍ତୁ ନାହିଁ। ଆପଣ ଯେତେବେଳେ ଚାହିଁବେ କଥାବାର୍ତ୍ତା ବନ୍ଦ କରିପାରିବେ। ଏହି ସେବା ବଡ଼ ଓ ଅଭିଭାବକଙ୍କ ପାଇଁ।",
+   "file": "or/t-consent.mp3",
+   "hash": "75f9bf49fd73",
+   "bytes": 288809
+  },
+  {
+   "key": "or|ଯାହାଙ୍କ ପାଇଁ ସାହାଯ୍ୟ ଦରକାର, ତାଙ୍କ ବୟସ କେତେ?",
+   "lang": "or",
+   "id": "q-age",
+   "kind": "prompt",
+   "text": "ଯାହାଙ୍କ ପାଇଁ ସାହାଯ୍ୟ ଦରକାର, ତାଙ୍କ ବୟସ କେତେ?",
+   "file": "or/q-age.mp3",
+   "hash": "cb1cbcd75883",
+   "bytes": 82337
+  },
+  {
+   "key": "or|ଦିବ୍ୟାଙ୍ଗ ପ୍ରମାଣପତ୍ର ବା UDID କାର୍ଡ ହୋଇଛି କି?",
+   "lang": "or",
+   "id": "q-certificate",
+   "kind": "prompt",
+   "text": "ଦିବ୍ୟାଙ୍ଗ ପ୍ରମାଣପତ୍ର ବା UDID କାର୍ଡ ହୋଇଛି କି?",
+   "file": "or/q-certificate.mp3",
+   "hash": "b088d69dbceb",
+   "bytes": 76486
+  },
+  {
+   "key": "or|ପ୍ରମାଣପତ୍ରରେ କେତେ ପ୍ରତିଶତ ଦିବ୍ୟାଙ୍ଗତା ଲେଖାଅଛି?",
+   "lang": "or",
+   "id": "q-disabilityPercent",
+   "kind": "prompt",
+   "text": "ପ୍ରମାଣପତ୍ରରେ କେତେ ପ୍ରତିଶତ ଦିବ୍ୟାଙ୍ଗତା ଲେଖାଅଛି?",
+   "file": "or/q-disabilityPercent.mp3",
+   "hash": "a7b20a83aec7",
+   "bytes": 84009
+  },
+  {
+   "key": "or|କେଉଁ ଶ୍ରେଣୀରେ ପଢ଼ୁଛନ୍ତି?",
+   "lang": "or",
+   "id": "q-studyClass",
+   "kind": "prompt",
+   "text": "କେଉଁ ଶ୍ରେଣୀରେ ପଢ଼ୁଛନ୍ତି?",
+   "file": "or/q-studyClass.mp3",
+   "hash": "0389ca8b4080",
+   "bytes": 41795
+  },
+  {
+   "key": "or|ଆପଣଙ୍କ ଘରର BPL କାର୍ଡ ଅଛି କି?",
+   "lang": "or",
+   "id": "q-bpl",
+   "kind": "prompt",
+   "text": "ଆପଣଙ୍କ ଘରର BPL କାର୍ଡ ଅଛି କି?",
+   "file": "or/q-bpl.mp3",
+   "hash": "0960dd7debcf",
+   "bytes": 50991
+  },
+  {
+   "key": "or|ପୁରା ଘରର ମାସିକ ରୋଜଗାର ପାଖାପାଖି କେତେ?",
+   "lang": "or",
+   "id": "q-monthlyIncome",
+   "kind": "prompt",
+   "text": "ପୁରା ଘରର ମାସିକ ରୋଜଗାର ପାଖାପାଖି କେତେ?",
+   "file": "or/q-monthlyIncome.mp3",
+   "hash": "bcce2eaaff2e",
+   "bytes": 67291
+  },
+  {
+   "key": "or|ଆପଣ କିପରି ଚାଷ କରନ୍ତି?",
+   "lang": "or",
+   "id": "q-farmerType",
+   "kind": "prompt",
+   "text": "ଆପଣ କିପରି ଚାଷ କରନ୍ତି?",
+   "file": "or/q-farmerType.mp3",
+   "hash": "ec61d234ac4e",
+   "bytes": 35526
+  },
+  {
+   "key": "or|ଆପଣଙ୍କ ନାମରେ କେତେ ଚାଷଜମି ଅଛି?",
+   "lang": "or",
+   "id": "q-landHectares",
+   "kind": "prompt",
+   "text": "ଆପଣଙ୍କ ନାମରେ କେତେ ଚାଷଜମି ଅଛି?",
+   "file": "or/q-landHectares.mp3",
+   "hash": "8290b1e72bd2",
+   "bytes": 50573
+  },
+  {
+   "key": "or|ଆପଣ ଓଡ଼ିଶାରେ ରୁହନ୍ତି କି?",
+   "lang": "or",
+   "id": "q-inOdisha",
+   "kind": "prompt",
+   "text": "ଆପଣ ଓଡ଼ିଶାରେ ରୁହନ୍ତି କି?",
+   "file": "or/q-inOdisha.mp3",
+   "hash": "890d05112b74",
+   "bytes": 43049
+  },
+  {
+   "key": "or|ଗତ ବର୍ଷ ପରିବାରରେ କେହି ଆୟକର ଦେଇଥିଲେ କି?",
+   "lang": "or",
+   "id": "q-incomeTaxPayer",
+   "kind": "prompt",
+   "text": "ଗତ ବର୍ଷ ପରିବାରରେ କେହି ଆୟକର ଦେଇଥିଲେ କି?",
+   "file": "or/q-incomeTaxPayer.mp3",
+   "hash": "6412d5b1505e",
+   "bytes": 56842
+  },
+  {
+   "key": "or|ଆପଣଙ୍କ ପାଖରେ ପୂର୍ବରୁ କିଷାନ କ୍ରେଡିଟ କାର୍ଡ (KCC) ଅଛି କି?",
+   "lang": "or",
+   "id": "q-hasKcc",
+   "kind": "prompt",
+   "text": "ଆପଣଙ୍କ ପାଖରେ ପୂର୍ବରୁ କିଷାନ କ୍ରେଡିଟ କାର୍ଡ (KCC) ଅଛି କି?",
+   "file": "or/q-hasKcc.mp3",
+   "hash": "90da76e41add",
+   "bytes": 84009
+  },
+  {
+   "key": "hi|अच्छा, प्रमाण पत्र बना हुआ है।",
+   "lang": "hi",
+   "id": "ack-certificate-yes",
+   "kind": "prompt",
+   "text": "अच्छा, प्रमाण पत्र बना हुआ है।",
+   "file": "hi/ack-certificate-yes.mp3",
+   "hash": "04d7dd6addc1",
+   "bytes": 67709
+  },
+  {
+   "key": "hi|अच्छा, अभी प्रमाण पत्र नहीं बना है।",
+   "lang": "hi",
+   "id": "ack-certificate-no",
+   "kind": "prompt",
+   "text": "अच्छा, अभी प्रमाण पत्र नहीं बना है।",
+   "file": "hi/ack-certificate-no.mp3",
+   "hash": "012571f8b677",
+   "bytes": 50573
+  },
+  {
+   "key": "hi|ठीक है, आवेदन हो चुका है।",
+   "lang": "hi",
+   "id": "ack-certificate-applied",
+   "kind": "prompt",
+   "text": "ठीक है, आवेदन हो चुका है।",
+   "file": "hi/ack-certificate-applied.mp3",
+   "hash": "ec44242621f7",
+   "bytes": 32600
+  },
+  {
+   "key": "hi|अच्छा, BPL कार्ड है।",
+   "lang": "hi",
+   "id": "ack-bpl-true",
+   "kind": "prompt",
+   "text": "अच्छा, BPL कार्ड है।",
+   "file": "hi/ack-bpl-true.mp3",
+   "hash": "c275a9579117",
+   "bytes": 37198
+  },
+  {
+   "key": "hi|ठीक है, BPL कार्ड नहीं है।",
+   "lang": "hi",
+   "id": "ack-bpl-false",
+   "kind": "prompt",
+   "text": "ठीक है, BPL कार्ड नहीं है।",
+   "file": "hi/ack-bpl-false.mp3",
+   "hash": "71760ab86d7c",
+   "bytes": 47647
+  },
+  {
+   "key": "hi|अच्छा, अपनी ज़मीन पर खेती करते हैं।",
+   "lang": "hi",
+   "id": "ack-farmerType-owner",
+   "kind": "prompt",
+   "text": "अच्छा, अपनी ज़मीन पर खेती करते हैं।",
+   "file": "hi/ack-farmerType-owner.mp3",
+   "hash": "d8bb9dfea974",
+   "bytes": 52244
+  },
+  {
+   "key": "hi|अच्छा, बटाई पर खेती करते हैं।",
+   "lang": "hi",
+   "id": "ack-farmerType-tenant",
+   "kind": "prompt",
+   "text": "अच्छा, बटाई पर खेती करते हैं।",
+   "file": "hi/ack-farmerType-tenant.mp3",
+   "hash": "e360497a951d",
+   "bytes": 44721
+  },
+  {
+   "key": "hi|समझ गई, आप खेत मज़दूर हैं।",
+   "lang": "hi",
+   "id": "ack-farmerType-labourer",
+   "kind": "prompt",
+   "text": "समझ गई, आप खेत मज़दूर हैं।",
+   "file": "hi/ack-farmerType-labourer.mp3",
+   "hash": "6e5c517da300",
+   "bytes": 45975
+  },
+  {
+   "key": "hi|अच्छा, किसान क्रेडिट कार्ड पहले से है।",
+   "lang": "hi",
+   "id": "ack-hasKcc-true",
+   "kind": "prompt",
+   "text": "अच्छा, किसान क्रेडिट कार्ड पहले से है।",
+   "file": "hi/ack-hasKcc-true.mp3",
+   "hash": "5d9d5bbde7cd",
+   "bytes": 62693
+  },
+  {
+   "key": "hi|ठीक है, अभी KCC नहीं है।",
+   "lang": "hi",
+   "id": "ack-hasKcc-false",
+   "kind": "prompt",
+   "text": "ठीक है, अभी KCC नहीं है।",
+   "file": "hi/ack-hasKcc-false.mp3",
+   "hash": "d8816589de43",
+   "bytes": 38452
+  },
+  {
+   "key": "hi|अच्छा, ओडिशा में रहते हैं।",
+   "lang": "hi",
+   "id": "ack-inOdisha-true",
+   "kind": "prompt",
+   "text": "अच्छा, ओडिशा में रहते हैं।",
+   "file": "hi/ack-inOdisha-true.mp3",
+   "hash": "da116718aebd",
+   "bytes": 38452
+  },
+  {
+   "key": "hi|ठीक है, घर में कोई इनकम टैक्स नहीं भरता।",
+   "lang": "hi",
+   "id": "ack-incomeTaxPayer-false",
+   "kind": "prompt",
+   "text": "ठीक है, घर में कोई इनकम टैक्स नहीं भरता।",
+   "file": "hi/ack-incomeTaxPayer-false.mp3",
+   "hash": "fc9477b18849",
+   "bytes": 66037
+  },
+  {
+   "key": "hi|जी, नोट कर लिया।",
+   "lang": "hi",
+   "id": "ack-confirmed",
+   "kind": "prompt",
+   "text": "जी, नोट कर लिया।",
+   "file": "hi/ack-confirmed.mp3",
+   "hash": "24bde2764813",
+   "bytes": 30929
+  },
+  {
+   "key": "hi|कोई बात नहीं।",
+   "lang": "hi",
+   "id": "ack-unknown",
+   "kind": "prompt",
+   "text": "कोई बात नहीं।",
+   "file": "hi/ack-unknown.mp3",
+   "hash": "1448637b9e22",
+   "bytes": 20480
+  },
+  {
+   "key": "hi|जी, समझ गई।",
+   "lang": "hi",
+   "id": "ack-generic",
+   "kind": "prompt",
+   "text": "जी, समझ गई।",
+   "file": "hi/ack-generic.mp3",
+   "hash": "db971db4163b",
+   "bytes": 30929
+  },
+  {
+   "key": "hi|ठीक है, अब धीरे बोलूँगी।",
+   "lang": "hi",
+   "id": "ack-cmd-slow",
+   "kind": "prompt",
+   "text": "ठीक है, अब धीरे बोलूँगी।",
+   "file": "hi/ack-cmd-slow.mp3",
+   "hash": "985115b86325",
+   "bytes": 41795
+  },
+  {
+   "key": "hi|आराम से बोलिए, मैं रुकी हूँ।",
+   "lang": "hi",
+   "id": "ack-cmd-more_time",
+   "kind": "prompt",
+   "text": "आराम से बोलिए, मैं रुकी हूँ।",
+   "file": "hi/ack-cmd-more_time.mp3",
+   "hash": "01f3a7351c93",
+   "bytes": 44721
+  },
+  {
+   "key": "en|Okay, the certificate is already made.",
+   "lang": "en",
+   "id": "ack-certificate-yes",
+   "kind": "prompt",
+   "text": "Okay, the certificate is already made.",
+   "file": "en/ack-certificate-yes.mp3",
+   "hash": "4cc015019840",
+   "bytes": 52244
+  },
+  {
+   "key": "en|Okay, the certificate isn't made yet.",
+   "lang": "en",
+   "id": "ack-certificate-no",
+   "kind": "prompt",
+   "text": "Okay, the certificate isn't made yet.",
+   "file": "en/ack-certificate-no.mp3",
+   "hash": "fbacb489df6c",
+   "bytes": 61022
+  },
+  {
+   "key": "en|Okay, you've already applied.",
+   "lang": "en",
+   "id": "ack-certificate-applied",
+   "kind": "prompt",
+   "text": "Okay, you've already applied.",
+   "file": "en/ack-certificate-applied.mp3",
+   "hash": "6ca5153bcd3a",
+   "bytes": 38452
+  },
+  {
+   "key": "en|Okay, you have a BPL card.",
+   "lang": "en",
+   "id": "ack-bpl-true",
+   "kind": "prompt",
+   "text": "Okay, you have a BPL card.",
+   "file": "en/ack-bpl-true.mp3",
+   "hash": "c0e83fe69a60",
+   "bytes": 41377
+  },
+  {
+   "key": "en|Okay, no BPL card.",
+   "lang": "en",
+   "id": "ack-bpl-false",
+   "kind": "prompt",
+   "text": "Okay, no BPL card.",
+   "file": "en/ack-bpl-false.mp3",
+   "hash": "45f11e645dca",
+   "bytes": 49319
+  },
+  {
+   "key": "en|Okay, you farm your own land.",
+   "lang": "en",
+   "id": "ack-farmerType-owner",
+   "kind": "prompt",
+   "text": "Okay, you farm your own land.",
+   "file": "en/ack-farmerType-owner.mp3",
+   "hash": "3e7885dd950d",
+   "bytes": 47647
+  },
+  {
+   "key": "en|Okay, you farm rented or shared land.",
+   "lang": "en",
+   "id": "ack-farmerType-tenant",
+   "kind": "prompt",
+   "text": "Okay, you farm rented or shared land.",
+   "file": "en/ack-farmerType-tenant.mp3",
+   "hash": "b226791a0bf7",
+   "bytes": 45975
+  },
+  {
+   "key": "en|I see, you work as a farm labourer.",
+   "lang": "en",
+   "id": "ack-farmerType-labourer",
+   "kind": "prompt",
+   "text": "I see, you work as a farm labourer.",
+   "file": "en/ack-farmerType-labourer.mp3",
+   "hash": "9429caea5af4",
+   "bytes": 45975
+  },
+  {
+   "key": "en|Okay, you already have a Kisan Credit Card.",
+   "lang": "en",
+   "id": "ack-hasKcc-true",
+   "kind": "prompt",
+   "text": "Okay, you already have a Kisan Credit Card.",
+   "file": "en/ack-hasKcc-true.mp3",
+   "hash": "08e501968c66",
+   "bytes": 52244
+  },
+  {
+   "key": "en|Okay, no KCC yet.",
+   "lang": "en",
+   "id": "ack-hasKcc-false",
+   "kind": "prompt",
+   "text": "Okay, no KCC yet.",
+   "file": "en/ack-hasKcc-false.mp3",
+   "hash": "dff5aa821ee3",
+   "bytes": 38452
+  },
+  {
+   "key": "en|Okay, you live in Odisha.",
+   "lang": "en",
+   "id": "ack-inOdisha-true",
+   "kind": "prompt",
+   "text": "Okay, you live in Odisha.",
+   "file": "en/ack-inOdisha-true.mp3",
+   "hash": "a613a8187185",
+   "bytes": 38870
+  },
+  {
+   "key": "en|Okay, no one in the family pays income tax.",
+   "lang": "en",
+   "id": "ack-incomeTaxPayer-false",
+   "kind": "prompt",
+   "text": "Okay, no one in the family pays income tax.",
+   "file": "en/ack-incomeTaxPayer-false.mp3",
+   "hash": "35f513a4b310",
+   "bytes": 50573
+  },
+  {
+   "key": "en|Got it, noted.",
+   "lang": "en",
+   "id": "ack-confirmed",
+   "kind": "prompt",
+   "text": "Got it, noted.",
+   "file": "en/ack-confirmed.mp3",
+   "hash": "d3d2111628e1",
+   "bytes": 17554
+  },
+  {
+   "key": "en|No problem.",
+   "lang": "en",
+   "id": "ack-unknown",
+   "kind": "prompt",
+   "text": "No problem.",
+   "file": "en/ack-unknown.mp3",
+   "hash": "67ce98153c6f",
+   "bytes": 30929
+  },
+  {
+   "key": "en|Got it.",
+   "lang": "en",
+   "id": "ack-generic",
+   "kind": "prompt",
+   "text": "Got it.",
+   "file": "en/ack-generic.mp3",
+   "hash": "b211c0ee3ea5",
+   "bytes": 11284
+  },
+  {
+   "key": "en|Okay, I'll speak slowly now.",
+   "lang": "en",
+   "id": "ack-cmd-slow",
+   "kind": "prompt",
+   "text": "Okay, I'll speak slowly now.",
+   "file": "en/ack-cmd-slow.mp3",
+   "hash": "78e987b922b7",
+   "bytes": 67291
+  },
+  {
+   "key": "en|Take your time, I'm waiting.",
+   "lang": "en",
+   "id": "ack-cmd-more_time",
+   "kind": "prompt",
+   "text": "Take your time, I'm waiting.",
+   "file": "en/ack-cmd-more_time.mp3",
+   "hash": "e96572947883",
+   "bytes": 38452
+  },
+  {
+   "key": "or|ଆଚ୍ଛା, ପ୍ରମାଣପତ୍ର ହୋଇଛି।",
+   "lang": "or",
+   "id": "ack-certificate-yes",
+   "kind": "prompt",
+   "text": "ଆଚ୍ଛା, ପ୍ରମାଣପତ୍ର ହୋଇଛି।",
+   "file": "or/ack-certificate-yes.mp3",
+   "hash": "44af9e288970",
+   "bytes": 46393
+  },
+  {
+   "key": "or|ଆଚ୍ଛା, ଏବେ ପ୍ରମାଣପତ୍ର ହୋଇନି।",
+   "lang": "or",
+   "id": "ack-certificate-no",
+   "kind": "prompt",
+   "text": "ଆଚ୍ଛା, ଏବେ ପ୍ରମାଣପତ୍ର ହୋଇନି।",
+   "file": "or/ack-certificate-no.mp3",
+   "hash": "6f7ae2d0ea92",
+   "bytes": 49319
+  },
+  {
+   "key": "or|ଠିକ୍ ଅଛି, ଆବେଦନ ହୋଇସାରିଛି।",
+   "lang": "or",
+   "id": "ack-certificate-applied",
+   "kind": "prompt",
+   "text": "ଠିକ୍ ଅଛି, ଆବେଦନ ହୋଇସାରିଛି।",
+   "file": "or/ack-certificate-applied.mp3",
+   "hash": "72d0303c8a90",
+   "bytes": 51826
+  },
+  {
+   "key": "or|ଆଚ୍ଛା, BPL କାର୍ଡ ଅଛି।",
+   "lang": "or",
+   "id": "ack-bpl-true",
+   "kind": "prompt",
+   "text": "ଆଚ୍ଛା, BPL କାର୍ଡ ଅଛି।",
+   "file": "or/ack-bpl-true.mp3",
+   "hash": "cd498f86f530",
+   "bytes": 38452
+  },
+  {
+   "key": "or|ଠିକ୍ ଅଛି, BPL କାର୍ଡ ନାହିଁ।",
+   "lang": "or",
+   "id": "ack-bpl-false",
+   "kind": "prompt",
+   "text": "ଠିକ୍ ଅଛି, BPL କାର୍ଡ ନାହିଁ।",
+   "file": "or/ack-bpl-false.mp3",
+   "hash": "a35d6e74b5a0",
+   "bytes": 50991
+  },
+  {
+   "key": "or|ଆଚ୍ଛା, ନିଜ ଜମିରେ ଚାଷ କରନ୍ତି।",
+   "lang": "or",
+   "id": "ack-farmerType-owner",
+   "kind": "prompt",
+   "text": "ଆଚ୍ଛା, ନିଜ ଜମିରେ ଚାଷ କରନ୍ତି।",
+   "file": "or/ack-farmerType-owner.mp3",
+   "hash": "a484a099832e",
+   "bytes": 55170
+  },
+  {
+   "key": "or|ଆଚ୍ଛା, ଭାଗଚାଷ କରନ୍ତି।",
+   "lang": "or",
+   "id": "ack-farmerType-tenant",
+   "kind": "prompt",
+   "text": "ଆଚ୍ଛା, ଭାଗଚାଷ କରନ୍ତି।",
+   "file": "or/ack-farmerType-tenant.mp3",
+   "hash": "93cfb66299b8",
+   "bytes": 44721
+  },
+  {
+   "key": "or|ବୁଝିଲି, ଆପଣ କୃଷି ଶ୍ରମିକ।",
+   "lang": "or",
+   "id": "ack-farmerType-labourer",
+   "kind": "prompt",
+   "text": "ବୁଝିଲି, ଆପଣ କୃଷି ଶ୍ରମିକ।",
+   "file": "or/ack-farmerType-labourer.mp3",
+   "hash": "b33129b61e05",
+   "bytes": 49319
+  },
+  {
+   "key": "or|ଆଚ୍ଛା, KCC ପୂର୍ବରୁ ଅଛି।",
+   "lang": "or",
+   "id": "ack-hasKcc-true",
+   "kind": "prompt",
+   "text": "ଆଚ୍ଛା, KCC ପୂର୍ବରୁ ଅଛି।",
+   "file": "or/ack-hasKcc-true.mp3",
+   "hash": "7dbebc1cb891",
+   "bytes": 41795
+  },
+  {
+   "key": "or|ଠିକ୍ ଅଛି, ଏବେ KCC ନାହିଁ।",
+   "lang": "or",
+   "id": "ack-hasKcc-false",
+   "kind": "prompt",
+   "text": "ଠିକ୍ ଅଛି, ଏବେ KCC ନାହିଁ।",
+   "file": "or/ack-hasKcc-false.mp3",
+   "hash": "f8cd4e728b68",
+   "bytes": 50573
+  },
+  {
+   "key": "or|ଆଚ୍ଛା, ଓଡ଼ିଶାରେ ରୁହନ୍ତି।",
+   "lang": "or",
+   "id": "ack-inOdisha-true",
+   "kind": "prompt",
+   "text": "ଆଚ୍ଛା, ଓଡ଼ିଶାରେ ରୁହନ୍ତି।",
+   "file": "or/ack-inOdisha-true.mp3",
+   "hash": "3005e905e37b",
+   "bytes": 43049
+  },
+  {
+   "key": "or|ଠିକ୍ ଅଛି, ପରିବାରରେ କେହି ଆୟକର ଦିଅନ୍ତି ନାହିଁ।",
+   "lang": "or",
+   "id": "ack-incomeTaxPayer-false",
+   "kind": "prompt",
+   "text": "ଠିକ୍ ଅଛି, ପରିବାରରେ କେହି ଆୟକର ଦିଅନ୍ତି ନାହିଁ।",
+   "file": "or/ack-incomeTaxPayer-false.mp3",
+   "hash": "d1a7288fd580",
+   "bytes": 70635
+  },
+  {
+   "key": "or|ହଁ, ଲେଖିନେଲି।",
+   "lang": "or",
+   "id": "ack-confirmed",
+   "kind": "prompt",
+   "text": "ହଁ, ଲେଖିନେଲି।",
+   "file": "or/ack-confirmed.mp3",
+   "hash": "7b99d8cfd355",
+   "bytes": 33854
+  },
+  {
+   "key": "or|କିଛି ଅସୁବିଧା ନାହିଁ।",
+   "lang": "or",
+   "id": "ack-unknown",
+   "kind": "prompt",
+   "text": "କିଛି ଅସୁବିଧା ନାହିଁ।",
+   "file": "or/ack-unknown.mp3",
+   "hash": "f17b2e2f11b4",
+   "bytes": 35526
+  },
+  {
+   "key": "or|ହଁ, ବୁଝିଲି।",
+   "lang": "or",
+   "id": "ack-generic",
+   "kind": "prompt",
+   "text": "ହଁ, ବୁଝିଲି।",
+   "file": "or/ack-generic.mp3",
+   "hash": "b73e38d972c7",
+   "bytes": 29675
+  },
+  {
+   "key": "or|ଠିକ୍ ଅଛି, ଏବେ ଧୀରେ କହିବି।",
+   "lang": "or",
+   "id": "ack-cmd-slow",
+   "kind": "prompt",
+   "text": "ଠିକ୍ ଅଛି, ଏବେ ଧୀରେ କହିବି।",
+   "file": "or/ack-cmd-slow.mp3",
+   "hash": "84ee1fe20964",
+   "bytes": 53916
+  },
+  {
+   "key": "or|ଆରାମରେ କୁହନ୍ତୁ, ମୁଁ ଅପେକ୍ଷା କରୁଛି।",
+   "lang": "or",
+   "id": "ack-cmd-more_time",
+   "kind": "prompt",
+   "text": "ଆରାମରେ କୁହନ୍ତୁ, ମୁଁ ଅପେକ୍ଷା କରୁଛି।",
+   "file": "or/ack-cmd-more_time.mp3",
+   "hash": "a586dcaaec54",
+   "bytes": 53916
+  },
+  {
+   "key": "hi|नमस्ते। मुझे दिव्यांग प्रमाण पत्र और UDID कार्ड बनवाना है। कृपया बताइए कि मेडिकल जाँच कब और कहाँ होगी, और कौन से कागज़ चाहिए।",
+   "lang": "hi",
+   "id": "office-udid",
+   "kind": "prompt",
+   "text": "नमस्ते। मुझे दिव्यांग प्रमाण पत्र और UDID कार्ड बनवाना है। कृपया बताइए कि मेडिकल जाँच कब और कहाँ होगी, और कौन से कागज़ चाहिए।",
+   "file": "hi/office-udid.mp3",
+   "hash": "fe0bd5cd2f27",
+   "bytes": 205635
+  },
+  {
+   "key": "en|Hello. I need to get a disability certificate and UDID card. Please tell me when and where the medical check happens, and which papers are needed.",
+   "lang": "en",
+   "id": "office-udid",
+   "kind": "prompt",
+   "text": "Hello. I need to get a disability certificate and UDID card. Please tell me when and where the medical check happens, and which papers are needed.",
+   "file": "en/office-udid.mp3",
+   "hash": "e8f1243be182",
+   "bytes": 170527
+  },
+  {
+   "key": "or|ନମସ୍କାର। ମୋତେ ଦିବ୍ୟାଙ୍ଗ ପ୍ରମାଣପତ୍ର ଓ UDID କାର୍ଡ କରିବାକୁ ଅଛି। ଦୟାକରି କୁହନ୍ତୁ ମେଡିକାଲ ପରୀକ୍ଷା କେବେ ଓ କେଉଁଠି ହେବ, ଆଉ କେଉଁ କାଗଜ ଦରକାର।",
+   "lang": "or",
+   "id": "office-udid",
+   "kind": "prompt",
+   "text": "ନମସ୍କାର। ମୋତେ ଦିବ୍ୟାଙ୍ଗ ପ୍ରମାଣପତ୍ର ଓ UDID କାର୍ଡ କରିବାକୁ ଅଛି। ଦୟାକରି କୁହନ୍ତୁ ମେଡିକାଲ ପରୀକ୍ଷା କେବେ ଓ କେଉଁଠି ହେବ, ଆଉ କେଉଁ କାଗଜ ଦରକାର।",
+   "file": "or/office-udid.mp3",
+   "hash": "56e29aa9adaa",
+   "bytes": 223608
+  },
+  {
+   "key": "hi|नमस्ते। मुझे ADIP योजना में सहायक उपकरण के लिए आवेदन करना है। कृपया बताइए कि अगला कैंप कब है और कौन से कागज़ चाहिए।",
+   "lang": "hi",
+   "id": "office-adip",
+   "kind": "prompt",
+   "text": "नमस्ते। मुझे ADIP योजना में सहायक उपकरण के लिए आवेदन करना है। कृपया बताइए कि अगला कैंप कब है और कौन से कागज़ चाहिए।",
+   "file": "hi/office-adip.mp3",
+   "hash": "5c7dc6121de7",
+   "bytes": 187245
+  },
+  {
+   "key": "en|Hello. I want to apply for an assistive device under the ADIP scheme. Please tell me when the next camp is and which papers are needed.",
+   "lang": "en",
+   "id": "office-adip",
+   "kind": "prompt",
+   "text": "Hello. I want to apply for an assistive device under the ADIP scheme. Please tell me when the next camp is and which papers are needed.",
+   "file": "en/office-adip.mp3",
+   "hash": "653f99dc7fbd",
+   "bytes": 179722
+  },
+  {
+   "key": "or|ନମସ୍କାର। ମୋତେ ADIP ଯୋଜନାରେ ସହାୟକ ଉପକରଣ ପାଇଁ ଆବେଦନ କରିବାକୁ ଅଛି। ଦୟାକରି କୁହନ୍ତୁ ପରବର୍ତ୍ତୀ କ୍ୟାମ୍ପ କେବେ ଓ କେଉଁ କାଗଜ ଦରକାର।",
+   "lang": "or",
+   "id": "office-adip",
+   "kind": "prompt",
+   "text": "ନମସ୍କାର। ମୋତେ ADIP ଯୋଜନାରେ ସହାୟକ ଉପକରଣ ପାଇଁ ଆବେଦନ କରିବାକୁ ଅଛି। ଦୟାକରି କୁହନ୍ତୁ ପରବର୍ତ୍ତୀ କ୍ୟାମ୍ପ କେବେ ଓ କେଉଁ କାଗଜ ଦରକାର।",
+   "file": "or/office-adip.mp3",
+   "hash": "691bd70d8ac3",
+   "bytes": 202292
+  },
+  {
+   "key": "hi|नमस्ते। मुझे दिव्यांग पेंशन के लिए आवेदन करना है। कृपया फ़ॉर्म दीजिए और बताइए कि कौन से कागज़ चाहिए।",
+   "lang": "hi",
+   "id": "office-pension",
+   "kind": "prompt",
+   "text": "नमस्ते। मुझे दिव्यांग पेंशन के लिए आवेदन करना है। कृपया फ़ॉर्म दीजिए और बताइए कि कौन से कागज़ चाहिए।",
+   "file": "hi/office-pension.mp3",
+   "hash": "b20bc2e8be88",
+   "bytes": 149629
+  },
+  {
+   "key": "en|Hello. I want to apply for the disability pension. Please give me the form and tell me which papers are needed.",
+   "lang": "en",
+   "id": "office-pension",
+   "kind": "prompt",
+   "text": "Hello. I want to apply for the disability pension. Please give me the form and tell me which papers are needed.",
+   "file": "en/office-pension.mp3",
+   "hash": "1e4c946c45eb",
+   "bytes": 117446
+  },
+  {
+   "key": "or|ନମସ୍କାର। ମୋତେ ଦିବ୍ୟାଙ୍ଗ ପେନସନ ପାଇଁ ଆବେଦନ କରିବାକୁ ଅଛି। ଦୟାକରି ଫର୍ମ ଦିଅନ୍ତୁ ଓ କେଉଁ କାଗଜ ଦରକାର କୁହନ୍ତୁ।",
+   "lang": "or",
+   "id": "office-pension",
+   "kind": "prompt",
+   "text": "ନମସ୍କାର। ମୋତେ ଦିବ୍ୟାଙ୍ଗ ପେନସନ ପାଇଁ ଆବେଦନ କରିବାକୁ ଅଛି। ଦୟାକରି ଫର୍ମ ଦିଅନ୍ତୁ ଓ କେଉଁ କାଗଜ ଦରକାର କୁହନ୍ତୁ।",
+   "file": "or/office-pension.mp3",
+   "hash": "aacd1181e0b3",
+   "bytes": 168855
+  },
+  {
+   "key": "hi|नमस्ते। मुझे दिव्यांग छात्रवृत्ति के लिए आवेदन करना है। कृपया राष्ट्रीय छात्रवृत्ति पोर्टल पर आवेदन करने में मदद कीजिए।",
+   "lang": "hi",
+   "id": "office-pre_matric",
+   "kind": "prompt",
+   "text": "नमस्ते। मुझे दिव्यांग छात्रवृत्ति के लिए आवेदन करना है। कृपया राष्ट्रीय छात्रवृत्ति पोर्टल पर आवेदन करने में मदद कीजिए।",
+   "file": "hi/office-pre_matric.mp3",
+   "hash": "6ef60c5f18d6",
+   "bytes": 173871
+  },
+  {
+   "key": "en|Hello. I want to apply for the scholarship for students with disabilities. Please help me apply on the National Scholarship Portal.",
+   "lang": "en",
+   "id": "office-pre_matric",
+   "kind": "prompt",
+   "text": "Hello. I want to apply for the scholarship for students with disabilities. Please help me apply on the National Scholarship Portal.",
+   "file": "en/office-pre_matric.mp3",
+   "hash": "6d4e73585a0f",
+   "bytes": 147957
+  },
+  {
+   "key": "or|ନମସ୍କାର। ମୋତେ ଦିବ୍ୟାଙ୍ଗ ଛାତ୍ରବୃତ୍ତି ପାଇଁ ଆବେଦନ କରିବାକୁ ଅଛି। ଦୟାକରି ଜାତୀୟ ଛାତ୍ରବୃତ୍ତି ପୋର୍ଟାଲରେ ଆବେଦନରେ ସାହାଯ୍ୟ କରନ୍ତୁ।",
+   "lang": "or",
+   "id": "office-pre_matric",
+   "kind": "prompt",
+   "text": "ନମସ୍କାର। ମୋତେ ଦିବ୍ୟାଙ୍ଗ ଛାତ୍ରବୃତ୍ତି ପାଇଁ ଆବେଦନ କରିବାକୁ ଅଛି। ଦୟାକରି ଜାତୀୟ ଛାତ୍ରବୃତ୍ତି ପୋର୍ଟାଲରେ ଆବେଦନରେ ସାହାଯ୍ୟ କରନ୍ତୁ।",
+   "file": "or/office-pre_matric.mp3",
+   "hash": "6716ba0a144b",
+   "bytes": 213159
+  },
+  {
+   "key": "hi|नमस्ते। मुझे पीएम किसान के बारे में मदद चाहिए। कृपया मेरा पंजीकरण, ई-केवाईसी और आधार से बैंक खाते का जुड़ाव जाँचने में मदद कीजिए।",
+   "lang": "hi",
+   "id": "office-pm_kisan",
+   "kind": "prompt",
+   "text": "नमस्ते। मुझे पीएम किसान के बारे में मदद चाहिए। कृपया मेरा पंजीकरण, ई-केवाईसी और आधार से बैंक खाते का जुड़ाव जाँचने में मदद कीजिए।",
+   "file": "hi/office-pm_kisan.mp3",
+   "hash": "b0b4e710db9d",
+   "bytes": 180976
+  },
+  {
+   "key": "en|Hello. I need help with PM-KISAN. Please help me check my registration, eKYC and whether my bank account is linked to Aadhaar.",
+   "lang": "en",
+   "id": "office-pm_kisan",
+   "kind": "prompt",
+   "text": "Hello. I need help with PM-KISAN. Please help me check my registration, eKYC and whether my bank account is linked to Aadhaar.",
+   "file": "en/office-pm_kisan.mp3",
+   "hash": "39d89b57a68c",
+   "bytes": 150883
+  },
+  {
+   "key": "or|ନମସ୍କାର। ମୋତେ ପିଏମ କିଷାନ ବିଷୟରେ ସାହାଯ୍ୟ ଦରକାର। ଦୟାକରି ମୋର ପଞ୍ଜୀକରଣ, ଇ-କେୱାଇସି ଓ ଆଧାର ସହ ବ୍ୟାଙ୍କ ଖାତା ଯୋଡ଼ା ଯାଞ୍ଚ କରିବାରେ ସାହାଯ୍ୟ କରନ୍ତୁ।",
+   "lang": "or",
+   "id": "office-pm_kisan",
+   "kind": "prompt",
+   "text": "ନମସ୍କାର। ମୋତେ ପିଏମ କିଷାନ ବିଷୟରେ ସାହାଯ୍ୟ ଦରକାର। ଦୟାକରି ମୋର ପଞ୍ଜୀକରଣ, ଇ-କେୱାଇସି ଓ ଆଧାର ସହ ବ୍ୟାଙ୍କ ଖାତା ଯୋଡ଼ା ଯାଞ୍ଚ କରିବାରେ ସାହାଯ୍ୟ କରନ୍ତୁ।",
+   "file": "or/office-pm_kisan.mp3",
+   "hash": "ae60b4cd63f3",
+   "bytes": 238654
+  },
+  {
+   "key": "hi|नमस्ते। मुझे सीएम-किसान योजना में पंजीकरण करना है। कृपया ऑनलाइन आवेदन करने में मदद कीजिए।",
+   "lang": "hi",
+   "id": "office-od_cm_kisan",
+   "kind": "prompt",
+   "text": "नमस्ते। मुझे सीएम-किसान योजना में पंजीकरण करना है। कृपया ऑनलाइन आवेदन करने में मदद कीजिए।",
+   "file": "hi/office-od_cm_kisan.mp3",
+   "hash": "a49375f39c10",
+   "bytes": 146285
+  },
+  {
+   "key": "en|Hello. I want to register for the CM-KISAN scheme. Please help me apply online.",
+   "lang": "en",
+   "id": "office-od_cm_kisan",
+   "kind": "prompt",
+   "text": "Hello. I want to register for the CM-KISAN scheme. Please help me apply online.",
+   "file": "en/office-od_cm_kisan.mp3",
+   "hash": "d7ec4c0848fe",
+   "bytes": 111595
+  },
+  {
+   "key": "or|ନମସ୍କାର। ମୋତେ ସିଏମ-କିଷାନ ଯୋଜନାରେ ପଞ୍ଜୀକରଣ କରିବାକୁ ଅଛି। ଦୟାକରି ଅନଲାଇନ ଆବେଦନରେ ସାହାଯ୍ୟ କରନ୍ତୁ।",
+   "lang": "or",
+   "id": "office-od_cm_kisan",
+   "kind": "prompt",
+   "text": "ନମସ୍କାର। ମୋତେ ସିଏମ-କିଷାନ ଯୋଜନାରେ ପଞ୍ଜୀକରଣ କରିବାକୁ ଅଛି। ଦୟାକରି ଅନଲାଇନ ଆବେଦନରେ ସାହାଯ୍ୟ କରନ୍ତୁ।",
+   "file": "or/office-od_cm_kisan.mp3",
+   "hash": "a027fe2c8463",
+   "bytes": 149211
+  },
+  {
+   "key": "hi|नमस्ते। मुझे इस मौसम की फसल बीमा योजना में नाम लिखवाना है। कृपया आखिरी तारीख और ज़रूरी कागज़ बताइए।",
+   "lang": "hi",
+   "id": "office-pmfby",
+   "kind": "prompt",
+   "text": "नमस्ते। मुझे इस मौसम की फसल बीमा योजना में नाम लिखवाना है। कृपया आखिरी तारीख और ज़रूरी कागज़ बताइए।",
+   "file": "hi/office-pmfby.mp3",
+   "hash": "afa687c69d13",
+   "bytes": 146285
+  },
+  {
+   "key": "en|Hello. I want to enrol for crop insurance this season. Please tell me the last date and the papers needed.",
+   "lang": "en",
+   "id": "office-pmfby",
+   "kind": "prompt",
+   "text": "Hello. I want to enrol for crop insurance this season. Please tell me the last date and the papers needed.",
+   "file": "en/office-pmfby.mp3",
+   "hash": "7bcc2f19084b",
+   "bytes": 140434
+  },
+  {
+   "key": "or|ନମସ୍କାର। ମୋତେ ଏହି ଋତୁର ଫସଲ ବୀମା ଯୋଜନାରେ ନାମ ଲେଖାଇବାକୁ ଅଛି। ଦୟାକରି ଶେଷ ତାରିଖ ଓ ଦରକାରୀ କାଗଜ କୁହନ୍ତୁ।",
+   "lang": "or",
+   "id": "office-pmfby",
+   "kind": "prompt",
+   "text": "ନମସ୍କାର। ମୋତେ ଏହି ଋତୁର ଫସଲ ବୀମା ଯୋଜନାରେ ନାମ ଲେଖାଇବାକୁ ଅଛି। ଦୟାକରି ଶେଷ ତାରିଖ ଓ ଦରକାରୀ କାଗଜ କୁହନ୍ତୁ।",
+   "file": "or/office-pmfby.mp3",
+   "hash": "158e80f87e84",
+   "bytes": 155480
+  },
+  {
+   "key": "hi|नमस्ते। मुझे किसान क्रेडिट कार्ड बनवाना है। कृपया फ़ॉर्म दीजिए और ज़रूरी कागज़ बताइए।",
+   "lang": "hi",
+   "id": "office-kcc",
+   "kind": "prompt",
+   "text": "नमस्ते। मुझे किसान क्रेडिट कार्ड बनवाना है। कृपया फ़ॉर्म दीजिए और ज़रूरी कागज़ बताइए।",
+   "file": "hi/office-kcc.mp3",
+   "hash": "91c87ecee18f",
+   "bytes": 137090
+  },
+  {
+   "key": "en|Hello. I want to get a Kisan Credit Card. Please give me the form and tell me the papers needed.",
+   "lang": "en",
+   "id": "office-kcc",
+   "kind": "prompt",
+   "text": "Hello. I want to get a Kisan Credit Card. Please give me the form and tell me the papers needed.",
+   "file": "en/office-kcc.mp3",
+   "hash": "73d8b6fddfe8",
+   "bytes": 117446
+  },
+  {
+   "key": "or|ନମସ୍କାର। ମୋତେ କିଷାନ କ୍ରେଡିଟ କାର୍ଡ କରିବାକୁ ଅଛି। ଦୟାକରି ଫର୍ମ ଦିଅନ୍ତୁ ଓ ଦରକାରୀ କାଗଜ କୁହନ୍ତୁ।",
+   "lang": "or",
+   "id": "office-kcc",
+   "kind": "prompt",
+   "text": "ନମସ୍କାର। ମୋତେ କିଷାନ କ୍ରେଡିଟ କାର୍ଡ କରିବାକୁ ଅଛି। ଦୟାକରି ଫର୍ମ ଦିଅନ୍ତୁ ଓ ଦରକାରୀ କାଗଜ କୁହନ୍ତୁ।",
+   "file": "or/office-kcc.mp3",
+   "hash": "b89b5cd3ef33",
+   "bytes": 149211
+  },
+  {
+   "key": "hi|नमस्ते। मुझे पीएम किसान मानधन पेंशन योजना में जुड़ना है। कृपया पंजीकरण करने में मदद कीजिए।",
+   "lang": "hi",
+   "id": "office-pm_kmy",
+   "kind": "prompt",
+   "text": "नमस्ते। मुझे पीएम किसान मानधन पेंशन योजना में जुड़ना है। कृपया पंजीकरण करने में मदद कीजिए।",
+   "file": "hi/office-pm_kmy.mp3",
+   "hash": "1a670ce79b44",
+   "bytes": 137090
+  },
+  {
+   "key": "en|Hello. I want to join the PM Kisan Maandhan pension scheme. Please help me register.",
+   "lang": "en",
+   "id": "office-pm_kmy",
+   "kind": "prompt",
+   "text": "Hello. I want to join the PM Kisan Maandhan pension scheme. Please help me register.",
+   "file": "en/office-pm_kmy.mp3",
+   "hash": "f662e47bd367",
+   "bytes": 112849
+  },
+  {
+   "key": "or|ନମସ୍କାର। ମୋତେ ପିଏମ କିଷାନ ମାନଧନ ପେନସନ ଯୋଜନାରେ ଯୋଗ ଦେବାକୁ ଅଛି। ଦୟାକରି ପଞ୍ଜୀକରଣରେ ସାହାଯ୍ୟ କରନ୍ତୁ।",
+   "lang": "or",
+   "id": "office-pm_kmy",
+   "kind": "prompt",
+   "text": "ନମସ୍କାର। ମୋତେ ପିଏମ କିଷାନ ମାନଧନ ପେନସନ ଯୋଜନାରେ ଯୋଗ ଦେବାକୁ ଅଛି। ଦୟାକରି ପଞ୍ଜୀକରଣରେ ସାହାଯ୍ୟ କରନ୍ତୁ।",
+   "file": "or/office-pm_kmy.mp3",
+   "hash": "aeff311b79ce",
+   "bytes": 156734
+  },
+  {
+   "key": "hi|इसकी पक्की जानकारी अभी मेरे पास नहीं है। स्क्रीन पर दिए दफ़्तर या हेल्पलाइन से पूछिए।",
+   "lang": "hi",
+   "id": "claims-unsure",
+   "kind": "prompt",
+   "text": "इसकी पक्की जानकारी अभी मेरे पास नहीं है। स्क्रीन पर दिए दफ़्तर या हेल्पलाइन से पूछिए।",
+   "file": "hi/claims-unsure.mp3",
+   "hash": "8a5aeebe7c2e",
+   "bytes": 112849
+  },
+  {
+   "key": "en|I don't have exact information on that right now. Please ask at the office or helpline shown on the screen.",
+   "lang": "en",
+   "id": "claims-unsure",
+   "kind": "prompt",
+   "text": "I don't have exact information on that right now. Please ask at the office or helpline shown on the screen.",
+   "file": "en/claims-unsure.mp3",
+   "hash": "d50d40ecb877",
+   "bytes": 120372
+  },
+  {
+   "key": "or|ଏହାର ନିଶ୍ଚିତ ତଥ୍ୟ ଏବେ ମୋ ପାଖରେ ନାହିଁ। ସ୍କ୍ରିନରେ ଥିବା ଅଫିସ ବା ହେଲ୍ପଲାଇନରେ ପଚାରନ୍ତୁ।",
+   "lang": "or",
+   "id": "claims-unsure",
+   "kind": "prompt",
+   "text": "ଏହାର ନିଶ୍ଚିତ ତଥ୍ୟ ଏବେ ମୋ ପାଖରେ ନାହିଁ। ସ୍କ୍ରିନରେ ଥିବା ଅଫିସ ବା ହେଲ୍ପଲାଇନରେ ପଚାରନ୍ତୁ।",
+   "file": "or/claims-unsure.mp3",
+   "hash": "0ff62e6a6acd",
+   "bytes": 165929
+  }
+ ]
+}

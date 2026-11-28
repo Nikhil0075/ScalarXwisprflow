@@ -1,0 +1,93 @@
+from __future__ import annotations
+
+import hashlib
+import json
+import re
+from datetime import datetime, timezone
+from pathlib import Path
+from urllib.parse import urlsplit
+
+import yaml
+
+ROOT = Path(__file__).resolve().parents[1]
+INPUT = ROOT / "pipeline"
+RAW = ROOT / "raw"
+BUILD = ROOT / ".build"
+MB = 1_000_000
+
+CATEGORIES = set("certificate devices pension education employment travel health housing financial_aid legal_rights grievance accessibility general".split())
+STAGES = set("eligibility documents apply track_status receive_benefit renew grievance appeal".split())
+FIELDS = set("age disability_percent monthly_income annual_income bpl study_class residence_state has_certificate".split())
+P0 = {"udid", "adip", "pension", "pre_matric", "post_matric"}
+
+
+AG_P0 = {"pm_kisan", "pmfby", "kcc", "pm_kmy"}
+AG_CATEGORIES = set("income_support crop_insurance credit farmer_pension soil_health irrigation equipment_subsidy inputs_subsidy market animal_husbandry fisheries disaster_relief land_records general".split())
+AG_FIELDS = set("age residence_state owns_cultivable_land landholding_hectares farmer_category income_tax_payer govt_employee_or_pensioner monthly_pension_inr institutional_landholder constitutional_post_holder registered_professional bank_account_aadhaar_seeded crop_season notified_crop_and_area has_kcc is_fisher rears_livestock".split())
+AG_STAGES = {"ekyc", "land_seeding", "bank_aadhaar_linking"}
+
+
+def official(url: str) -> bool:
+    try:
+        parts = urlsplit(url)
+        host = parts.hostname or ""
+        return (
+            parts.scheme in {"https", "http"}
+            and not parts.username and not parts.password
+            and parts.port in {None, 80, 443}
+            and (host.endswith((".gov.in", ".nic.in", ".alimco.in")) or host == "alimco.in")
+        )
+    except ValueError:
+        return False
+
+
+def sha(data: bytes) -> str:
+    return hashlib.sha256(data).hexdigest()
+
+
+def now() -> str:
+    return datetime.now(timezone.utc).replace(microsecond=0).isoformat()
+
+
+def load_yaml(name):
+    return yaml.safe_load((INPUT / name).read_text(encoding="utf-8"))
+
+
+def read_json(path, default=None):
+    if not path.exists():
+        return default
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def write(path, content):
+    path = ROOT / path
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temp = path.with_name(path.name + ".tmp")
+    temp.write_text(content, encoding="utf-8", newline="\n")
+    temp.replace(path)
+
+
+def json_file(path, data):
+    write(path, json.dumps(data, ensure_ascii=False, indent=2) + "\n")
+
+
+def jsonl(path, rows):
+    write(path, "".join(json.dumps(row, ensure_ascii=False, separators=(",", ":")) + "\n" for row in rows))
+
+
+def read_jsonl(path):
+    with (ROOT / path).open(encoding="utf-8") as stream:
+        return [json.loads(line) for line in stream if line.strip()]
+
+
+def cite(source, page=None):
+    return {
+        "source_id": source["source_id"],
+        "url": page["url"] if page else source["url"],
+        "fetched_at": source["fetched_at"],
+        "sha256": source["sha256"],
+    }
+
+
+def plain(value):
+    return re.sub(r"\s+", " ", value).strip()

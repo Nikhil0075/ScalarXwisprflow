@@ -1,0 +1,135 @@
+{
+  "_note": "Farmer sector seed. Rules are phrased from quotes in knowledge/ (official sources, fetched 2026-11-28); see source_url. KCC's crop-loan master circular is missing from the corpus, so its rule is a screening seed marked 'confirm at bank'. Odia (or) strings are drafts pending review.",
+  "documents": {
+    "land_record": { "icon": "📜", "hi": "ज़मीन के कागज़ (खतौनी / पट्टा / ROR)", "en": "Land record (khatauni / patta / RoR)", "or": "ଜମି କାଗଜ (ପଟ୍ଟା / ROR / ଖତିୟାନ)", "where_hi": "तहसील / राजस्व ऑफ़िस या भू-अभिलेख पोर्टल", "where_en": "Tehsil / revenue office or the land-records portal", "where_or": "ତହସିଲ ଅଫିସ କିମ୍ବା ଭୂଲେଖ ପୋର୍ଟାଲ" },
+    "crop_details": { "icon": "🌱", "hi": "बोई गई फसल और रकबे का विवरण", "en": "Details of crop sown and area", "or": "ବୁଣାଯାଇଥିବା ଫସଲ ଓ ଜମି ପରିମାଣ", "where_hi": "पटवारी या कृषि ऑफ़िस", "where_en": "Patwari or agriculture office", "where_or": "କୃଷି ଅଫିସ" },
+    "tenancy": { "icon": "🤝", "hi": "बटाई / किराये का समझौता (बटाईदार हों तो)", "en": "Tenancy or sharecropping agreement (if a tenant)", "or": "ଭାଗଚାଷ / ଭଡ଼ା ଚୁକ୍ତିନାମା (ଭାଗଚାଷୀ ହେଲେ)", "where_hi": "ज़मीन मालिक या पंचायत", "where_en": "Landowner or panchayat", "where_or": "ଜମି ମାଲିକ କିମ୍ବା ପଞ୍ଚାୟତ" },
+    "ration_card": { "icon": "🧾", "hi": "राशन कार्ड", "en": "Ration card", "or": "ରାସନ କାର୍ଡ", "where_hi": "खाद्य आपूर्ति ऑफ़िस", "where_en": "Food supplies office", "where_or": "ଖାଦ୍ୟ ଯୋଗାଣ ଅଫିସ" },
+    "job_card": { "icon": "🪪", "hi": "मनरेगा जॉब कार्ड (भूमिहीन परिवार)", "en": "MGNREGS job card (landless households)", "or": "ମନରେଗା ଜବ କାର୍ଡ (ଭୂମିହୀନ ପରିବାର)", "where_hi": "ग्राम पंचायत", "where_en": "Gram panchayat", "where_or": "ଗ୍ରାମ ପଞ୍ଚାୟତ" }
+  },
+  "schemes": [
+    {
+      "id": "pm_kisan",
+      "sector": "agriculture",
+      "needs": ["farm_income"],
+      "icon": "🌾",
+      "name_hi": "पीएम किसान सम्मान निधि",
+      "name_en": "PM-KISAN Samman Nidhi",
+      "name_or": "ପିଏମ କିଷାନ ସମ୍ମାନ ନିଧି",
+      "rules": [
+        { "field": "farmerType", "op": "eq", "value": "owner", "fail_hi": "यह खेती की ज़मीन वाले किसान परिवारों के लिए है", "fail_en": "this is for farmer families who own cultivable land", "fail_or": "ଏହା ଚାଷଜମି ଥିବା କୃଷକ ପରିବାର ପାଇଁ" },
+        { "field": "incomeTaxPayer", "op": "eq", "value": false, "fail_hi": "पिछले साल घर में किसी ने इनकम टैक्स भरा", "fail_en": "someone in the family paid income tax last year", "fail_or": "ଗତ ବର୍ଷ ପରିବାରରେ କେହି ଆୟକର ଦେଇଛନ୍ତି" }
+      ],
+      "documentRules": [],
+      "benefit_hi": "साल में ₹6,000, सीधे बैंक खाते में। ई-केवाईसी, ज़मीन का रिकॉर्ड जुड़ा होना और आधार से जुड़ा बैंक खाता ज़रूरी है। संस्थागत ज़मीन मालिक, संवैधानिक पद वाले और पंजीकृत डॉक्टर-इंजीनियर-वकील-CA-आर्किटेक्ट शामिल नहीं।",
+      "benefit_en": "₹6,000 a year, straight to the bank account. Needs eKYC, land records linked, and an Aadhaar-linked bank account. Institutional landholders, constitutional post holders and registered doctors, engineers, lawyers, CAs and architects are excluded.",
+      "benefit_or": "ବର୍ଷକୁ ₹6,000, ସିଧା ବ୍ୟାଙ୍କ ଖାତାକୁ। ଇ-କେୱାଇସି, ଜମି ରେକର୍ଡ ଯୋଡ଼ା ଓ ଆଧାର ଯୋଡ଼ା ବ୍ୟାଙ୍କ ଖାତା ଦରକାର। ସଂସ୍ଥାଗତ ଜମି ମାଲିକ, ସାମ୍ବିଧାନିକ ପଦବୀଧାରୀ ଓ ପଞ୍ଜୀକୃତ ଡାକ୍ତର-ଇଞ୍ଜିନିୟର-ଓକିଲ-CA-ସ୍ଥପତି ବାଦ।",
+      "documents": ["land_record", "aadhaar", "bank"],
+      "where_hi": "पीएम किसान पोर्टल, CSC (जन सेवा केंद्र) या कृषि ऑफ़िस",
+      "where_en": "PM-KISAN portal, a CSC (common service centre) or the agriculture office",
+      "where_or": "ପିଏମ କିଷାନ ପୋର୍ଟାଲ, CSC କିମ୍ବା କୃଷି ଅଫିସ",
+      "portal": "https://pmkisan.gov.in/",
+      "source_url": "https://pmkisan.gov.in/Documents/RevisedPM-KISANOperationalGuidelines%28English%29.pdf",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "od_cm_kisan",
+      "sector": "agriculture",
+      "needs": ["farm_income"],
+      "icon": "🌱",
+      "name_hi": "ओडिशा सीएम-किसान",
+      "name_en": "Odisha CM-KISAN",
+      "name_or": "ଓଡ଼ିଶା ସିଏମ-କିଷାନ",
+      "hideWhenFails": ["inOdisha"],
+      "rules": [
+        { "field": "inOdisha", "op": "eq", "value": true, "fail_hi": "यह ओडिशा के निवासियों के लिए है", "fail_en": "this is for residents of Odisha", "fail_or": "ଏହା ଓଡ଼ିଶାର ବାସିନ୍ଦାଙ୍କ ପାଇଁ" },
+        { "field": "age", "op": "gte", "value": 18, "fail_hi": "उम्र 18 साल से कम है", "fail_en": "age is below 18", "fail_or": "ବୟସ 18 ବର୍ଷରୁ କମ୍" },
+        { "field": "landHectares", "op": "lte", "value": 2, "fail_hi": "मध्यम और बड़े किसान इसमें शामिल नहीं (2 हेक्टेयर से ज़्यादा ज़मीन)", "fail_en": "medium and large farmers are excluded (more than 2 hectares)", "fail_or": "ମଧ୍ୟମ ଓ ବଡ଼ ଚାଷୀ ବାଦ (2 ହେକ୍ଟରରୁ ଅଧିକ ଜମି)" }
+      ],
+      "documentRules": [],
+      "benefit_hi": "छोटे-सीमांत किसान और बटाईदार: हर फसल मौसम ₹2,000 (साल में ₹4,000)। भूमिहीन खेतिहर परिवार: ₹12,500 तीन किस्तों में।",
+      "benefit_en": "Small & marginal farmers and sharecroppers: ₹2,000 per crop season (₹4,000 a year). Landless agricultural households: ₹12,500 in three instalments.",
+      "benefit_or": "କ୍ଷୁଦ୍ର-ନାମମାତ୍ର ଚାଷୀ ଓ ଭାଗଚାଷୀ: ପ୍ରତି ଫସଲ ଋତୁ ₹2,000 (ବର୍ଷକୁ ₹4,000)। ଭୂମିହୀନ କୃଷି ପରିବାର: ₹12,500 ତିନି କିସ୍ତିରେ।",
+      "documents": ["aadhaar", "ration_card", "bank", "land_record", "job_card"],
+      "where_hi": "CM-KISAN पोर्टल पर ऑनलाइन पंजीकरण",
+      "where_en": "Online registration on the CM-KISAN portal",
+      "where_or": "CM-KISAN ପୋର୍ଟାଲରେ ଅନଲାଇନ ପଞ୍ଜୀକରଣ",
+      "portal": "https://cmkisan.odisha.gov.in/",
+      "source_url": "https://cmkisan.odisha.gov.in/pdf/CM-KISAN-Guideline.pdf",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "pmfby",
+      "sector": "agriculture",
+      "needs": ["crop_insurance"],
+      "icon": "🌧",
+      "name_hi": "प्रधानमंत्री फसल बीमा योजना",
+      "name_en": "PM Fasal Bima Yojana (crop insurance)",
+      "name_or": "ପ୍ରଧାନମନ୍ତ୍ରୀ ଫସଲ ବୀମା ଯୋଜନା",
+      "rules": [
+        { "field": "farmerType", "op": "in", "value": ["owner", "tenant"], "fail_hi": "यह खेती करने वाले किसानों (बटाईदार भी) के लिए है", "fail_en": "this is for cultivating farmers (tenants and sharecroppers included)", "fail_or": "ଏହା ଚାଷ କରୁଥିବା କୃଷକ (ଭାଗଚାଷୀ ସହ) ପାଇଁ" }
+      ],
+      "documentRules": [],
+      "benefit_hi": "फसल का बीमा — बटाईदार और किराये पर खेती करने वाले भी। सिर्फ़ अधिसूचित फसलों और इलाकों में, और हर मौसम की आखिरी तारीख से पहले नाम लिखवाना होता है।",
+      "benefit_en": "Crop insurance — tenants and sharecroppers too. Only for notified crops in notified areas, and you must enrol before each season's last date.",
+      "benefit_or": "ଫସଲ ବୀମା — ଭାଗଚାଷୀ ଓ ଭଡ଼ାଚାଷୀ ମଧ୍ୟ। କେବଳ ଅଧିସୂଚିତ ଫସଲ ଓ ଅଞ୍ଚଳରେ, ପ୍ରତି ଋତୁର ଶେଷ ତାରିଖ ପୂର୍ବରୁ ନାମ ଲେଖାଇବାକୁ ହୁଏ।",
+      "documents": ["land_record", "aadhaar", "bank", "crop_details", "tenancy"],
+      "where_hi": "बैंक शाखा, CSC या फसल बीमा पोर्टल",
+      "where_en": "Bank branch, CSC or the crop insurance portal",
+      "where_or": "ବ୍ୟାଙ୍କ ଶାଖା, CSC କିମ୍ବା ଫସଲ ବୀମା ପୋର୍ଟାଲ",
+      "portal": "https://pmfby.gov.in/",
+      "source_url": "https://pmfby.gov.in/pdf/Revised_Operational_Guidelines.pdf",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "kcc",
+      "sector": "agriculture",
+      "needs": ["farm_credit"],
+      "icon": "💳",
+      "name_hi": "किसान क्रेडिट कार्ड (KCC)",
+      "name_en": "Kisan Credit Card (KCC)",
+      "name_or": "କିଷାନ କ୍ରେଡିଟ କାର୍ଡ (KCC)",
+      "have": { "field": "hasKcc", "value": true },
+      "rules": [
+        { "field": "farmerType", "op": "in", "value": ["owner", "tenant"], "fail_hi": "यह खेती करने वालों (बटाईदार भी) के लिए है — बैंक से पक्का करें", "fail_en": "this is for cultivators (tenants and sharecroppers included) — confirm at the bank", "fail_or": "ଏହା ଚାଷ କରୁଥିବା ଲୋକଙ୍କ ପାଇଁ — ବ୍ୟାଙ୍କରୁ ନିଶ୍ଚିତ କରନ୍ତୁ" }
+      ],
+      "documentRules": [],
+      "benefit_hi": "खेती और पशुपालन के खर्च के लिए बैंक से कर्ज़ की सुविधा। सही नियम और सीमा अपने बैंक से पक्का करें।",
+      "benefit_en": "A bank credit line for farming and allied costs. Confirm the exact rules and limit at your bank.",
+      "benefit_or": "ଚାଷ ଓ ପଶୁପାଳନ ଖର୍ଚ୍ଚ ପାଇଁ ବ୍ୟାଙ୍କ ଋଣ ସୁବିଧା। ସଠିକ ନିୟମ ଓ ସୀମା ବ୍ୟାଙ୍କରୁ ନିଶ୍ଚିତ କରନ୍ତୁ।",
+      "documents": ["land_record", "aadhaar", "bank", "photo", "tenancy"],
+      "where_hi": "अपने इलाके की बैंक शाखा या सहकारी समिति (PACS)",
+      "where_en": "Your local bank branch or cooperative society (PACS)",
+      "where_or": "ସ୍ଥାନୀୟ ବ୍ୟାଙ୍କ ଶାଖା କିମ୍ବା ସମବାୟ ସମିତି (PACS)",
+      "portal": "https://pmkisan.gov.in/",
+      "source_url": "https://chdanimalhusbandry.gov.in/pdf/KCC%20guidelines.pdf",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "pm_kmy",
+      "sector": "agriculture",
+      "needs": ["farm_pension"],
+      "icon": "👴",
+      "name_hi": "पीएम किसान मानधन (किसान पेंशन)",
+      "name_en": "PM Kisan Maandhan (farmer pension)",
+      "name_or": "ପିଏମ କିଷାନ ମାନଧନ (କୃଷକ ପେନସନ)",
+      "rules": [
+        { "field": "farmerType", "op": "eq", "value": "owner", "fail_hi": "यह खेती की ज़मीन वाले छोटे-सीमांत किसानों के लिए है", "fail_en": "this is for small and marginal farmers who own cultivable land", "fail_or": "ଏହା ଚାଷଜମି ଥିବା କ୍ଷୁଦ୍ର-ନାମମାତ୍ର ଚାଷୀଙ୍କ ପାଇଁ" },
+        { "field": "age", "op": "gte", "value": 18, "fail_hi": "उम्र 18 साल से कम है", "fail_en": "age is below 18", "fail_or": "ବୟସ 18 ବର୍ଷରୁ କମ୍" },
+        { "field": "age", "op": "lte", "value": 40, "fail_hi": "इसमें 18 से 40 साल की उम्र में ही जुड़ सकते हैं", "fail_en": "you can only join between 18 and 40", "fail_or": "18 ରୁ 40 ବର୍ଷ ବୟସରେ ହିଁ ଯୋଗ ଦେଇପାରିବେ" },
+        { "field": "landHectares", "op": "lte", "value": 2, "fail_hi": "2 हेक्टेयर से ज़्यादा ज़मीन है", "fail_en": "land is more than 2 hectares", "fail_or": "2 ହେକ୍ଟରରୁ ଅଧିକ ଜମି ଅଛି" }
+      ],
+      "documentRules": [],
+      "benefit_hi": "हर महीने ₹55 से ₹200 जमा करें; 60 साल के बाद ₹3,000 महीना पेंशन।",
+      "benefit_en": "Pay ₹55–200 a month; get ₹3,000 a month as pension after 60.",
+      "benefit_or": "ମାସକୁ ₹55 ରୁ ₹200 ଜମା କରନ୍ତୁ; 60 ବର୍ଷ ପରେ ମାସକୁ ₹3,000 ପେନସନ।",
+      "documents": ["aadhaar", "bank", "land_record"],
+      "where_hi": "नज़दीकी CSC (जन सेवा केंद्र) या पीएम किसान नोडल अधिकारी",
+      "where_en": "Nearest CSC (common service centre) or the PM-KISAN nodal officer",
+      "where_or": "ନିକଟତମ CSC କିମ୍ବା ପିଏମ କିଷାନ ନୋଡାଲ ଅଧିକାରୀ",
+      "portal": "https://pmkisan.gov.in/",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2053142",
+      "last_verified": "2026-11-28"
+    }
+  ]
+}

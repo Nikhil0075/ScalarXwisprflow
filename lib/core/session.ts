@@ -1,0 +1,273 @@
+import { extract, type Extracted } from "./extract";
+import { FIELDS, T, fieldLabel, type Choice } from "./fields";
+import { pick, tr } from "./i18n";
+import { detectLang, parseCertificate, parseClass, parseIncome, parseNumber, parseYesNo, isUnknown } from "./normalize";
+import { incomeDisplay, requiredFields } from "./rules";
+import type { Fact, FactValue, Facts, FieldId, Lang, Need } from "./types";
+import { mentionsOdisha, parseFarmerType, parseLand } from "./farm";
+
+/**
+ * The whole conversation as a pure state machine.
+ * Every input mode (Sarvam voice, browser voice, taps, typed text, scripted demo)
+ * goes through `applyInput`, so they all reach exactly the same results.
+ */
+export interface Session {
+  lang: Lang;
+  /** Auto-detect language from the first utterance until the user picks one. */
+  autoLang: boolean;
+  needs: Need[];
+  facts: Facts;
+  /** Fields already asked and answered "pata nahi" — never asked again. */
+  asked: FieldId[];
+  device?: string;
+  /** First name from an Aadhaar scan, for the greeting only. */
+  name?: string;
+  /** State / district from an Aadhaar scan, to say where to go. */
+  place?: { state: string; district: string };
+}
+
+/** What a confirmed Aadhaar scan contributes. See lib/aadhaar. */
+export interface ScanFacts {
+  firstName: string;
+  age: number | null;
+  state: string;
+  district: string;
+}
+
+export type Step =
+  | { kind: "need" }
+  | { kind: "ask"; field: FieldId }
+  | { kind: "confirm"; field: FieldId }
+  | { kind: "done" };
+
+export type Input =
+  | { type: "text"; text: string }
+  | { type: "choice"; choice: Choice }
+  | { type: "need"; need: Need }
+  | { type: "confirm"; yes: boolean };
+
+export function newSession(lang: Lang = "hi"): Session {
+  return { lang, autoLang: true, needs: [], facts: {}, asked: [] };
+}
+
+const CONFIRM_ORDER: FieldId[] = ["landHectares", "age", "studyClass", "disabilityPercent", "monthlyIncome"];
+
+export function nextStep(s: Session): Step {
+  if (!s.needs.length) return { kind: "need" };
+  const required = requiredFields(s.needs, s.facts);
+  for (const f of CONFIRM_ORDER) {
+    const fact = s.facts[f];
+    if (fact && !fact.confirmed && required.includes(f)) return { kind: "confirm", field: f };
+  }
+  for (const f of required) {
+    if (!s.facts[f] && !s.asked.includes(f)) return { kind: "ask", field: f };
+  }
+  return { kind: "done" };
+}
+
+export function classDisplay(n: number, lang: Lang) {
+  const L = pick(lang);
+  if (n === 13) return L("कॉलेज / ITI", "College / ITI", "କଲେଜ / ITI");
+  return L(`कक्षा ${n}`, `Class ${n}`, `ଶ୍ରେଣୀ ${n}`);
+}
+
+export function ageDisplay(n: number, lang: Lang) {
+  return pick(lang)(`${n} साल`, `${n} years`, `${n} ବର୍ଷ`);
+}
+
+/** Parse a direct answer to one question. Returns null when not understood. */
+export function parseField(field: FieldId, text: string, lang: Lang): { value: FactValue; display: string } | null {
+  switch (field) {
+    case "age": {
+      const n = parseNumber(text);
+      return n !== null && n >= 0 && n <= 120 ? { value: Math.round(n), display: ageDisplay(Math.round(n), lang) } : null;
+    }
+    case "disabilityPercent": {
+      const n = parseNumber(text);
+      return n !== null && n >= 0 && n <= 100 ? { value: n, display: `${n}%` } : null;
+    }
+    case "studyClass": {
+      const n = parseClass(text);
+      return n !== null ? { value: n, display: classDisplay(n, lang) } : null;
+    }
+    case "monthlyIncome": {
+      const inc = parseIncome(text);
+      return inc ? { value: inc.monthly, display: incomeDisplay(inc.amount, inc.period, lang) } : null;
+    }
+    case "certificate": {
+      const c = parseCertificate(text);
+      return c && c !== "unknown" ? { value: c, display: c } : null;
+    }
+    case "bpl":
+    case "inOdisha":
+    case "incomeTaxPayer":
+    case "hasKcc": {
+      if (field === "inOdisha" && mentionsOdisha(text) && parseYesNo(text) !== false) return { value: true, display: "true" };
+      const yn = parseYesNo(text);
+      return yn === true || yn === false ? { value: yn, display: String(yn) } : null;
+    }
+    case "farmerType": {
+      const t = parseFarmerType(text);
+      return t ? { value: t, display: t } : null;
+    }
+    case "landHectares": {
+      // A bare number answering "how much land?" is taken as acres and read back with the hectare value.
+      const land = parseLand(text, lang, true);
+      return land && land.hectares !== null ? { value: land.hectares, display: land.display } : null;
+    }
+    default:
+      return null;
+  }
+}
+
+const voiceFact = (value: FactValue, display: string, numeric: boolean): Fact => ({
+  value,
+  display,
+  confirmed: !numeric,
+  source: "voice",
+});
+
+function merge(s: Session, ex: Extracted, text = ""): boolean {
+  let changed = false;
+  for (const n of ex.needs) {
+    if (!s.needs.includes(n)) {
+      s.needs.push(n);
+      changed = true;
+    }
+  }
+  const setIfFree = (field: FieldId, fact: Fact) => {
+    if (s.facts[field]?.confirmed) return;
+    s.facts[field] = fact;
+    changed = true;
+  };
+  const L = s.lang;
+  if (ex.age !== undefined) setIfFree("age", voiceFact(ex.age, ageDisplay(ex.age, L), true));
+  if (ex.disabilityPercent !== undefined) setIfFree("disabilityPercent", voiceFact(ex.disabilityPercent, `${ex.disabilityPercent}%`, true));
+  if (ex.studyClass !== undefined) setIfFree("studyClass", voiceFact(ex.studyClass, classDisplay(ex.studyClass, L), true));
+  if (ex.income) setIfFree("monthlyIncome", voiceFact(ex.income.monthly, incomeDisplay(ex.income.amount, ex.income.period, L), true));
+  if (ex.certificate === "unknown") {
+    if (!s.asked.includes("certificate")) s.asked.push("certificate");
+  } else if (ex.certificate) setIfFree("certificate", voiceFact(ex.certificate, ex.certificate, false));
+  if (ex.bpl !== undefined) setIfFree("bpl", voiceFact(ex.bpl, String(ex.bpl), false));
+  if (ex.device) s.device = ex.device;
+  // agriculture sector
+  if (ex.farmerType) setIfFree("farmerType", voiceFact(ex.farmerType, ex.farmerType, false));
+  if (ex.inOdisha) setIfFree("inOdisha", voiceFact(true, "true", false));
+  const land = text ? parseLand(text, L) : null;
+  if (land && land.hectares !== null) {
+    setIfFree("landHectares", voiceFact(land.hectares, land.display, true));
+    // Stating land size implies own land unless they said batai / labour.
+    if (!s.facts.farmerType && s.needs.some((n) => n.startsWith("farm_") || n === "crop_insurance")) setIfFree("farmerType", voiceFact("owner", "owner", false));
+  }
+  return changed;
+}
+
+function clone(s: Session): Session {
+  return { ...s, needs: [...s.needs], facts: { ...s.facts }, asked: [...s.asked], place: s.place ? { ...s.place } : undefined };
+}
+
+export function applyInput(prev: Session, input: Input): { session: Session; understood: boolean } {
+  const step = nextStep(prev);
+  const s = clone(prev);
+
+  if (input.type === "need") {
+    if (!s.needs.includes(input.need)) s.needs.push(input.need);
+    if (input.need === "udid" && !s.facts.certificate) {
+      s.facts.certificate = { value: "no", confirmed: true, source: "tap" };
+    }
+    return { session: s, understood: true };
+  }
+
+  if (input.type === "confirm") {
+    if (step.kind !== "confirm") return { session: s, understood: false };
+    return { session: resolveConfirm(s, step.field, input.yes), understood: true };
+  }
+
+  if (input.type === "choice") {
+    if (step.kind !== "ask") return { session: s, understood: false };
+    if (input.choice.value === undefined) s.asked.push(step.field);
+    else s.facts[step.field] = { value: input.choice.value, confirmed: true, source: "tap", display: tr(input.choice, s.lang) };
+    return { session: s, understood: true };
+  }
+
+  // Free text / speech
+  const text = input.text.trim();
+  if (!text) return { session: s, understood: false };
+
+  if (step.kind === "need" && s.autoLang) s.lang = detectLang(text);
+
+  if (step.kind === "confirm") {
+    const parsed = parseField(step.field, text, s.lang);
+    const current = s.facts[step.field]?.value;
+    if (parsed && JSON.stringify(parsed.value) !== JSON.stringify(current)) {
+      // "nahi, 12 saal" → replace and read back again
+      s.facts[step.field] = voiceFact(parsed.value, parsed.display, true);
+      return { session: s, understood: true };
+    }
+    const yn = parseYesNo(text);
+    if (yn === true || yn === false) return { session: resolveConfirm(s, step.field, yn), understood: true };
+    if (parsed) return { session: resolveConfirm(s, step.field, true), understood: true }; // repeated the same value
+    return { session: s, understood: false };
+  }
+
+  const changed = merge(s, extract(text), text);
+
+  if (step.kind === "ask") {
+    if (isUnknown(text)) {
+      if (!s.asked.includes(step.field)) s.asked.push(step.field);
+      return { session: s, understood: true };
+    }
+    const parsed = parseField(step.field, text, s.lang);
+    if (parsed && !s.facts[step.field]?.confirmed) {
+      s.facts[step.field] = voiceFact(parsed.value, parsed.display, FIELDS[step.field]?.numeric ?? false);
+    }
+    return { session: s, understood: Boolean(parsed) || changed };
+  }
+
+  return { session: s, understood: changed };
+}
+
+/**
+ * Apply a scan the person has confirmed. `whose` is always asked first:
+ * a caregiver's own card must never set the beneficiary's age.
+ */
+export function applyScan(prev: Session, scan: ScanFacts, whose: "beneficiary" | "caregiver"): Session {
+  const s = clone(prev);
+  s.name = scan.firstName || undefined;
+  if (scan.state || scan.district) s.place = { state: scan.state, district: scan.district };
+  if (scan.state) s.facts.inOdisha = { value: /odisha|orissa/i.test(scan.state), confirmed: true, source: "scan", display: scan.state };
+  if (whose === "beneficiary" && scan.age !== null) {
+    s.facts.age = { value: scan.age, confirmed: true, source: "scan", display: ageDisplay(scan.age, s.lang) };
+    s.asked = s.asked.filter((f) => f !== "age");
+  }
+  return s;
+}
+
+function resolveConfirm(s: Session, field: FieldId, yes: boolean): Session {
+  const fact = s.facts[field];
+  if (!fact) return s;
+  if (yes) s.facts[field] = { ...fact, confirmed: true };
+  else {
+    delete s.facts[field];
+    s.asked = s.asked.filter((f) => f !== field);
+  }
+  return s;
+}
+
+/** What the app says for a step (not for "done" — see explain.ts). */
+export function promptFor(s: Session, step: Step): string {
+  const L = s.lang;
+  if (step.kind === "need") return T.askNeed[L];
+  if (step.kind === "ask") {
+    const f = FIELDS[step.field];
+    return f ? (L === "hi" ? f.q_hi : L === "or" ? (f.q_or ?? f.q_en) : f.q_en) : "";
+  }
+  if (step.kind === "confirm") {
+    const fact = s.facts[step.field];
+    const label = fieldLabel(step.field, L);
+    const display = fact?.display ?? "";
+    // "कक्षा 9" already names itself — don't say "कक्षा: कक्षा 9".
+    return `${display.startsWith(label) ? display : `${label}: ${display}`} ${T.isCorrect[L]}`;
+  }
+  return "";
+}

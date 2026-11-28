@@ -1,0 +1,18 @@
+{
+  "source_id": "src_nsap_pib",
+  "assets": [
+    [
+      "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/oct/image002_20261022141855_375a02.jpg",
+      "PIB chart showing the old and approved programme names"
+    ],
+    [
+      "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/oct/image003_20261022141901_d8bd84.jpg",
+      "PIB infographic on the social assistance programme and who it covers"
+    ],
+    [
+      "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/oct/image004_20261022141909_622915.jpg",
+      "PIB chart comparing prior pension rules and the Cabinet-approved revision. Confirm the implementation date in an official order."
+    ]
+  ],
+  "policy": "https://www.pib.gov.in/ContentPage.aspx?lang=1&menuid=3622&reg=17"
+}

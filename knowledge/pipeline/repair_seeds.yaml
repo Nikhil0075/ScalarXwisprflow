@@ -1,0 +1,336 @@
+[
+  {
+    "id": "src_adip_hi_guide",
+    "domain": "disability",
+    "schemes": [
+      "adip"
+    ],
+    "categories": [
+      "devices"
+    ],
+    "url": "https://adip.depwd.gov.in/files/ADIP_Hindi.pdf",
+    "title": "Official revised ADIP guidelines in Hindi",
+    "language": "hi",
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "alternate_of": "src_adip_guidelines_en"
+  },
+  {
+    "id": "src_adip_hi_html",
+    "domain": "disability",
+    "schemes": [
+      "adip"
+    ],
+    "categories": [
+      "devices"
+    ],
+    "url": "https://depwd.gov.in/adip-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE/",
+    "title": "DEPwD ADIP official Hindi explanation",
+    "language": "hi",
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "portal_page",
+    "alternate_of": "src_adip_scheme"
+  },
+  {
+    "id": "src_adip_hi_orders",
+    "domain": "disability",
+    "schemes": [
+      "adip"
+    ],
+    "categories": [
+      "devices"
+    ],
+    "url": "https://depwd.gov.in/%E0%A4%8F%E0%A4%A1%E0%A4%BF%E0%A4%AA/",
+    "title": "DEPwD ADIP Hindi guidance and official documents",
+    "language": "hi",
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "portal_page"
+  },
+  {
+    "id": "src_adip_faq_en",
+    "domain": "disability",
+    "schemes": [
+      "adip"
+    ],
+    "categories": [
+      "devices"
+    ],
+    "url": "https://www.adip.depwd.gov.in/files/FAQ_English.pdf",
+    "title": "ARJUN ADIP official FAQ",
+    "language": "en",
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline"
+  },
+  {
+    "id": "src_udid_faq_portal",
+    "domain": "disability",
+    "schemes": [
+      "udid"
+    ],
+    "categories": [
+      "certificate"
+    ],
+    "url": "https://swavlambancard.gov.in/faqs",
+    "title": "UDID application and certification FAQ",
+    "language": "en",
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "portal_page"
+  },
+  {
+    "id": "src_nsap_nagaland_oct_2014",
+    "domain": "disability",
+    "schemes": [
+      "pension"
+    ],
+    "categories": [
+      "pension"
+    ],
+    "url": "https://dsw.nagaland.gov.in/wp-content/uploads/2015/11/nsap_guidelines_oct2014.pdf",
+    "title": "National Social Assistance Programme October 2014 guidelines, official Nagaland copy",
+    "language": "en",
+    "priority": "P0",
+    "publisher": "dsw.nagaland.gov.in",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "alternate_of": "src_nsap_guidelines"
+  },
+  {
+    "id": "src_nsap_hindi_2022",
+    "domain": "disability",
+    "schemes": [
+      "pension"
+    ],
+    "categories": [
+      "pension"
+    ],
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1887438&lang=2&reg=48",
+    "title": "Official Hindi note on pension and NSAP eligibility",
+    "language": "hi",
+    "priority": "P0",
+    "publisher": "www.pib.gov.in",
+    "jurisdiction": "central",
+    "doc_type": "portal_page"
+  },
+  {
+    "id": "src_adip_hindi_pib_overview",
+    "domain": "disability",
+    "schemes": [
+      "adip"
+    ],
+    "categories": [
+      "devices"
+    ],
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/sep/doc2024930405901.pdf",
+    "title": "Official Hindi overview of disability support schemes and ADIP",
+    "language": "hi",
+    "priority": "P0",
+    "publisher": "static.pib.gov.in",
+    "jurisdiction": "central",
+    "doc_type": "guideline"
+  },
+  {
+    "id": "src_adip_hindi_pib_latest",
+    "domain": "disability",
+    "schemes": [
+      "adip"
+    ],
+    "categories": [
+      "devices"
+    ],
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc2025122714001.pdf",
+    "title": "PIB Hindi explanation of assistive devices and ALIMCO",
+    "language": "hi",
+    "priority": "P0",
+    "publisher": "static.pib.gov.in",
+    "jurisdiction": "central",
+    "doc_type": "guideline"
+  },
+  {
+    "id": "src_disability_od_nayagarh",
+    "domain": "disability",
+    "schemes": [],
+    "categories": [
+      "education"
+    ],
+    "url": "https://nayagarh.odisha.gov.in/or/departments/saikasaa",
+    "title": "Nayagarh education department information in Odia",
+    "language": "or",
+    "priority": "P1",
+    "publisher": "nayagarh.odisha.gov.in",
+    "jurisdiction": "odisha",
+    "doc_type": "portal_page"
+  },
+  {
+    "id": "src_ag_kmy_manage",
+    "domain": "agriculture",
+    "schemes": [
+      "pm_kmy"
+    ],
+    "categories": [
+      "farmer_pension"
+    ],
+    "url": "https://www.manage.gov.in/fpoacademy/CGSchemes/PM%20Kisan%20Man%20dhan%20Yojana.pdf",
+    "title": "MANAGE guidance on PM-KMY eligibility, pension, and options after permanent disability",
+    "language": "en",
+    "priority": "P0",
+    "publisher": "www.manage.gov.in",
+    "jurisdiction": "central",
+    "doc_type": "guideline"
+  },
+  {
+    "id": "src_pm_kmy_disability_provision",
+    "domain": "disability",
+    "schemes": [
+      "pm_kmy"
+    ],
+    "categories": [
+      "pension",
+      "legal_rights"
+    ],
+    "url": "https://www.manage.gov.in/fpoacademy/CGSchemes/PM%20Kisan%20Man%20dhan%20Yojana.pdf",
+    "title": "PM-KMY provision for a subscriber who becomes permanently disabled",
+    "language": "en",
+    "priority": "P0",
+    "publisher": "www.manage.gov.in",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "only_matching_blocks": "permanently disabled|unable to continue to contribute"
+  },
+  {
+    "id": "src_ag_yavatmal_disabled_farm",
+    "domain": "agriculture",
+    "schemes": [
+      "mh_disabled_farm_support"
+    ],
+    "categories": [
+      "equipment_subsidy"
+    ],
+    "url": "https://zpyavatmal.gov.in/en/scheme/social-welfare/",
+    "title": "Yavatmal published disability-related agricultural implements scheme",
+    "language": "en",
+    "priority": "P1",
+    "publisher": "zpyavatmal.gov.in",
+    "jurisdiction": "central",
+    "doc_type": "portal_page",
+    "only_matching_blocks": "Agricultural implements.*power weeder|disabled farmers"
+  },
+  {
+    "id": "src_yavatmal_disabled_farm",
+    "domain": "disability",
+    "schemes": [
+      "mh_disabled_farm_support"
+    ],
+    "categories": [
+      "financial_aid"
+    ],
+    "url": "https://zpyavatmal.gov.in/en/scheme/social-welfare/",
+    "title": "Yavatmal agricultural implements for farmers with disabilities",
+    "language": "en",
+    "priority": "P1",
+    "publisher": "zpyavatmal.gov.in",
+    "jurisdiction": "central",
+    "doc_type": "portal_page",
+    "only_matching_blocks": "Agricultural implements.*power weeder|disabled farmers"
+  },
+  {
+    "id": "src_od_pension_cm_quota",
+    "url": "https://cm.odisha.gov.in/index.php/or/latest-news/madhaubaabau-paenasana-yaojanaarae-aitaihaasaika-padakasaepa-kaotaa-bayabasathaara",
+    "title": "Odisha Chief Minister Odia announcement on pension access and payment",
+    "domain": "disability",
+    "schemes": [
+      "od_madhu_babu_pension"
+    ],
+    "categories": [
+      "pension"
+    ],
+    "language": "or",
+    "priority": "P0",
+    "jurisdiction": "odisha",
+    "doc_type": "portal_page",
+    "publisher": "cm.odisha.gov.in",
+    "policy_state": "dated_source"
+  },
+  {
+    "id": "src_od_pension_angul",
+    "url": "https://angul.odisha.gov.in/or/more/servicesmadhau-baabau-paenasana-yaojanaa-emabaipai-waai",
+    "title": "Angul District Odia guide to Madhu Babu Pension Yojana",
+    "domain": "disability",
+    "schemes": [
+      "od_madhu_babu_pension"
+    ],
+    "categories": [
+      "pension"
+    ],
+    "language": "or",
+    "priority": "P0",
+    "jurisdiction": "odisha",
+    "doc_type": "portal_page",
+    "publisher": "angul.odisha.gov.in"
+  },
+  {
+    "id": "src_adip_odia_pib_camp",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1604821&lang=2&reg=48",
+    "title": "PIB Bhubaneswar Odia report on assistive device distribution",
+    "domain": "disability",
+    "schemes": [
+      "adip"
+    ],
+    "categories": [
+      "devices"
+    ],
+    "language": "or",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "doc_type": "portal_page",
+    "publisher": "www.pib.gov.in",
+    "policy_state": "historical"
+  },
+  {
+    "id": "src_nsap_cabinet_odia",
+    "url": "https://www.pmindia.gov.in/ory/news_updates/%E0%AC%95%E0%AD%87%E0%AC%A8%E0%AD%8D%E0%AC%A6%E0%AD%8D%E0%AC%B0-%E0%AC%95%E0%AD%8D%E0%AD%9F%E0%AC%BE%E0%AC%AC%E0%AC%BF%E0%AC%A8%E0%AD%87%E0%AC%9F%E0%AD%8D-%E0%AC%A8%E0%AC%BF%E0%AC%B7%E0%AD%8D/?comment=disable",
+    "title": "Prime Minister's Office Odia NSAP Cabinet approval",
+    "language": "or",
+    "domain": "disability",
+    "schemes": [
+      "pension"
+    ],
+    "categories": [
+      "pension"
+    ],
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "www.pmindia.gov.in",
+    "alternate_of": "src_nsap_cabinet_full",
+    "policy_state": "approved_pending_implementation"
+  },
+  {
+    "id": "src_nsap_cabinet_odia_pib",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323552&lang=2&reg=48",
+    "title": "Press Information Bureau Odia NSAP Cabinet approval",
+    "language": "or",
+    "domain": "disability",
+    "schemes": [
+      "pension"
+    ],
+    "categories": [
+      "pension"
+    ],
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "Press Information Bureau",
+    "alternate_of": "src_nsap_cabinet_full",
+    "policy_state": "approved_pending_implementation"
+  }
+]

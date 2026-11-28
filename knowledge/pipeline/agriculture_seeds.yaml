@@ -1,0 +1,1246 @@
+[
+  {
+    "id": "src_ag_pk_portal",
+    "domain": "agriculture",
+    "schemes": [
+      "pm_kisan"
+    ],
+    "categories": [
+      "income_support"
+    ],
+    "language": "en",
+    "url": "https://pmkisan.gov.in/",
+    "title": "PM-KISAN service portal",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "pmkisan.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ag_pk_rules",
+    "domain": "agriculture",
+    "schemes": [
+      "pm_kisan"
+    ],
+    "categories": [
+      "income_support"
+    ],
+    "language": "en",
+    "url": "https://pmkisan.gov.in/Documents/RevisedPM-KISANOperationalGuidelines%28English%29.pdf",
+    "title": "Revised PM-KISAN operational guidelines",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "pmkisan.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_ag_pk_faq",
+    "domain": "agriculture",
+    "schemes": [
+      "pm_kisan"
+    ],
+    "categories": [
+      "income_support"
+    ],
+    "language": "en",
+    "url": "https://pmkisan.gov.in/Documents/PM-Kisan%20FAQ.pdf",
+    "title": "PM-KISAN official questions and answers",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "pmkisan.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_ag_pk_status",
+    "domain": "agriculture",
+    "schemes": [
+      "pm_kisan"
+    ],
+    "categories": [
+      "income_support"
+    ],
+    "language": "en",
+    "url": "https://pmkisan.gov.in/BeneficiaryStatus_New.aspx",
+    "title": "PM-KISAN public Know Your Status form",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "pmkisan.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ag_pk_help",
+    "domain": "agriculture",
+    "schemes": [
+      "pm_kisan"
+    ],
+    "categories": [
+      "income_support"
+    ],
+    "language": "en",
+    "url": "https://pmkisan.gov.in/Grievance.aspx",
+    "title": "PM-KISAN public grievance form",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "pmkisan.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ag_pk_hi_note",
+    "domain": "agriculture",
+    "schemes": [
+      "pm_kisan"
+    ],
+    "categories": [
+      "income_support"
+    ],
+    "language": "hi",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/aug/doc202581597301.pdf",
+    "title": "PIB Hindi PM-KISAN services and grievances",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "static.pib.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_ag_pk_hi_operations",
+    "domain": "agriculture",
+    "schemes": [
+      "pm_kisan"
+    ],
+    "categories": [
+      "income_support"
+    ],
+    "language": "hi",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/aug/doc2025811604601.pdf",
+    "title": "PIB Hindi PM-KISAN application and verification",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "static.pib.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_ag_pk_en_note",
+    "domain": "agriculture",
+    "schemes": [
+      "pm_kisan"
+    ],
+    "categories": [
+      "income_support"
+    ],
+    "language": "en",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/feb/doc2025217504301.pdf",
+    "title": "PIB PM-KISAN application and verification",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "static.pib.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_ag_pk_release_hi",
+    "domain": "agriculture",
+    "schemes": [
+      "pm_kisan"
+    ],
+    "categories": [
+      "income_support"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2250290&lang=2&reg=48",
+    "title": "PIB Hindi agricultural scheme release",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "www.pib.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ag_fb_portal",
+    "domain": "agriculture",
+    "schemes": [
+      "pmfby"
+    ],
+    "categories": [
+      "crop_insurance"
+    ],
+    "language": "en",
+    "url": "https://www.pmfby.gov.in/downloads",
+    "title": "National Crop Insurance Portal downloads",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "www.pmfby.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ag_fb_rules",
+    "domain": "agriculture",
+    "schemes": [
+      "pmfby"
+    ],
+    "categories": [
+      "crop_insurance"
+    ],
+    "language": "en",
+    "url": "https://pmfby.gov.in/pdf/Revised_Operational_Guidelines.pdf",
+    "title": "PMFBY revised operational guidelines, historical edition",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "pmfby.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_ag_fb_rules_2023",
+    "domain": "agriculture",
+    "schemes": [
+      "pmfby"
+    ],
+    "categories": [
+      "crop_insurance"
+    ],
+    "language": "en",
+    "url": "https://pmfby.gov.in/pmfby/pdf/operational_guidelines_pmfby.pdf",
+    "title": "PMFBY 2023 operational guidelines",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "pmfby.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_ag_fb_faq",
+    "domain": "agriculture",
+    "schemes": [
+      "pmfby"
+    ],
+    "categories": [
+      "crop_insurance"
+    ],
+    "language": "en",
+    "url": "https://pmfby.gov.in/faq",
+    "title": "National Crop Insurance Portal FAQ",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "pmfby.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ag_fb_circulars",
+    "domain": "agriculture",
+    "schemes": [
+      "pmfby"
+    ],
+    "categories": [
+      "crop_insurance"
+    ],
+    "language": "en",
+    "url": "https://pmfby.gov.in/circulars",
+    "title": "National Crop Insurance Portal circulars",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "pmfby.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ag_fb_pib",
+    "domain": "agriculture",
+    "schemes": [
+      "pmfby"
+    ],
+    "categories": [
+      "crop_insurance"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2197713&lang=1&reg=3",
+    "title": "Ministry explanation of crop insurance enrolment and proof",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "www.pib.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ag_fb_pib_hi",
+    "domain": "agriculture",
+    "schemes": [
+      "pmfby"
+    ],
+    "categories": [
+      "crop_insurance"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2197713&lang=2&reg=48",
+    "title": "Ministry explanation of crop insurance enrolment in Hindi",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "www.pib.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ag_fb_pib_hi2",
+    "domain": "agriculture",
+    "schemes": [
+      "pmfby"
+    ],
+    "categories": [
+      "crop_insurance"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1548123&lang=2&reg=48",
+    "title": "PIB Hindi crop insurance guidelines release",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "www.pib.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ag_fb_od_rabi",
+    "domain": "agriculture",
+    "schemes": [
+      "pmfby"
+    ],
+    "categories": [
+      "crop_insurance"
+    ],
+    "language": "en",
+    "url": "https://agri.odisha.gov.in/sites/default/files/2025-11/13407_0.pdf",
+    "title": "Odisha PMFBY seasonal operational notification",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "odisha",
+    "publisher": "agri.odisha.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_ag_fb_od_kharif",
+    "domain": "agriculture",
+    "schemes": [
+      "pmfby"
+    ],
+    "categories": [
+      "crop_insurance"
+    ],
+    "language": "en",
+    "url": "https://coop.odisha.gov.in/sites/default/files/2023-07/PMFBY%20Implementation%20during%20Khraif%20crop_1.pdf",
+    "title": "Odisha PMFBY Kharif historical notification",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "odisha",
+    "publisher": "coop.odisha.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_ag_kcc_portal",
+    "domain": "agriculture",
+    "schemes": [
+      "kcc"
+    ],
+    "categories": [
+      "credit"
+    ],
+    "language": "en",
+    "url": "https://www.dahd.gov.in/en/division/kcc",
+    "title": "DAHD KCC application resources",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "www.dahd.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ag_kcc_hi",
+    "domain": "agriculture",
+    "schemes": [
+      "kcc"
+    ],
+    "categories": [
+      "credit"
+    ],
+    "language": "hi",
+    "url": "https://chdanimalhusbandry.gov.in/pdf/KCC%20guidelines.pdf",
+    "title": "Official Hindi KCC applicant guidance for animal husbandry and fisheries",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "chdanimalhusbandry.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_ag_kcc_rules",
+    "domain": "agriculture",
+    "schemes": [
+      "kcc"
+    ],
+    "categories": [
+      "credit"
+    ],
+    "language": "en",
+    "url": "https://www.dahd.gov.in/sites/default/files/2023-08/AHDF-KCCGuidelines.pdf",
+    "title": "DAHD campaign guidelines for KCC",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "www.dahd.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_ag_kcc_dof_hi",
+    "domain": "agriculture",
+    "schemes": [
+      "kcc"
+    ],
+    "categories": [
+      "credit"
+    ],
+    "language": "hi",
+    "url": "https://www.dof.gov.in/static/uploads/2026/05/92a7bc2fb6b6e0802bc7463b92ea48a6.pdf",
+    "title": "Department of Fisheries Hindi handbook",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "www.dof.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_ag_kcc_rajasthan",
+    "domain": "agriculture",
+    "schemes": [
+      "kcc"
+    ],
+    "categories": [
+      "credit"
+    ],
+    "language": "hi",
+    "url": "https://rajkisan.rajasthan.gov.in/WebsiteNew/kcc.html",
+    "title": "Raj Kisan KCC portal guidance",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "rajkisan.rajasthan.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ag_kcc_pib",
+    "domain": "agriculture",
+    "schemes": [
+      "kcc"
+    ],
+    "categories": [
+      "credit"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=157771&id=157771&lang=2&reg=48",
+    "title": "PIB KCC scheme explanation and application",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "www.pib.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ag_kcc_pib_hi",
+    "domain": "agriculture",
+    "schemes": [
+      "kcc"
+    ],
+    "categories": [
+      "credit"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2330416&lang=2&reg=48",
+    "title": "PIB Hindi agricultural credit release",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "www.pib.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ag_kcc_pib_en",
+    "domain": "agriculture",
+    "schemes": [
+      "kcc"
+    ],
+    "categories": [
+      "credit"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238004&lang=1&reg=3",
+    "title": "PIB agricultural credit release",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "www.pib.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ag_kmy_hi",
+    "domain": "agriculture",
+    "schemes": [
+      "pm_kmy"
+    ],
+    "categories": [
+      "farmer_pension"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2053142&lang=2&noshow=1&reg=3",
+    "title": "PIB farmer pension scheme detail in Hindi",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "www.pib.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ag_kmy_pib",
+    "domain": "agriculture",
+    "schemes": [
+      "pm_kmy"
+    ],
+    "categories": [
+      "farmer_pension"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2132139&lang=1&reg=46",
+    "title": "Ministry farmer pension release",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "www.pib.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ag_kmy_myscheme",
+    "domain": "agriculture",
+    "schemes": [
+      "pm_kmy"
+    ],
+    "categories": [
+      "farmer_pension"
+    ],
+    "language": "en",
+    "url": "https://www.myscheme.gov.in/schemes/pmkmy",
+    "title": "MyScheme farmer pension eligibility and process",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "www.myscheme.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ag_kmy_mp",
+    "domain": "agriculture",
+    "schemes": [
+      "pm_kmy"
+    ],
+    "categories": [
+      "farmer_pension"
+    ],
+    "language": "hi",
+    "url": "https://cmhelpline.mp.gov.in/KnowYourEntitleDetail.aspx?Schemeid=914&pointvalue=5&status=BySchemeFor",
+    "title": "MP government farmer scheme guidance",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "cmhelpline.mp.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ag_odcm_portal",
+    "domain": "agriculture",
+    "schemes": [
+      "od_cm_kisan"
+    ],
+    "categories": [
+      "income_support"
+    ],
+    "language": "en",
+    "url": "https://cmkisan.odisha.gov.in/",
+    "title": "Odisha CM-KISAN public portal",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "odisha",
+    "publisher": "cmkisan.odisha.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ag_odcm_rules",
+    "domain": "agriculture",
+    "schemes": [
+      "od_cm_kisan"
+    ],
+    "categories": [
+      "income_support"
+    ],
+    "language": "en",
+    "url": "https://cmkisan.odisha.gov.in/pdf/CM-KISAN-Guideline.pdf",
+    "title": "Odisha CM-KISAN scheme guidelines",
+    "doc_type": "guideline",
+    "priority": "P1",
+    "jurisdiction": "odisha",
+    "publisher": "cmkisan.odisha.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_ag_odcm_inclusion",
+    "domain": "agriculture",
+    "schemes": [
+      "od_cm_kisan"
+    ],
+    "categories": [
+      "income_support"
+    ],
+    "language": "en",
+    "url": "https://cmkisan.odisha.gov.in/pdf/InclusionOfCm-Scheme.pdf",
+    "title": "Odisha CM-KISAN urban farmer inclusion",
+    "doc_type": "guideline",
+    "priority": "P1",
+    "jurisdiction": "odisha",
+    "publisher": "cmkisan.odisha.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_ag_odcm_faq",
+    "domain": "agriculture",
+    "schemes": [
+      "od_cm_kisan"
+    ],
+    "categories": [
+      "income_support"
+    ],
+    "language": "or",
+    "url": "https://cmkisan.odisha.gov.in/faq.html",
+    "title": "Odisha CM-KISAN FAQ",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "odisha",
+    "publisher": "cmkisan.odisha.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ag_odcm_dept",
+    "domain": "agriculture",
+    "schemes": [
+      "od_cm_kisan"
+    ],
+    "categories": [
+      "income_support"
+    ],
+    "language": "en",
+    "url": "https://agri.odisha.gov.in/en/schemes-agriculture/agriculture/cm-kisan",
+    "title": "Odisha department CM-KISAN materials",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "odisha",
+    "publisher": "agri.odisha.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ag_odcm_gazette",
+    "domain": "agriculture",
+    "schemes": [
+      "od_cm_kisan",
+      "od_kalia"
+    ],
+    "categories": [
+      "income_support"
+    ],
+    "language": "en",
+    "url": "https://egazette.odisha.gov.in/extraordinary_archival_dept/79/11",
+    "title": "Odisha Gazette index recording the KALIA name change",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "odisha",
+    "publisher": "egazette.odisha.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ag_od_agri",
+    "domain": "agriculture",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://agri.odisha.gov.in/",
+    "title": "Odisha department Odia agriculture services",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "odisha",
+    "publisher": "agri.odisha.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ag_od_units",
+    "domain": "agriculture",
+    "schemes": [],
+    "categories": [
+      "land_records"
+    ],
+    "language": "en",
+    "url": "https://www.lbsnaa.gov.in/pdfs/1770357039_Glossary%20of%20Revenue%20Terms.pdf",
+    "title": "LBSNAA State revenue vocabulary and land measures",
+    "doc_type": "guideline",
+    "priority": "P2",
+    "jurisdiction": "central",
+    "publisher": "www.lbsnaa.gov.in",
+    "pdf": true,
+    "page_allowlist": [
+      44,
+      53,
+      93,
+      102,
+      121,
+      122,
+      146,
+      217
+    ]
+  },
+  {
+    "id": "src_ag_od_demarcation",
+    "domain": "agriculture",
+    "schemes": [],
+    "categories": [
+      "land_records"
+    ],
+    "language": "en",
+    "url": "https://odisharevenueservices.nic.in/Doc/Procedure%20to%20apply%20for%20demarcation%20of%20%20land_Private%20Individual.pdf",
+    "title": "Odisha land demarcation application guide",
+    "doc_type": "guideline",
+    "priority": "P2",
+    "jurisdiction": "central",
+    "publisher": "odisharevenueservices.nic.in",
+    "pdf": true
+  },
+  {
+    "id": "src_ag_pdm_rules",
+    "domain": "agriculture",
+    "schemes": [
+      "pdmc"
+    ],
+    "categories": [
+      "irrigation"
+    ],
+    "language": "en",
+    "url": "https://horticulture.bihar.gov.in/HORTMIS/PMKSY/Documents/Revised_PDMC_Operational_Guidelines2023.pdf",
+    "title": "Per Drop More Crop revised operational guidelines 2023",
+    "doc_type": "guideline",
+    "priority": "P2",
+    "jurisdiction": "central",
+    "publisher": "horticulture.bihar.gov.in",
+    "pdf": true,
+    "page_allowlist": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "skip_initial_ocr": true
+  },
+  {
+    "id": "src_ag_pdm_prior",
+    "domain": "agriculture",
+    "schemes": [
+      "pdmc"
+    ],
+    "categories": [
+      "irrigation"
+    ],
+    "language": "en",
+    "url": "https://pmksy.gov.in/microirrigation/Archive/Revised%20PDMC%20GL%202021.pdf",
+    "title": "Per Drop More Crop historical guidelines",
+    "doc_type": "guideline",
+    "priority": "P2",
+    "jurisdiction": "central",
+    "publisher": "pmksy.gov.in",
+    "pdf": true,
+    "page_allowlist": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "skip_initial_ocr": true
+  },
+  {
+    "id": "src_ag_kusum_portal",
+    "domain": "agriculture",
+    "schemes": [
+      "pm_kusum"
+    ],
+    "categories": [
+      "irrigation"
+    ],
+    "language": "en",
+    "url": "https://mnre.gov.in/offerings/schemes-and-services/details/pradhan-mantri-kisan-urja-suraksha-evam-utthaan-mahabhiyaan-pm-kusum-kzM2IjMtQWa",
+    "title": "MNRE PM-KUSUM scheme and official documents",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "central",
+    "publisher": "mnre.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ag_enam_resources",
+    "domain": "agriculture",
+    "schemes": [
+      "enam"
+    ],
+    "categories": [
+      "market"
+    ],
+    "language": "en",
+    "url": "https://www.enam.gov.in/web/resources",
+    "title": "National Agriculture Market resources",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "central",
+    "publisher": "www.enam.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ag_enam_portal",
+    "domain": "agriculture",
+    "schemes": [
+      "enam"
+    ],
+    "categories": [
+      "market"
+    ],
+    "language": "en",
+    "url": "https://www.enam.gov.in/web/",
+    "title": "National Agriculture Market official portal",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "central",
+    "publisher": "www.enam.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ag_sdrf_rules",
+    "domain": "agriculture",
+    "schemes": [
+      "sdrf_crop_relief"
+    ],
+    "categories": [
+      "disaster_relief"
+    ],
+    "language": "en",
+    "url": "https://mha.gov.in/files/policies_guidelines_document/DMGuideline_20082024.pdf",
+    "title": "MHA revised SDRF and NDRF assistance norms",
+    "doc_type": "guideline",
+    "priority": "P3",
+    "jurisdiction": "central",
+    "publisher": "mha.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_ag_sdrf_mha",
+    "domain": "agriculture",
+    "schemes": [
+      "sdrf_crop_relief"
+    ],
+    "categories": [
+      "disaster_relief"
+    ],
+    "language": "en",
+    "url": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2023-pdfs/LS28032023/4594.pdf",
+    "title": "Ministry answer on crop damage assistance",
+    "doc_type": "guideline",
+    "priority": "P3",
+    "jurisdiction": "central",
+    "publisher": "www.mha.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_ag_sdrf_mha2",
+    "domain": "agriculture",
+    "schemes": [
+      "sdrf_crop_relief"
+    ],
+    "categories": [
+      "disaster_relief"
+    ],
+    "language": "en",
+    "url": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2023-pdfs/LS28032023/4452.pdf",
+    "title": "MHA crop loss explanation",
+    "doc_type": "guideline",
+    "priority": "P3",
+    "jurisdiction": "central",
+    "publisher": "www.mha.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_ag_sdrf_od",
+    "domain": "agriculture",
+    "schemes": [
+      "sdrf_crop_relief"
+    ],
+    "categories": [
+      "disaster_relief"
+    ],
+    "language": "en",
+    "url": "https://revenue.odisha.gov.in/sites/default/files/2025-07/7325_1.pdf",
+    "title": "Odisha revenue notification on agricultural damage",
+    "doc_type": "guideline",
+    "priority": "P1",
+    "jurisdiction": "odisha",
+    "publisher": "revenue.odisha.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_ag_fb_rules_current_mh",
+    "domain": "agriculture",
+    "schemes": [
+      "pmfby"
+    ],
+    "categories": [
+      "crop_insurance"
+    ],
+    "language": "en",
+    "url": "https://krishi.maharashtra.gov.in/Site/Upload/GR/OG%20titled%20as%20Operational%20Guidelines%20Kharif%2023%20for%20the%20implementation%20of%20PMFBY%20and%20RWBCIS%20From%20Kharif%202023%20onwards-reg%20%282%29.pdf",
+    "title": "Official Maharashtra copy of the 2023 PMFBY and RWBCIS order",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "krishi.maharashtra.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_ag_fb_uk_rules",
+    "domain": "agriculture",
+    "schemes": [
+      "pmfby"
+    ],
+    "categories": [
+      "crop_insurance"
+    ],
+    "language": "en",
+    "url": "https://agriculture.uk.gov.in/files/PMFBY_Revised_Operational_Guidelines.pdf",
+    "title": "Uttarakhand government copy of PMFBY operational guidelines",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "agriculture.uk.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_ag_fb_native_hi_more",
+    "domain": "agriculture",
+    "schemes": [
+      "pmfby"
+    ],
+    "categories": [
+      "crop_insurance"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=158966&lang=2&reg=48",
+    "title": "PIB Hindi agriculture and crop protection note",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "www.pib.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ag_kcc_finance",
+    "domain": "agriculture",
+    "schemes": [
+      "kcc"
+    ],
+    "categories": [
+      "credit"
+    ],
+    "language": "en",
+    "url": "https://www.financialservices.gov.in/agriculture-credit",
+    "title": "Department of Financial Services agricultural credit",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "www.financialservices.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ag_kcc_fisheries",
+    "domain": "agriculture",
+    "schemes": [
+      "kcc"
+    ],
+    "categories": [
+      "credit"
+    ],
+    "language": "en",
+    "url": "https://www.dof.gov.in/offerings/schemes-and-services/details/kisan-credit-card-2-ITMyUTMtQWa",
+    "title": "Department of Fisheries Kisan Credit Card",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "www.dof.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ag_kcc_scheme_support",
+    "domain": "agriculture",
+    "schemes": [
+      "kcc"
+    ],
+    "categories": [
+      "credit"
+    ],
+    "language": "en",
+    "url": "https://fasalrin.gov.in/about",
+    "title": "Kisan Rin Portal and Modified Interest Subvention Scheme",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "fasalrin.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ag_kcc_hindi_release",
+    "domain": "agriculture",
+    "schemes": [
+      "kcc"
+    ],
+    "categories": [
+      "credit"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2237736&lang=2&reg=48",
+    "title": "Ministry Hindi agricultural lending release",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "www.pib.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ag_kusum_rules",
+    "domain": "agriculture",
+    "schemes": [
+      "pm_kusum"
+    ],
+    "categories": [
+      "irrigation"
+    ],
+    "language": "en",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3716e1b8c6cd17b771da77391355749f3/uploads/2024/01/20240118413909461.pdf",
+    "title": "MNRE consolidated PM-KUSUM guidelines",
+    "doc_type": "guideline",
+    "priority": "P2",
+    "jurisdiction": "central",
+    "publisher": "cdnbbsr.s3waas.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_ag_smam_gov_archive",
+    "domain": "agriculture",
+    "schemes": [
+      "smam"
+    ],
+    "categories": [
+      "equipment_subsidy"
+    ],
+    "language": "en",
+    "url": "https://samarth.powermin.gov.in/content/policies/6190b6bb-00a7-4c4e-bd54-e34e6b0ca1a1.pdf",
+    "title": "Government archive of SMAM operational guidelines",
+    "doc_type": "guideline",
+    "priority": "P2",
+    "jurisdiction": "central",
+    "publisher": "samarth.powermin.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_ag_smam_uk",
+    "domain": "agriculture",
+    "schemes": [
+      "smam"
+    ],
+    "categories": [
+      "equipment_subsidy"
+    ],
+    "language": "en",
+    "url": "https://agriculture.uk.gov.in/scheme/sub-mission-on-agriculture-mechanization-smam/",
+    "title": "Uttarakhand Agriculture Department SMAM guidance",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "central",
+    "publisher": "agriculture.uk.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ag_pkvy_assam_index",
+    "domain": "agriculture",
+    "schemes": [
+      "pkvy"
+    ],
+    "categories": [
+      "inputs_subsidy"
+    ],
+    "language": "en",
+    "url": "https://diragri.assam.gov.in/documents-detail/operational-guidelines",
+    "title": "Assam Agriculture Department PKVY guidelines index",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "central",
+    "publisher": "diragri.assam.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ag_enam_farmers",
+    "domain": "agriculture",
+    "schemes": [
+      "enam"
+    ],
+    "categories": [
+      "market"
+    ],
+    "language": "en",
+    "url": "https://www.enam.gov.in/web/stakeholders-Involved/farmers",
+    "title": "Official e-NAM farmer guidance",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "central",
+    "publisher": "www.enam.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ag_enam_pib",
+    "domain": "agriculture",
+    "schemes": [
+      "enam"
+    ],
+    "categories": [
+      "market"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=158169&id=158169&lang=1&reg=3",
+    "title": "PIB note on the National Agriculture Market",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "central",
+    "publisher": "www.pib.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ag_enam_registration",
+    "domain": "agriculture",
+    "schemes": [
+      "enam"
+    ],
+    "categories": [
+      "market"
+    ],
+    "language": "en",
+    "url": "https://enam.gov.in/resources/registration-guideline",
+    "title": "Official e-NAM registration guide",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "central",
+    "publisher": "enam.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ag_od_dist_ag",
+    "domain": "agriculture",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://malkangiri.odisha.gov.in/en/departments/agriculture",
+    "title": "Malkangiri district agriculture services",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "odisha",
+    "publisher": "malkangiri.odisha.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ag_od_farm_sop",
+    "domain": "agriculture",
+    "schemes": [
+      "od_cm_kisan",
+      "pm_kisan"
+    ],
+    "categories": [
+      "income_support"
+    ],
+    "language": "en",
+    "url": "https://agri.odisha.gov.in/sites/default/files/2025-03/Modified%20Sop%20Farmer%20Registry.pdf",
+    "title": "Odisha farmer registry enrolment and corrections",
+    "doc_type": "guideline",
+    "priority": "P2",
+    "jurisdiction": "odisha",
+    "publisher": "agri.odisha.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_ag_pk_registration",
+    "domain": "agriculture",
+    "schemes": [
+      "pm_kisan"
+    ],
+    "categories": [
+      "income_support"
+    ],
+    "language": "en",
+    "url": "https://www.pmkisan.gov.in/RegistrationFormupdated.aspx",
+    "title": "Official blank PM-KISAN registration form",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "www.pmkisan.gov.in",
+    "pdf": false
+  }
+]

@@ -1,0 +1,635 @@
+# Categories choose verified source families. Each English label is matched on a source page.
+@devices
+elbow crutch|कोहनी की बैसाखी|kohni wali baisakhi|କହୁଣି ବୈଶାଖୀ
+axillary crutch|बगल वाली बैसाखी|bagal wali baisakhi|କାଖ ବୈଶାଖୀ
+tripod stick|तीन टेक वाली छड़ी|teen tek wali chhadi|ତିନି ପାଦିଆ ବାଡ଼ି
+tetrapod stick|चार टेक वाली छड़ी|char tek wali chhadi|ଚାରି ପାଦିଆ ବାଡ଼ି
+quadripod|चार पाये वाला सहारा|char paye ka sahara|ଚାରି ପାଦିଆ ସହାରା
+rollator|पहियों वाला वॉकर|pahiye wala walker|ଚକ ଥିବା ୱାକର୍
+folding wheelchair|मोड़ने वाली व्हीलचेयर|folding wheelchair|ଭାଙ୍ଗି ରଖିହେବା ହ୍ୱିଲଚେୟାର
+commode wheelchair|कमोड वाली व्हीलचेयर|commode wali wheelchair|କମୋଡ୍ ହ୍ୱିଲଚେୟାର
+standing frame|खड़ा होने का फ्रेम|khade hone ka frame|ଠିଆ ହେବାର ଫ୍ରେମ୍
+standing table|खड़े होने की मेज़|khade hone ki table|ଠିଆ ହେବାର ଟେବୁଲ୍
+corner chair|कोने वाली सहायक कुर्सी|corner support chair|କୋଣ ସହାୟକ ଚେୟାର
+floor sitter|फर्श पर बैठने का सहारा|farsh pe baithne ka sahara|ଚଟାଣରେ ବସିବା ସହାରା
+special chair|विशेष सहायक कुर्सी|special chair|ସ୍ୱତନ୍ତ୍ର ସହାୟକ ଚେୟାର
+posture support|बैठने की मुद्रा का सहारा|posture ka support|ବସିବା ଭଙ୍ଗୀ ପାଇଁ ସହାରା
+positioning|शरीर की स्थिति तय करना|body position rakhna|ଦେହର ଅବସ୍ଥା ସଜାଡ଼ିବା
+footrest|पैर रखने का सहारा|pair rakhne ka sahara|ପାଦ ରଖିବା ସହାରା
+armrest|बाँह रखने का सहारा|haath rakhne ka sahara|ବାହୁ ରଖିବା ସହାରା
+headrest|सिर का सहारा|sir ka sahara|ମୁଣ୍ଡ ରଖିବା ସହାରା
+backrest|पीठ का सहारा|peeth ka sahara|ପିଠି ରଖିବା ସହାରା
+seat cushion|बैठने की गद्दी|baithne ki gaddi|ବସିବା ଗଦି
+transfer board|जगह बदलने का पटरा|transfer board|ସ୍ଥାନ ବଦଳାଇବା ପଟା
+toilet seat|शौचालय की सीट|toilet seat|ଶୌଚାଳୟ ସିଟ୍
+commode chair|कमोड कुर्सी|commode chair|କମୋଡ୍ ଚେୟାର
+bedside commode|बिस्तर के पास कमोड|bed ke paas commode|ଖଟ ପାଖ କମୋଡ୍
+grab bar|पकड़ने की छड़|pakadne wali rod|ଧରିବା ଦଣ୍ଡ
+handrail|सहारे की रेलिंग|pakadne ki railing|ଧରିବା ରେଲିଂ
+anti-slip|फिसलन रोकने वाला|anti slip|ଖସିବା ରୋକିବା
+wheelchair cushion|व्हीलचेयर की गद्दी|wheelchair ki gaddi|ହ୍ୱିଲଚେୟାର୍ ଗଦି
+spinal brace|रीढ़ का ब्रेस|reedh ka brace|ମେରୁଦଣ୍ଡ ବ୍ରେସ୍
+lumbar support|कमर का सहारा|kamar ka support|ଅଣ୍ଟା ସହାରା
+cervical collar|गर्दन का कॉलर|gardan ka collar|ବେକ କଲାର୍
+knee brace|घुटने का ब्रेस|ghutne ka brace|ଆଣ୍ଠୁ ବ୍ରେସ୍
+knee ankle foot orthosis|घुटने टखने और पैर का ऑर्थोसिस|KAFO support|ଆଣ୍ଠୁ ଗୋଇଠି ପାଦ ଅର୍ଥୋସିସ୍
+ankle foot orthosis|टखने और पैर का ऑर्थोसिस|AFO support|ଗୋଇଠି ଓ ପାଦ ଅର୍ଥୋସିସ୍
+wrist splint|कलाई की सहायक पट्टी|kalai ka splint|ମଣିବନ୍ଧ ସ୍ପ୍ଲିଣ୍ଟ
+hand splint|हाथ की सहायक पट्टी|haath ka splint|ହାତ ସ୍ପ୍ଲିଣ୍ଟ
+finger splint|उँगली की सहायक पट्टी|ungli ka splint|ଆଙ୍ଗୁଠି ସ୍ପ୍ଲିଣ୍ଟ
+night splint|रात में पहनने की सहायक पट्टी|raat ka splint|ରାତିରେ ପିନ୍ଧିବା ସ୍ପ୍ଲିଣ୍ଟ
+orthopaedic footwear|अस्थि सहायक जूते|pair ke special joote|ଅସ୍ଥି ସହାୟକ ଜୋତା
+custom footwear|नाप के जूते|naap ke joote|ମାପର ଜୋତା
+shoe raise|जूते की ऊँचाई बढ़ाना|joote ki extra unchai|ଜୋତା ଉଚ୍ଚତା ବଢ଼ାଇବା
+below knee prosthesis|घुटने के नीचे का कृत्रिम पैर|ghutne ke neeche nakli pair|ଆଣ୍ଠୁ ତଳ କୃତ୍ରିମ ପାଦ
+above knee prosthesis|घुटने के ऊपर का कृत्रिम पैर|ghutne ke upar nakli pair|ଆଣ୍ଠୁ ଉପର କୃତ୍ରିମ ପାଦ
+transfemoral|जाँघ के स्तर का कृत्रिम पैर|jaangh wala nakli pair|ଜଙ୍ଘ ସ୍ତରର କୃତ୍ରିମ ପାଦ
+transtibial|घुटने के नीचे का कृत्रिम पैर प्रकार|neeche ghutne ka prosthesis|ଆଣ୍ଠୁ ତଳ ପ୍ରୋସ୍ଥେସିସ୍
+transradial|कोहनी के नीचे का कृत्रिम हाथ|kohni ke neeche nakli haath|କହୁଣି ତଳ କୃତ୍ରିମ ହାତ
+transhumeral|कोहनी के ऊपर का कृत्रिम हाथ|kohni ke upar nakli haath|କହୁଣି ଉପର କୃତ୍ରିମ ହାତ
+prosthetic socket|कृत्रिम अंग का जोड़ने का खोल|prosthetic socket|କୃତ୍ରିମ ଅଙ୍ଗ ସକେଟ୍
+prosthetic foot|कृत्रिम पाँव|nakli paon|କୃତ୍ରିମ ପାଦ
+artificial hand|कृत्रिम हाथ|nakli haath|କୃତ୍ରିମ ହାତ
+artificial eye|कृत्रिम आँख|nakli aankh|କୃତ୍ରିମ ଆଖି
+joint|जोड़|haddi ka jod|ଅସ୍ଥି ସନ୍ଧି
+amputation|अंग काटने की शल्यक्रिया|ang ka operation|ଅଙ୍ଗ ଛେଦନ
+stump|अंग का बचा हुआ भाग|ang ka bacha hissa|ଅଙ୍ଗର ଅବଶିଷ୍ଟ ଭାଗ
+silicone liner|सिलिकॉन की अंदरूनी परत|silicone liner|ସିଲିକନ୍ ଭିତର ପରତ
+waist belt|कमर की बेल्ट|kamar ki belt|ଅଣ୍ଟା ବେଲ୍ଟ
+gait training|चलने का प्रशिक्षण|chalne ki training|ଚାଲିବା ପ୍ରଶିକ୍ଷଣ
+balance training|संतुलन का अभ्यास|santulan ka abhyas|ସନ୍ତୁଳନ ଅଭ୍ୟାସ
+body-powered|शरीर की गति से चलने वाला|body se chalne wala|ଦେହ ଗତି ଚାଳିତ
+myoelectric|मांसपेशी संकेत से चलने वाला|muscle signal se chalne wala|ମାଂସପେଶୀ ସଙ୍କେତ ଚାଳିତ
+sensory kit|इंद्रिय अनुभव की किट|sensory kit|ଇନ୍ଦ୍ରିୟ ଅନୁଭବ କିଟ୍
+communication board|बात समझाने का बोर्ड|baat batane ka board|ଯୋଗାଯୋଗ ବୋର୍ଡ
+picture cards|चित्र वाले कार्ड|tasveer wale card|ଚିତ୍ର କାର୍ଡ
+flash cards|अभ्यास चित्र कार्ड|flash cards|ଅଭ୍ୟାସ ଚିତ୍ର କାର୍ଡ
+alphabet board|अक्षर बोर्ड|akshar board|ଅକ୍ଷର ବୋର୍ଡ
+screen reader|स्क्रीन पढ़ने वाला सॉफ़्टवेयर|screen padhne wala software|ସ୍କ୍ରିନ୍ ପଢ଼ିବା ସଫ୍ଟୱେର୍
+screen magnifier|स्क्रीन का आकार बढ़ाने वाला साधन|screen bada karne ka tool|ସ୍କ୍ରିନ୍ ବଡ଼ କରିବା ସାଧନ
+audio player|आवाज़ चलाने का उपकरण|audio player|ଅଡିଓ ପ୍ଲେୟାର୍
+digital recorder|डिजिटल रिकॉर्डर|digital recorder|ଡିଜିଟାଲ୍ ରେକର୍ଡର୍
+talking calculator|बोलने वाला कैलकुलेटर|bolne wala calculator|କଥା କହୁଥିବା କାଲକୁଲେଟର୍
+braille slate|ब्रेल स्लेट|braille slate|ବ୍ରେଲ୍ ସ୍ଲେଟ୍
+stylus|लिखने की नोक|likhne ka stylus|ଲେଖା ଷ୍ଟାଇଲସ୍
+braille embosser|ब्रेल उभारने वाली मशीन|braille chhapne ki machine|ବ୍ରେଲ୍ ଉଠା ଛାପା ଯନ୍ତ୍ର
+braille printer|ब्रेल प्रिंटर|braille printer|ବ୍ରେଲ୍ ପ୍ରିଣ୍ଟର୍
+reading stand|पढ़ने का स्टैंड|padhne ka stand|ପଢ଼ିବା ଷ୍ଟାଣ୍ଡ୍
+reading lens|पढ़ने का लेंस|padhne ka lens|ପଢ଼ିବା ଲେନ୍ସ
+spectacles|चश्मा|chashma|ଚଷମା
+telescope|दूर देखने का उपकरण|door dekhne ka yantra|ଦୂରବୀକ୍ଷଣ ଯନ୍ତ୍ର
+binocular|दोनों आँखों से दूर देखने का साधन|binocular|ଦ୍ୱିନେତ୍ର ଦୂରବୀକ୍ଷଣ
+monocular|एक आँख से दूर देखने का साधन|monocular|ଏକନେତ୍ର ଦୂରବୀକ୍ଷଣ
+disability aid battery|सहायक उपकरण की बैटरी|device ki battery|ସହାୟକ ଉପକରଣ ବ୍ୟାଟେରୀ
+ear mould|कान की ढलाई|kaan ka mould|କାନ ଛାଞ୍ଚ
+behind the ear|कान के पीछे लगने वाला यंत्र|kaan ke pichhe wali machine|କାନ ପଛରେ ଲାଗୁଥିବା ଯନ୍ତ୍ର
+in the ear|कान के अंदर लगने वाला यंत्र|kaan ke andar wali machine|କାନ ଭିତରେ ଲାଗୁଥିବା ଯନ୍ତ୍ର
+body worn hearing aid|शरीर पर पहनने वाला श्रवण यंत्र|body par sunne ki machine|ଦେହରେ ପିନ୍ଧିବା ଶ୍ରବଣ ଯନ୍ତ୍ର
+hearing aid fitting|श्रवण यंत्र लगाना|hearing aid fit karana|ଶ୍ରବଣ ଯନ୍ତ୍ର ଫିଟିଂ
+audiometry|सुनने की जाँच|sunne ki janch|ଶ୍ରବଣ ପରୀକ୍ଷା
+amplifier|आवाज़ बढ़ाने का यंत्र|awaaz badhane ka yantra|ଧ୍ୱନି ବଢ଼ାଇବା ଯନ୍ତ୍ର
+speech therapy|बोलने का उपचार|bolne ki therapy|ବାକ୍ ଥେରାପି
+occupational therapy|दैनिक काम का अभ्यास उपचार|kaam ki therapy|ଦୈନନ୍ଦିନ କାମ ଥେରାପି
+physiotherapy|फिज़ियोथेरेपी|physio|ଫିଜିଓଥେରାପି
+repair|मरम्मत|marammat|ମରାମତି
+replacement|बदल कर नया देना|badal kar naya dena|ବଦଳାଇବା
+warranty|वारंटी|warranty|ୱାରେଣ୍ଟି
+maintenance|देखरेख|dekhrekh|ରକ୍ଷଣାବେକ୍ଷଣ
+implementing agency|योजना लागू करने वाली संस्था|scheme chalane wali sanstha|ଯୋଜନା କାର୍ଯ୍ୟକାରୀ ସଂସ୍ଥା
+distribution camp|उपकरण वितरण शिविर|device camp|ଉପକରଣ ବଣ୍ଟନ ଶିବିର
+corrective surgery|सुधार के लिए शल्यक्रिया|sudhar wala operation|ସୁଧାରମୂଳକ ଶଲ୍ୟଚିକିତ୍ସା
+device trial|उपकरण आज़माना|device try karna|ଉପକରଣ ପରୀକ୍ଷା କରିବା
+@accessibility
+tactile paving|छूकर पहचानने वाली फ़र्श पट्टी|pair se mehsoos wali tile|ସ୍ପର୍ଶ ସୂଚକ ଚଟାଣ
+tactile warning|स्पर्श चेतावनी|chhukar warning|ସ୍ପର୍ଶ ସତର୍କତା
+tactile sign|छूकर पढ़ने वाला संकेत|touch wala sign|ସ୍ପର୍ଶ ସୂଚକ ଚିହ୍ନ
+audio announcement|आवाज़ से घोषणा|awaaz wali announcement|ଧ୍ୱନି ଘୋଷଣା
+visual announcement|दिखने वाली घोषणा|dikhne wala announcement|ଦୃଶ୍ୟ ଘୋଷଣା
+announcement|घोषणा|ghoshna|ଘୋଷଣା
+public address system|सार्वजनिक घोषणा प्रणाली|public announcement system|ସାର୍ବଜନୀନ ଘୋଷଣା ପ୍ରଣାଳୀ
+ramp|ढलान वाला रास्ता|dhalan wala rasta|ଢାଲୁ ରାସ୍ତା
+curb ramp|फुटपाथ की ढलान|footpath ki dhalan|ଫୁଟପାଥ ଢାଲୁ ରାସ୍ତା
+gradient|ढलान की दर|dhalan kitni hai|ଢାଲର ମାତ୍ରା
+slope|ढाल|dhaal|ଢାଲ
+landing|ढलान या सीढ़ी का समतल हिस्सा|seedhi ka samatal hissa|ସିଢ଼ି ପାଖ ସମତଳ ସ୍ଥାନ
+level access|समतल रास्ते से प्रवेश|seedha samatal rasta|ସମତଳ ପ୍ରବେଶ
+entrance|प्रवेशद्वार|andar jane ka darwaza|ପ୍ରବେଶ ଦ୍ୱାର
+door width|दरवाज़े की चौड़ाई|darwaze ki chaudai|ଦ୍ୱାର ଓସାର
+threshold|दरवाज़े की चौखट|darwaze ki chaukhat|ଦ୍ୱାର ଚୌଖଟ
+clear width|बिना रुकावट की चौड़ाई|khuli chaudai|ବାଧାମୁକ୍ତ ଓସାର
+turning radius|मुड़ने की जगह|mudne ki jagah|ବୁଲିବା ପରିସର
+corridor|गलियारा|galiyara|କରିଡର୍
+staircase|सीढ़ियाँ|seedhi|ସିଢ଼ି
+lift|लिफ्ट|lift|ଲିଫ୍ଟ
+elevator|ऊपर नीचे जाने की लिफ्ट|elevator|ଲିଫ୍ଟ ଯନ୍ତ୍ର
+platform lift|प्लैटफ़ॉर्म लिफ्ट|platform lift|ପ୍ଲାଟଫର୍ମ ଲିଫ୍ଟ
+escalator|चलती सीढ़ी|chalti seedhi|ଚଳନ୍ତା ସିଢ଼ି
+accessible toilet|सुगम शौचालय|accessible toilet|ସୁଗମ ଶୌଚାଳୟ
+accessible parking|सुगम पार्किंग|accessible parking|ସୁଗମ ପାର୍କିଂ
+reserved parking|आरक्षित पार्किंग|reserved parking|ସଂରକ୍ଷିତ ପାର୍କିଂ
+accessible seating|सुगम बैठने की जगह|accessible seat|ସୁଗମ ବସିବା ସ୍ଥାନ
+auditorium|सभागार|sabha hall|ସଭାଗୃହ
+service counter|सेवा काउंटर|service counter|ସେବା କାଉଣ୍ଟର୍
+ticket counter|टिकट खिड़की|ticket khidki|ଟିକେଟ୍ କାଉଣ୍ଟର୍
+help desk|सहायता डेस्क|madad counter|ସହାୟତା ଡେସ୍କ
+waiting area|इंतज़ार की जगह|intezar ki jagah|ଅପେକ୍ଷା ସ୍ଥାନ
+rest area|आराम की जगह|aaraam ki jagah|ବିଶ୍ରାମ ସ୍ଥାନ
+wayfinding|रास्ता बताने के संकेत|rasta batane ke sign|ବାଟ ସୂଚନା
+signage|संकेत पटल|sign board|ସୂଚନା ଫଳକ
+visual contrast|रंगों का स्पष्ट अंतर|rang ka contrast|ଦୃଶ୍ୟ ରଙ୍ଗ ପାର୍ଥକ୍ୟ
+colour contrast|रंग का विरोध|color contrast|ରଙ୍ଗ ବୈଷମ୍ୟ
+lighting|रोशनी|roshni|ଆଲୋକ ବ୍ୟବସ୍ଥା
+glare|आँख में चुभती चमक|tez chamak|ଆଖିକୁ ଲାଗୁଥିବା ଚମକ
+illumination|प्रकाश व्यवस्था|prakash vyavastha|ଆଲୋକୀକରଣ
+emergency exit|आपात निकास|emergency nikas|ଜରୁରୀକାଳୀନ ପ୍ରସ୍ଥାନ
+emergency alarm|आपातकालीन अलार्म|emergency alarm|ଜରୁରୀକାଳୀନ ସତର୍କ ସଙ୍କେତ
+evacuation|सुरक्षित बाहर निकालना|surakshit bahar nikalna|ସୁରକ୍ଷିତ ସ୍ଥାନାନ୍ତରଣ
+refuge area|आपातकालीन सुरक्षित जगह|emergency surakshit jagah|ଜରୁରୀ ଆଶ୍ରୟ ସ୍ଥଳ
+accessible route|बिना रुकावट का रास्ता|aasaan pahunch ka rasta|ସୁଗମ ରାସ୍ତା
+pedestrian crossing|पैदल सड़क पार करने की जगह|paidal crossing|ପାଦଚାରୀ ପାରାପାର
+drop-off|उतारने की जगह|utarne ki jagah|ଓହ୍ଲାଇବା ସ୍ଥାନ
+boarding|वाहन में चढ़ना|gaadi me chadhna|ଯାନରେ ଚଢ଼ିବା
+alighting|वाहन से उतरना|gaadi se utarna|ଯାନରୁ ଓହ୍ଲାଇବା
+platform gap|प्लैटफ़ॉर्म का अंतर|platform ka gap|ପ୍ଲାଟଫର୍ମ ଫାଙ୍କ
+low-floor bus|नीची फ़र्श वाली बस|neechi floor bus|କମ୍ ଉଚ୍ଚତା ଚଟାଣ ବସ୍
+kneeling system|बस को नीचे झुकाने की प्रणाली|bus ki height kam karna|ବସ୍ ତଳକୁ ନମାଇବା ପ୍ରଣାଳୀ
+priority seating|प्राथमिकता वाली सीट|priority seat|ପ୍ରାଥମିକତା ଆସନ
+wheelchair bay|व्हीलचेयर रखने की जगह|wheelchair ki jagah|ହ୍ୱିଲଚେୟାର୍ ସ୍ଥାନ
+restraint system|सुरक्षा से थामने की व्यवस्था|suraksha restraint|ସୁରକ୍ଷିତ ଧରିରଖିବା ବ୍ୟବସ୍ଥା
+seat belt|सुरक्षा पट्टा|seat belt|ସିଟ୍ ବେଲ୍ଟ
+public transport|सार्वजनिक परिवहन|public transport|ସାର୍ବଜନୀନ ପରିବହନ
+railway station|रेलवे स्टेशन|railway station|ରେଳ ଷ୍ଟେସନ୍
+bus station|बस अड्डा|bus adda|ବସ୍ ଷ୍ଟାଣ୍ଡ୍
+booking|बुकिंग|booking|ବୁକିଂ
+reservation counter|आरक्षण काउंटर|reservation counter|ସଂରକ୍ଷଣ କାଉଣ୍ଟର୍
+wheelchair access|व्हीलचेयर से पहुँच|wheelchair se pahunch|ହ୍ୱିଲଚେୟାର୍ ପ୍ରବେଶ
+accessible information|सुगम जानकारी|aasaan jankari|ସୁଗମ ସୂଚନା
+alternate format|वैकल्पिक स्वरूप|alag format|ବିକଳ୍ପ ରୂପ
+audio description|ध्वनि में दृश्य का वर्णन|audio me visual batana|ଧ୍ୱନିରେ ଦୃଶ୍ୟ ବର୍ଣ୍ଣନା
+captioning|लिखित संवाद दिखाना|screen pe likhi baat|କ୍ୟାପ୍ସନ୍ ଦେବା
+subtitles|उपशीर्षक|subtitles|ଉପଶୀର୍ଷକ
+transcript|बोली का लिखित रूप|likhi hui recording|ଲିଖିତ ପ୍ରତିଲିପି
+plain language|सरल भाषा|saral bhasha|ସରଳ ଭାଷା
+alternative text|चित्र का लिखित वर्णन|image ka alt text|ଚିତ୍ରର ବିକଳ୍ପ ପାଠ୍ୟ
+keyboard access|कीबोर्ड से चलाना|keyboard se chalana|କୀବୋର୍ଡ ମାଧ୍ୟମରେ ପ୍ରବେଶ
+voice recognition|आवाज़ की पहचान|awaaz ki pehchan|ଧ୍ୱନି ଚିହ୍ନଟ
+text to speech|लिखे को आवाज़ में पढ़ना|likha bolkar sunana|ଲେଖାକୁ ସ୍ୱରରେ ପଢ଼ିବା
+speech recognition|बोली पहचानना|boli pehchan|ବାକ୍ ଚିହ୍ନଟ
+hearing loop|श्रवण सहायता लूप|hearing loop|ଶ୍ରବଣ ସହାୟକ ଲୁପ୍
+assistive listening|सुनने की सहायक व्यवस्था|sunne ki madad|ଶ୍ରବଣ ସହାୟକ ବ୍ୟବସ୍ଥା
+adjustable height|बदल सकने वाली ऊँचाई|badalne wali unchai|ଉଚ୍ଚତା ବଦଳାଇହେବା
+reach range|हाथ पहुँचने की सीमा|haath ki pahunch|ହାତ ପହଞ୍ଚ ସୀମା
+accessible classroom|सुगम कक्षा|accessible classroom|ସୁଗମ ଶ୍ରେଣୀକକ୍ଷ
+accessible library|सुगम पुस्तकालय|accessible library|ସୁଗମ ପାଠାଗାର
+drinking water|पीने का पानी|peene ka pani|ପିଇବା ପାଣି
+washbasin|हाथ धोने का बेसिन|haath dhone ka basin|ହାତ ଧୋଇବା ବେସିନ୍
+water point|पानी लेने की जगह|pani lene ki jagah|ପାଣି ନେବା ସ୍ଥାନ
+public building|सार्वजनिक भवन|public building|ସାର୍ବଜନୀନ କୋଠା
+built environment|निर्मित वातावरण|bana hua ilaka|ନିର୍ମିତ ପରିବେଶ
+universal access|सभी के लिए पहुँच|sabke liye pahunch|ସମସ୍ତଙ୍କ ପାଇଁ ପ୍ରବେଶ
+access audit|सुगम्यता की जाँच|accessibility audit|ସୁଗମ୍ୟତା ଯାଞ୍ଚ
+accessibility standard|सुगम्यता मानक|accessibility standard|ସୁଗମ୍ୟତା ମାନକ
+@legal_rights
+equal opportunity policy|समान अवसर नीति|barabar mauke ki policy|ସମାନ ସୁଯୋଗ ନୀତି
+equality|समानता|barabari|ସମାନତା
+dignity|गरिमा|izzat|ମର୍ଯ୍ୟାଦା
+personal liberty|व्यक्तिगत स्वतंत्रता|vyakti ki azadi|ବ୍ୟକ୍ତିଗତ ସ୍ୱାଧୀନତା
+community life|समुदाय में रहना|samuday me rehna|ସମ୍ପ୍ରଦାୟରେ ଜୀବନ
+community support|समुदाय की सहायता|samuday ka support|ସମ୍ପ୍ରଦାୟ ସହାୟତା
+personal assistance|निजी मदद|apni madad ke liye sahayak|ବ୍ୟକ୍ତିଗତ ସହାୟତା
+cruelty|क्रूरता|kroorta|ନିଷ୍ଠୁରତା
+exploitation|शोषण|shoshan|ଶୋଷଣ
+abuse|दुर्व्यवहार|bura vyavhar|ନିର୍ଯାତନା
+protection order|सुरक्षा आदेश|suraksha adesh|ସୁରକ୍ଷା ଆଦେଶ
+informed consent|जानकारी लेकर सहमति|samajh kar razamandi|ଜାଣିଶୁଣି ସମ୍ମତି
+executive magistrate|कार्यपालक मजिस्ट्रेट|executive magistrate|କାର୍ଯ୍ୟନିର୍ବାହୀ ମାଜିଷ୍ଟ୍ରେଟ୍
+police assistance|पुलिस सहायता|police ki madad|ପୋଲିସ ସହାୟତା
+natural disaster|प्राकृतिक आपदा|prakritik aapda|ପ୍ରାକୃତିକ ବିପର୍ଯ୍ୟୟ
+disaster management|आपदा प्रबंधन|aapda prabandhan|ବିପର୍ଯ୍ୟୟ ପରିଚାଳନା
+risk situation|जोखिम की स्थिति|khatre ki halat|ବିପଦ ସ୍ଥିତି
+support person|सहायता देने वाला व्यक्ति|madad karne wala|ସହାୟତା କରୁଥିବା ବ୍ୟକ୍ତି
+property rights|संपत्ति के अधिकार|sampatti ka adhikar|ସମ୍ପତ୍ତି ଅଧିକାର
+judicial authority|न्यायिक प्राधिकारी|nyayik adhikari|ନ୍ୟାୟିକ ପ୍ରାଧିକାରୀ
+representation|प्रतिनिधित्व|pratinidhitva|ପ୍ରତିନିଧିତ୍ୱ
+district level committee|ज़िला स्तरीय समिति|zila committee|ଜିଲ୍ଲା ସ୍ତରୀୟ କମିଟି
+central advisory board|केंद्रीय सलाहकार बोर्ड|kendriya salah board|କେନ୍ଦ୍ରୀୟ ପରାମର୍ଶ ବୋର୍ଡ
+state advisory board|राज्य सलाहकार बोर्ड|rajya salah board|ରାଜ୍ୟ ପରାମର୍ଶ ବୋର୍ଡ
+competent authority|सक्षम प्राधिकारी|saksham adhikari|ସକ୍ଷମ ପ୍ରାଧିକାରୀ
+registered organisation|पंजीकृत संस्था|registered sanstha|ପଞ୍ଜୀକୃତ ସଂସ୍ଥା
+public prosecutor|सरकारी अभियोजक|sarkari vakil|ସରକାରୀ ଅଭିଯୋଜକ
+grievance redressal officer|शिकायत निवारण अधिकारी|shikayat suljhane wala officer|ଅଭିଯୋଗ ସମାଧାନ ଅଧିକାରୀ
+terms and conditions|नियम और शर्तें|niyam aur shartein|ନିୟମ ଓ ସର୍ତ୍ତ
+judicial proceedings|न्यायिक कार्यवाही|adalat ki karwai|ଅଦାଲତୀ କାର୍ଯ୍ୟବିଧି
+official gazette|सरकारी राजपत्र|sarkari gazette|ସରକାରୀ ଗେଜେଟ୍
+notification|अधिसूचना|sarkari notification|ସରକାରୀ ଅଧିସୂଚନା
+amendment|संशोधन|niyam me badlav|ସଂଶୋଧନ
+jurisdiction|अधिकार क्षेत्र|adhikar ka ilaaka|ଅଧିକାର କ୍ଷେତ୍ର
+schedule|अनुसूची|anusuchi|ଅନୁସୂଚୀ
+commencement|लागू होने की शुरुआत|lagu hone ki shuruaat|କାର୍ଯ୍ୟକାରୀ ହେବା ଆରମ୍ଭ
+@education
+school admission|स्कूल में प्रवेश|school me admission|ସ୍କୁଲରେ ଭର୍ତ୍ତି
+admission fee|प्रवेश शुल्क|admission fees|ଭର୍ତ୍ତି ଶୁଳ୍କ
+exam fee|परीक्षा शुल्क|exam ki fees|ପରୀକ୍ଷା ଶୁଳ୍କ
+academic session|शैक्षणिक सत्र|school ka session|ଶିକ୍ଷା ସତ୍ର
+student registration|विद्यार्थी पंजीकरण|student registration|ଛାତ୍ର ପଞ୍ଜୀକରଣ
+one time registration|एक बार का पंजीकरण|one time registration OTR|ଏକକାଳୀନ ପଞ୍ଜୀକରଣ
+verification|सत्यापन|verification|ଯାଞ୍ଚ
+application deadline|आवेदन की अंतिम तारीख|form ki last date|ଆବେଦନ ଶେଷ ତାରିଖ
+scholarship renewal|छात्रवृत्ति का नवीकरण|scholarship renew|ଛାତ୍ରବୃତ୍ତି ନବୀକରଣ
+fresh application|नया आवेदन|fresh application|ନୂଆ ଆବେଦନ
+renewal application|नवीकरण आवेदन|renewal wala form|ନବୀକରଣ ଆବେଦନ
+merit list|योग्यता सूची|merit list|ମେଧା ତାଲିକା
+selection criteria|चयन के मानदंड|chayan ka niyam|ଚୟନ ମାନଦଣ୍ଡ
+degree|डिग्री|degree|ଡିଗ୍ରୀ
+diploma|डिप्लोमा|diploma|ଡିପ୍ଲୋମା
+undergraduate|स्नातक|graduation|ସ୍ନାତକ
+postgraduate|स्नातकोत्तर|post graduation|ସ୍ନାତକୋତ୍ତର
+school education|स्कूली शिक्षा|school ki padhai|ସ୍କୁଲ ଶିକ୍ଷା
+higher education|उच्च शिक्षा|higher studies|ଉଚ୍ଚ ଶିକ୍ଷା
+secondary education|माध्यमिक शिक्षा|secondary education|ମାଧ୍ୟମିକ ଶିକ୍ଷା
+distance education|दूरस्थ शिक्षा|distance learning|ଦୂରଶିକ୍ଷା
+vocational course|व्यावसायिक पाठ्यक्रम|hunar ka course|ଧନ୍ଦାମୂଳକ ପାଠ୍ୟକ୍ରମ
+technical education|तकनीकी शिक्षा|technical padhai|ବୈଷୟିକ ଶିକ୍ଷା
+reader allowance|पाठक सहायता भत्ता|padhkar sunane ka bhatta|ପାଠକ ସହାୟତା ଭତ୍ତା
+escort allowance|साथ आने वाले का भत्ता|saath lane ka bhatta|ସାଥୀ ସହାୟତା ଭତ୍ତା
+scribes|लिखने वाले सहायक|exam likhne wala helper|ପରୀକ୍ଷା ଲେଖା ସହାୟକ
+scribe|लिखने वाला सहायक|exam scribe|ଲେଖା ସହାୟକ
+examination|परीक्षा|pariksha|ପରୀକ୍ଷା
+study material|पढ़ाई की सामग्री|padhai ka samaan|ପଢ଼ା ସାମଗ୍ରୀ
+non-refundable fees|वापस न होने वाला शुल्क|jo fees wapas na mile|ଫେରସ୍ତ ନହେଉଥିବା ଶୁଳ୍କ
+stipend|वजीफ़ा|stipend|ବୃତ୍ତି
+scholarship slot|छात्रवृत्ति की सीट|scholarship slot|ଛାତ୍ରବୃତ୍ତି ସ୍ଥାନ
+student with disability|दिव्यांग विद्यार्थी|divyang student|ଦିବ୍ୟାଙ୍ଗ ଛାତ୍ରଛାତ୍ରୀ
+special educator|विशेष शिक्षक|special teacher|ସ୍ୱତନ୍ତ୍ର ଶିକ୍ଷକ
+teacher training|शिक्षक प्रशिक्षण|teacher training|ଶିକ୍ଷକ ପ୍ରଶିକ୍ଷଣ
+resource room|सहायक संसाधन कक्ष|resource room|ସମ୍ବଳ କକ୍ଷ
+individualised education plan|व्यक्तिगत शिक्षा योजना|individual learning plan|ବ୍ୟକ୍ତିଗତ ଶିକ୍ଷା ଯୋଜନା
+inclusive classroom|समावेशी कक्षा|sabke liye class|ସମାବେଶୀ ଶ୍ରେଣୀକକ୍ଷ
+library|पुस्तकालय|library|ପାଠାଗାର
+curriculum|पाठ्यक्रम|padhai ka syllabus|ପାଠ୍ୟକ୍ରମ
+@health
+hospitalisation|अस्पताल में भर्ती|aspatal me bharti|ଡାକ୍ତରଖାନାରେ ଭର୍ତ୍ତି
+outpatient|बाहरी मरीज सेवा|OPD|ବାହ୍ୟ ରୋଗୀ ସେବା
+inpatient|भर्ती मरीज सेवा|admit patient|ଅନ୍ତଃ ରୋଗୀ ସେବା
+health facility|स्वास्थ्य सुविधा|health facility|ସ୍ୱାସ୍ଥ୍ୟ ସୁବିଧା
+treatment record|इलाज का रिकॉर्ड|ilaaj ka record|ଚିକିତ୍ସା ରେକର୍ଡ
+medical expense|इलाज का खर्च|ilaaj ka kharcha|ଚିକିତ୍ସା ଖର୍ଚ୍ଚ
+blood test|खून की जाँच|khoon ki janch|ରକ୍ତ ପରୀକ୍ଷା
+radiology|रेडियोलॉजी|radiology|ରେଡିଓଲୋଜି
+pharmacy|दवा केंद्र|dawai ki dukaan|ଔଷଧ କେନ୍ଦ୍ର
+triage|इलाज की प्राथमिकता तय करना|pehle kiska ilaaj|ଚିକିତ୍ସା ପ୍ରାଥମିକତା ନିର୍ଣ୍ଣୟ
+admission desk|भर्ती सहायता डेस्क|admission help desk|ଭର୍ତ୍ତି ସହାୟତା ଡେସ୍କ
+appointment|मिलने का समय|doctor ka appointment|ଭେଟିବା ସମୟ
+ambulance|एंबुलेंस|ambulance|ଆମ୍ବୁଲାନ୍ସ
+rehabilitation centre|पुनर्वास केंद्र|punarvas kendra|ପୁନର୍ବାସ କେନ୍ଦ୍ର
+therapeutic services|उपचार सेवाएँ|therapy services|ଥେରାପି ସେବା
+early intervention|शुरुआती हस्तक्षेप|jaldi se madad|ପ୍ରାରମ୍ଭିକ ହସ୍ତକ୍ଷେପ
+screening|प्रारंभिक जाँच|pehli janch|ପ୍ରାଥମିକ ଯାଞ୍ଚ
+diagnosis|रोग की पहचान|bimari ki pehchan|ରୋଗ ଚିହ୍ନଟ
+referral|दूसरी सेवा के लिए भेजना|dusre doctor ko bhejna|ଅନ୍ୟ ସେବାକୁ ପଠାଇବା
+follow-up|बाद की जाँच|baad ki janch|ପରବର୍ତ୍ତୀ ଯାଞ୍ଚ
+rehabilitation professional|पुनर्वास पेशेवर|rehab professional|ପୁନର୍ବାସ ବୃତ୍ତିଜୀବୀ
+speech therapist|वाणी चिकित्सक|speech therapist|ବାକ୍ ଥେରାପିଷ୍ଟ
+occupational therapist|दैनिक काम का चिकित्सक|occupational therapist|ଦୈନନ୍ଦିନ କାମ ଥେରାପିଷ୍ଟ
+physiotherapist|फिज़ियोथेरेपिस्ट|physio doctor|ଫିଜିଓଥେରାପିଷ୍ଟ
+counselling|परामर्श|salah mashwara|ପରାମର୍ଶ
+care plan|देखभाल योजना|dekhbhal ka plan|ଯତ୍ନ ଯୋଜନା
+medical examination|डॉक्टरी जाँच|medical janch|ଡାକ୍ତରୀ ପରୀକ୍ଷା
+hearing test|सुनने की परीक्षा|sunne ka test|ଶ୍ରବଣ ପରୀକ୍ଷା
+visual acuity|दृष्टि की तीक्ष्णता|kitna saaf dikhta hai|ଦୃଷ୍ଟି ସ୍ପଷ୍ଟତା
+field of vision|दिखने का क्षेत्र|kitna ilaaka dikhta hai|ଦୃଷ୍ଟି କ୍ଷେତ୍ର
+@pension
+social assistance|सामाजिक सहायता|social assistance|ସାମାଜିକ ସହାୟତା
+financial assistance|आर्थिक सहायता|paison ki madad|ଆର୍ଥିକ ସହାୟତା
+social security|सामाजिक सुरक्षा|social security|ସାମାଜିକ ସୁରକ୍ଷା
+household|परिवार|ghar ke log|ପରିବାର
+poverty line|गरीबी रेखा|garibi rekha|ଦାରିଦ୍ର୍ୟ ସୀମା
+banking service|बैंक की सेवा|bank ka kaam|ବ୍ୟାଙ୍କ ସେବା
+post office|डाकघर|dak ghar|ଡାକଘର
+savings account|बचत खाता|bachat khata|ସଞ୍ଚୟ ଖାତା
+pension payment|पेंशन का भुगतान|pension ka paisa|ପେନସନ ଟଙ୍କା ପ୍ରଦାନ
+payment date|भुगतान की तारीख|paisa aane ki date|ଦେୟ ତାରିଖ
+payment mode|भुगतान का तरीका|paisa milne ka tarika|ଦେୟ ପ୍ରକାର
+pension sanction|पेंशन मंज़ूरी|pension ki manzoori|ପେନସନ ମଞ୍ଜୁରି
+income bracket|आय का वर्ग|kamai ki shreni|ଆୟ ଶ୍ରେଣୀ
+regular income|नियमित आय|regular kamai|ନିୟମିତ ଆୟ
+residence|निवास|rehne ka thikana|ବାସସ୍ଥାନ
+payment arrears|बकाया पेंशन|pension ka bakaya|ବକେୟା ପେନସନ
+life certificate|जीवन प्रमाणपत्र|zinda hone ka certificate|ଜୀବନ ପ୍ରମାଣପତ୍ର
+social audit|सामाजिक लेखा परीक्षा|social audit|ସାମାଜିକ ଅଡିଟ୍
+waiting list|प्रतीक्षा सूची|waiting list|ଅପେକ୍ଷା ତାଲିକା
+registration number|पंजीकरण नंबर|registration number|ପଞ୍ଜୀକରଣ ସଂଖ୍ୟା
+application number|आवेदन नंबर|application number|ଆବେଦନ ସଂଖ୍ୟା
+acknowledgement|प्राप्ति की रसीद|form ki raseed|ଆବେଦନ ପ୍ରାପ୍ତି ରସିଦ
+revised guidelines|संशोधित दिशानिर्देश|badle hue niyam|ସଂଶୋଧିତ ନିର୍ଦ୍ଦେଶାବଳୀ
+effective date|लागू होने की तारीख|lagu hone ki date|ଲାଗୁ ତାରିଖ
+implementation|लागू करना|lagu karna|କାର୍ଯ୍ୟାନ୍ୱୟନ
+central share|केंद्र का हिस्सा|kendra ka hissa|କେନ୍ଦ୍ରୀୟ ଅଂଶ
+state share|राज्य का हिस्सा|rajya ka hissa|ରାଜ୍ୟ ଅଂଶ
+administrative expenses|प्रशासनिक खर्च|office ka kharcha|ପ୍ରଶାସନିକ ଖର୍ଚ୍ଚ
+payment register|भुगतान रजिस्टर|paisa register|ଦେୟ ରେଜିଷ୍ଟର୍
+eligibility criteria|पात्रता की शर्तें|patrata ki shartein|ଯୋଗ୍ୟତା ମାନଦଣ୍ଡ
+
+@legal_rights
+rights and entitlements|अधिकार और हक़|adhikar aur haq|ଅଧିକାର ଓ ପ୍ରାପ୍ୟ
+social protection|सामाजिक संरक्षण|samajik suraksha|ସାମାଜିକ ସୁରକ୍ଷା
+reasonable adjustment|ज़रूरी समायोजन|zaroori badlav|ଯୁକ୍ତିସଙ୍ଗତ ସମନ୍ୱୟ
+personal integrity|व्यक्ति की गरिमा और अखंडता|vyakti ki garima|ବ୍ୟକ୍ତିଗତ ଅଖଣ୍ଡତା
+participation|भागीदारी|bhagidari|ଅଂଶଗ୍ରହଣ
+inclusion|समावेशन|sabko shamil karna|ସମାବେଶ
+family life|पारिवारिक जीवन|parivar ka jeevan|ପାରିବାରିକ ଜୀବନ
+community living|समुदाय में रहना|samuday ke saath rehna|ସମ୍ପ୍ରଦାୟରେ ବାସ
+in-house support|घर के भीतर सहायता|ghar ke andar support|ଘର ଭିତର ସହାୟତା
+independent living|स्वतंत्र जीवन|apne dum par jeevan|ସ୍ୱାଧୀନ ଜୀବନ
+guardianship|संरक्षकता|guardian ki dekhrekh|ଅଭିଭାବକତ୍ୱ
+legal guardian|कानूनी अभिभावक|kanooni abhivavak|ଆଇନଗତ ଅଭିଭାବକ
+family member|परिवार का सदस्य|ghar ka sadasya|ପରିବାର ସଦସ୍ୟ
+communication support|संवाद में सहायता|baat karne me madad|ଯୋଗାଯୋଗ ସହାୟତା
+support services|सहायता सेवाएँ|madad ki seva|ସହାୟତା ସେବା
+appointment of guardian|संरक्षक की नियुक्ति|guardian ki niyukti|ଅଭିଭାବକ ନିଯୁକ୍ତି
+accessible communication|सुगम संवाद|aasaan samvad|ସୁଗମ ଯୋଗାଯୋଗ
+equal basis|समान आधार|barabar aadhaar|ସମାନ ଆଧାର
+special provision|विशेष प्रावधान|vishesh pravdhan|ସ୍ୱତନ୍ତ୍ର ବ୍ୟବସ୍ଥା
+police officer|पुलिस अधिकारी|police officer|ପୋଲିସ ଅଧିକାରୀ
+court order|अदालत का आदेश|adalat ka order|ଅଦାଲତ ଆଦେଶ
+right to vote|मतदान का अधिकार|vote ka adhikar|ଭୋଟ ଅଧିକାର
+electoral process|चुनाव प्रक्रिया|chunav ka tarika|ନିର୍ବାଚନ ପ୍ରକ୍ରିୟା
+polling station|मतदान केंद्र|vote dene ka kendra|ମତଦାନ କେନ୍ଦ୍ର
+care institution|देखभाल संस्था|dekhbhal ki sanstha|ଯତ୍ନ ପ୍ରତିଷ୍ଠାନ
+government establishment|सरकारी प्रतिष्ठान|sarkari daftar|ସରକାରୀ ପ୍ରତିଷ୍ଠାନ
+private establishment|निजी प्रतिष्ठान|private daftar|ବେସରକାରୀ ପ୍ରତିଷ୍ଠାନ
+non-governmental organisation|गैर-सरकारी संस्था|NGO sanstha|ବେସରକାରୀ ସଂଗଠନ
+charitable organisation|परोपकारी संस्था|charity sanstha|ଦାତବ୍ୟ ସଂସ୍ଥା
+local body|स्थानीय निकाय|local nikay|ସ୍ଥାନୀୟ ସଂସ୍ଥା
+state government|राज्य सरकार|rajya sarkar|ରାଜ୍ୟ ସରକାର
+central government|केंद्र सरकार|kendra sarkar|କେନ୍ଦ୍ର ସରକାର
+union territory|केंद्र शासित प्रदेश|union territory|କେନ୍ଦ୍ରଶାସିତ ଅଞ୍ଚଳ
+district administration|ज़िला प्रशासन|zila prashasan|ଜିଲ୍ଲା ପ୍ରଶାସନ
+administrative authority|प्रशासनिक प्राधिकारी|prashasanik adhikari|ପ୍ରଶାସନିକ କର୍ତ୍ତୃପକ୍ଷ
+advisory committee|सलाहकार समिति|salah committee|ପରାମର୍ଶ କମିଟି
+reasonable time|उचित समय|uchit samay|ଯୁକ୍ତିସଙ୍ଗତ ସମୟ
+direction|निर्देश|nirdesh|ନିର୍ଦ୍ଦେଶ
+ombudsman|लोक शिकायत अधिकारी|lok shikayat adhikari|ଲୋକ ଅଭିଯୋଗ ଅଧିକାରୀ
+penalty|दंड|dand|ଦଣ୍ଡ
+offence|अपराध|apraadh|ଅପରାଧ
+punishment|सज़ा|saza|ଦଣ୍ଡ ବିଧାନ
+fine|जुर्माना|jurmaana|ଜରିମାନା
+fraudulent claim|धोखाधड़ी का दावा|farzi dawa|ଠକେଇ ଦାବି
+misrepresentation|ग़लत जानकारी देना|galat jankari dena|ଭୁଲ ତଥ୍ୟ ପ୍ରଦାନ
+disqualification|अयोग्यता|ayogyata|ଅଯୋଗ୍ୟତା
+revocation|वापस लेना|wapas lena|ପ୍ରତ୍ୟାହାର
+records|अभिलेख|record|ଅଭିଲେଖ
+register of complaints|शिकायतों का रजिस्टर|shikayat register|ଅଭିଯୋଗ ରେଜିଷ୍ଟର୍
+inspection|निरीक्षण|nirikshan|ନିରୀକ୍ଷଣ
+investigation|जाँच-पड़ताल|janch padtal|ତଦନ୍ତ
+summons|समन|adalat ka saman|ସମନ୍
+witness|गवाह|gawah|ସାକ୍ଷୀ
+affidavit|शपथपत्र|shapath patra|ସତ୍ୟପାଠ
+evidence|साक्ष्य|saboot|ପ୍ରମାଣ
+decision|निर्णय|faisla|ନିଷ୍ପତ୍ତି
+case number|मामले की संख्या|case number|ମାମଲା ସଂଖ୍ୟା
+annexure|संलग्नक|annexure|ସଂଲଗ୍ନକ
+enclosure|साथ लगा दस्तावेज़|saath lagaya kagaz|ସଂଲଗ୍ନ କାଗଜ
+form|फ़ॉर्म|form|ଫର୍ମ
+notice|सूचना|notice|ନୋଟିସ୍
+monitoring|निगरानी|nigrani|ନିରୀକ୍ଷଣ
+implementation plan|कार्यान्वयन योजना|lagu karne ka plan|କାର୍ଯ୍ୟାନ୍ୱୟନ ଯୋଜନା
+annual report|वार्षिक रिपोर्ट|saalana report|ବାର୍ଷିକ ରିପୋର୍ଟ
+financial year|वित्तीय वर्ष|financial saal|ଆର୍ଥିକ ବର୍ଷ
+data collection|आँकड़े जुटाना|data ikattha karna|ତଥ୍ୟ ସଂଗ୍ରହ
+staff training|कर्मचारी प्रशिक्षण|staff training|କର୍ମଚାରୀ ପ୍ରଶିକ୍ଷଣ
+awareness campaign|जागरूकता अभियान|jagrukta abhiyan|ସଚେତନତା ଅଭିଯାନ
+sensitisation|संवेदनशीलता बढ़ाना|samvedansheelta badhana|ସମ୍ବେଦନଶୀଳତା ବଢ଼ାଇବା
+equal access|समान पहुँच|barabar pahunch|ସମାନ ପହଞ୍ଚ
+adoption|गोद लेना|god lena|ପୋଷ୍ୟ ଗ୍ରହଣ
+protection and safety|संरक्षण और सुरक्षा|suraksha aur bachav|ସୁରକ୍ଷା ଓ ନିରାପତ୍ତା
+@accessibility
+passage|आने-जाने का रास्ता|aane jane ka rasta|ଯିବା ଆସିବା ପଥ
+footpath|पैदल चलने का रास्ता|paidal rasta|ପାଦଚଲା ରାସ୍ତା
+walking surface|चलने की सतह|chalne ki satah|ଚାଲିବା ପୃଷ୍ଠ
+floor surface|फ़र्श की सतह|farsh ki satah|ଚଟାଣ ପୃଷ୍ଠ
+slip resistant|फिसलनरोधी|phisalne se bachav|ଖସିବା ନିରୋଧକ
+cross slope|आड़ी ढलान|aadi dhalan|ଆଡ଼ ଢାଲ
+edge protection|किनारे की सुरक्षा|kinare ki suraksha|ଧାର ସୁରକ୍ଷା
+guard rail|सुरक्षा रेलिंग|suraksha railing|ସୁରକ୍ଷା ରେଲିଂ
+pedestrian path|पैदल पथ|paidal path|ପାଦଚାରୀ ପଥ
+pavement|फ़ुटपाथ|footpath|ଫୁଟପାଥ
+road crossing|सड़क पार करने की जगह|sadak crossing|ରାସ୍ତା ପାରାପାର
+roadway|सड़क मार्ग|sadak marg|ସଡ଼କ ପଥ
+kerb|सड़क का किनारा|sadak ka kinara|ସଡ଼କ ଧାର
+zebra crossing|ज़ेब्रा क्रॉसिंग|zebra crossing|ଜେବ୍ରା କ୍ରସିଂ
+street furniture|सड़क किनारे के सार्वजनिक उपकरण|sadak kinare ka samaan|ରାସ୍ତା ପାଖ ସାର୍ବଜନୀନ ସାମଗ୍ରୀ
+level difference|ऊँचाई का अंतर|unchai ka antar|ଉଚ୍ଚତା ପାର୍ଥକ୍ୟ
+clear space|खुली जगह|khuli jagah|ଖାଲି ସ୍ଥାନ
+clear opening|खुला प्रवेश माप|khula opening|ଖୋଲା ପ୍ରବେଶ ମାପ
+door handle|दरवाज़े का हैंडल|darwaze ka handle|ଦ୍ୱାର ହ୍ୟାଣ୍ଡଲ୍
+automatic door|अपने आप खुलने वाला दरवाज़ा|automatic darwaza|ସ୍ୱୟଂଚାଳିତ ଦ୍ୱାର
+sliding door|सरकने वाला दरवाज़ा|sarakhne wala darwaza|ସରକୁଥିବା ଦ୍ୱାର
+vestibule|प्रवेश का छोटा कक्ष|pravesh ka chhota kamra|ପ୍ରବେଶ କକ୍ଷ
+doorway|दरवाज़े की जगह|darwaze ki jagah|ଦ୍ୱାର ସ୍ଥାନ
+stair tread|पैर रखने की सीढ़ी सतह|seedhi ka pair wala hissa|ସିଢ଼ିରେ ପାଦ ରଖିବା ଭାଗ
+riser|सीढ़ी का ऊर्ध्व भाग|seedhi ki unchai|ସିଢ଼ିର ଠିଆ ଭାଗ
+nosing|सीढ़ी का अगला किनारा|seedhi ka aage wala kinara|ସିଢ଼ିର ଆଗ ଧାର
+lift car|लिफ्ट का अंदरूनी कक्ष|lift ka cabin|ଲିଫ୍ଟ କକ୍ଷ
+control panel|नियंत्रण पैनल|button panel|ନିୟନ୍ତ୍ରଣ ପ୍ୟାନେଲ୍
+push button|दबाने का बटन|dabane ka button|ଚାପିବା ବଟନ୍
+call button|बुलाने का बटन|bulane ka button|ଡାକିବା ବଟନ୍
+button height|बटन की ऊँचाई|button ki unchai|ବଟନ୍ ଉଚ୍ଚତା
+accessible changing room|सुगम कपड़े बदलने का कमरा|accessible changing room|ସୁଗମ ପୋଷାକ ବଦଳା କକ୍ଷ
+shower|स्नान का शावर|shower|ସ୍ନାନ ଶାୱର୍
+bathroom|स्नानघर|bathroom|ସ୍ନାନଘର
+water closet|शौचालय कमोड|toilet commode|ଶୌଚାଳୟ କମୋଡ୍
+urinal|मूत्रालय|mootralay|ପରିସ୍ରାଗାର
+tap|नल|nal|ଟ୍ୟାପ୍
+mirror|आईना|aaina|ଦର୍ପଣ
+support rail|सहारा देने वाली रेल|sahara rail|ସହାୟକ ରେଲ୍
+hand dryer|हाथ सुखाने का यंत्र|haath sukhane ka yantra|ହାତ ଶୁଖାଇବା ଯନ୍ତ୍ର
+toilet paper dispenser|टॉयलेट पेपर रखने का यंत्र|toilet paper dispenser|ଟଏଲେଟ୍ ପେପର୍ ଯନ୍ତ୍ର
+wheelchair transfer|व्हीलचेयर से दूसरी जगह जाना|wheelchair transfer|ହ୍ୱିଲଚେୟାର୍ ସ୍ଥାନାନ୍ତର
+seating area|बैठने की जगह|baithne ki jagah|ବସିବା ସ୍ଥାନ
+passenger information|यात्री सूचना|yatri jankari|ଯାତ୍ରୀ ସୂଚନା
+route information|मार्ग की जानकारी|route ki jankari|ମାର୍ଗ ସୂଚନା
+station entrance|स्टेशन का प्रवेश|station ka pravesh|ଷ୍ଟେସନ୍ ପ୍ରବେଶ
+station platform|स्टेशन का प्लैटफ़ॉर्म|station ka platform|ଷ୍ଟେସନ୍ ପ୍ଲାଟଫର୍ମ
+foot over bridge|पैदल ऊपर का पुल|paidal upar ka pul|ପଦଚାରୀ ଉପରି ସେତୁ
+subway|नीचे का पैदल रास्ता|neeche ka rasta|ଭୂଗର୍ଭ ପାଦଚଲା ରାସ୍ତା
+train coach|रेलगाड़ी का डिब्बा|train ka coach|ଟ୍ରେନ୍ ବଗି
+bus stop|बस स्टॉप|bus stop|ବସ୍ ଷ୍ଟପ୍
+transport terminal|यातायात टर्मिनल|transport terminal|ପରିବହନ ଟର୍ମିନାଲ୍
+seat height|सीट की ऊँचाई|seat ki unchai|ଆସନ ଉଚ୍ଚତା
+aisle|बीच की चलने की जगह|beech ka chalne ka rasta|ମଝି ଚଲାପଥ
+wheelchair ramp|व्हीलचेयर की ढलान|wheelchair ramp|ହ୍ୱିଲଚେୟାର୍ ଢାଲୁ ପଥ
+boarding ramp|चढ़ने की ढलान|chadhne ka ramp|ଯାନକୁ ଚଢ଼ିବା ଢାଲୁ ପଥ
+securement|सुरक्षित बाँधने की व्यवस्था|surakshit bandhne ka system|ସୁରକ୍ଷିତ ବାନ୍ଧିବା ବ୍ୟବସ୍ଥା
+wheelchair space|व्हीलचेयर के लिए स्थान|wheelchair ki space|ହ୍ୱିଲଚେୟାର୍ ପାଇଁ ସ୍ଥାନ
+wheelchair user|व्हीलचेयर उपयोगकर्ता|wheelchair use karne wala|ହ୍ୱିଲଚେୟାର୍ ବ୍ୟବହାରକାରୀ
+reduced mobility|सीमित गतिशीलता|chalne me dikkat|ସୀମିତ ଚଳନ କ୍ଷମତା
+sound signal|ध्वनि संकेत|awaaz ka sanket|ଧ୍ୱନି ସଙ୍କେତ
+audible signal|सुनाई देने वाला संकेत|sunai dene wala sanket|ଶୁଣାଯାଉଥିବା ସଙ୍କେତ
+visual signal|दिखाई देने वाला संकेत|dikhai dene wala signal|ଦୃଶ୍ୟ ସଙ୍କେତ
+emergency communication|आपातकालीन संवाद|emergency samvad|ଜରୁରୀକାଳୀନ ଯୋଗାଯୋଗ
+emergency lighting|आपातकालीन रोशनी|emergency light|ଜରୁରୀକାଳୀନ ଆଲୋକ
+alarm system|सतर्कता प्रणाली|alarm system|ସତର୍କତା ପ୍ରଣାଳୀ
+fire safety|आग से सुरक्षा|aag se suraksha|ଅଗ୍ନି ସୁରକ୍ଷା
+sign language interpretation|सांकेतिक भाषा की व्याख्या|sign language interpreter|ସାଙ୍କେତିକ ଭାଷା ବ୍ୟାଖ୍ୟା
+hearing impairment access|सुनने में कठिनाई के लिए सुविधा|sunne ki suvidha|ଶ୍ରବଣ ଅକ୍ଷମଙ୍କ ସୁଗମତା
+visual impairment access|देखने में कठिनाई के लिए सुविधा|dekhne ki suvidha|ଦୃଷ୍ଟି ଅକ୍ଷମଙ୍କ ସୁଗମତା
+accessible website|सुगम वेबसाइट|accessible website|ସୁଗମ ୱେବସାଇଟ୍
+user interface|उपयोगकर्ता इंटरफ़ेस|user interface|ବ୍ୟବହାରକାରୀ ଇଣ୍ଟରଫେସ୍
+keyboard navigation|कीबोर्ड से आगे बढ़ना|keyboard navigation|କୀବୋର୍ଡ ନେଭିଗେସନ୍
+focus indicator|चुनी वस्तु का संकेत|focus ka sanket|ଫୋକସ୍ ସୂଚକ
+assistive technology|सहायक तकनीक|assistive tech|ସହାୟକ ପ୍ରଯୁକ୍ତି
+alternative input|जानकारी देने का दूसरा तरीका|alternate input|ବିକଳ୍ପ ଇନପୁଟ୍
+closed captions|चालू या बंद होने वाले लिखित संवाद|closed captions|ବନ୍ଦ କରିହେବା କ୍ୟାପ୍ସନ୍
+live captions|तुरंत लिखित संवाद|live captions|ସଜୀବ କ୍ୟାପ୍ସନ୍
+screen layout|स्क्रीन का विन्यास|screen layout|ସ୍କ୍ରିନ୍ ବିନ୍ୟାସ
+software accessibility|सॉफ़्टवेयर की सुगमता|software accessibility|ସଫ୍ଟୱେର୍ ସୁଗମ୍ୟତା
+digital content|डिजिटल सामग्री|digital content|ଡିଜିଟାଲ୍ ସାମଗ୍ରୀ
+accessible document|सुगम दस्तावेज़|accessible document|ସୁଗମ ଦଲିଲ୍
+structured document|संरचित दस्तावेज़|structured document|ସୁସଂଗଠିତ ଦଲିଲ୍
+input field|जानकारी भरने की जगह|input box|ତଥ୍ୟ ଭରିବା ଘର
+error message|गलती की सूचना|error message|ତ୍ରୁଟି ସନ୍ଦେଶ
+form label|फ़ॉर्म खाने का नाम|form label|ଫର୍ମ ଲେବଲ୍
+navigation menu|आगे जाने का मेनू|navigation menu|ନେଭିଗେସନ୍ ମେନୁ
+audio output|ध्वनि परिणाम|audio output|ଧ୍ୱନି ଆଉଟପୁଟ୍
+voice output|आवाज़ में परिणाम|voice output|ସ୍ୱର ଆଉଟପୁଟ୍
+text resizing|अक्षर का आकार बदलना|text size badalna|ଅକ୍ଷର ଆକାର ବଦଳାଇବା
+speech output|बोलकर परिणाम|bolkar output|କଥିତ ଆଉଟପୁଟ୍
+information kiosk|जानकारी केंद्र मशीन|info kiosk|ସୂଚନା କିଓସ୍କ
+conformance|मानक के अनुरूपता|standard se milan|ମାନକ ଅନୁପାଳନ
+usability|उपयोग में आसानी|istemal me aasani|ବ୍ୟବହାର ସୁବିଧା
+public website|सार्वजनिक वेबसाइट|public website|ସାର୍ବଜନୀନ ୱେବସାଇଟ୍
+public facilities|सार्वजनिक सुविधाएँ|public suvidha|ସାର୍ବଜନୀନ ସୁବିଧା
+inspection checklist|निरीक्षण सूची|inspection checklist|ନିରୀକ୍ଷଣ ତାଲିକା
+building plan|भवन का नक्शा|building ka naksha|କୋଠା ନକ୍ସା
+design standard|डिज़ाइन का मानक|design standard|ଡିଜାଇନ୍ ମାନକ
+minimum requirement|न्यूनतम ज़रूरत|kam se kam zarurat|ସର୍ବନିମ୍ନ ଆବଶ୍ୟକତା
+compliance|पालन|niyam ka palan|ଅନୁପାଳନ
+benchmarking|मानक से मापना|standard se maapna|ମାନଦଣ୍ଡ ସହ ତୁଳନା
+retrofit|पुरानी बनावट में सुधार|purani building me badlav|ପୁରୁଣା ଗଠନରେ ସୁଧାର
+renovation|मरम्मत और सुधार|building renovation|ନବୀକରଣ
+existing building|मौजूदा भवन|maujooda building|ଅବସ୍ଥିତ କୋଠା
+new construction|नया निर्माण|naya nirman|ନୂଆ ନିର୍ମାଣ
+drinking water fountain|पीने के पानी का फव्वारा|pani ka fountain|ପାନୀୟ ଜଳ ଫୁଆରା
+water supply|पानी की सप्लाई|pani supply|ଜଳ ଯୋଗାଣ
+sanitation|स्वच्छता व्यवस्था|safai vyavastha|ପରିମଳ
+public toilet|सार्वजनिक शौचालय|public toilet|ସାର୍ବଜନୀନ ଶୌଚାଳୟ
+@education
+attendance|उपस्थिति|hajiri|ଉପସ୍ଥାନ
+school principal|विद्यालय के प्रधानाचार्य|school principal|ବିଦ୍ୟାଳୟ ପ୍ରଧାନ ଶିକ୍ଷକ
+educational institution|शिक्षण संस्थान|padhai ki sanstha|ଶିକ୍ଷାନୁଷ୍ଠାନ
+recognised institution|मान्यता प्राप्त संस्थान|recognized sanstha|ସ୍ୱୀକୃତ ଅନୁଷ୍ଠାନ
+admission process|प्रवेश प्रक्रिया|admission ka tarika|ଭର୍ତ୍ତି ପ୍ରକ୍ରିୟା
+school certificate|विद्यालय का प्रमाणपत्र|school certificate|ସ୍କୁଲ ପ୍ରମାଣପତ୍ର
+school verification|विद्यालय की जाँच|school verification|ସ୍କୁଲ ଯାଞ୍ଚ
+institute verification|संस्थान का सत्यापन|institute verification|ଅନୁଷ୍ଠାନ ଯାଞ୍ଚ
+parental income|माता-पिता की आय|maa baap ki kamai|ପିତାମାତାଙ୍କ ଆୟ
+family circumstances|परिवार की स्थिति|ghar ki halat|ପରିବାର ସ୍ଥିତି
+financial year|वित्त वर्ष|financial year|ଆର୍ଥିକ ବର୍ଷ
+domicile|मूल निवास|domicile|ସ୍ଥାୟୀ ନିବାସ
+bank details|बैंक की जानकारी|bank details|ବ୍ୟାଙ୍କ ତଥ୍ୟ
+scholarship amount|छात्रवृत्ति की रकम|scholarship ka paisa|ଛାତ୍ରବୃତ୍ତି ପରିମାଣ
+scholarship application|छात्रवृत्ति का आवेदन|scholarship application|ଛାତ୍ରବୃତ୍ତି ଆବେଦନ
+classroom accommodation|कक्षा में समायोजन|class me suvidha|ଶ୍ରେଣୀକକ୍ଷ ସୁବିଧା
+examination accommodation|परीक्षा में सुविधा|exam me suvidha|ପରୀକ୍ଷା ସୁବିଧା
+compensatory time|परीक्षा का अतिरिक्त समय|exam me extra time|ପରୀକ୍ଷାରେ ଅତିରିକ୍ତ ସମୟ
+written examination|लिखित परीक्षा|likhit pariksha|ଲିଖିତ ପରୀକ୍ଷା
+special school|विशेष विद्यालय|special school|ସ୍ୱତନ୍ତ୍ର ବିଦ୍ୟାଳୟ
+mainstream school|सामान्य विद्यालय|aam school|ସାଧାରଣ ବିଦ୍ୟାଳୟ
+classroom teacher|कक्षा शिक्षक|class teacher|ଶ୍ରେଣୀ ଶିକ୍ଷକ
+curriculum adaptation|पाठ्यक्रम समायोजन|syllabus me badlav|ପାଠ୍ୟକ୍ରମ ସମନ୍ୱୟ
+learning support|पढ़ने में सहायता|padhai me madad|ଶିକ୍ଷଣ ସହାୟତା
+learning materials|शिक्षण सामग्री|padhai ka samaan|ଶିକ୍ଷଣ ସାମଗ୍ରୀ
+classroom seating|कक्षा में बैठने की व्यवस्था|class me baithne ki jagah|ଶ୍ରେଣୀକକ୍ଷ ଆସନ
+school playground|स्कूल का खेल मैदान|school ka maidan|ସ୍କୁଲ ଖେଳପଡ଼ିଆ
+school transport|स्कूल जाने का वाहन|school ki gaadi|ସ୍କୁଲ ପରିବହନ
+children with special needs|विशेष आवश्यकता वाले बच्चे|special needs wale bachche|ସ୍ୱତନ୍ତ୍ର ଆବଶ୍ୟକତା ଥିବା ପିଲା
+parent teacher|अभिभावक और शिक्षक|parent teacher|ଅଭିଭାବକ ଓ ଶିକ୍ଷକ
+fellowship|फेलोशिप|fellowship|ଫେଲୋସିପ୍
+research scholar|शोध विद्यार्थी|research scholar|ଗବେଷଣା ଛାତ୍ର
+professional course|पेशेवर पाठ्यक्रम|professional course|ବୃତ୍ତିଗତ ପାଠ୍ୟକ୍ରମ
+institutional fee|संस्थान की फ़ीस|institute ki fees|ଅନୁଷ୍ଠାନ ଫିସ୍
+seat allotment|सीट का आवंटन|seat allotment|ଆସନ ବଣ୍ଟନ
+continuation|जारी रखना|jaari rakhna|ଜାରି ରଖିବା
+revision|संशोधन|revision|ସଂଶୋଧନ
+
+@certificate
+application status|आवेदन की स्थिति|application status|ଆବେଦନ ସ୍ଥିତି
+status tracking|आवेदन की स्थिति की जाँच|status tracking|ସ୍ଥିତି ଅନୁସରଣ
+pending application|लंबित आवेदन|pending form|ବିଚାରାଧୀନ ଆବେଦନ
+rejected application|खारिज आवेदन|reject hua form|ଖାରଜ ଆବେଦନ
+assisted features|सहायता वाली सुविधाएँ|assisted features|ସହାୟତା ସୁବିଧା
+competent medical authority|सक्षम चिकित्सा प्राधिकारी|saksham medical authority|ସକ୍ଷମ ଡାକ୍ତରୀ ପ୍ରାଧିକାରୀ
+medical authority|चिकित्सा प्राधिकारी|medical authority|ଡାକ୍ତରୀ ପ୍ରାଧିକାରୀ
+applicant|आवेदक|form bharne wala|ଆବେଦକ
+applicant details|आवेदक की जानकारी|applicant ki details|ଆବେଦକ ତଥ୍ୟ
+proof of identity|पहचान का प्रमाण|pehchan ka kagaz|ପରିଚୟ ପ୍ରମାଣ
+application receipt|आवेदन की रसीद|form ki receipt|ଆବେଦନ ରସିଦ
+mobile number|मोबाइल नंबर|mobile number|ମୋବାଇଲ୍ ନମ୍ବର
+email address|ईमेल पता|email address|ଇମେଲ୍ ଠିକଣା
+permanent address|स्थायी पता|pakka pata|ସ୍ଥାୟୀ ଠିକଣା
+present address|वर्तमान पता|abhi ka pata|ବର୍ତ୍ତମାନ ଠିକଣା
+date of birth|जन्मतिथि|janm ki tareekh|ଜନ୍ମ ତାରିଖ
+place of birth|जन्म स्थान|janm jagah|ଜନ୍ମସ୍ଥାନ
+pin code|पिन कोड|pin code|ପିନ୍ କୋଡ୍
+proof of residence|निवास का प्रमाण|rehne ka proof|ବାସସ୍ଥାନ ପ୍ରମାଣ
+identity document|पहचान का दस्तावेज़|identity ka kagaz|ପରିଚୟ ଦଲିଲ୍
+consent form|सहमति पत्र|razamandi ka form|ସମ୍ମତି ପତ୍ର
+enrolment number|नामांकन संख्या|enrolment number|ପଞ୍ଜୀକରଣ ନମ୍ବର
+application portal|आवेदन पोर्टल|application website|ଆବେଦନ ପୋର୍ଟାଲ୍
+portal login|पोर्टल में लॉगिन|portal login|ପୋର୍ଟାଲ୍ ଲଗଇନ୍
+one time password|एक बार का पासवर्ड|OTP|ଏକକାଳୀନ ପାସୱାର୍ଡ
+OTP|एक बार का सत्यापन कोड|OTP code|ଓଟିପି
+authentication|पहचान की पुष्टि|identity check|ପରିଚୟ ପ୍ରମାଣୀକରଣ
+biometric|बायोमेट्रिक पहचान|biometric pehchan|ବାୟୋମେଟ୍ରିକ୍ ପରିଚୟ
+fingerprint|उँगली की छाप|ungli ki chhap|ଆଙ୍ଗୁଠି ଛାପ
+signature|हस्ताक्षर|dastakhat|ସ୍ୱାକ୍ଷର
+thumb impression|अँगूठे का निशान|anguthe ka nishan|ବୁଢ଼ା ଆଙ୍ଗୁଠି ଛାପ
+validity period|वैधता की अवधि|card kab tak chalega|ବୈଧତା ଅବଧି
+expiry date|अवधि समाप्ति की तारीख|expire hone ki date|ଅବଧି ଶେଷ ତାରିଖ
+card number|कार्ड की संख्या|card number|କାର୍ଡ ନମ୍ବର
+certificate number|प्रमाणपत्र संख्या|certificate number|ପ୍ରମାଣପତ୍ର ସଂଖ୍ୟା
+permanent disability|स्थायी दिव्यांगता|permanent disability|ସ୍ଥାୟୀ ଦିବ୍ୟାଙ୍ଗତା
+temporary disability|अस्थायी दिव्यांगता|temporary disability|ଅସ୍ଥାୟୀ ଦିବ୍ୟାଙ୍ଗତା
+type of disability|दिव्यांगता का प्रकार|disability kis type ki|ଦିବ୍ୟାଙ୍ଗତା ପ୍ରକାର
+extent of disability|दिव्यांगता की सीमा|disability kitni hai|ଦିବ୍ୟାଙ୍ଗତା ପରିମାଣ
+functional assessment|काम करने की क्षमता का आकलन|kaam ki kshamta ki janch|କାର୍ଯ୍ୟକ୍ଷମତା ମୂଲ୍ୟାୟନ
+medical specialist|विशेषज्ञ डॉक्टर|specialist doctor|ବିଶେଷଜ୍ଞ ଡାକ୍ତର
+clinical examination|चिकित्सकीय जाँच|doctor ki janch|ଡାକ୍ତରୀ ଯାଞ୍ଚ
+application rejection reason|आवेदन खारिज होने की वजह|form reject hone ka reason|ଆବେଦନ ଖାରଜ କାରଣ
+rejection certificate|अस्वीकृति प्रमाणपत्र|reject hone ka certificate|ଖାରଜ ପ୍ରମାଣପତ୍ର
+issuing authority|जारी करने वाला प्राधिकारी|card banane wala office|ଜାରିକର୍ତ୍ତା ପ୍ରାଧିକାରୀ
+QR code|क्यूआर कोड|QR code|କ୍ୟୁଆର୍ କୋଡ୍
+application submission|आवेदन जमा करना|form submit karna|ଆବେଦନ ଦାଖଲ
+upload documents|दस्तावेज़ अपलोड करना|kagaz upload karna|ଦଲିଲ୍ ଅପଲୋଡ୍
+correction request|सुधार का अनुरोध|correction request|ସଂଶୋଧନ ଅନୁରୋଧ
+transfer request|स्थानांतरण का अनुरोध|transfer request|ସ୍ଥାନାନ୍ତର ଅନୁରୋଧ
+certificate cancellation|प्रमाणपत्र रद्द करना|certificate cancel|ପ୍ରମାଣପତ୍ର ବାତିଲ୍
+renewal request|नवीकरण का अनुरोध|renewal request|ନବୀକରଣ ଅନୁରୋଧ
+reassessment procedure|दोबारा आकलन की प्रक्रिया|reassessment ka tarika|ପୁନଃ ମୂଲ୍ୟାୟନ ପ୍ରକ୍ରିୟା
+assessment guidelines|आकलन के दिशानिर्देश|janch ke niyam|ମୂଲ୍ୟାୟନ ନିର୍ଦ୍ଦେଶାବଳୀ
+proof of relationship|संबंध का प्रमाण|rishta ka kagaz|ସମ୍ପର୍କ ପ୍ରମାଣ
+legal guardianship|कानूनी संरक्षकता|legal guardian ki dekhrekh|ଆଇନଗତ ଅଭିଭାବକତ୍ୱ
+certificate download|प्रमाणपत्र डाउनलोड करना|certificate download|ପ୍ରମାଣପତ୍ର ଡାଉନଲୋଡ୍
+application history|आवेदन इतिहास|application history|ଆବେଦନ ଇତିହାସ
+acknowledgement slip|प्राप्ति पर्ची|form ki parchi|ଆବେଦନ ରସିଦ
+enrolment centre|नामांकन केंद्र|enrolment kendra|ପଞ୍ଜୀକରଣ କେନ୍ଦ୍ର
+white card|सफ़ेद कार्ड|safed card|ଧଳା କାର୍ଡ
+yellow card|पीला कार्ड|peela card|ହଳଦିଆ କାର୍ଡ
+blue card|नीला कार्ड|neela card|ନୀଳ କାର୍ଡ
+@grievance
+online complaint|ऑनलाइन शिकायत|online shikayat|ଅନଲାଇନ୍ ଅଭିଯୋଗ
+complaint form|शिकायत फ़ॉर्म|shikayat form|ଅଭିଯୋଗ ଫର୍ମ
+written complaint|लिखित शिकायत|likhit shikayat|ଲିଖିତ ଅଭିଯୋଗ
+grievance portal|शिकायत पोर्टल|shikayat portal|ଅଭିଯୋଗ ପୋର୍ଟାଲ୍
+complainant|शिकायतकर्ता|shikayat karne wala|ଅଭିଯୋଗକାରୀ
+respondent|प्रतिवादी|shikayat ke jawab wala paksh|ପ୍ରତିବାଦୀ
+notice of hearing|सुनवाई की सूचना|sunwai ka notice|ଶୁଣାଣି ନୋଟିସ୍
+hearing date|सुनवाई की तारीख|sunwai ki date|ଶୁଣାଣି ତାରିଖ
+complaint number|शिकायत संख्या|shikayat number|ଅଭିଯୋଗ ନମ୍ବର
+case status|मामले की स्थिति|case ka status|ମାମଲା ସ୍ଥିତି
+grievance registration|शिकायत पंजीकरण|shikayat darj|ଅଭିଯୋଗ ପଞ୍ଜୀକରଣ
+supporting documents|समर्थन में दस्तावेज़|saath ke kagaz|ସହାୟକ ଦଲିଲ୍
+order copy|आदेश की प्रति|order ki copy|ଆଦେଶ ପ୍ରତିଲିପି
+public grievance|जन शिकायत|public shikayat|ଜନ ଅଭିଯୋଗ
+right to information|सूचना का अधिकार|RTI ka adhikar|ସୂଚନା ଅଧିକାର

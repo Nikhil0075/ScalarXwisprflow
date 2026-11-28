@@ -1,0 +1,422 @@
+[
+  {
+    "id": "locomotor",
+    "name": "Locomotor disability",
+    "hi": "चलने-फिरने की दिव्यांगता",
+    "or": "ଚଳନ ଅକ୍ଷମତା",
+    "hinglish": "chalne firne ki dikkat",
+    "citations": [
+      {
+        "source_id": "src_rpwd_act_cdn",
+        "url": "https://cdnbbsr.s3waas.gov.in/s357fbe8231f31f7d3a4a659e37521fb74/uploads/2025/03/20250326965690173.pdf#page=33",
+        "fetched_at": "2026-11-28T09:08:53+00:00",
+        "sha256": "506eb363b2ce7286c7434c21a3ef0b72ebb899e24ccd13ea7145da300678a48a"
+      }
+    ],
+    "machine_translated": {
+      "hi": true,
+      "or": true
+    },
+    "reviewed": false
+  },
+  {
+    "id": "leprosy_cured_person",
+    "name": "Leprosy cured person",
+    "hi": "कुष्ठ रोग से ठीक हुआ व्यक्ति",
+    "or": "କୁଷ୍ଠରୋଗରୁ ସୁସ୍ଥ ବ୍ୟକ୍ତି",
+    "hinglish": "kushth rog se theek",
+    "citations": [
+      {
+        "source_id": "src_rpwd_act_cdn",
+        "url": "https://cdnbbsr.s3waas.gov.in/s357fbe8231f31f7d3a4a659e37521fb74/uploads/2025/03/20250326965690173.pdf#page=33",
+        "fetched_at": "2026-11-28T09:08:53+00:00",
+        "sha256": "506eb363b2ce7286c7434c21a3ef0b72ebb899e24ccd13ea7145da300678a48a"
+      }
+    ],
+    "machine_translated": {
+      "hi": true,
+      "or": true
+    },
+    "reviewed": false
+  },
+  {
+    "id": "cerebral_palsy",
+    "name": "Cerebral palsy",
+    "hi": "सेरेब्रल पाल्सी",
+    "or": "ସେରିବ୍ରାଲ୍ ପାଲ୍ସି",
+    "hinglish": "cerebral palsy",
+    "citations": [
+      {
+        "source_id": "src_rpwd_act_cdn",
+        "url": "https://cdnbbsr.s3waas.gov.in/s357fbe8231f31f7d3a4a659e37521fb74/uploads/2025/03/20250326965690173.pdf#page=33",
+        "fetched_at": "2026-11-28T09:08:53+00:00",
+        "sha256": "506eb363b2ce7286c7434c21a3ef0b72ebb899e24ccd13ea7145da300678a48a"
+      }
+    ],
+    "machine_translated": {
+      "hi": true,
+      "or": true
+    },
+    "reviewed": false
+  },
+  {
+    "id": "dwarfism",
+    "name": "Dwarfism",
+    "hi": "बौनापन",
+    "or": "ବାମନତା",
+    "hinglish": "baunapan",
+    "citations": [
+      {
+        "source_id": "src_rpwd_act_cdn",
+        "url": "https://cdnbbsr.s3waas.gov.in/s357fbe8231f31f7d3a4a659e37521fb74/uploads/2025/03/20250326965690173.pdf#page=33",
+        "fetched_at": "2026-11-28T09:08:53+00:00",
+        "sha256": "506eb363b2ce7286c7434c21a3ef0b72ebb899e24ccd13ea7145da300678a48a"
+      }
+    ],
+    "machine_translated": {
+      "hi": true,
+      "or": true
+    },
+    "reviewed": false
+  },
+  {
+    "id": "muscular_dystrophy",
+    "name": "Muscular dystrophy",
+    "hi": "मांसपेशियों की कमज़ोरी का रोग",
+    "or": "ମାଂସପେଶୀ ଦୁର୍ବଳ ହେବାର ରୋଗ",
+    "hinglish": "muscular dystrophy",
+    "citations": [
+      {
+        "source_id": "src_rpwd_act_cdn",
+        "url": "https://cdnbbsr.s3waas.gov.in/s357fbe8231f31f7d3a4a659e37521fb74/uploads/2025/03/20250326965690173.pdf#page=33",
+        "fetched_at": "2026-11-28T09:08:53+00:00",
+        "sha256": "506eb363b2ce7286c7434c21a3ef0b72ebb899e24ccd13ea7145da300678a48a"
+      }
+    ],
+    "machine_translated": {
+      "hi": true,
+      "or": true
+    },
+    "reviewed": false
+  },
+  {
+    "id": "acid_attack_victim",
+    "name": "Acid attack victim",
+    "hi": "तेज़ाब हमले से प्रभावित व्यक्ति",
+    "or": "ଏସିଡ୍ ଆକ୍ରମଣରେ ପ୍ରଭାବିତ ବ୍ୟକ୍ତି",
+    "hinglish": "tezaab hamle se prabhavit",
+    "citations": [
+      {
+        "source_id": "src_rpwd_act_cdn",
+        "url": "https://cdnbbsr.s3waas.gov.in/s357fbe8231f31f7d3a4a659e37521fb74/uploads/2025/03/20250326965690173.pdf#page=33",
+        "fetched_at": "2026-11-28T09:08:53+00:00",
+        "sha256": "506eb363b2ce7286c7434c21a3ef0b72ebb899e24ccd13ea7145da300678a48a"
+      }
+    ],
+    "machine_translated": {
+      "hi": true,
+      "or": true
+    },
+    "reviewed": false
+  },
+  {
+    "id": "blindness",
+    "name": "Blindness",
+    "hi": "दृष्टिहीनता",
+    "or": "ଦୃଷ୍ଟିହୀନତା",
+    "hinglish": "dikhai nahi deta",
+    "citations": [
+      {
+        "source_id": "src_rpwd_act_cdn",
+        "url": "https://cdnbbsr.s3waas.gov.in/s357fbe8231f31f7d3a4a659e37521fb74/uploads/2025/03/20250326965690173.pdf#page=33",
+        "fetched_at": "2026-11-28T09:08:53+00:00",
+        "sha256": "506eb363b2ce7286c7434c21a3ef0b72ebb899e24ccd13ea7145da300678a48a"
+      }
+    ],
+    "machine_translated": {
+      "hi": true,
+      "or": true
+    },
+    "reviewed": false
+  },
+  {
+    "id": "low_vision",
+    "name": "Low vision",
+    "hi": "कम दिखाई देना",
+    "or": "କମ୍ ଦେଖାଯିବା",
+    "hinglish": "kam dikhai deta hai",
+    "citations": [
+      {
+        "source_id": "src_rpwd_act_cdn",
+        "url": "https://cdnbbsr.s3waas.gov.in/s357fbe8231f31f7d3a4a659e37521fb74/uploads/2025/03/20250326965690173.pdf#page=13",
+        "fetched_at": "2026-11-28T09:08:53+00:00",
+        "sha256": "506eb363b2ce7286c7434c21a3ef0b72ebb899e24ccd13ea7145da300678a48a"
+      }
+    ],
+    "machine_translated": {
+      "hi": true,
+      "or": true
+    },
+    "reviewed": false
+  },
+  {
+    "id": "hearing_impairment",
+    "name": "Hearing impairment (deaf and hard of hearing)",
+    "hi": "सुनने की दिव्यांगता",
+    "or": "ଶ୍ରବଣ ଅକ୍ଷମତା",
+    "hinglish": "sunne mein dikkat",
+    "citations": [
+      {
+        "source_id": "src_rpwd_act_cdn",
+        "url": "https://cdnbbsr.s3waas.gov.in/s357fbe8231f31f7d3a4a659e37521fb74/uploads/2025/03/20250326965690173.pdf#page=34",
+        "fetched_at": "2026-11-28T09:08:53+00:00",
+        "sha256": "506eb363b2ce7286c7434c21a3ef0b72ebb899e24ccd13ea7145da300678a48a"
+      }
+    ],
+    "machine_translated": {
+      "hi": true,
+      "or": true
+    },
+    "reviewed": false
+  },
+  {
+    "id": "speech_and_language_disability",
+    "name": "Speech and language disability",
+    "hi": "बोलने और भाषा की दिव्यांगता",
+    "or": "ବାକ୍ ଓ ଭାଷା ଅକ୍ଷମତା",
+    "hinglish": "bolne mein dikkat",
+    "citations": [
+      {
+        "source_id": "src_rpwd_act_cdn",
+        "url": "https://cdnbbsr.s3waas.gov.in/s357fbe8231f31f7d3a4a659e37521fb74/uploads/2025/03/20250326965690173.pdf#page=34",
+        "fetched_at": "2026-11-28T09:08:53+00:00",
+        "sha256": "506eb363b2ce7286c7434c21a3ef0b72ebb899e24ccd13ea7145da300678a48a"
+      }
+    ],
+    "machine_translated": {
+      "hi": true,
+      "or": true
+    },
+    "reviewed": false
+  },
+  {
+    "id": "intellectual_disability",
+    "name": "Intellectual disability",
+    "hi": "बौद्धिक दिव्यांगता",
+    "or": "ବୌଦ୍ଧିକ ଅକ୍ଷମତା",
+    "hinglish": "bauddhik divyangta",
+    "citations": [
+      {
+        "source_id": "src_rpwd_act_cdn",
+        "url": "https://cdnbbsr.s3waas.gov.in/s357fbe8231f31f7d3a4a659e37521fb74/uploads/2025/03/20250326965690173.pdf#page=34",
+        "fetched_at": "2026-11-28T09:08:53+00:00",
+        "sha256": "506eb363b2ce7286c7434c21a3ef0b72ebb899e24ccd13ea7145da300678a48a"
+      }
+    ],
+    "machine_translated": {
+      "hi": true,
+      "or": true
+    },
+    "reviewed": false
+  },
+  {
+    "id": "specific_learning_disabilities",
+    "name": "Specific learning disabilities",
+    "hi": "सीखने की विशिष्ट दिव्यांगता",
+    "or": "ଶିଖିବାରେ ନିର୍ଦ୍ଦିଷ୍ଟ ଅକ୍ଷମତା",
+    "hinglish": "padhne likhne mein dikkat",
+    "citations": [
+      {
+        "source_id": "src_rpwd_act_cdn",
+        "url": "https://cdnbbsr.s3waas.gov.in/s357fbe8231f31f7d3a4a659e37521fb74/uploads/2025/03/20250326965690173.pdf#page=34",
+        "fetched_at": "2026-11-28T09:08:53+00:00",
+        "sha256": "506eb363b2ce7286c7434c21a3ef0b72ebb899e24ccd13ea7145da300678a48a"
+      }
+    ],
+    "machine_translated": {
+      "hi": true,
+      "or": true
+    },
+    "reviewed": false
+  },
+  {
+    "id": "autism_spectrum_disorder",
+    "name": "Autism spectrum disorder",
+    "hi": "ऑटिज़्म स्पेक्ट्रम विकार",
+    "or": "ଅଟିଜିମ୍ ସ୍ପେକ୍ଟ୍ରମ୍ ବିକାର",
+    "hinglish": "autism",
+    "citations": [
+      {
+        "source_id": "src_rpwd_act_cdn",
+        "url": "https://cdnbbsr.s3waas.gov.in/s357fbe8231f31f7d3a4a659e37521fb74/uploads/2025/03/20250326965690173.pdf#page=34",
+        "fetched_at": "2026-11-28T09:08:53+00:00",
+        "sha256": "506eb363b2ce7286c7434c21a3ef0b72ebb899e24ccd13ea7145da300678a48a"
+      }
+    ],
+    "machine_translated": {
+      "hi": true,
+      "or": true
+    },
+    "reviewed": false
+  },
+  {
+    "id": "mental_illness",
+    "name": "Mental illness",
+    "hi": "मानसिक बीमारी",
+    "or": "ମାନସିକ ରୋଗ",
+    "hinglish": "mansik bimari",
+    "citations": [
+      {
+        "source_id": "src_rpwd_act_cdn",
+        "url": "https://cdnbbsr.s3waas.gov.in/s357fbe8231f31f7d3a4a659e37521fb74/uploads/2025/03/20250326965690173.pdf#page=34",
+        "fetched_at": "2026-11-28T09:08:53+00:00",
+        "sha256": "506eb363b2ce7286c7434c21a3ef0b72ebb899e24ccd13ea7145da300678a48a"
+      }
+    ],
+    "machine_translated": {
+      "hi": true,
+      "or": true
+    },
+    "reviewed": false
+  },
+  {
+    "id": "chronic_neurological_conditions",
+    "name": "Chronic neurological conditions",
+    "hi": "लंबे समय का तंत्रिका संबंधी रोग",
+    "or": "ଦୀର୍ଘକାଳୀନ ସ୍ନାୟୁ ରୋଗ",
+    "hinglish": "purani nas ki bimari",
+    "citations": [
+      {
+        "source_id": "src_rpwd_act_cdn",
+        "url": "https://cdnbbsr.s3waas.gov.in/s357fbe8231f31f7d3a4a659e37521fb74/uploads/2025/03/20250326965690173.pdf#page=34",
+        "fetched_at": "2026-11-28T09:08:53+00:00",
+        "sha256": "506eb363b2ce7286c7434c21a3ef0b72ebb899e24ccd13ea7145da300678a48a"
+      }
+    ],
+    "machine_translated": {
+      "hi": true,
+      "or": true
+    },
+    "reviewed": false
+  },
+  {
+    "id": "multiple_sclerosis",
+    "name": "Multiple sclerosis",
+    "hi": "मल्टिपल स्क्लेरोसिस",
+    "or": "ମଲ୍ଟିପଲ୍ ସ୍କ୍ଲେରୋସିସ୍",
+    "hinglish": "multiple sclerosis",
+    "citations": [
+      {
+        "source_id": "src_rpwd_act_cdn",
+        "url": "https://cdnbbsr.s3waas.gov.in/s357fbe8231f31f7d3a4a659e37521fb74/uploads/2025/03/20250326965690173.pdf#page=34",
+        "fetched_at": "2026-11-28T09:08:53+00:00",
+        "sha256": "506eb363b2ce7286c7434c21a3ef0b72ebb899e24ccd13ea7145da300678a48a"
+      }
+    ],
+    "machine_translated": {
+      "hi": true,
+      "or": true
+    },
+    "reviewed": false
+  },
+  {
+    "id": "parkinsons_disease",
+    "name": "Parkinson’s disease",
+    "hi": "पार्किंसन रोग",
+    "or": "ପାର୍କିନ୍ସନ୍ ରୋଗ",
+    "hinglish": "parkinson",
+    "citations": [
+      {
+        "source_id": "src_rpwd_act_cdn",
+        "url": "https://cdnbbsr.s3waas.gov.in/s357fbe8231f31f7d3a4a659e37521fb74/uploads/2025/03/20250326965690173.pdf#page=34",
+        "fetched_at": "2026-11-28T09:08:53+00:00",
+        "sha256": "506eb363b2ce7286c7434c21a3ef0b72ebb899e24ccd13ea7145da300678a48a"
+      }
+    ],
+    "machine_translated": {
+      "hi": true,
+      "or": true
+    },
+    "reviewed": false
+  },
+  {
+    "id": "haemophilia",
+    "name": "Haemophilia",
+    "hi": "हीमोफीलिया",
+    "or": "ହିମୋଫିଲିଆ",
+    "hinglish": "hemophilia",
+    "citations": [
+      {
+        "source_id": "src_rpwd_act_cdn",
+        "url": "https://cdnbbsr.s3waas.gov.in/s357fbe8231f31f7d3a4a659e37521fb74/uploads/2025/03/20250326965690173.pdf#page=34",
+        "fetched_at": "2026-11-28T09:08:53+00:00",
+        "sha256": "506eb363b2ce7286c7434c21a3ef0b72ebb899e24ccd13ea7145da300678a48a"
+      }
+    ],
+    "machine_translated": {
+      "hi": true,
+      "or": true
+    },
+    "reviewed": false
+  },
+  {
+    "id": "thalassemia",
+    "name": "Thalassemia",
+    "hi": "थैलेसीमिया",
+    "or": "ଥାଲାସେମିଆ",
+    "hinglish": "thalassemia",
+    "citations": [
+      {
+        "source_id": "src_rpwd_act_cdn",
+        "url": "https://cdnbbsr.s3waas.gov.in/s357fbe8231f31f7d3a4a659e37521fb74/uploads/2025/03/20250326965690173.pdf#page=34",
+        "fetched_at": "2026-11-28T09:08:53+00:00",
+        "sha256": "506eb363b2ce7286c7434c21a3ef0b72ebb899e24ccd13ea7145da300678a48a"
+      }
+    ],
+    "machine_translated": {
+      "hi": true,
+      "or": true
+    },
+    "reviewed": false
+  },
+  {
+    "id": "sickle_cell_disease",
+    "name": "Sickle cell disease",
+    "hi": "सिकल सेल रोग",
+    "or": "ସିକଲ୍ ସେଲ୍ ରୋଗ",
+    "hinglish": "sickle cell",
+    "citations": [
+      {
+        "source_id": "src_rpwd_act_cdn",
+        "url": "https://cdnbbsr.s3waas.gov.in/s357fbe8231f31f7d3a4a659e37521fb74/uploads/2025/03/20250326965690173.pdf#page=34",
+        "fetched_at": "2026-11-28T09:08:53+00:00",
+        "sha256": "506eb363b2ce7286c7434c21a3ef0b72ebb899e24ccd13ea7145da300678a48a"
+      }
+    ],
+    "machine_translated": {
+      "hi": true,
+      "or": true
+    },
+    "reviewed": false
+  },
+  {
+    "id": "multiple_disabilities",
+    "name": "Multiple disabilities including deafblindness",
+    "hi": "एक से ज़्यादा दिव्यांगताएँ",
+    "or": "ଏକାଧିକ ଅକ୍ଷମତା",
+    "hinglish": "ek se zyada divyangta",
+    "citations": [
+      {
+        "source_id": "src_rpwd_act_cdn",
+        "url": "https://cdnbbsr.s3waas.gov.in/s357fbe8231f31f7d3a4a659e37521fb74/uploads/2025/03/20250326965690173.pdf#page=20",
+        "fetched_at": "2026-11-28T09:08:53+00:00",
+        "sha256": "506eb363b2ce7286c7434c21a3ef0b72ebb899e24ccd13ea7145da300678a48a"
+      }
+    ],
+    "machine_translated": {
+      "hi": true,
+      "or": true
+    },
+    "reviewed": false
+  }
+]

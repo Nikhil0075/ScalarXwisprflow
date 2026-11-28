@@ -1,0 +1,994 @@
+"use client";
+
+import { useEffect, useMemo, useRef, useState } from "react";
+import demoData from "@/data/demo.json";
+import { summarize } from "@/lib/core/explain";
+import { FIELDS, T, type Choice } from "@/lib/core/fields";
+import { LANG_LABEL, LANGS, pick, tr } from "@/lib/core/i18n";
+import { sectorOf, type Sector } from "@/lib/core/sectors";
+import { udidBand } from "@/lib/ui/doc-visuals";
+import { applyInput, applyScan, newSession, nextStep, promptFor, type Input, type ScanFacts, type Session } from "@/lib/core/session";
+import type { Lang, Need } from "@/lib/core/types";
+import { askAgent, askSummary, detectAgent, LOCAL_ONLY_NEEDS, looksLikeQuestion, type HistoryItem } from "@/lib/agent/client";
+import { cue } from "@/lib/feedback";
+import { ACKS, ackFor } from "@/lib/conversation/acks";
+import { isSimpleAnswer, voiceCommand, type VoiceCommand } from "@/lib/conversation/fast-path";
+import { endpointFor } from "@/lib/conversation/endpoint-policy";
+import { detectSarvam, listen, playFiller, speak, SpeechError, speechInputAvailable, stopListening, stopSpeaking, watchForBargeIn } from "@/lib/speech";
+import { factChips, isKeyword, progress } from "@/lib/ui/chips";
+import AadhaarSheet from "./AadhaarSheet";
+import Logo from "./Logo";
+import Orb, { type OrbStatus } from "./Orb";
+import ResultsPanel from "./ResultsPanel";
+
+const NEED_TILES: { id: Need; sector: Sector; img: string; emoji?: string; bg: string; hi: string; en: string; or: string; sub_hi: string; sub_en: string; sub_or: string; dot: string }[] = [
+  { id: "udid", sector: "disability", img: "/illustrations/id-card.svg", bg: "bg-tile-yellow", dot: "bg-marigold", hi: "प्रमाण पत्र", en: "Certificate", or: "ପ୍ରମାଣପତ୍ର", sub_hi: "UDID / दिव्यांग कार्ड", sub_en: "UDID disability card", sub_or: "UDID / ଦିବ୍ୟାଙ୍ଗ କାର୍ଡ" },
+  { id: "device", sector: "disability", img: "/illustrations/wheelchair.svg", bg: "bg-tile-peach", dot: "bg-coral", hi: "सहायक उपकरण", en: "Devices", or: "ସହାୟକ ଉପକରଣ", sub_hi: "व्हीलचेयर, मशीन", sub_en: "Wheelchair, hearing aid", sub_or: "ହୁଇଲଚେୟାର, ଶ୍ରବଣ ଯନ୍ତ୍ର" },
+  { id: "pension", sector: "disability", img: "/illustrations/purse.svg", bg: "bg-tile-green", dot: "bg-leaf", hi: "पेंशन", en: "Pension", or: "ପେନସନ", sub_hi: "हर महीने मदद", sub_en: "Monthly support", sub_or: "ପ୍ରତି ମାସ ସାହାଯ୍ୟ" },
+  { id: "education", sector: "disability", img: "/illustrations/backpack.svg", bg: "bg-tile-lilac", dot: "bg-violet-500", hi: "पढ़ाई", en: "Education", or: "ପାଠପଢ଼ା", sub_hi: "छात्रवृत्ति", sub_en: "Scholarships", sub_or: "ଛାତ୍ରବୃତ୍ତି" },
+  // agriculture sector
+  { id: "farm_income", sector: "agriculture", img: "/illustrations/farm-income.svg", bg: "bg-tile-yellow", dot: "bg-marigold", hi: "किसान सम्मान निधि", en: "Farmer income support", or: "କୃଷକ ସହାୟତା", sub_hi: "पीएम किसान, सीएम किसान", sub_en: "PM-KISAN, CM-KISAN", sub_or: "ପିଏମ କିଷାନ, ସିଏମ କିଷାନ" },
+  { id: "crop_insurance", sector: "agriculture", img: "/illustrations/crop-insurance.svg", bg: "bg-tile-lilac", dot: "bg-violet-500", hi: "फसल बीमा", en: "Crop insurance", or: "ଫସଲ ବୀମା", sub_hi: "फसल खराब होने पर", sub_en: "When crops are lost", sub_or: "ଫସଲ ନଷ୍ଟ ହେଲେ" },
+  { id: "farm_credit", sector: "agriculture", img: "/illustrations/farm-credit.svg", bg: "bg-tile-peach", dot: "bg-coral", hi: "किसान क्रेडिट कार्ड", en: "Kisan Credit Card", or: "କିଷାନ କ୍ରେଡିଟ କାର୍ଡ", sub_hi: "खेती के लिए कर्ज़", sub_en: "Farm loan", sub_or: "ଚାଷ ପାଇଁ ଋଣ" },
+  { id: "farm_pension", sector: "agriculture", img: "/illustrations/farm-pension.svg", bg: "bg-tile-green", dot: "bg-leaf", hi: "किसान पेंशन", en: "Farmer pension", or: "କୃଷକ ପେନସନ", sub_hi: "60 के बाद ₹3,000/माह", sub_en: "₹3,000/month after 60", sub_or: "60 ପରେ ମାସକୁ ₹3,000" },
+];
+
+const SECTOR_TABS: { id: Sector; icon: string; hi: string; en: string; or: string }[] = [
+  { id: "disability", icon: "♿", hi: "दिव्यांग सहायता", en: "Disability support", or: "ଦିବ୍ୟାଙ୍ଗ ସହାୟତା" },
+  { id: "agriculture", icon: "🌾", hi: "किसान योजना", en: "Farmer schemes", or: "କୃଷକ ଯୋଜନା" },
+];
+
+const STATUS_TEXT: Record<OrbStatus, [string, string, string]> = {
+  idle: ["दबाकर बोलिए", "Tap and speak", "ଦବାଇ କୁହନ୍ତୁ"],
+  listening: ["मैं सुन रही हूँ… बोलते रहिए", "I'm listening… keep talking", "ମୁଁ ଶୁଣୁଛି… କହିଚାଲନ୍ତୁ"],
+  thinking: ["समझ रही हूँ…", "Understanding…", "ବୁଝୁଛି…"],
+  speaking: ["बोल रही हूँ…", "Speaking…", "କହୁଛି…"],
+};
+
+function stepKeyOf(s: Session): string {
+  const st = nextStep(s);
+  return st.kind === "ask" || st.kind === "confirm" ? `${st.kind}-${st.field}` : st.kind;
+}
+
+const isDemoUrl = () => typeof window !== "undefined" && new URLSearchParams(window.location.search).has("demo");
+
+export default function SahayakApp() {
+  const [session, setSessionState] = useState<Session>(() => newSession());
+  const sessionRef = useRef(session);
+  const setSession = (s: Session) => {
+    sessionRef.current = s;
+    setSessionState(s);
+  };
+
+  const [status, setStatus] = useState<OrbStatus>("idle");
+  const [level, setLevel] = useState(0);
+  const [started, setStarted] = useState(false);
+  const [bubble, setBubble] = useState("");
+  const [hint, setHint] = useState<string | null>(null);
+  const [heard, setHeard] = useState<{ text: string; demo?: boolean; live?: boolean } | null>(null);
+  const [canListen, setCanListen] = useState(true);
+  const [sarvamOn, setSarvamOn] = useState(false);
+  const [showText, setShowText] = useState(false);
+  const [showDemo, setShowDemo] = useState(false);
+  const [typed, setTyped] = useState("");
+  const [slow, setSlow] = useState(false);
+  const [docState, setDocState] = useState<Record<string, boolean | undefined>>({});
+  const [shakeKey, setShakeKey] = useState(0);
+  const [showScan, setShowScan] = useState(false);
+  const [showLangs, setShowLangs] = useState(false);
+  const [sectorTab, setSectorTab] = useState<Sector>("disability");
+  const [moreTime, setMoreTime] = useState(false);
+  const [showConsent, setShowConsent] = useState(false);
+  const [agentOn, setAgentOn] = useState(false);
+  const [agentReply, setAgentReply] = useState<{ text: string; key: string; sources: { title: string; url: string }[] } | null>(null);
+
+  const sarvam = useRef(false);
+  const slowRef = useRef(false);
+  const voiceMode = useRef(false);
+  const misses = useRef(0);
+  const demo = useRef<{ lines: string[]; i: number } | null>(null);
+  const runId = useRef(0);
+  const lastSpoken = useRef("");
+  const lastParts = useRef<string[]>([]);
+  const extendedTime = useRef(false);
+  const chipCount = useRef(0);
+  const agent = useRef(false);
+  const agentFailures = useRef(0);
+  const history = useRef<HistoryItem[]>([]);
+
+  const lang = session.lang;
+  const hi = lang === "hi";
+  const L = pick(lang);
+  const step = nextStep(session);
+  const summary = useMemo(() => (step.kind === "done" ? summarize(session) : null), [session, step.kind]);
+  const chips = factChips(session);
+  const prog = progress(session);
+  const home = step.kind === "need" && !heard;
+
+  useEffect(() => {
+    detectSarvam().then((on) => {
+      sarvam.current = on;
+      setSarvamOn(on);
+      setCanListen(speechInputAvailable(on));
+    });
+    detectAgent().then((on) => {
+      agent.current = on;
+      setAgentOn(on);
+    });
+    if (new URLSearchParams(window.location.search).has("demo")) setShowDemo(true);
+    return () => {
+      stopSpeaking();
+      stopListening();
+    };
+  }, []);
+
+  useEffect(() => {
+    document.documentElement.lang = lang;
+  }, [lang]);
+
+  // A soft "tick" every time the app understands something new.
+  useEffect(() => {
+    if (chips.length > chipCount.current) cue("chip");
+    chipCount.current = chips.length;
+  }, [chips.length]);
+
+  useEffect(() => {
+    if (step.kind === "done") window.scrollTo({ top: 0, behavior: "smooth" });
+  }, [step.kind]);
+
+  // Bring each new question back into view.
+  const stepKey = step.kind === "ask" || step.kind === "confirm" ? `${step.kind}-${step.field}` : step.kind;
+  useEffect(() => {
+    if (step.kind === "ask" || step.kind === "confirm") window.scrollTo({ top: 0, behavior: "smooth" });
+  }, [stepKey]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // ------------------------------------------------------------ conversation loop
+
+  async function say(text: string | string[], opts: { record?: boolean } = {}) {
+    const run = runId.current;
+    const parts = (Array.isArray(text) ? text : [text]).filter(Boolean);
+    const joined = parts.join(" ");
+    if (opts.record !== false) setBubble(joined);
+    lastSpoken.current = joined;
+    lastParts.current = parts;
+    setStatus("speaking");
+    // Barge-in: in a voice conversation, talking over the assistant stops it and starts listening.
+    const stopWatch =
+      voiceMode.current && canListen && opts.record !== false && process.env.NEXT_PUBLIC_BARGE_IN !== "0"
+        ? watchForBargeIn(() => {
+            if (run !== runId.current) return;
+            runId.current++;
+            stopSpeaking();
+            cue("listen");
+            startListening();
+          })
+        : () => {};
+    try {
+      for (const part of parts) {
+        await speak(part, sessionRef.current.lang, { sarvam: sarvam.current, slow: slowRef.current });
+        if (run !== runId.current) return;
+      }
+    } finally {
+      stopWatch();
+    }
+    setStatus("idle");
+    if (opts.record !== false) afterSpeak(run);
+  }
+
+  function afterSpeak(run: number) {
+    const st = nextStep(sessionRef.current);
+    if (demo.current) {
+      const line = demo.current.lines[demo.current.i++];
+      if (st.kind === "done" || line === undefined) {
+        demo.current = null;
+        return;
+      }
+      setTimeout(() => run === runId.current && handle({ type: "text", text: line }, true), 900);
+      return;
+    }
+    if (voiceMode.current && st.kind !== "done" && canListen) startListening();
+  }
+
+  function advance(s: Session, aiSummary?: string, ack?: string) {
+    const st = nextStep(s);
+    setHint(null);
+    if (st.kind === "done") {
+      setDocState({});
+      cue("success");
+      void speakResults(s, aiSummary);
+    } else say(ack ? [ack, promptFor(s, st)] : promptFor(s, st));
+  }
+
+  /** "फिर से बोलिए" / "धीरे बोलिए" / "मुझे समय दो" — handled instantly, no AI call. */
+  function runCommand(cmd: VoiceCommand) {
+    const L2 = sessionRef.current.lang;
+    cue("heard");
+    setHint(null);
+    if (cmd === "slow") {
+      slowRef.current = true;
+      setSlow(true);
+      say([ACKS[L2]["cmd-slow"], ...lastParts.current]);
+    } else if (cmd === "more_time") {
+      extendedTime.current = true;
+      setMoreTime(true);
+      say(ACKS[L2]["cmd-more_time"]);
+    } else {
+      say(lastParts.current.length ? lastParts.current : lastSpoken.current);
+    }
+  }
+
+  /** The agent's personal summary when available (else the reviewed template); fillers cover the wait. */
+  async function speakResults(s: Session, aiSummary?: string) {
+    const run = runId.current;
+    let text = aiSummary;
+    if (!text && agent.current && !demo.current && !s.needs.some((n) => (LOCAL_ONLY_NEEDS as readonly string[]).includes(n))) {
+      const waiting = withFillers(s.lang, "short");
+      text = (await askSummary(s, history.current.filter((h) => h.role === "user").map((h) => h.text))) ?? undefined;
+      await waiting.done();
+      if (run !== runId.current) return;
+    }
+    say(text ?? summarize(s).spoken);
+  }
+
+  /**
+   * Pre-recorded fillers while something slow runs: one after ~0.7 s, a "still looking" one after ~4.5 s.
+   * done() stops scheduling and waits for a filler that is mid-sentence (max 2.5 s) so speech never overlaps.
+   */
+  function withFillers(lng: Lang, first: "short" | "search") {
+    let playing: Promise<void> = Promise.resolve();
+    let finished = false;
+    const slow = slowRef.current;
+    const t1 = setTimeout(() => {
+      if (!finished) playing = playFiller(lng, first, { slow });
+    }, 700);
+    const t2 = setTimeout(() => {
+      if (!finished) playing = playing.then(() => (finished ? undefined : playFiller(lng, "long", { slow })));
+    }, 4500);
+    return {
+      async done() {
+        finished = true;
+        clearTimeout(t1);
+        clearTimeout(t2);
+        await Promise.race([playing, new Promise((r) => setTimeout(r, 2500))]);
+      },
+    };
+  }
+
+  function heardLabel(input: Input, s: Session): string {
+    const lng = s.lang;
+    if (input.type === "text") return input.text;
+    if (input.type === "choice") return `${input.choice.icon} ${tr(input.choice, lng)}`;
+    if (input.type === "need") {
+      const c = NEED_TILES.find((n) => n.id === input.need)!;
+      return tr(c, lng);
+    }
+    return pick(lng)(input.yes ? "हाँ" : "नहीं", input.yes ? "Yes" : "No", input.yes ? "ହଁ" : "ନାହିଁ");
+  }
+
+  /** Speech/typing goes through the agent when it is on; taps and demos stay deterministic. */
+  function handle(input: Input, isDemo = false) {
+    if (input.type === "text" && !isDemo) {
+      const cmd = voiceCommand(input.text);
+      if (cmd) return runCommand(cmd);
+    }
+    if (input.type === "text" && agent.current && !isDemo) {
+      // Fast path: a short, unambiguous answer the parser fully understood needs no AI round trip.
+      const quick = applyInput(sessionRef.current, input);
+      // Student (scholarship) journeys stay on the deterministic path (Gemini terms re. under-18 users).
+      const localOnly = quick.session.needs.some((n) => (LOCAL_ONLY_NEEDS as readonly string[]).includes(n));
+      if (!localOnly && !(quick.understood && isSimpleAnswer(input.text, nextStep(sessionRef.current)))) {
+        void handleWithAgent(input.text);
+        return;
+      }
+    }
+    handleLocal(input, isDemo);
+  }
+
+  async function handleWithAgent(text: string) {
+    const run = runId.current;
+    stopSpeaking();
+    if (!started) setStarted(true);
+    setHeard({ text });
+    setHint(null);
+    setAgentReply(null);
+    setStatus("thinking");
+    const wasDone = nextStep(sessionRef.current).kind === "done";
+    const waiting = withFillers(sessionRef.current.lang, looksLikeQuestion(text) ? "search" : "short");
+    const res = await askAgent(sessionRef.current, text, history.current);
+    await waiting.done();
+    if (run !== runId.current) return;
+    setStatus("idle");
+    if (!res) {
+      // Quota, timeout or network: this turn (and, after two misses, the session) uses the local flow.
+      if (++agentFailures.current >= 2) agent.current = false;
+      handleLocal({ type: "text", text });
+      return;
+    }
+    agentFailures.current = 0;
+    history.current = [...history.current, { role: "user" as const, text }, { role: "assistant" as const, text: res.reply }].slice(-8);
+    setSession(res.session);
+    const st = nextStep(res.session);
+    if (st.kind === "done" && wasDone) {
+      // A question asked on the results screen: show and speak the answer, keep the results.
+      setAgentReply({ text: res.reply, key: "done", sources: res.sources });
+      say(res.reply);
+      return;
+    }
+    if (st.kind === "done") {
+      advance(res.session, res.summary);
+      return;
+    }
+    if (res.understood) misses.current = 0;
+    else {
+      misses.current++;
+      if (misses.current >= 2) voiceMode.current = false;
+      cue("error");
+      setShakeKey((k) => k + 1);
+    }
+    setAgentReply({ text: res.reply, key: stepKeyOf(res.session), sources: res.sources });
+    say(res.reply);
+  }
+
+  function handleLocal(input: Input, isDemo = false) {
+    stopSpeaking();
+    if (!started) setStarted(true);
+    setAgentReply(null);
+    const prev = sessionRef.current;
+    const { session: s, understood } = applyInput(prev, input);
+    setHeard({ text: heardLabel(input, s), demo: isDemo });
+    setSession(s);
+    if (!understood) {
+      misses.current++;
+      if (misses.current >= 2) voiceMode.current = false;
+      cue("error");
+      setShakeKey((k) => k + 1);
+      setHint(T.notUnderstood[s.lang]);
+      say(T.notUnderstood[s.lang], { record: false }).then(() => {
+        if (voiceMode.current && canListen) startListening();
+      });
+      return;
+    }
+    misses.current = 0;
+    // Spoken/typed answers get a short, meaningful acknowledgement (taps are self-evident).
+    advance(s, undefined, input.type === "text" && !isDemo ? ackFor(prev, s, input) : undefined);
+  }
+
+  async function startListening() {
+    const run = runId.current;
+    stopSpeaking();
+    setHint(null);
+    setStatus("listening");
+    cue("listen");
+    try {
+      const text = await listen(sessionRef.current.lang, {
+        sarvam: sarvam.current,
+        onLevel: setLevel,
+        onInterim: (t) => run === runId.current && setHeard({ text: t, live: true }),
+        onProcessing: () => run === runId.current && setStatus("thinking"),
+        endpoint: endpointFor(nextStep(sessionRef.current), extendedTime.current),
+      });
+      if (run !== runId.current) return;
+      setStatus("idle");
+      setLevel(0);
+      cue("heard");
+      handle({ type: "text", text });
+    } catch (e) {
+      if (run !== runId.current) return;
+      setStatus("idle");
+      setLevel(0);
+      const code = e instanceof SpeechError ? e.code : "no-speech";
+      if (code === "aborted") return;
+      if (code === "not-allowed" || code === "unavailable") {
+        voiceMode.current = false;
+        setCanListen(false);
+        setShowText(true);
+        setHint(L("माइक नहीं मिला — नीचे बटन दबाइए या लिखिए।", "Mic not available — tap a button or type.", "ମାଇକ ମିଳିଲା ନାହିଁ — ତଳେ ବଟନ ଦବାନ୍ତୁ ବା ଲେଖନ୍ତୁ।"));
+        return;
+      }
+      misses.current++;
+      cue("error");
+      if (misses.current >= 2) {
+        voiceMode.current = false;
+        misses.current = 0;
+        setHint(L("कोई बात नहीं — नीचे बटन भी दबा सकते हैं।", "No problem — you can also tap a button below.", "କିଛି ଅସୁବିଧା ନାହିଁ — ତଳେ ବଟନ ବି ଦବାଇପାରିବେ।"));
+        return;
+      }
+      setHint(T.noHear[sessionRef.current.lang]);
+      say(T.noHear[sessionRef.current.lang], { record: false }).then(() => {
+        if (voiceMode.current && canListen) startListening();
+      });
+    }
+  }
+
+  // ------------------------------------------------------------ controls
+
+  function begin() {
+    setStarted(true);
+    say(T.greet[sessionRef.current.lang]);
+  }
+
+  /** Voice consent, asked once per visit (sessionStorage — shared phones start fresh). */
+  function hasVoiceConsent() {
+    try {
+      return sessionStorage.getItem("sahayak-voice-consent") === "yes";
+    } catch {
+      return false;
+    }
+  }
+
+  function onConsent(yes: boolean) {
+    setShowConsent(false);
+    stopSpeaking();
+    if (!yes) {
+      cue("tap");
+      voiceMode.current = false;
+      setShowText(true);
+      setHint(L("ठीक है — नीचे तस्वीरें और बटन दबाकर या लिखकर बताइए।", "Okay — tap the pictures and buttons below, or type.", "ଠିକ୍ ଅଛି — ତଳେ ଛବି ଓ ବଟନ ଦବାଇ କିମ୍ବା ଲେଖି କୁହନ୍ତୁ।"));
+      return;
+    }
+    try {
+      sessionStorage.setItem("sahayak-voice-consent", "yes");
+    } catch {
+      /* private mode: ask again next time */
+    }
+    onOrb();
+  }
+
+  function onOrb() {
+    if (status === "listening") {
+      stopListening();
+      voiceMode.current = false;
+      setStatus("idle");
+      return;
+    }
+    cue("tap");
+    if (!canListen) {
+      setShowText(true);
+      return;
+    }
+    if (!hasVoiceConsent()) {
+      setShowConsent(true);
+      say(T.consent[sessionRef.current.lang], { record: false });
+      return;
+    }
+    voiceMode.current = true;
+    misses.current = 0;
+    demo.current = null;
+    if (!started) return begin();
+    startListening();
+  }
+
+  function reset() {
+    runId.current++;
+    stopSpeaking();
+    stopListening();
+    demo.current = null;
+    voiceMode.current = false;
+    misses.current = 0;
+    history.current = [];
+    setAgentReply(null);
+    const fresh = newSession(sessionRef.current.lang);
+    fresh.autoLang = sessionRef.current.autoLang;
+    setSession(fresh);
+    setHeard(null);
+    setBubble("");
+    setHint(null);
+    setDocState({});
+    setStatus("idle");
+    setStarted(false);
+  }
+
+  function restart() {
+    cue("tap");
+    reset();
+    begin();
+  }
+
+  function runDemo(i: number) {
+    reset();
+    const j: { lines: string[]; lang?: string } = demoData.journeys[i];
+    if (j.lang === "hi" || j.lang === "en" || j.lang === "or") setSession({ ...sessionRef.current, lang: j.lang, autoLang: false });
+    demo.current = { lines: j.lines, i: 0 };
+    setShowDemo(false);
+    begin();
+  }
+
+  /** Household offer: check the other sector, keeping facts that belong to the whole family. */
+  function startOtherSector(target: Sector) {
+    cue("tap");
+    runId.current++;
+    stopSpeaking();
+    stopListening();
+    const prev = sessionRef.current;
+    const fresh = newSession(prev.lang);
+    fresh.autoLang = false;
+    fresh.name = prev.name;
+    fresh.place = prev.place;
+    for (const f of ["inOdisha", "bpl", "monthlyIncome"] as const) if (prev.facts[f]?.confirmed) fresh.facts[f] = prev.facts[f];
+    setSession(fresh);
+    setSectorTab(target);
+    setHeard(null);
+    setAgentReply(null);
+    setDocState({});
+    setStatus("idle");
+    history.current = [];
+    setStarted(true);
+    window.scrollTo({ top: 0, behavior: "smooth" });
+    say(T.askNeed[fresh.lang]);
+  }
+
+  function openScan() {
+    cue("tap");
+    runId.current++;
+    stopListening();
+    stopSpeaking();
+    voiceMode.current = false;
+    demo.current = null;
+    setStatus("idle");
+    setShowScan(true);
+  }
+
+  function onScanDone(result: { scan: ScanFacts; whose: "beneficiary" | "caregiver" } | null) {
+    setShowScan(false);
+    stopSpeaking();
+    if (!result) return;
+    const s = applyScan(sessionRef.current, result.scan, result.whose);
+    setSession(s);
+    setStarted(true);
+    setHint(null);
+    const st = nextStep(s);
+    const hello = pick(s.lang)(`नमस्ते ${s.name ?? ""} जी!`, `Namaste ${s.name ?? ""}!`, `ନମସ୍କାର ${s.name ?? ""}!`);
+    say(`${hello} ${st.kind === "done" ? "" : promptFor(s, st)}`.trim());
+  }
+
+  function setLang(l: Lang) {
+    cue("tap");
+    setSession({ ...sessionRef.current, lang: l, autoLang: false });
+  }
+
+  function toggleDoc(id: string) {
+    cue("tap");
+    setDocState((d) => ({ ...d, [id]: d[id] === undefined ? true : d[id] === true ? false : undefined }));
+  }
+
+  function submitTyped(e: React.FormEvent) {
+    e.preventDefault();
+    const t = typed.trim();
+    if (!t) return;
+    setTyped("");
+    voiceMode.current = false;
+    handle({ type: "text", text: t });
+  }
+
+  const tap = (input: Input) => {
+    cue("tap");
+    demo.current = null;
+    handle(input);
+  };
+
+  // ------------------------------------------------------------ render
+
+  const statusText = STATUS_TEXT[status][hi ? 0 : lang === "or" ? 2 : 1];
+  const appQuestion = step.kind === "done" ? "" : step.kind === "need" && !started ? "" : promptFor(session, step);
+  // The agent's reply replaces the fixed question while it still belongs to the current step.
+  const currentQuestion = agentReply && agentReply.key === stepKeyOf(session) ? agentReply.text : appQuestion;
+
+  return (
+    <div className="relative mx-auto flex min-h-dvh max-w-md flex-col overflow-x-hidden">
+      {/* Header */}
+      <header className="no-print flex items-center gap-2 px-4 pt-4">
+        <Logo size={40} />
+        <div className="min-w-0 flex-1 leading-tight">
+          <h1 className="text-[20px] font-bold text-ink">{L("सहायक सेतु", "Sahayak Setu", "ସହାୟକ ସେତୁ")}</h1>
+          <p className="text-[12px] leading-tight text-ink-soft">{L("आपकी आवाज़, आपका अधिकार", "Your voice, your right", "ଆପଣଙ୍କ ସ୍ୱର, ଆପଣଙ୍କ ଅଧିକାର")}</p>
+        </div>
+        <button
+          onClick={() => {
+            cue("tap");
+            setShowLangs((v) => !v);
+          }}
+          className={`press h-9 rounded-full px-2.5 text-sm font-bold shadow-sm ${showLangs ? "bg-ink text-white" : "bg-white/80"}`}
+          aria-label="Change language / भाषा / ଭାଷା"
+          aria-expanded={showLangs}
+        >
+          🗣 {LANG_LABEL[lang]}
+        </button>
+        <button
+          onClick={() => {
+            cue("tap");
+            slowRef.current = !slowRef.current;
+            setSlow(slowRef.current);
+          }}
+          className={`press grid h-9 w-9 place-items-center rounded-full text-base shadow-sm ${slow ? "bg-ink text-white" : "bg-white/80"}`}
+          aria-pressed={slow}
+          aria-label={L("धीरे बोलें", "Speak slowly", "ଧୀରେ କୁହନ୍ତୁ")}
+        >
+          🐢
+        </button>
+        <button onClick={restart} className="press grid h-9 w-9 place-items-center rounded-full bg-white/80 text-base shadow-sm" aria-label={L("फिर से शुरू", "Start over", "ପୁଣି ଆରମ୍ଭ")}>
+          ↺
+        </button>
+      </header>
+
+      {showLangs && (
+        <div className="no-print relative z-20 mx-4 mt-2 grid grid-cols-3 gap-2" role="radiogroup" aria-label="Language">
+          {LANGS.map((l, i) => (
+            <button
+              key={l}
+              role="radio"
+              aria-checked={l === lang}
+              onClick={() => {
+                setLang(l);
+                setShowLangs(false);
+              }}
+              className={`press pop-in rounded-2xl py-3 text-[18px] font-bold shadow-sm ${l === lang ? "bg-gradient-to-r from-saffron to-coral text-white" : "bg-white text-ink"}`}
+              style={{ animationDelay: `${i * 40}ms` }}
+              lang={l}
+            >
+              {LANG_LABEL[l]}
+            </button>
+          ))}
+        </div>
+      )}
+
+      <main className="relative z-10 flex flex-1 flex-col px-4 pb-40">
+        {summary && agentOn && (
+          <section className="no-print mt-3 flex flex-col gap-2" aria-label={L("सवाल पूछिए", "Ask a question", "ପ୍ରଶ୍ନ ପଚାରନ୍ତୁ")}>
+            {agentReply?.key === "done" && (
+              <div className="pop-in flex items-start gap-3">
+                <img src="/illustrations/helper.svg" alt="" className="h-11 w-11 shrink-0 rounded-full bg-tile-peach object-cover" />
+                <div className="flex-1 rounded-[22px] rounded-tl-md bg-ink px-4 py-3 text-[18px] font-semibold leading-snug text-white shadow-lg">
+                  {agentReply.text}
+                  {agentReply.sources.length > 0 && (
+                    <span className="mt-1.5 flex flex-wrap gap-1.5">
+                      {agentReply.sources.map((src) => (
+                        <a key={src.url} href={src.url} target="_blank" rel="noreferrer" className="rounded-full bg-white/15 px-2.5 py-0.5 text-xs underline">
+                          📄 {src.url.replace(/^https?:\/\/(www\.)?/, "").split("/")[0]}
+                        </a>
+                      ))}
+                    </span>
+                  )}
+                </div>
+              </div>
+            )}
+            <button
+              onClick={() => {
+                if (status === "listening") {
+                  stopListening();
+                  setStatus("idle");
+                  return;
+                }
+                cue("tap");
+                voiceMode.current = false; // one question at a time here
+                startListening();
+              }}
+              className={`press flex items-center justify-center gap-2 rounded-full px-4 py-3 text-[17px] font-bold shadow-md ${status === "listening" ? "bg-coral text-white" : "bg-white text-ink"}`}
+            >
+              <span aria-hidden>{status === "listening" ? "●" : "🎤"}</span>
+              {status === "listening"
+                ? L("सुन रही हूँ…", "Listening…", "ଶୁଣୁଛି…")
+                : status === "thinking"
+                  ? L("देख रही हूँ…", "Checking…", "ଦେଖୁଛି…")
+                  : L("और कुछ पूछना है? दबाकर पूछिए", "Anything else? Tap and ask", "ଆଉ କିଛି ପଚାରିବେ? ଦବାଇ ପଚାରନ୍ତୁ")}
+            </button>
+            <form onSubmit={submitTyped} className="flex gap-2">
+              <input
+                value={typed}
+                onChange={(e) => setTyped(e.target.value)}
+                className="flex-1 rounded-2xl border-2 border-cream-2 bg-white px-4 py-2.5 text-[16px] outline-none focus:border-saffron"
+                placeholder={L("या यहाँ लिखकर पूछिए…", "…or type your question", "…କିମ୍ବା ଏଠାରେ ଲେଖି ପଚାରନ୍ତୁ")}
+                aria-label={L("सवाल लिखिए", "Type a question", "ପ୍ରଶ୍ନ ଲେଖନ୍ତୁ")}
+              />
+              <button className="press rounded-2xl bg-gradient-to-r from-saffron to-coral px-4 text-[16px] font-bold text-white">{L("पूछें", "Ask", "ପଚାରନ୍ତୁ")}</button>
+            </form>
+          </section>
+        )}
+        {summary ? (
+          <ResultsPanel
+            summary={summary}
+            lang={lang}
+            docState={docState}
+            onToggleDoc={toggleDoc}
+            onSetDoc={(id, v) => setDocState((d) => ({ ...d, [id]: v }))}
+            sector={sectorOf(session.needs)}
+            onOtherSector={startOtherSector}
+            udidBand={session.facts.disabilityPercent?.confirmed ? udidBand(session.facts.disabilityPercent.value as number | [number, number]) : undefined}
+            onSpeak={(t) => {
+              cue("tap");
+              say(t, { record: false });
+            }}
+            onRestart={restart}
+            speaking={status === "speaking"}
+          />
+        ) : (
+          <>
+            {/* Greeting or the current question */}
+            {home ? (
+              <section className="rise-in mt-4 text-center">
+                <p className="text-[44px] font-extrabold leading-none text-ink">
+                  <span className="mr-2 text-saffron">›</span>
+                  {session.name ? L(`नमस्ते ${session.name} जी!`, `Namaste ${session.name}!`, `ନମସ୍କାର ${session.name}!`) : L("नमस्ते!", "Namaste!", "ନମସ୍କାର!")}
+                  <span className="ml-2 text-saffron">‹</span>
+                </p>
+                <p className="mx-auto mt-2 max-w-xs text-[22px] font-semibold leading-snug text-ink">
+                  {L("मैं आपकी मदद के लिए यहाँ हूँ। बोलिए या तस्वीर दबाइए।", "I'm here to help. Speak, or tap a picture.", "ମୁଁ ଆପଣଙ୍କ ସାହାଯ୍ୟ ପାଇଁ ଅଛି। କୁହନ୍ତୁ ବା ଛବି ଦବାନ୍ତୁ।")}
+                </p>
+              </section>
+            ) : (
+              <section className="mt-4 flex flex-col gap-3">
+                {heard && (
+                  <div className={`rounded-[28px] bg-white px-4 py-3 shadow-[0_8px_30px_-12px_rgba(122,90,69,0.35)] ${heard.live ? "" : "pop-in"}`}>
+                    <div className="flex items-center gap-2 text-xs font-semibold text-ink-soft">
+                      <span className="text-coral" aria-hidden>
+                        {heard.live ? "●" : "🗣"}
+                      </span>
+                      {heard.demo ? "DEMO · " : ""}
+                      {L("आपने कहा", "You said", "ଆପଣ କହିଲେ")}
+                    </div>
+                    <p className="mt-1 flex flex-wrap gap-1.5">
+                      {heard.text.split(/\s+/).map((w, i) => (
+                        <span
+                          key={`${i}-${w}`}
+                          className={`word-in rounded-full px-3 py-1 text-[17px] font-semibold ${isKeyword(w) ? "bg-gradient-to-r from-saffron to-coral text-white" : "bg-cream-2 text-ink"}`}
+                          style={{ animationDelay: `${heard.live ? 0 : i * 60}ms` }}
+                        >
+                          {w}
+                        </span>
+                      ))}
+                    </p>
+                  </div>
+                )}
+                {currentQuestion && (
+                  <div key={currentQuestion} className="rise-in flex items-start gap-3">
+                    <img src="/illustrations/helper.svg" alt="" className="h-12 w-12 shrink-0 rounded-full bg-tile-peach object-cover" onError={(e) => (e.currentTarget.style.visibility = "hidden")} />
+                    <button
+                      onClick={() => {
+                        cue("tap");
+                        say(currentQuestion, { record: false });
+                      }}
+                      className="press flex-1 rounded-[24px] rounded-tl-md bg-ink px-4 py-3 text-left text-[21px] font-semibold leading-snug text-white shadow-lg"
+                    >
+                      {currentQuestion} <span aria-hidden className="ml-1 opacity-70">🔊</span>
+                    </button>
+                  </div>
+                )}
+                {currentQuestion && agentReply && agentReply.text === currentQuestion && agentReply.sources.length > 0 && (
+                  <p className="pop-in -mt-1 ml-[60px] flex flex-wrap gap-1.5 text-xs">
+                    {agentReply.sources.map((src) => (
+                      <a key={src.title} href={src.url} target="_blank" rel="noreferrer" className="rounded-full bg-white/80 px-2.5 py-1 font-semibold text-ink-soft underline shadow-sm">
+                        📄 {L("सरकारी स्रोत", "Official source", "ସରକାରୀ ଉତ୍ସ")} · {src.url.replace(/^https?:\/\/(www\.)?/, "").split("/")[0]}
+                      </a>
+                    ))}
+                  </p>
+                )}
+              </section>
+            )}
+
+            {hint && (
+              <p key={shakeKey} className="shake mt-3 rounded-2xl bg-coral/10 px-4 py-2 text-center text-[17px] font-semibold text-coral" role="status">
+                {hint}
+              </p>
+            )}
+
+            {/* Orb */}
+            <div className="mt-2 flex flex-col items-center">
+              <Orb status={status} level={level} size={home ? "lg" : "md"} onClick={onOrb} label={statusText} />
+              <p className="-mt-4 text-[19px] font-bold text-ink" aria-live="polite">
+                {canListen || status !== "idle" ? statusText : L("लिखकर या बटन से बताइए", "Type or tap to answer", "ଲେଖି ବା ବଟନରେ ଜଣାନ୍ତୁ")}
+              </p>
+              {(sarvamOn || agentOn) && <p className="text-xs text-ink-soft">{[sarvamOn && "Sarvam AI", agentOn && "Gemini"].filter(Boolean).join(" · ")}</p>}
+              {canListen && (
+                <button
+                  onClick={() => {
+                    cue("tap");
+                    extendedTime.current = !extendedTime.current;
+                    setMoreTime(extendedTime.current);
+                  }}
+                  aria-pressed={moreTime}
+                  className={`press mt-2 rounded-full px-3.5 py-1.5 text-[14px] font-semibold shadow-sm ${moreTime ? "bg-ink text-white" : "bg-white/80 text-ink-soft"}`}
+                >
+                  ⏳ {moreTime ? L("आराम से बोलिए — मैं रुकी हूँ", "Take your time — I'm waiting", "ଆରାମରେ କୁହନ୍ତୁ — ମୁଁ ଅପେକ୍ଷା କରୁଛି") : L("मुझे बोलने में ज़्यादा समय चाहिए", "I need more time to speak", "ମୋତେ କହିବାକୁ ଅଧିକ ସମୟ ଦରକାର")}
+                </button>
+              )}
+            </div>
+
+            {/* Tap answers */}
+            <div className="no-print mt-4">
+              {step.kind === "need" && (
+                <div className="mb-3 grid grid-cols-2 gap-2 rounded-[22px] bg-white/60 p-1.5 shadow-sm" role="tablist" aria-label={L("मदद का प्रकार", "Kind of help", "ସାହାଯ୍ୟର ପ୍ରକାର")}>
+                  {SECTOR_TABS.map((t) => (
+                    <button
+                      key={t.id}
+                      role="tab"
+                      aria-selected={sectorTab === t.id}
+                      onClick={() => {
+                        cue("tap");
+                        setSectorTab(t.id);
+                      }}
+                      className={`press flex items-center justify-center gap-1.5 rounded-[18px] px-2 py-2.5 text-[16px] font-bold leading-tight ${sectorTab === t.id ? "bg-gradient-to-r from-saffron to-coral text-white shadow-md" : "text-ink"}`}
+                    >
+                      <span className="text-xl" aria-hidden>
+                        {t.icon}
+                      </span>
+                      {L(t.hi, t.en, t.or)}
+                    </button>
+                  ))}
+                </div>
+              )}
+              {step.kind === "need" && (
+                <div className="grid grid-cols-2 gap-3">
+                  {NEED_TILES.filter((c) => c.sector === sectorTab).map((c, i) => (
+                    <button
+                      key={c.id}
+                      onClick={() => tap({ type: "need", need: c.id })}
+                      className={`press rise-in relative flex flex-col items-start overflow-hidden rounded-[26px] ${c.bg} p-3 pb-3 text-left shadow-[0_10px_24px_-14px_rgba(122,90,69,0.5)]`}
+                      style={{ animationDelay: `${120 + i * 70}ms` }}
+                    >
+                      {c.img ? (
+                        <img src={c.img} alt="" className="float mx-auto h-20 w-20 object-contain" style={{ animationDelay: `${i * 0.4}s` }} />
+                      ) : (
+                        <span className="float mx-auto grid h-20 w-20 place-items-center text-[56px]" style={{ animationDelay: `${i * 0.4}s` }} aria-hidden>
+                          {c.emoji}
+                        </span>
+                      )}
+                      <span className="mt-1 pr-8 text-[18px] font-bold leading-tight text-ink">{L(c.hi, c.en, c.or)}</span>
+                      <span className="pr-8 text-[13px] leading-tight text-ink-soft">{L(c.sub_hi, c.sub_en, c.sub_or)}</span>
+                      <span className={`absolute bottom-3 right-3 grid h-7 w-7 place-items-center rounded-full ${c.dot} text-sm font-bold text-white`} aria-hidden>
+                        ›
+                      </span>
+                    </button>
+                  ))}
+                </div>
+              )}
+
+              {((step.kind === "need" && !session.name) || (step.kind === "ask" && step.field === "age")) && (
+                <button
+                  onClick={openScan}
+                  className="press rise-in mx-auto mt-3 flex w-full items-center gap-3 rounded-[22px] border-2 border-dashed border-saffron/50 bg-white/70 px-4 py-2.5 text-left shadow-sm"
+                  style={{ animationDelay: "420ms" }}
+                >
+                  <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-tile-yellow text-xl" aria-hidden>
+                    📷
+                  </span>
+                  <span className="flex-1 leading-tight">
+                    <span className="block text-[17px] font-bold text-ink">{L("आधार QR से जल्दी", "Quick start with Aadhaar QR", "ଆଧାର QR ରେ ଶୀଘ୍ର")}</span>
+                    <span className="block text-[13px] text-ink-soft">{L("ज़रूरी नहीं · कुछ सेव नहीं होता", "Optional · nothing is saved", "ବାଧ୍ୟତାମୂଳକ ନୁହେଁ · କିଛି ସେଭ୍ ହୁଏ ନାହିଁ")}</span>
+                  </span>
+                </button>
+              )}
+
+              {step.kind === "ask" && FIELDS[step.field] && (
+                <div className="grid grid-cols-2 gap-2.5">
+                  {FIELDS[step.field]!.choices.map((c, i) => (
+                    <button
+                      key={c.id}
+                      onClick={() => tap({ type: "choice", choice: c })}
+                      className={`press pop-in flex items-center gap-2 rounded-[20px] bg-white px-3 py-3.5 text-left text-[17px] font-semibold text-ink shadow-[0_6px_18px_-10px_rgba(122,90,69,0.5)] ${c.value === undefined ? "col-span-2 justify-center bg-white/60" : ""}`}
+                      style={{ animationDelay: `${i * 50}ms` }}
+                    >
+                      <span className="text-2xl" aria-hidden>
+                        {c.icon}
+                      </span>
+                      <span>{L(c.hi, c.en, c.or)}</span>
+                    </button>
+                  ))}
+                </div>
+              )}
+
+              {step.kind === "confirm" && (
+                <div className="grid grid-cols-2 gap-3">
+                  <button onClick={() => tap({ type: "confirm", yes: true })} className="press pop-in rounded-[24px] bg-leaf py-4 text-[24px] font-bold text-white shadow-lg">
+                    ✓ {L("हाँ, सही", "Yes", "ହଁ, ଠିକ୍")}
+                  </button>
+                  <button onClick={() => tap({ type: "confirm", yes: false })} className="press pop-in rounded-[24px] bg-white py-4 text-[24px] font-bold text-ink shadow-lg" style={{ animationDelay: "60ms" }}>
+                    ✕ {L("नहीं", "No", "ନାହିଁ")}
+                  </button>
+                </div>
+              )}
+            </div>
+
+            {/* What I understood */}
+            {chips.length > 0 && (
+              <section className="mt-5" aria-label={L("मैंने यह समझा", "What I understood", "ମୁଁ ଏହା ବୁଝିଲି")}>
+                <p className="mb-2 text-sm font-semibold text-ink-soft">{L("मैंने यह समझा", "What I understood", "ମୁଁ ଏହା ବୁଝିଲି")}</p>
+                <div className="flex flex-wrap gap-2">
+                  {chips.map((c) => (
+                    <span
+                      key={c.key + c.label}
+                      className={`pop-in inline-flex items-center gap-1.5 rounded-2xl px-3 py-2 text-[16px] font-semibold ${c.confirmed ? "bg-leaf-soft text-ink" : "border-2 border-dashed border-saffron bg-white text-ink"}`}
+                    >
+                      <span aria-hidden>{c.icon}</span>
+                      {c.label}
+                      {!c.confirmed && <span className="text-saffron">?</span>}
+                    </span>
+                  ))}
+                </div>
+              </section>
+            )}
+
+            {/* Progress */}
+            {prog.total > 0 && (
+              <div className="mt-5 flex items-center justify-center gap-2" aria-label={`${prog.done}/${prog.total}`}>
+                {Array.from({ length: prog.total + 1 }).map((_, i) => (
+                  <span key={i} className={`h-2.5 rounded-full transition-all duration-500 ${i < prog.done ? "w-2.5 bg-leaf" : i === prog.done ? "w-7 bg-saffron" : "w-2.5 bg-ink/15"}`} />
+                ))}
+              </div>
+            )}
+
+            {/* Typing + demo */}
+            <div className="no-print mt-6 flex items-center justify-center gap-3">
+              <button
+                onClick={() => setShowText((v) => !v)}
+                className="press rounded-full bg-white/70 px-4 py-2 text-sm font-semibold text-ink-soft shadow-sm"
+              >
+                ⌨ {L("लिखकर बताएँ", "Type instead", "ଲେଖି ଜଣାନ୍ତୁ")}
+              </button>
+              <button onClick={() => setShowDemo((v) => !v)} className="press rounded-full bg-white/70 px-4 py-2 text-sm font-semibold text-ink-soft shadow-sm">
+                ▶ Demo
+              </button>
+            </div>
+            {showDemo && (
+              <div className="mt-3 flex flex-wrap justify-center gap-2">
+                {demoData.journeys.map((j, i) => (
+                  <button key={j.id} onClick={() => runDemo(i)} className="press pop-in rounded-full border-2 border-saffron/40 bg-white px-3 py-1.5 text-sm font-semibold">
+                    ▶ {L(j.title_hi, j.title_en, j.title_or)}
+                  </button>
+                ))}
+              </div>
+            )}
+            {showText && (
+              <form onSubmit={submitTyped} className="mt-3 flex gap-2">
+                <input
+                  value={typed}
+                  onChange={(e) => setTyped(e.target.value)}
+                  className="flex-1 rounded-2xl border-2 border-cream-2 bg-white px-4 py-3 text-lg outline-none focus:border-saffron"
+                  placeholder={L("यहाँ लिखिए…", "Type here…", "ଏଠାରେ ଲେଖନ୍ତୁ…")}
+                  aria-label={L("जवाब लिखिए", "Type your answer", "ଉତ୍ତର ଲେଖନ୍ତୁ")}
+                />
+                <button className="press rounded-2xl bg-gradient-to-r from-saffron to-coral px-5 text-lg font-bold text-white">{L("भेजें", "Send", "ପଠାନ୍ତୁ")}</button>
+              </form>
+            )}
+            <p className="mt-4 text-center text-xs text-ink-soft">🔒 {T.privacy[lang]}</p>
+            <p className="mt-1 text-center text-[11px] text-ink-soft">👨‍👩‍👧 {T.adults[lang]}</p>
+            {agentOn && (
+              <p className="mt-1 text-center text-[11px] text-ink-soft">
+                🤖 {L("बोली गई बात समझने के लिए Google Gemini AI को भेजी जाती है", "What you say is sent to Google Gemini AI to understand it", "ଆପଣ କହିଥିବା କଥା ବୁଝିବା ପାଇଁ Google Gemini AI କୁ ପଠାଯାଏ")}
+              </p>
+            )}
+          </>
+        )}
+        {bubble && <span className="sr-only" aria-live="polite">{bubble}</span>}
+      </main>
+
+      {showConsent && (
+        <div className="fixed inset-0 z-50 flex items-end justify-center bg-ink/50 backdrop-blur-sm" role="dialog" aria-modal aria-label={L("आवाज़ की अनुमति", "Voice permission", "ସ୍ୱର ଅନୁମତି")}>
+          <div className="rise-in w-full max-w-md rounded-t-[34px] bg-cream px-5 pb-8 pt-6 text-center shadow-2xl">
+            <p className="text-[40px]" aria-hidden>
+              🎤
+            </p>
+            <p className="mx-auto mt-1 max-w-sm text-[18px] font-semibold leading-snug text-ink">{T.consent[lang]}</p>
+            <div className="mt-5 grid gap-3">
+              <button onClick={() => onConsent(true)} className="press rounded-[24px] bg-gradient-to-r from-saffron to-coral py-4 text-[20px] font-bold text-white shadow-lg">
+                🎤 {L("ठीक है, बोलकर बताऊँगा", "Okay, I'll speak", "ଠିକ୍ ଅଛି, କହି ଜଣାଇବି")}
+              </button>
+              <button onClick={() => onConsent(false)} className="press rounded-[24px] bg-white py-3.5 text-[18px] font-bold text-ink shadow-md">
+                👆 {L("नहीं, बटन से बताऊँगा", "No, I'll use buttons", "ନା, ବଟନରେ ଜଣାଇବି")}
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {showScan && <AadhaarSheet lang={lang} demo={showDemo || isDemoUrl()} onSay={(t) => say(t, { record: false })} onDone={onScanDone} />}
+
+      {/* Village landscape */}
+      <img
+        src="/illustrations/village.svg"
+        alt=""
+        aria-hidden
+        className="no-print pointer-events-none fixed bottom-0 left-1/2 z-0 w-full max-w-md -translate-x-1/2 opacity-90"
+        onError={(e) => (e.currentTarget.style.display = "none")}
+      />
+    </div>
+  );
+}

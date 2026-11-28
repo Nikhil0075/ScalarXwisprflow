@@ -1,0 +1,61 @@
+import { agentKey, agentSkips, runAgentTurn, summarizeForSpeech } from "@/lib/agent/agent.server";
+import { applyInput, nextStep } from "@/lib/core/session";
+import type { Session } from "@/lib/core/session";
+
+export const runtime = "nodejs";
+export const maxDuration = 30;
+
+const LANGS = new Set(["hi", "en", "or"]);
+
+/** Minimal shape check — the session is the phone's own state, sent back each turn. */
+function validSession(s: unknown): s is Session {
+  if (!s || typeof s !== "object") return false;
+  const x = s as Record<string, unknown>;
+  return LANGS.has(String(x.lang)) && Array.isArray(x.needs) && Array.isArray(x.asked) && typeof x.facts === "object" && x.facts !== null;
+}
+
+/**
+ * One conversation turn through the ADK agent. Stateless: nothing is stored or logged
+ * except timing and tool names (never the words the person said).
+ */
+export async function POST(req: Request) {
+  if (!agentKey()) return Response.json({ error: "agent_unavailable" }, { status: 503 });
+
+  const raw = await req.text();
+  if (raw.length > 16_000) return Response.json({ error: "too_large" }, { status: 413 });
+  let body: { session?: unknown; text?: unknown; history?: unknown; mode?: unknown; said?: unknown };
+  try {
+    body = JSON.parse(raw);
+  } catch {
+    return Response.json({ error: "bad_json" }, { status: 400 });
+  }
+  // Personal spoken summary for a finished conversation (e.g. one answered only by taps).
+  if (body.mode === "summary") {
+    if (!validSession(body.session) || nextStep(body.session).kind !== "done") return Response.json({ error: "bad_request" }, { status: 400 });
+    if (agentSkips(body.session.needs)) return Response.json({ error: "agent_skipped" }, { status: 409 });
+    const said = Array.isArray(body.said) ? body.said.filter((x): x is string => typeof x === "string").map((x) => x.slice(0, 300)).slice(-4) : [];
+    const summary = await summarizeForSpeech(body.session, said).catch(() => undefined);
+    return summary ? Response.json({ summary }) : Response.json({ error: "no_summary" }, { status: 502 });
+  }
+  const text = typeof body.text === "string" ? body.text.trim().slice(0, 500) : "";
+  if (!text || !validSession(body.session)) return Response.json({ error: "bad_request" }, { status: 400 });
+  // Student (scholarship) journeys stay on the deterministic path — see agentSkippedNeeds().
+  if (agentSkips(applyInput(body.session, { type: "text", text }).session.needs)) return Response.json({ error: "agent_skipped" }, { status: 409 });
+  const history = Array.isArray(body.history)
+    ? body.history
+        .filter((h): h is { role: "user" | "assistant"; text: string } => !!h && typeof h === "object" && (h.role === "user" || h.role === "assistant") && typeof h.text === "string")
+        .slice(-6)
+        .map((h) => ({ role: h.role, text: h.text.slice(0, 300) }))
+    : [];
+
+  try {
+    const turn = await runAgentTurn({ session: body.session, text, history });
+    console.info(`[agent] ${turn.model} ${turn.ms}ms tools=[${turn.tools.join(",")}] understood=${turn.understood}`);
+    return Response.json(turn);
+  } catch (e) {
+    const msg = e instanceof Error ? e.message : String(e);
+    const timeout = msg === "agent_timeout";
+    console.error(`[agent] ${timeout ? "timeout" : "failed"}: ${msg.slice(0, 200)}`);
+    return Response.json({ error: timeout ? "timeout" : "agent_failed" }, { status: timeout ? 504 : 502 });
+  }
+}

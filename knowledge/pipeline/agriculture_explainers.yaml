@@ -1,0 +1,28 @@
+- sources: [src_ag_pk_portal, src_ag_pk_hi_note, src_ag_pk_pib_recent, src_ag_pk_en_note]
+  evidence: 'e[ -]?KYC|ई[ -]?केवाईसी'
+  scheme: pm_kisan
+  text:
+    - "If your PM-KISAN instalment is missing, check Know Your Status and finish eKYC if it is pending."
+    - "पीएम-किसान की किस्त नहीं आई है तो अपना स्टेटस देखें। ई-केवाईसी बाकी है तो उसे पूरा करें।"
+    - "ପିଏମ୍ କିଷାନ କିସ୍ତି ଆସିନଥିଲେ ନିଜ ସ୍ଥିତି ଦେଖନ୍ତୁ। ଇ-କେୱାଇସି ବାକି ଥିଲେ ପୂରା କରନ୍ତୁ।"
+- sources: [src_ag_fb_rules_2023, src_ag_fb_rules, src_ag_fb_pib, src_ag_fb_pib_hi2]
+  evidence: 'intimation|loss.{0,20}report|क्षति'
+  scheme: pmfby
+  text:
+    - "If an insured crop is damaged, check the reporting deadline in your crop insurance notice and contact a listed reporting channel promptly."
+    - "बीमा वाली फसल खराब हो जाए तो अपनी बीमा सूचना में रिपोर्ट करने की समय सीमा देखें और दिए गए माध्यम से जल्दी खबर दें।"
+    - "ବୀମା ହୋଇଥିବା ଫସଲ ନଷ୍ଟ ହେଲେ ବୀମା ସୂଚନାରେ ସମୟସୀମା ଦେଖନ୍ତୁ ଓ ଦିଆଯାଇଥିବା ମାଧ୍ୟମରେ ଶୀଘ୍ର ଜଣାନ୍ତୁ।"
+- sources: [src_ag_kcc_rules, src_ag_kcc_hi, src_ag_kcc_pib, src_ag_kcc_pib_en]
+  evidence: 'Kisan Credit Card|क्रेडिट कार्ड'
+  scheme: kcc
+  text:
+    - "Ask the bank about the Kisan Credit Card application and the papers it needs for your farming or allied activity."
+    - "अपनी खेती या उससे जुड़े काम के लिए किसान क्रेडिट कार्ड का फॉर्म और ज़रूरी कागज़ बैंक से पूछें।"
+    - "ନିଜ ଚାଷ କିମ୍ବା ସହଯୋଗୀ କାମ ପାଇଁ କିଷାନ କ୍ରେଡିଟ୍ କାର୍ଡ ଆବେଦନ ଓ ଦରକାରୀ କାଗଜ ବିଷୟରେ ବ୍ୟାଙ୍କକୁ ପଚାରନ୍ତୁ।"
+- sources: [src_ag_kmy_rules, src_ag_kmy_pib_recent, src_ag_kmy_pib, src_ag_kmy_pib_recent_hi]
+  evidence: 'contribution|अंशदान'
+  scheme: pm_kmy
+  text:
+    - "PM-KMY is a contribution-based farmer pension. Check the entry rules and how much you would pay before enrolling."
+    - "पीएम किसान मानधन किसान पेंशन है जिसमें अंशदान देना होता है। नाम लिखाने से पहले पात्रता और अपने अंशदान की रकम जान लें।"
+    - "ପିଏମ୍ କିଷାନ ମାନଧନ ଏକ ଅଂଶଦାନ ଭିତ୍ତିକ କୃଷକ ପେନସନ। ନାମ ଲେଖାଇବା ଆଗରୁ ଯୋଗ୍ୟତା ଓ ଅଂଶଦାନ ପଚାରନ୍ତୁ।"

@@ -1,0 +1,108 @@
+{
+  "_note": "Fictional sample journeys. Each line is fed through the same logic as real speech.",
+  "journeys": [
+    {
+      "id": "wheelchair",
+      "title_hi": "व्हीलचेयर (प्रमाण पत्र नहीं)",
+      "title_en": "Wheelchair (no certificate)",
+      "title_or": "ହୁଇଲଚେୟାର (ପ୍ରମାଣପତ୍ର ନାହିଁ)",
+      "lines": [
+        "Mera beta pandrah saal ka hai, chal nahi sakta, use wheelchair chahiye",
+        "nahi, certificate nahi bana",
+        "ghar ki kamai pandrah hazaar mahina hai",
+        "haan sahi hai"
+      ],
+      "expect": {
+        "udid": "potentially_eligible",
+        "adip": "after_udid"
+      }
+    },
+    {
+      "id": "student",
+      "title_hi": "बेटी की पढ़ाई (कक्षा 9)",
+      "title_en": "Daughter's studies (class 9)",
+      "title_or": "ଝିଅର ପାଠପଢ଼ା (ଶ୍ରେଣୀ 9)",
+      "lines": [
+        "Meri beti class 9 mein padhti hai, uska certificate bana hai, padhai ke liye madad chahiye",
+        "haan",
+        "saath pratishat",
+        "haan",
+        "dedh lakh saal ka",
+        "haan"
+      ],
+      "expect": {
+        "udid": "have_it",
+        "pre_matric": "potentially_eligible"
+      }
+    },
+    {
+      "id": "pension",
+      "title_hi": "पति की पेंशन (60%)",
+      "title_en": "Husband's pension (60%)",
+      "title_or": "ସ୍ୱାମୀଙ୍କ ପେନସନ (60%)",
+      "lines": [
+        "Mere pati ko pension chahiye, unki umar 45 saal hai, certificate mein 60 pratishat likha hai",
+        "haan",
+        "haan",
+        "haan, BPL card hai"
+      ],
+      "expect": {
+        "udid": "have_it",
+        "pension": "policy_review_required"
+      }
+    },
+    {
+      "id": "wheelchair_or",
+      "lang": "or",
+      "title_hi": "ओड़िया: व्हीलचेयर",
+      "title_en": "Odia: wheelchair",
+      "title_or": "ଓଡ଼ିଆ: ହୁଇଲଚେୟାର",
+      "lines": [
+        "ମୋ ପୁଅର ବୟସ ପନ୍ଦର ବର୍ଷ, ସେ ଚାଲିପାରେନି, ତାକୁ ହୁଇଲଚେୟାର ଦରକାର",
+        "ନା, ପ୍ରମାଣପତ୍ର ହୋଇନି",
+        "ଘରର ରୋଜଗାର ମାସକୁ ପନ୍ଦର ହଜାର",
+        "ହଁ ଠିକ୍"
+      ],
+      "expect": {
+        "udid": "potentially_eligible",
+        "adip": "after_udid"
+      }
+    },
+    {
+      "id": "kisan_hi",
+      "title_hi": "किसान: पीएम किसान (ढाई एकड़)",
+      "title_en": "Farmer: PM-KISAN (2.5 acres)",
+      "title_or": "କୃଷକ: ପିଏମ କିଷାନ (2.5 ଏକର)",
+      "lines": [
+        "Mere paas dhai acre zameen hai, PM Kisan ka paisa chahiye",
+        "haan sahi hai",
+        "pachas saal",
+        "haan",
+        "nahi, UP mein rehte hain",
+        "nahi, koi tax nahi bharta"
+      ],
+      "expect": {
+        "pm_kisan": "potentially_eligible"
+      }
+    },
+    {
+      "id": "kisan_or",
+      "lang": "or",
+      "title_hi": "ओड़िया: किसान (ओडिशा)",
+      "title_en": "Odia: farmer (Odisha)",
+      "title_or": "ଓଡ଼ିଆ: କୃଷକ (ଓଡ଼ିଶା)",
+      "lines": [
+        "ମୋର ଦୁଇ ଏକର ଜମି ଅଛି, ପିଏମ କିଷାନ ଟଙ୍କା ଦରକାର",
+        "ହଁ",
+        "ପଚାଶ ବର୍ଷ",
+        "ହଁ",
+        "ହଁ, ଓଡ଼ିଶାରେ",
+        "ନା"
+      ],
+      "expect": {
+        "pm_kisan": "potentially_eligible",
+        "od_cm_kisan": "potentially_eligible"
+      }
+    }
+  ]
+}

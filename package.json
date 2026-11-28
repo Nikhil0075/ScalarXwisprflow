@@ -1,0 +1,40 @@
+{
+  "name": "sahayak-setu",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Voice-first guide to Indian disability benefits. Works with no API keys.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "test:agent": "node --env-file=.env ./node_modules/vitest/vitest.mjs run tests/agent.live.test.ts",
+    "build:check": "node -e \"process.env.NEXT_DIST_DIR='.next-check';require('child_process').execSync('next build',{stdio:'inherit',env:process.env})\"",
+    "audio:build": "node --env-file=.env ./node_modules/jiti/lib/jiti-cli.mjs scripts/build-audio.ts",
+    "stt:gateway": "node --env-file=.env ./node_modules/jiti/lib/jiti-cli.mjs scripts/stt-gateway.ts",
+    "odia:review": "node ./node_modules/jiti/lib/jiti-cli.mjs scripts/odia-review.ts",
+    "odia:apply": "node ./node_modules/jiti/lib/jiti-cli.mjs scripts/odia-apply.ts"
+  },
+  "dependencies": {
+    "@google/adk": "^2.5.0",
+    "@vercel/functions": "^3.12.0",
+    "jsqr": "^1.4.0",
+    "next": "^15.5.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "server-only": "^0.0.1",
+    "ws": "^8.23.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@types/ws": "^8.18.2",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.6.0",
+    "vitest": "^4.1.12"
+  }
+}

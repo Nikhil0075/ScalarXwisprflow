@@ -1,0 +1,720 @@
+# Indic extraction quality
+
+The current Node loader rejects all non-English OCR. The pipeline accepts 300 DPI repair OCR only after the text gate passes.
+Repaired OCR figures remain visible in the page transcription and are omitted from its retrieval excerpts.
+
+| Language | Before (Node) | After (Node) | After (pipeline) |
+| --- | ---: | ---: | ---: |
+| en | 2332 | 2620 | 2620 |
+| hi | 77 | 104 | 538 |
+| or | 11 | 20 | 20 |
+
+## Successful page repairs
+
+| Method | Pages |
+| --- | ---: |
+| ocr_300_psm6 | 541 |
+| mupdf_ligatures | 21 |
+| pdfminer | 15 |
+
+## Core disability scheme language coverage
+
+| Scheme | Hindi | Odia | Official Odia evidence |
+| --- | ---: | ---: | --- |
+| adip | 65 | 4 | 2 source pages |
+| pension | 18 | 5 | 4 source pages |
+| post_matric | 115 | 1 | No official Odia text located in this build |
+| pre_matric | 114 | 1 | No official Odia text located in this build |
+| udid | 145 | 3 | No official Odia text located in this build |
+
+## Sources
+
+| Source | Language | Pages | Usable pages before → after | Methods |
+| --- | --- | ---: | --- | --- |
+| [src_adip_hi_guide](https://adip.depwd.gov.in/files/ADIP_Hindi.pdf) | hi | 34 | 0% → 100% | ocr_300_psm6 (28), pdfminer (2), mupdf_ligatures (4) |
+| [src_adip_hi_html](https://depwd.gov.in/adip-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE/) | hi | 8 | 88% → 88% | official_html (8) |
+| [src_adip_hi_orders](https://depwd.gov.in/%E0%A4%8F%E0%A4%A1%E0%A4%BF%E0%A4%AA/) | hi | 2 | 50% → 50% | official_html (2) |
+| [src_nsap_nagaland_oct_2014](https://dsw.nagaland.gov.in/wp-content/uploads/2015/11/nsap_guidelines_oct2014.pdf) | en | 56 | 84% → 84% | pdf_text (56) |
+| [src_nsap_hindi_2022](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1887438&lang=2&reg=48) | en | 1 | 100% → 100% | official_html (1) |
+| [src_adip_hindi_pib_overview](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/sep/doc2024930405901.pdf) | hi | 7 | 14% → 71% | ocr_300_psm6 (4), pdf_text (3) |
+| [src_adip_hindi_pib_latest](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc2025122714001.pdf) | hi | 12 | 33% → 83% | ocr_300_psm6 (3), pdf_text (6), mupdf_ligatures (2), pdfminer (1) |
+| [src_pm_kmy_disability_provision](https://www.manage.gov.in/fpoacademy/CGSchemes/PM%20Kisan%20Man%20dhan%20Yojana.pdf) | en | 1 | 100% → 100% | pdf_text (1) |
+| [src_od_pension_cm_quota](https://cm.odisha.gov.in/index.php/or/latest-news/madhaubaabau-paenasana-yaojanaarae-aitaihaasaika-padakasaepa-kaotaa-bayabasathaara) | or | 4 | 100% → 100% | official_html (4) |
+| [src_adip_odia_pib_camp](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1604821&lang=2&reg=48) | or | 2 | 100% → 100% | official_html (2) |
+| [src_nsap_cabinet_odia_pib](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323552&lang=2&reg=48) | or | 2 | 50% → 50% | official_html (2) |
+| [src_udid_scheme](https://depwd.gov.in/en/udid-scheme/) | en | 8 | 88% → 88% | official_html (8) |
+| [src_udid_faq](https://depwd.gov.in/en/unique-disability-id-udid/) | en | 1 | 100% → 100% | official_html (1) |
+| [src_udid_depwd](https://depwd.gov.in/en/document-category/udid/) | en | 2 | 100% → 100% | official_html (2) |
+| [src_adip_scheme](https://depwd.gov.in/en/adip-scheme/) | en | 8 | 88% → 88% | official_html (8) |
+| [src_adip_notices](https://depwd.gov.in/en/adip/) | en | 2 | 50% → 50% | official_html (2) |
+| [src_adip_guidelines_en](https://adip.depwd.gov.in/files/ADIP_English.pdf) | en | 18 | 100% → 100% | pdf_text (18) |
+| [src_alimco_products](https://alimco.in/ProductsDivyang) | en | 1 | 100% → 100% | official_html (1) |
+| [src_alimco_product_list](https://alimco.in/content/862_1_Product%20List) | en | 2 | 50% → 50% | official_html (2) |
+| [src_alimco_faq](https://alimco.in/content/5231_1_FAQ) | en | 10 | 90% → 90% | official_html (10) |
+| [src_nsap_approval](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323264&lang=1&reg=48) | en | 1 | 100% → 100% | official_html (1) |
+| [src_nsap_pib](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2326529&lang=1&reg=3) | en | 2 | 50% → 50% | official_html (2) |
+| [src_nsap_pib_hi](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2326529&lang=2&reg=3) | en | 2 | 50% → 50% | official_html (2) |
+| [src_nsap_approval_hi](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323264&lang=2&reg=3) | en | 1 | 100% → 100% | official_html (1) |
+| [src_scholarship_list](https://depwd.gov.in/en/scholarship/) | en | 1 | 100% → 100% | official_html (1) |
+| [src_scholarship_revision_2024](https://depwd.gov.in/en/revision-of-the-existing-guidelines-of-the-scheme-of-scholarship-for-students-with-disabilities/) | en | 1 | 100% → 100% | official_html (1) |
+| [src_pre_matric](https://depwd.gov.in/en/scholership-schemes-pre-matric/) | en | 8 | 100% → 100% | official_html (8) |
+| [src_post_matric](https://depwd.gov.in/en/scholarship-post-matric/) | en | 9 | 89% → 89% | official_html (9) |
+| [src_scholarship_nsp](https://scholarships.gov.in/) | en | 7 | 29% → 29% | official_html (7) |
+| [src_scholarship_nsp_list](https://scholarships.gov.in/All-Scholarships.action) | en | 32 | 56% → 56% | official_html (32) |
+| [src_scholarship_nsp_news](https://scholarships.gov.in/fresh1819/ViewMoreAnnouncement) | en | 1 | 100% → 100% | official_html (1) |
+| [src_scholarship_nsp_registration](https://depwd.gov.in/en/national-scholarship-portal-is-now-open-for-students/) | en | 2 | 50% → 50% | official_html (2) |
+| [src_scholarship_depwd_old](https://depwd.gov.in/en/the-national-scholarship-portal-will-be-open-from-1st-june-2024-for-the-academic-year-2024-25/) | en | 1 | 100% → 100% | official_html (1) |
+| [src_udid_project](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2026/09/202609091153913762.pdf) | en | 14 | 100% → 100% | pdf_text (14) |
+| [src_udid_rejections](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2026/02/20260220714599628.pdf) | en | 3 | 100% → 100% | pdf_text (3) |
+| [src_udid_fraud](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2025/11/202511251356091490.pdf) | en | 7 | 100% → 100% | pdf_text (7) |
+| [src_udid_kyc](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2025/11/202511201194470018.pdf) | en | 2 | 100% → 100% | pdf_text (2) |
+| [src_udid_aadhaar_children](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2025/11/202511121358378388.pdf) | en | 4 | 100% → 100% | pdf_text (4) |
+| [src_udid_aadhaar_adults](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2025/11/20251112208469924.pdf) | en | 4 | 100% → 100% | pdf_text (4) |
+| [src_udid_self_service](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2025/10/202510302056014020.pdf) | en | 2 | 100% → 100% | pdf_text (2) |
+| [src_udid_medical_board](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/09/20251015705074974.pdf) | en | 6 | 100% → 100% | pdf_text (6) |
+| [src_udid_deactivate](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2025/02/202502201996517096.pdf) | en | 3 | 100% → 100% | pdf_text (3) |
+| [src_udid_rules_2024](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/10/20241023621746570.pdf) | en | 20 | 45% → 95% | ocr_300_psm6 (10), pdf_text (10) |
+| [src_udid_renewal](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/10/202410231048738934.pdf) | en | 4 | 100% → 100% | pdf_text (4) |
+| [src_udid_delivery_2024](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/03/20240923959426516.pdf) | en | 4 | 100% → 100% | pdf_text (4) |
+| [src_udid_below_40](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/07/202407301669930458.pdf) | en | 1 | 100% → 100% | pdf_text (1) |
+| [src_udid_appeal](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/07/202407031946305539.pdf) | en | 4 | 100% → 100% | pdf_text (4) |
+| [src_udid_change](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/09/20240918800561361.pdf) | en | 3 | 100% → 100% | pdf_text (3) |
+| [src_udid_aadhaar_notice_a](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/03/2024031982180002.pdf) | en | 4 | 50% → 100% | ocr_300_psm6 (2), pdf_text (2) |
+| [src_udid_aadhaar_notice_c](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/03/202403191325681383.pdf) | en | 5 | 40% → 80% | ocr_300_psm6 (2), pdf_text (3) |
+| [src_adip_revision_2024](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/09/202409271355861874.pdf) | en | 19 | 100% → 100% | pdf_text (19) |
+| [src_adip_device_schedule](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/07/20240806576348753.pdf) | en | 103 | 86% → 86% | pdf_text (103) |
+| [src_adip_alimco_notice](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/02/202402191670048839.pdf) | en | 2 | 100% → 100% | pdf_text (2) |
+| [src_adip_school_memo](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/12/202405091095844660.pdf) | en | 1 | 100% → 100% | pdf_text (1) |
+| [src_adip_aadhaar_children](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202406281912344122.pdf) | en | 5 | 40% → 80% | ocr_300_psm6 (2), pdf_text (3) |
+| [src_scholarship_csc](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/09/20240902773215943.pdf) | en | 1 | 100% → 100% | pdf_text (1) |
+| [src_scholarship_revision_2025](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2025/09/202509111852335844.pdf) | en | 7 | 100% → 100% | pdf_text (7) |
+| [src_scholarship_umbrella_2024](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/09/202409261656732428.pdf) | en | 61 | 100% → 100% | pdf_text (61) |
+| [src_scholarship_aadhaar_kids](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/20240627464634976.pdf) | en | 6 | 33% → 83% | ocr_300_psm6 (3), pdf_text (3) |
+| [src_scholarship_aadhaar_adults](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202406271755784991.pdf) | en | 6 | 33% → 83% | ocr_300_psm6 (3), pdf_text (3) |
+| [src_nsap_lok_sabha](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2026/05/20260526963824969.pdf) | en | 3 | 100% → 100% | official_html (3) |
+| [src_udid_scheme_hi](https://depwd.gov.in/udid-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE/) | hi | 8 | 88% → 88% | official_html (8) |
+| [src_udid_procedures_hi](https://depwd.gov.in/%E0%A4%B8%E0%A4%BF%E0%A4%AA%E0%A4%A1%E0%A4%BE/%E0%A4%B5%E0%A4%BF%E0%A4%B6%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%9F-%E0%A4%A6%E0%A4%BF%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%82%E0%A4%97%E0%A4%A4%E0%A4%BE-%E0%A4%AA%E0%A4%B9%E0%A4%9A%E0%A4%BE%E0%A4%A8/) | hi | 1 | 100% → 100% | official_html (1) |
+| [src_pre_matric_hi](https://depwd.gov.in/%E0%A4%A6%E0%A4%BF%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%82%E0%A4%97-%E0%A4%9B%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%8B%E0%A4%82-%E0%A4%95%E0%A5%87-%E0%A4%B2%E0%A4%BF%E0%A4%8F-%E0%A4%AA/) | hi | 9 | 89% → 89% | official_html (9) |
+| [src_scholarships_hi](https://depwd.gov.in/%E0%A4%9B%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%B5%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BF-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE%E0%A4%8F%E0%A4%81/) | hi | 11 | 0% → 0% | official_html (11) |
+| [src_scholarship_list_hi](https://depwd.gov.in/%E0%A4%9B%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%B5%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BF/) | hi | 1 | 100% → 100% | official_html (1) |
+| [src_adip_devices_hi](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/07/20240710251598775.pdf) | en | 103 | 98% → 100% | ocr_300_psm6 (2), pdf_text (101) |
+| [src_adip_news_hi](https://cdnbbsr.s3waas.gov.in/s3466accbac9a66b805ba50e42ad715740/uploads/2026/10/20261001516058561.pdf) | hi | 1 | 100% → 100% | official_html (1) |
+| [src_adip_kit_hi](https://cdnbbsr.s3waas.gov.in/s33baa271bc35fe054c86928f7016e8ae6/uploads/2025/02/202502111467114957.pdf) | hi | 1 | 100% → 100% | pdf_text (1) |
+| [src_scholarship_merged_hi](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/10/20231020717585940.pdf) | hi | 56 | 0% → 96% | pdf_text (2), ocr_300_psm6 (53), pdfminer (1) |
+| [src_scholarship_umbrella_hi](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/10/202406271062600308.pdf) | hi | 67 | 0% → 99% | pdf_text (1), ocr_300_psm6 (64), pdfminer (2) |
+| [src_scholarship_intro](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311281398311524.pdf) | en | 51 | 100% → 100% | pdf_text (51) |
+| [src_scholarship_years_summary](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/07/20240702579676785.pdf) | en | 8 | 100% → 100% | pdf_text (8) |
+| [src_nsap_pib_hindi](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2326687&lang=2&reg=48) | hi | 2 | 50% → 50% | official_html (2) |
+| [src_nsap_hindi_cabinet](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323336&lang=1&reg=48) | hi | 1 | 100% → 100% | official_html (1) |
+| [src_nsap_hindi_background](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=155929&lang=2&reg=3) | hi | 3 | 33% → 33% | official_html (3) |
+| [src_nsap_eligibility_historical](https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=90833) | en | 1 | 100% → 100% | official_html (1) |
+| [src_udid_assessment_2026](https://egazette.gov.in/WriteReadData/2026/278066.pdf) | en | 370 | 36% → 69% | ocr_300_psm6 (119), pdf_text (248), mupdf_ligatures (3) |
+| [src_udid_assessment_2024_mirror](https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2024/08/20240830222289752.pdf) | en | 78 | 96% → 96% | pdf_text (78) |
+| [src_nsap_eligibility_2025](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2210378&lang=1&reg=1) | en | 2 | 50% → 50% | official_html (2) |
+| [src_nsap_process](https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=112396) | en | 1 | 100% → 100% | official_html (1) |
+| [src_nsap_om_2011](https://cdnbbsr.s3waas.gov.in/s357bafb2c2dfeefba931bb03a835b1fa9/uploads/2025/02/20250204129200061.pdf) | en | 1 | 100% → 100% | pdf_text (1) |
+| [src_nsap_cabinet_full](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323266&lang=1&reg=48) | en | 1 | 100% → 100% | official_html (1) |
+| [src_adip_notices_8057598525](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311092094557646.pdf) | en | 1 | 100% → 100% | pdf_text (1) |
+| [src_adip_notices_9cd5b7d61f](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/03/202403071770806875.pdf) | en | 1 | 100% → 100% | pdf_text (1) |
+| [src_adip_notices_e44c3beefa](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2025/12/20251209381487630.pdf) | en | 1 | 100% → 100% | pdf_text (1) |
+| [src_adip_notices_5cbd39366f](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/20240628430961117.pdf) | en | 5 | 40% → 80% | ocr_300_psm6 (2), pdf_text (3) |
+| [src_adip_notices_a3342fe024](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/07/202512092129496533.pdf) | en | 1 | 100% → 100% | pdf_text (1) |
+| [src_alimco_product_list_e63486615c](https://alimco.in/WriteReadData/UserFiles/file/10YearsSW6A.pdf) | en | 1 | 0% → 0% | pdf_text (1) |
+| [src_scholarship_list_9ba7ba79ff](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2025/02/202502251897593811.pdf) | en | 2 | 100% → 100% | pdf_text (2) |
+| [src_scholarship_list_a9834b329b](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/09/20240924971476317.pdf) | en | 20 | 100% → 100% | pdf_text (20) |
+| [src_scholarship_list_0402a92674](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/08/202408011781047785.pdf) | en | 11 | 100% → 100% | pdf_text (11) |
+| [src_scholarship_list_hi_2f77a64420](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2025/12/202512222046330396.pdf) | hi | 7 | 0% → 100% | ocr_300_psm6 (7) |
+| [src_scholarship_list_hi_3af1792b3b](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2025/12/202512161304541082.pdf) | hi | 8 | 0% → 100% | ocr_300_psm6 (8) |
+| [src_scholarship_list_hi_ff189b63a2](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2025/12/202512161236975896.pdf) | hi | 1 | 0% → 100% | ocr_300_psm6 (1) |
+| [src_scholarship_list_hi_75fdd5dd24](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/08/202408291294666205.pdf) | hi | 14 | 36% → 100% | ocr_300_psm6 (9), pdf_text (5) |
+| [src_scholarship_list_hi_61a0d5334b](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/02/202406271189878154.pdf) | hi | 16 | 62% → 100% | ocr_300_psm6 (5), pdf_text (10), mupdf_ligatures (1) |
+| [src_scholarship_list_hi_a8e35b2876](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/01/20240129308062595.pdf) | hi | 2 | 0% → 100% | ocr_300_psm6 (1), pdfminer (1) |
+| [src_yavatmal_disabled_farm](https://zpyavatmal.gov.in/en/scheme/social-welfare/) | en | 1 | 0% → 0% | official_html (1) |
+| [src_rpwd_rules](https://depwd.gov.in/en/rules-regulations/) | en | 6 | 83% → 83% | official_html (6) |
+| [src_rpwd_rules_2024](https://depwd.gov.in/en/the-rights-of-persons-with-disabilities-amendment-rules-2024/) | en | 1 | 100% → 100% | official_html (1) |
+| [src_ccpd_faq](https://ccpd.nic.in/faqs/) | en | 2 | 50% → 50% | official_html (2) |
+| [src_ccpd_portal](https://ccpd.nic.in/) | en | 13 | 85% → 85% | official_html (13) |
+| [src_ccpd_complaints](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2026/03/20260318937437154.pdf) | en | 18 | 94% → 94% | pdf_text (18) |
+| [src_depwd_grievance](https://depwd.gov.in/en/public-grievance/) | en | 3 | 67% → 67% | official_html (3) |
+| [src_rpwd_access_education](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202410102111550415.pdf) | en | 228 | 46% → 86% | ocr_300_psm6 (82), pdf_text (139), pdfminer (7) |
+| [src_rpwd_access_rail](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/03/20240319927986249.pdf) | en | 54 | 41% → 70% | ocr_300_psm6 (16), pdf_text (38) |
+| [src_rpwd_access_rural](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311301414819462.pdf) | en | 35 | 43% → 94% | ocr_300_psm6 (18), pdf_text (17) |
+| [src_rpwd_access_health](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311291347281424.pdf) | en | 72 | 44% → 99% | ocr_300_psm6 (39), pdf_text (33) |
+| [src_rpwd_access_bus](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311301582343149.pdf) | en | 232 | 81% → 92% | ocr_300_psm6 (23), pdfminer (1), pdf_text (208) |
+| [src_rpwd_act_cdn](https://cdnbbsr.s3waas.gov.in/s357fbe8231f31f7d3a4a659e37521fb74/uploads/2025/03/20250326965690173.pdf) | en | 35 | 100% → 100% | pdf_text (35) |
+| [src_rpwd_rules_gazette](https://cdnbbsr.s3waas.gov.in/s395192c98732387165bf8e396c0f2dad2/uploads/2023/04/2023040646.pdf) | en | 21 | 95% → 95% | pdf_text (21) |
+| [src_rpwd_access_water](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/01/20240131517680300.pdf) | en | 33 | 42% → 97% | ocr_300_psm6 (18), pdf_text (15) |
+| [src_rpwd_access_sports](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/20231129537749278.pdf) | en | 43 | 95% → 100% | ocr_300_psm6 (2), pdf_text (41) |
+| [src_rpwd_access_culture](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311291184530998.pdf) | en | 24 | 96% → 100% | ocr_300_psm6 (1), pdf_text (23) |
+| [src_rpwd_access_ict](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311291533057741.pdf) | en | 171 | 83% → 84% | ocr_300_psm6 (2), pdf_text (169) |
+| [src_rpwd_handbook](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/09/20240930824409118.pdf) | en | 68 | 94% → 94% | pdf_text (68) |
+| [src_ccpd_portal_4f24f0bd15](https://ccpd.nic.in/circular-no-cc-1102241-7-2026-dated-01-06-2026/) | en | 2 | 50% → 50% | official_html (2) |
+| [src_od_complaint](https://sambalpur.odisha.gov.in/en/more/serviceshow-file-complain-disability-commission-0) | en | 3 | 67% → 67% | official_html (3) |
+| [src_od_rti_districts](https://rtiodisha.gov.in/Departments/84) | en | 1 | 100% → 100% | official_html (1) |
+| [src_od_sambalpur_bus](https://sambalpur.odisha.gov.in/en) | en | 3 | 67% → 67% | official_html (3) |
+| [src_od_gajapati](https://gajapati.odisha.gov.in/en/departments/district-social-security-office) | en | 5 | 100% → 100% | official_html (5) |
+| [src_od_banishree_cdn](https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2024/07/202407262136457009.pdf) | en | 1 | 100% → 100% | official_html (1) |
+| [src_od_bbsa_cdn](https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2024/07/20240702790647866.pdf) | en | 4 | 100% → 100% | official_html (4) |
+| [src_od_madhu_cdn](https://cdnbbsr.s3waas.gov.in/s384ddfb34126fc3a48ee38d7044e87276/uploads/2023/08/202308181215716897.pdf) | en | 8 | 100% → 100% | pdf_text (8) |
+| [src_od_benchmark_rights](https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2024/07/202407021451874557.pdf) | en | 2 | 100% → 100% | official_html (2) |
+| [src_od_marriage_bhadrak_form](https://bhadrak.odisha.gov.in/sites/default/files/2023-06/2018032685.pdf) | en | 5 | 0% → 0% | pdf_text (5) |
+| [src_od_igndps_or_form](https://bhadrak.odisha.gov.in/sites/default/files/2023-06/2018032658.pdf) | or | 2 | 0% → 0% | pdf_text (2) |
+| [src_od_mbpy_or_form](https://bhadrak.odisha.gov.in/sites/default/files/2023-06/2018032655.pdf) | or | 2 | 0% → 0% | pdf_text (2) |
+| [src_od_banishree_or_form](https://bhadrak.odisha.gov.in/sites/default/files/2023-06/2018032610.pdf) | en | 2 | 0% → 0% | pdf_text (2) |
+| [src_od_disability_scholarship_or_form](https://bhadrak.odisha.gov.in/sites/default/files/2023-06/2018032695.pdf) | en | 2 | 0% → 0% | pdf_text (2) |
+| [src_od_bhadrak_forms](https://bhadrak.odisha.gov.in/or/more/form) | or | 2 | 100% → 100% | official_html (2) |
+| [src_ddrs](https://depwd.gov.in/en/ddrs/) | en | 3 | 100% → 100% | official_html (3) |
+| [src_sipda](https://depwd.gov.in/en/sipda/) | en | 2 | 50% → 50% | official_html (2) |
+| [src_top_class_fellowship](https://depwd.gov.in/en/scholarship-top-class-fellowship/) | en | 9 | 89% → 89% | official_html (9) |
+| [src_ndfdc](https://depwd.gov.in/en/organization/national-divyangjan-finance-and-development-corporation/) | en | 1 | 100% → 100% | official_html (1) |
+| [src_railway_concession](https://scr.indianrailways.gov.in/ministry/our-division/preview/1655) | en | 1 | 100% → 100% | official_html (1) |
+| [src_niramaya](https://cdnbbsr.s3waas.gov.in/s3300891a62162b960cf02ce3827bb363c/uploads/2025/12/202512191727137408.pdf) | en | 9 | 89% → 89% | pdf_text (9) |
+| [src_alimco_distribution](https://alimco.in/) | en | 18 | 67% → 67% | official_html (18) |
+| [src_depwd_materials](https://depwd.gov.in/en/dalm-project-2/) | en | 9 | 67% → 67% | official_html (9) |
+| [src_depwd_fund](https://depwd.gov.in/en/national-fund-for-persons-with-disabilities/) | en | 8 | 62% → 62% | official_html (8) |
+| [src_ddrs_guidelines](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/09/202410081280011808.pdf) | en | 137 | 99% → 99% | pdf_text (137) |
+| [src_sipda_cdn](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2026/10/20261023906437871.pdf) | en | 1 | 100% → 100% | pdf_text (1) |
+| [src_dalm_cdn](https://cdnbbsr.s3waas.gov.in/s36ee69d3769e832ec77c9584e0b7ba112/uploads/2026/08/20260831678048704.pdf) | en | 21 | 100% → 100% | pdf_text (21) |
+| [src_ddrc_guidelines](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2026/04/20260401316377355.pdf) | en | 96 | 95% → 95% | pdf_text (96) |
+| [src_ag_pk_portal](https://pmkisan.gov.in/) | en | 2 | 100% → 100% | official_html (2) |
+| [src_ag_pk_rules](https://pmkisan.gov.in/Documents/RevisedPM-KISANOperationalGuidelines%28English%29.pdf) | en | 12 | 100% → 100% | pdf_text (12) |
+| [src_ag_pk_status](https://pmkisan.gov.in/BeneficiaryStatus_New.aspx) | en | 4 | 50% → 50% | official_html (4) |
+| [src_ag_pk_help](https://pmkisan.gov.in/Grievance.aspx) | en | 1 | 100% → 100% | official_html (1) |
+| [src_ag_pk_hi_note](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/aug/doc202581597301.pdf) | hi | 8 | 88% → 88% | pdf_text (8) |
+| [src_ag_pk_hi_operations](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/aug/doc2025811604601.pdf) | hi | 11 | 91% → 100% | pdf_text (10), ocr_300_psm6 (1) |
+| [src_ag_pk_en_note](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/feb/doc2025217504301.pdf) | en | 7 | 86% → 86% | pdf_text (7) |
+| [src_ag_pk_release_hi](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2250290&lang=2&reg=48) | hi | 2 | 100% → 100% | official_html (2) |
+| [src_ag_fb_rules](https://pmfby.gov.in/pdf/Revised_Operational_Guidelines.pdf) | en | 99 | 100% → 100% | pdf_text (99) |
+| [src_ag_fb_pib](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2197713&lang=1&reg=3) | en | 1 | 100% → 100% | official_html (1) |
+| [src_ag_fb_pib_hi](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2197713&lang=2&reg=48) | en | 1 | 100% → 100% | official_html (1) |
+| [src_ag_fb_pib_hi2](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1548123&lang=2&reg=48) | hi | 1 | 100% → 100% | official_html (1) |
+| [src_ag_kcc_hi](https://chdanimalhusbandry.gov.in/pdf/KCC%20guidelines.pdf) | en | 23 | 100% → 100% | pdf_text (23) |
+| [src_ag_kcc_rajasthan](https://rajkisan.rajasthan.gov.in/WebsiteNew/kcc.html) | hi | 7 | 71% → 71% | official_html (7) |
+| [src_ag_kcc_pib](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=157771&id=157771&lang=2&reg=48) | en | 3 | 33% → 33% | official_html (3) |
+| [src_ag_kcc_pib_hi](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2330416&lang=2&reg=48) | hi | 2 | 50% → 50% | official_html (2) |
+| [src_ag_kcc_pib_en](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238004&lang=1&reg=3) | en | 2 | 50% → 50% | official_html (2) |
+| [src_ag_kmy_hi](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2053142&lang=2&noshow=1&reg=3) | en | 1 | 100% → 100% | official_html (1) |
+| [src_ag_kmy_pib](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2132139&lang=1&reg=46) | en | 1 | 100% → 100% | official_html (1) |
+| [src_ag_kmy_mp](https://cmhelpline.mp.gov.in/KnowYourEntitleDetail.aspx?Schemeid=914&pointvalue=5&status=BySchemeFor) | hi | 1 | 100% → 100% | official_html (1) |
+| [src_ag_fb_rules_current_mh](https://krishi.maharashtra.gov.in/Site/Upload/GR/OG%20titled%20as%20Operational%20Guidelines%20Kharif%2023%20for%20the%20implementation%20of%20PMFBY%20and%20RWBCIS%20From%20Kharif%202023%20onwards-reg%20%282%29.pdf) | en | 190 | 100% → 100% | pdf_text (190) |
+| [src_ag_fb_native_hi_more](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=158966&lang=2&reg=48) | en | 3 | 33% → 33% | official_html (3) |
+| [src_ag_kcc_hindi_release](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2237736&lang=2&reg=48) | en | 1 | 100% → 100% | official_html (1) |
+| [src_ag_pk_registration](https://www.pmkisan.gov.in/RegistrationFormupdated.aspx) | en | 3 | 100% → 100% | official_html (3) |
+| [src_ag_kmy_rules](https://pmkisan.gov.in/Documents/PM-KMY%20-%20Operational%20Guidelines.pdf) | en | 33 | 94% → 100% | pdf_text (31), ocr_300_psm6 (2) |
+| [src_ag_kmy_salient](https://pmkisan.gov.in/Documents/PM-KMY%20-%20Salient%20Features.pdf) | en | 5 | 60% → 100% | pdf_text (3), ocr_300_psm6 (1), mupdf_ligatures (1) |
+| [src_ag_kmy_pib_guide](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/sep/doc202499390501.pdf) | en | 5 | 80% → 80% | pdf_text (5) |
+| [src_ag_kmy_pib_recent](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=159959&lang=1&reg=48) | en | 3 | 33% → 33% | official_html (3) |
+| [src_ag_kmy_pib_recent_hi](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2309204&lang=2&reg=48) | en | 2 | 50% → 50% | official_html (2) |
+| [src_ag_kmy_pib_hi_mar](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026327834701.pdf) | hi | 18 | 44% → 89% | mupdf_ligatures (8), pdf_text (10) |
+| [src_ag_kmy_release_hi_2](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2309450&lang=2&reg=6) | hi | 2 | 50% → 50% | official_html (2) |
+| [src_ag_pk_pib_recent](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=157883&lang=1&reg=46) | hi | 3 | 33% → 33% | official_html (3) |
+| [src_ag_pk_hi_payments](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026319830101.pdf) | hi | 8 | 88% → 100% | pdf_text (7), ocr_300_psm6 (1) |
+| [src_ag_pk_hi_brief](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251120700501.pdf) | hi | 11 | 9% → 91% | mupdf_ligatures (2), ocr_300_psm6 (7), pdf_text (2) |
+| [src_ag_pk_local_languages](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298045&lang=38&reg=40) | hi | 1 | 100% → 100% | official_html (1) |
+| [src_ag_fb_hi_note](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=157951&lang=2&reg=48) | hi | 3 | 33% → 33% | official_html (3) |
+| [src_ag_fb_hi_rules](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2035140&lang=2&reg=48) | hi | 2 | 100% → 100% | official_html (2) |
+| [src_ag_fb_kharif_2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2191224&lang=1&reg=3) | en | 2 | 100% → 100% | official_html (2) |
+| [src_ag_fb_pib_2026_hi](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2304549&lang=2&reg=48) | en | 2 | 50% → 50% | official_html (2) |
+| [src_ag_fb_pib_2026](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=159760&id=159760&lang=1&reg=3) | en | 3 | 33% → 33% | official_html (3) |
+| [src_ag_rwbcis_2026_pib](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2289028&lang=1&reg=3) | en | 1 | 100% → 100% | official_html (1) |
+| [src_ag_pk_odia_pib](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=156164&id=156164&lang=2&reg=48) | or | 3 | 33% → 33% | official_html (3) |
+| [src_ag_kmy_manage](https://www.manage.gov.in/fpoacademy/CGSchemes/PM%20Kisan%20Man%20dhan%20Yojana.pdf) | en | 4 | 100% → 100% | pdf_text (4) |
+| [src_ag_odcm_portal](https://cmkisan.odisha.gov.in/) | en | 1 | 100% → 100% | official_html (1) |
+| [src_ag_odcm_rules](https://cmkisan.odisha.gov.in/pdf/CM-KISAN-Guideline.pdf) | en | 5 | 100% → 100% | pdf_text (5) |
+| [src_ag_odcm_inclusion](https://cmkisan.odisha.gov.in/pdf/InclusionOfCm-Scheme.pdf) | en | 2 | 100% → 100% | pdf_text (2) |
+| [src_ag_odcm_faq](https://cmkisan.odisha.gov.in/faq.html) | en | 1 | 100% → 100% | official_html (1) |
+| [src_ag_odcm_gazette](https://egazette.odisha.gov.in/extraordinary_archival_dept/79/11) | en | 7 | 43% → 43% | official_html (7) |
+| [src_ag_od_statistics](https://des.odisha.gov.in/od/pages/agriculture-statistics) | or | 4 | 100% → 100% | official_html (4) |
+| [src_ag_rwbcis_current_portal](https://pmfby.gov.in/pdf/RWBCIS_Revised_Guidelines_1.pdf) | en | 19 | 100% → 100% | pdf_text (19) |
+| [src_ag_cmkisan_latest_od](https://cm.odisha.gov.in/or/latest-news/41-lakasarau-adhaika-caasai-paraibaaranakau-mailailaa-saiema-kaisaanara-panacama) | or | 4 | 100% → 100% | official_html (4) |
+| [src_ag_yavatmal_disabled_farm](https://zpyavatmal.gov.in/en/scheme/social-welfare/) | en | 1 | 0% → 0% | official_html (1) |
+| [src_ag_od_units](https://www.lbsnaa.gov.in/pdfs/1770357039_Glossary%20of%20Revenue%20Terms.pdf) | en | 8 | 12% → 12% | pdf_text (8) |
+| [src_ag_od_demarcation](https://odisharevenueservices.nic.in/Doc/Procedure%20to%20apply%20for%20demarcation%20of%20%20land_Private%20Individual.pdf) | en | 8 | 88% → 88% | pdf_text (8) |
+| [src_ag_pdm_rules](https://horticulture.bihar.gov.in/HORTMIS/PMKSY/Documents/Revised_PDMC_Operational_Guidelines2023.pdf) | en | 23 | 100% → 100% | pdf_text (23) |
+| [src_ag_pdm_prior](https://pmksy.gov.in/microirrigation/Archive/Revised%20PDMC%20GL%202021.pdf) | en | 23 | 96% → 96% | pdf_text (23) |
+| [src_ag_kusum_rules](https://cdnbbsr.s3waas.gov.in/s3716e1b8c6cd17b771da77391355749f3/uploads/2024/01/20240118413909461.pdf) | en | 73 | 100% → 100% | pdf_text (73) |
+| [src_ag_smam_gov_archive](https://samarth.powermin.gov.in/content/policies/6190b6bb-00a7-4c4e-bd54-e34e6b0ca1a1.pdf) | en | 90 | 100% → 100% | pdf_text (90) |
+| [src_ag_smam_uk](https://agriculture.uk.gov.in/scheme/sub-mission-on-agriculture-mechanization-smam/) | en | 6 | 33% → 33% | official_html (6) |
+| [src_ag_enam_registration](https://enam.gov.in/resources/registration-guideline) | en | 8 | 75% → 75% | official_html (8) |
+| [src_ag_od_dist_ag](https://malkangiri.odisha.gov.in/en/departments/agriculture) | en | 17 | 53% → 53% | official_html (17) |
+| [src_ag_soil_rules](https://soilhealth.dac.gov.in/files/FAQ_Final_English.pdf) | en | 2 | 100% → 100% | pdf_text (2) |
+| [src_ag_soil_manual](https://soilhealth.dac.gov.in/files/Manual/Updated_140723FinalDraftManualClasses6_8.pdf) | en | 31 | 90% → 90% | pdf_text (31) |
+| [src_ag_soil_portal](https://ies.gov.in/arthapedia/concept/soil-health-card-shc) | en | 8 | 88% → 88% | official_html (8) |
+| [src_ag_smam_pib](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297647&lang=1&reg=48) | en | 1 | 100% → 100% | official_html (1) |
+| [src_ag_pmmsy_revisions](https://www.dof.gov.in/static/uploads/2025/08/52d7d3eb0bb1c9c4edc98f4bb1831ffd.pdf) | en | 6 | 100% → 100% | pdf_text (6) |
+| [src_ag_pkvy_pib_active](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294368&lang=1&reg=1) | en | 1 | 100% → 100% | official_html (1) |
+| [src_ag_pkvy_regenerative](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=159690&lang=1&reg=3) | en | 2 | 50% → 50% | official_html (2) |
+| [src_ag_units_uttarakhand](https://uaoa.gov.in/sites/default/files/2025-09/Revenue%20Records%20and%20Arrangement%20of%20Holdings.pdf) | en | 1 | 0% → 0% | pdf_text (1) |
+| [src_ag_units_mdds](https://docs.apisetu.gov.in/document-central/mdds/Annexure.html) | en | 1 | 0% → 0% | official_html (1) |
+| [src_ag_kusum_extension_2026](https://apipmk.mnre.gov.in/api/Master_Document_Landing/SliderImage?docid=208&docspid=41) | en | 1 | 100% → 100% | pdf_text (1) |
+| [src_ag_pmmsy_august_2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297706&lang=1&reg=3) | en | 1 | 100% → 100% | official_html (1) |
+| [src_ag_pmmsy_july_2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290431&lang=1&reg=22) | en | 1 | 100% → 100% | official_html (1) |
+| [src_ag_pdm_puducherry](https://styandptg.py.gov.in/2025/MARCH/EXTRAORDINARYPART-II/1/18-PART-II%20dated%2019-03-2025.pdf) | en | 11 | 100% → 100% | pdf_text (11) |
+| [src_ag_pdm_mh](https://mahadbt.maharashtra.gov.in/Farmer/SchemeData/SchemeData?str=E9DDFA703C38E51AC7B56240D6D84F28) | en | 15 | 40% → 40% | official_html (15) |
+| [src_ag_pdm_manage](https://www.manage.gov.in/fpoacademy/CGSchemes/PMKSY.pdf) | en | 5 | 100% → 100% | pdf_text (5) |
+| [src_ag_pkvy_sikkim](https://agri.sikkim.gov.in/Scheme/AgriSchemeDetail?SchemeID=9) | en | 2 | 100% → 100% | official_html (2) |
+| [src_ag_pkvy_faq_pib](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=4&NoteId=155374&reg=48&lang=2) | en | 2 | 50% → 50% | official_html (2) |
+| [src_ag_pkvy_implementation_pib](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2099756&lang=1&reg=3) | en | 1 | 100% → 100% | official_html (1) |
+| [src_ag_enam_farmers_faq](https://enam.gov.in/stakeholders-Involved/farmers) | en | 10 | 80% → 80% | official_html (10) |
+| [src_ag_enam_functions_2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2225985&lang=1&reg=3) | en | 1 | 100% → 100% | official_html (1) |
+| [src_ag_enam_elearning](https://elearning.enam.gov.in/local/staticpage/view.php?page=guest) | en | 13 | 92% → 92% | official_html (13) |
+| [src_ag_sdrf_rules](https://mha.gov.in/files/policies_guidelines_document/DMGuideline_20082024.pdf) | en | 44 | 61% → 61% | pdf_text (44) |
+
+## Unusable page text
+
+- [src_adip_hi_html_p0001](https://depwd.gov.in/adip-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE/) · too_short
+- [src_adip_hi_orders_p0001](https://depwd.gov.in/%E0%A4%8F%E0%A4%A1%E0%A4%BF%E0%A4%AA/) · too_short
+- [src_nsap_nagaland_oct_2014_p0001](https://dsw.nagaland.gov.in/wp-content/uploads/2015/11/nsap_guidelines_oct2014.pdf#page=1) · too_short
+- [src_nsap_nagaland_oct_2014_p0002](https://dsw.nagaland.gov.in/wp-content/uploads/2015/11/nsap_guidelines_oct2014.pdf#page=2) · No source extraction passed the Indic quality gate
+- [src_nsap_nagaland_oct_2014_p0045](https://dsw.nagaland.gov.in/wp-content/uploads/2015/11/nsap_guidelines_oct2014.pdf#page=45) · low_letter_density, too_many_long_tokens
+- [src_nsap_nagaland_oct_2014_p0046](https://dsw.nagaland.gov.in/wp-content/uploads/2015/11/nsap_guidelines_oct2014.pdf#page=46) · low_letter_density
+- [src_nsap_nagaland_oct_2014_p0047](https://dsw.nagaland.gov.in/wp-content/uploads/2015/11/nsap_guidelines_oct2014.pdf#page=47) · low_letter_density, too_many_long_tokens
+- [src_nsap_nagaland_oct_2014_p0048](https://dsw.nagaland.gov.in/wp-content/uploads/2015/11/nsap_guidelines_oct2014.pdf#page=48) · low_letter_density, too_many_long_tokens
+- [src_nsap_nagaland_oct_2014_p0049](https://dsw.nagaland.gov.in/wp-content/uploads/2015/11/nsap_guidelines_oct2014.pdf#page=49) · low_letter_density
+- [src_nsap_nagaland_oct_2014_p0050](https://dsw.nagaland.gov.in/wp-content/uploads/2015/11/nsap_guidelines_oct2014.pdf#page=50) · low_letter_density, too_many_long_tokens
+- [src_nsap_nagaland_oct_2014_p0051](https://dsw.nagaland.gov.in/wp-content/uploads/2015/11/nsap_guidelines_oct2014.pdf#page=51) · low_letter_density
+- [src_adip_hindi_pib_overview_p0004](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/sep/doc2024930405901.pdf#page=4) · No source extraction passed the Indic quality gate
+- [src_adip_hindi_pib_overview_p0007](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/sep/doc2024930405901.pdf#page=7) · low_script_token_share, too_many_long_tokens
+- [src_adip_hindi_pib_latest_p0011](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc2025122714001.pdf#page=11) · low_script_token_share, too_many_long_tokens
+- [src_adip_hindi_pib_latest_p0012](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc2025122714001.pdf#page=12) · No source extraction passed the Indic quality gate
+- [src_nsap_cabinet_odia_pib_p0001](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323552&lang=2&reg=48#Titleh2) · too_short
+- [src_udid_scheme_p0001](https://depwd.gov.in/en/udid-scheme/) · too_short
+- [src_adip_scheme_p0001](https://depwd.gov.in/en/adip-scheme/) · too_short
+- [src_adip_notices_p0001](https://depwd.gov.in/en/adip/) · too_short
+- [src_alimco_product_list_p0001](https://alimco.in/content/862_1_Product%20List) · too_short
+- [src_alimco_faq_p0001](https://alimco.in/content/5231_1_FAQ) · too_short
+- [src_nsap_pib_p0001](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2326529&lang=1&reg=3#Titleh2) · too_short
+- [src_nsap_pib_hi_p0001](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2326529&lang=2&reg=3#Titleh2) · too_short, low_script_token_share
+- [src_post_matric_p0001](https://depwd.gov.in/en/scholarship-post-matric/) · too_short
+- [src_scholarship_nsp_p0001](https://scholarships.gov.in/) · too_short
+- [src_scholarship_nsp_p0002](https://scholarships.gov.in/) · too_short
+- [src_scholarship_nsp_p0003](https://scholarships.gov.in/) · too_short
+- [src_scholarship_nsp_p0004](https://scholarships.gov.in/) · too_short
+- [src_scholarship_nsp_p0005](https://scholarships.gov.in/) · too_short
+- [src_scholarship_nsp_list_p0001](https://scholarships.gov.in/All-Scholarships.action) · too_short
+- [src_scholarship_nsp_list_p0004](https://scholarships.gov.in/All-Scholarships.action) · too_short
+- [src_scholarship_nsp_list_p0010](https://scholarships.gov.in/All-Scholarships.action) · too_short
+- [src_scholarship_nsp_list_p0011](https://scholarships.gov.in/All-Scholarships.action) · too_short
+- [src_scholarship_nsp_list_p0012](https://scholarships.gov.in/All-Scholarships.action) · too_short
+- [src_scholarship_nsp_list_p0017](https://scholarships.gov.in/All-Scholarships.action) · too_short
+- [src_scholarship_nsp_list_p0019](https://scholarships.gov.in/All-Scholarships.action) · too_short
+- [src_scholarship_nsp_list_p0020](https://scholarships.gov.in/All-Scholarships.action) · too_short
+- [src_scholarship_nsp_list_p0021](https://scholarships.gov.in/All-Scholarships.action) · too_short
+- [src_scholarship_nsp_list_p0022](https://scholarships.gov.in/All-Scholarships.action) · too_short
+- [src_scholarship_nsp_list_p0025](https://scholarships.gov.in/All-Scholarships.action) · too_short
+- [src_scholarship_nsp_list_p0026](https://scholarships.gov.in/All-Scholarships.action) · too_short
+- [src_scholarship_nsp_list_p0028](https://scholarships.gov.in/All-Scholarships.action) · too_short
+- [src_scholarship_nsp_list_p0032](https://scholarships.gov.in/All-Scholarships.action) · too_short
+- [src_scholarship_nsp_registration_p0001](https://depwd.gov.in/en/national-scholarship-portal-is-now-open-for-students/) · too_short
+- [src_udid_rules_2024_p0010](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/10/20241023621746570.pdf#page=10) · low_script_token_share
+- [src_udid_aadhaar_notice_c_p0003](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/03/202403191325681383.pdf#page=3) · low_script_token_share
+- [src_adip_device_schedule_p0004](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/07/20240806576348753.pdf#page=4) · low_script_token_share
+- [src_adip_device_schedule_p0005](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/07/20240806576348753.pdf#page=5) · low_script_token_share
+- [src_adip_device_schedule_p0014](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/07/20240806576348753.pdf#page=14) · low_script_token_share
+- [src_adip_device_schedule_p0019](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/07/20240806576348753.pdf#page=19) · low_script_token_share
+- [src_adip_device_schedule_p0020](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/07/20240806576348753.pdf#page=20) · low_script_token_share
+- [src_adip_device_schedule_p0021](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/07/20240806576348753.pdf#page=21) · low_script_token_share
+- [src_adip_device_schedule_p0022](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/07/20240806576348753.pdf#page=22) · low_script_token_share
+- [src_adip_device_schedule_p0055](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/07/20240806576348753.pdf#page=55) · low_script_token_share
+- [src_adip_device_schedule_p0057](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/07/20240806576348753.pdf#page=57) · low_script_token_share
+- [src_adip_device_schedule_p0058](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/07/20240806576348753.pdf#page=58) · low_script_token_share
+- [src_adip_device_schedule_p0059](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/07/20240806576348753.pdf#page=59) · low_script_token_share
+- [src_adip_device_schedule_p0060](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/07/20240806576348753.pdf#page=60) · low_script_token_share
+- [src_adip_device_schedule_p0061](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/07/20240806576348753.pdf#page=61) · low_script_token_share
+- [src_adip_device_schedule_p0063](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/07/20240806576348753.pdf#page=63) · low_script_token_share
+- [src_adip_aadhaar_children_p0003](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202406281912344122.pdf#page=3) · low_script_token_share
+- [src_scholarship_aadhaar_kids_p0004](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/20240627464634976.pdf#page=4) · low_script_token_share
+- [src_scholarship_aadhaar_adults_p0004](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202406271755784991.pdf#page=4) · low_script_token_share
+- [src_udid_scheme_hi_p0001](https://depwd.gov.in/udid-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE/) · too_short
+- [src_pre_matric_hi_p0001](https://depwd.gov.in/%E0%A4%A6%E0%A4%BF%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%82%E0%A4%97-%E0%A4%9B%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%8B%E0%A4%82-%E0%A4%95%E0%A5%87-%E0%A4%B2%E0%A4%BF%E0%A4%8F-%E0%A4%AA/) · too_short
+- [src_scholarships_hi_p0001](https://depwd.gov.in/%E0%A4%9B%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%B5%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BF-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE%E0%A4%8F%E0%A4%81/) · too_short
+- [src_scholarships_hi_p0002](https://depwd.gov.in/%E0%A4%9B%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%B5%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BF-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE%E0%A4%8F%E0%A4%81/) · too_short
+- [src_scholarships_hi_p0003](https://depwd.gov.in/%E0%A4%9B%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%B5%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BF-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE%E0%A4%8F%E0%A4%81/) · too_short
+- [src_scholarships_hi_p0004](https://depwd.gov.in/%E0%A4%9B%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%B5%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BF-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE%E0%A4%8F%E0%A4%81/) · too_short
+- [src_scholarships_hi_p0005](https://depwd.gov.in/%E0%A4%9B%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%B5%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BF-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE%E0%A4%8F%E0%A4%81/) · too_short
+- [src_scholarships_hi_p0006](https://depwd.gov.in/%E0%A4%9B%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%B5%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BF-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE%E0%A4%8F%E0%A4%81/) · too_short
+- [src_scholarships_hi_p0007](https://depwd.gov.in/%E0%A4%9B%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%B5%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BF-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE%E0%A4%8F%E0%A4%81/) · too_short
+- [src_scholarships_hi_p0008](https://depwd.gov.in/%E0%A4%9B%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%B5%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BF-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE%E0%A4%8F%E0%A4%81/) · too_short
+- [src_scholarships_hi_p0009](https://depwd.gov.in/%E0%A4%9B%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%B5%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BF-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE%E0%A4%8F%E0%A4%81/) · too_short
+- [src_scholarships_hi_p0010](https://depwd.gov.in/%E0%A4%9B%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%B5%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BF-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE%E0%A4%8F%E0%A4%81/) · too_short
+- [src_scholarships_hi_p0011](https://depwd.gov.in/%E0%A4%9B%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%B5%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BF-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE%E0%A4%8F%E0%A4%81/) · too_short
+- [src_scholarship_merged_hi_p0001](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/10/20231020717585940.pdf#page=1) · No source extraction passed the Indic quality gate
+- [src_scholarship_merged_hi_p0002](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/10/20231020717585940.pdf#page=2) · No source extraction passed the Indic quality gate
+- [src_scholarship_umbrella_hi_p0001](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/10/202406271062600308.pdf#page=1) · No source extraction passed the Indic quality gate
+- [src_nsap_pib_hindi_p0001](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2326687&lang=2&reg=48#Titleh2) · too_short
+- [src_nsap_hindi_background_p0001](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=155929&lang=2&reg=3) · too_short, low_script_token_share
+- [src_nsap_hindi_background_p0002](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=155929&lang=2&reg=3) · too_short
+- [src_udid_assessment_2026_p0048](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=48) · No source extraction passed the Indic quality gate
+- [src_udid_assessment_2026_p0052](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=52) · low_letter_density, low_script_token_share
+- [src_udid_assessment_2026_p0115](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=115) · No source extraction passed the Indic quality gate
+- [src_udid_assessment_2026_p0120](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=120) · low_script_token_share
+- [src_udid_assessment_2026_p0121](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=121) · too_short
+- [src_udid_assessment_2026_p0123](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=123) · too_short
+- [src_udid_assessment_2026_p0124](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=124) · No source extraction passed the Indic quality gate
+- [src_udid_assessment_2026_p0125](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=125) · too_short
+- [src_udid_assessment_2026_p0126](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=126) · No source extraction passed the Indic quality gate
+- [src_udid_assessment_2026_p0127](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=127) · too_short
+- [src_udid_assessment_2026_p0128](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=128) · No source extraction passed the Indic quality gate
+- [src_udid_assessment_2026_p0129](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=129) · too_short
+- [src_udid_assessment_2026_p0130](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=130) · No source extraction passed the Indic quality gate
+- [src_udid_assessment_2026_p0131](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=131) · too_short
+- [src_udid_assessment_2026_p0132](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=132) · No source extraction passed the Indic quality gate
+- [src_udid_assessment_2026_p0133](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=133) · too_short
+- [src_udid_assessment_2026_p0134](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=134) · No source extraction passed the Indic quality gate
+- [src_udid_assessment_2026_p0135](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=135) · too_short
+- [src_udid_assessment_2026_p0136](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=136) · No source extraction passed the Indic quality gate
+- [src_udid_assessment_2026_p0137](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=137) · too_short
+- [src_udid_assessment_2026_p0138](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=138) · No source extraction passed the Indic quality gate
+- [src_udid_assessment_2026_p0139](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=139) · too_short
+- [src_udid_assessment_2026_p0140](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=140) · No source extraction passed the Indic quality gate
+- [src_udid_assessment_2026_p0141](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=141) · too_short
+- [src_udid_assessment_2026_p0142](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=142) · No source extraction passed the Indic quality gate
+- [src_udid_assessment_2026_p0143](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=143) · too_short
+- [src_udid_assessment_2026_p0144](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=144) · No source extraction passed the Indic quality gate
+- [src_udid_assessment_2026_p0145](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=145) · too_short
+- [src_udid_assessment_2026_p0146](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=146) · No source extraction passed the Indic quality gate
+- [src_udid_assessment_2026_p0147](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=147) · too_short
+- [src_udid_assessment_2026_p0148](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=148) · No source extraction passed the Indic quality gate
+- [src_udid_assessment_2026_p0149](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=149) · too_short
+- [src_udid_assessment_2026_p0150](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=150) · No source extraction passed the Indic quality gate
+- [src_udid_assessment_2026_p0151](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=151) · too_short
+- [src_udid_assessment_2026_p0152](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=152) · No source extraction passed the Indic quality gate
+- [src_udid_assessment_2026_p0153](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=153) · too_short
+- [src_udid_assessment_2026_p0154](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=154) · No source extraction passed the Indic quality gate
+- [src_udid_assessment_2026_p0155](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=155) · too_short
+- [src_udid_assessment_2026_p0156](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=156) · No source extraction passed the Indic quality gate
+- [src_udid_assessment_2026_p0158](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=158) · No source extraction passed the Indic quality gate
+- [src_udid_assessment_2026_p0159](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=159) · too_short
+- [src_udid_assessment_2026_p0160](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=160) · No source extraction passed the Indic quality gate
+- [src_udid_assessment_2026_p0161](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=161) · too_short
+- [src_udid_assessment_2026_p0162](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=162) · No source extraction passed the Indic quality gate
+- [src_udid_assessment_2026_p0163](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=163) · too_short
+- [src_udid_assessment_2026_p0164](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=164) · No source extraction passed the Indic quality gate
+- [src_udid_assessment_2026_p0165](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=165) · too_short
+- [src_udid_assessment_2026_p0167](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=167) · too_short
+- [src_udid_assessment_2026_p0173](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=173) · too_short
+- [src_udid_assessment_2026_p0174](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=174) · No source extraction passed the Indic quality gate
+- [src_udid_assessment_2026_p0175](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=175) · too_short
+- [src_udid_assessment_2026_p0176](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=176) · No source extraction passed the Indic quality gate
+- [src_udid_assessment_2026_p0177](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=177) · too_short
+- [src_udid_assessment_2026_p0178](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=178) · No source extraction passed the Indic quality gate
+- [src_udid_assessment_2026_p0185](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=185) · No source extraction passed the Indic quality gate
+- [src_udid_assessment_2026_p0298](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=298) · too_short
+- [src_udid_assessment_2026_p0299](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=299) · too_short, low_script_token_share
+- [src_udid_assessment_2026_p0300](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=300) · too_short
+- [src_udid_assessment_2026_p0301](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=301) · too_short, low_script_token_share
+- [src_udid_assessment_2026_p0302](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=302) · too_short
+- [src_udid_assessment_2026_p0303](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=303) · too_short, low_script_token_share
+- [src_udid_assessment_2026_p0304](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=304) · too_short
+- [src_udid_assessment_2026_p0305](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=305) · too_short, low_script_token_share
+- [src_udid_assessment_2026_p0308](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=308) · too_short
+- [src_udid_assessment_2026_p0309](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=309) · too_short, low_script_token_share
+- [src_udid_assessment_2026_p0310](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=310) · too_short
+- [src_udid_assessment_2026_p0311](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=311) · too_short, low_script_token_share
+- [src_udid_assessment_2026_p0312](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=312) · too_short
+- [src_udid_assessment_2026_p0313](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=313) · too_short, low_script_token_share
+- [src_udid_assessment_2026_p0314](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=314) · too_short
+- [src_udid_assessment_2026_p0315](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=315) · too_short, low_script_token_share
+- [src_udid_assessment_2026_p0316](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=316) · too_short
+- [src_udid_assessment_2026_p0317](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=317) · too_short, low_script_token_share
+- [src_udid_assessment_2026_p0318](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=318) · too_short
+- [src_udid_assessment_2026_p0319](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=319) · too_short, low_script_token_share
+- [src_udid_assessment_2026_p0320](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=320) · too_short
+- [src_udid_assessment_2026_p0321](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=321) · too_short, low_script_token_share
+- [src_udid_assessment_2026_p0322](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=322) · too_short
+- [src_udid_assessment_2026_p0323](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=323) · too_short, low_script_token_share
+- [src_udid_assessment_2026_p0324](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=324) · too_short
+- [src_udid_assessment_2026_p0325](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=325) · too_short, low_script_token_share
+- [src_udid_assessment_2026_p0326](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=326) · too_short
+- [src_udid_assessment_2026_p0327](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=327) · too_short, low_script_token_share
+- [src_udid_assessment_2026_p0328](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=328) · too_short
+- [src_udid_assessment_2026_p0329](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=329) · too_short, low_script_token_share
+- [src_udid_assessment_2026_p0330](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=330) · too_short
+- [src_udid_assessment_2026_p0331](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=331) · too_short, low_script_token_share
+- [src_udid_assessment_2026_p0332](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=332) · too_short
+- [src_udid_assessment_2026_p0333](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=333) · too_short, low_script_token_share
+- [src_udid_assessment_2026_p0334](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=334) · too_short
+- [src_udid_assessment_2026_p0335](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=335) · too_short, low_script_token_share
+- [src_udid_assessment_2026_p0336](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=336) · too_short
+- [src_udid_assessment_2026_p0337](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=337) · too_short, low_script_token_share
+- [src_udid_assessment_2026_p0338](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=338) · too_short
+- [src_udid_assessment_2026_p0339](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=339) · too_short, low_script_token_share
+- [src_udid_assessment_2026_p0340](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=340) · too_short
+- [src_udid_assessment_2026_p0341](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=341) · too_short, low_script_token_share
+- [src_udid_assessment_2026_p0342](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=342) · too_short
+- [src_udid_assessment_2026_p0343](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=343) · too_short, low_script_token_share
+- [src_udid_assessment_2026_p0344](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=344) · too_short
+- [src_udid_assessment_2026_p0345](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=345) · too_short, low_script_token_share
+- [src_udid_assessment_2026_p0346](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=346) · too_short
+- [src_udid_assessment_2026_p0347](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=347) · too_short, low_script_token_share
+- [src_udid_assessment_2026_p0348](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=348) · too_short
+- [src_udid_assessment_2026_p0349](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=349) · too_short, low_script_token_share
+- [src_udid_assessment_2026_p0350](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=350) · too_short
+- [src_udid_assessment_2026_p0351](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=351) · too_short, low_script_token_share
+- [src_udid_assessment_2026_p0352](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=352) · too_short
+- [src_udid_assessment_2026_p0353](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=353) · too_short, low_script_token_share
+- [src_udid_assessment_2026_p0354](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=354) · too_short
+- [src_udid_assessment_2026_p0360](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=360) · too_short
+- [src_udid_assessment_2026_p0361](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=361) · too_short, low_script_token_share
+- [src_udid_assessment_2026_p0362](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=362) · too_short
+- [src_udid_assessment_2026_p0363](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=363) · too_short, low_script_token_share
+- [src_udid_assessment_2026_p0364](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=364) · too_short
+- [src_udid_assessment_2026_p0365](https://egazette.gov.in/WriteReadData/2026/278066.pdf#page=365) · too_short, low_script_token_share
+- [src_udid_assessment_2024_mirror_p0001](https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2024/08/20240830222289752.pdf#page=1) · low_letter_density, low_script_token_share
+- [src_udid_assessment_2024_mirror_p0032](https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2024/08/20240830222289752.pdf#page=32) · low_letter_density, low_script_token_share
+- [src_udid_assessment_2024_mirror_p0075](https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2024/08/20240830222289752.pdf#page=75) · low_script_token_share
+- [src_nsap_eligibility_2025_p0001](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2210378&lang=1&reg=1#Titleh2) · too_short
+- [src_adip_notices_5cbd39366f_p0003](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/20240628430961117.pdf#page=3) · low_script_token_share
+- [src_alimco_product_list_e63486615c_p0001](https://alimco.in/WriteReadData/UserFiles/file/10YearsSW6A.pdf#page=1) · low_letter_density, low_script_token_share
+- [src_yavatmal_disabled_farm_p0002](https://zpyavatmal.gov.in/en/scheme/social-welfare/) · too_short
+- [src_rpwd_rules_p0002](https://depwd.gov.in/en/rules-regulations/#rules-heading) · too_short
+- [src_ccpd_faq_p0001](https://ccpd.nic.in/faqs/) · too_short
+- [src_ccpd_portal_p0007](https://ccpd.nic.in/) · too_short
+- [src_ccpd_portal_p0013](https://ccpd.nic.in/) · too_short
+- [src_ccpd_complaints_p0001](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2026/03/20260318937437154.pdf#page=1) · too_short
+- [src_depwd_grievance_p0001](https://depwd.gov.in/en/public-grievance/) · too_short
+- [src_rpwd_access_education_p0004](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202410102111550415.pdf#page=4) · low_script_token_share
+- [src_rpwd_access_education_p0008](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202410102111550415.pdf#page=8) · low_script_token_share
+- [src_rpwd_access_education_p0011](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202410102111550415.pdf#page=11) · too_short
+- [src_rpwd_access_education_p0014](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202410102111550415.pdf#page=14) · low_script_token_share
+- [src_rpwd_access_education_p0021](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202410102111550415.pdf#page=21) · low_script_token_share
+- [src_rpwd_access_education_p0029](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202410102111550415.pdf#page=29) · low_script_token_share
+- [src_rpwd_access_education_p0035](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202410102111550415.pdf#page=35) · No source extraction passed the Indic quality gate
+- [src_rpwd_access_education_p0036](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202410102111550415.pdf#page=36) · No source extraction passed the Indic quality gate
+- [src_rpwd_access_education_p0039](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202410102111550415.pdf#page=39) · No source extraction passed the Indic quality gate
+- [src_rpwd_access_education_p0048](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202410102111550415.pdf#page=48) · No source extraction passed the Indic quality gate
+- [src_rpwd_access_education_p0052](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202410102111550415.pdf#page=52) · low_script_token_share
+- [src_rpwd_access_education_p0053](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202410102111550415.pdf#page=53) · low_letter_density, low_script_token_share
+- [src_rpwd_access_education_p0059](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202410102111550415.pdf#page=59) · low_script_token_share
+- [src_rpwd_access_education_p0060](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202410102111550415.pdf#page=60) · low_script_token_share
+- [src_rpwd_access_education_p0063](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202410102111550415.pdf#page=63) · No source extraction passed the Indic quality gate
+- [src_rpwd_access_education_p0065](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202410102111550415.pdf#page=65) · No source extraction passed the Indic quality gate
+- [src_rpwd_access_education_p0069](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202410102111550415.pdf#page=69) · too_short, low_script_token_share
+- [src_rpwd_access_education_p0071](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202410102111550415.pdf#page=71) · low_script_token_share
+- [src_rpwd_access_education_p0076](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202410102111550415.pdf#page=76) · low_script_token_share
+- [src_rpwd_access_education_p0078](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202410102111550415.pdf#page=78) · No source extraction passed the Indic quality gate
+- [src_rpwd_access_education_p0079](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202410102111550415.pdf#page=79) · low_script_token_share
+- [src_rpwd_access_education_p0086](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202410102111550415.pdf#page=86) · No source extraction passed the Indic quality gate
+- [src_rpwd_access_education_p0087](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202410102111550415.pdf#page=87) · No source extraction passed the Indic quality gate
+- [src_rpwd_access_education_p0091](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202410102111550415.pdf#page=91) · No source extraction passed the Indic quality gate
+- [src_rpwd_access_education_p0092](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202410102111550415.pdf#page=92) · No source extraction passed the Indic quality gate
+- [src_rpwd_access_education_p0117](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202410102111550415.pdf#page=117) · too_short
+- [src_rpwd_access_education_p0121](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202410102111550415.pdf#page=121) · too_short
+- [src_rpwd_access_education_p0124](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202410102111550415.pdf#page=124) · too_short, low_script_token_share
+- [src_rpwd_access_education_p0142](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202410102111550415.pdf#page=142) · too_short
+- [src_rpwd_access_education_p0165](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202410102111550415.pdf#page=165) · low_letter_density, low_script_token_share
+- [src_rpwd_access_education_p0173](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202410102111550415.pdf#page=173) · low_script_token_share
+- [src_rpwd_access_education_p0189](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202410102111550415.pdf#page=189) · too_short
+- [src_rpwd_access_education_p0192](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202410102111550415.pdf#page=192) · too_short
+- [src_rpwd_access_rail_p0016](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/03/20240319927986249.pdf#page=16) · low_script_token_share
+- [src_rpwd_access_rail_p0018](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/03/20240319927986249.pdf#page=18) · low_script_token_share
+- [src_rpwd_access_rail_p0019](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/03/20240319927986249.pdf#page=19) · low_script_token_share
+- [src_rpwd_access_rail_p0020](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/03/20240319927986249.pdf#page=20) · low_letter_density, low_script_token_share
+- [src_rpwd_access_rail_p0021](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/03/20240319927986249.pdf#page=21) · low_script_token_share
+- [src_rpwd_access_rail_p0022](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/03/20240319927986249.pdf#page=22) · low_script_token_share
+- [src_rpwd_access_rail_p0025](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/03/20240319927986249.pdf#page=25) · low_script_token_share
+- [src_rpwd_access_rail_p0026](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/03/20240319927986249.pdf#page=26) · No source extraction passed the Indic quality gate
+- [src_rpwd_access_rail_p0041](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/03/20240319927986249.pdf#page=41) · low_letter_density, low_script_token_share
+- [src_rpwd_access_rail_p0043](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/03/20240319927986249.pdf#page=43) · low_letter_density, low_script_token_share
+- [src_rpwd_access_rail_p0044](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/03/20240319927986249.pdf#page=44) · low_script_token_share
+- [src_rpwd_access_rail_p0045](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/03/20240319927986249.pdf#page=45) · No source extraction passed the Indic quality gate
+- [src_rpwd_access_rail_p0046](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/03/20240319927986249.pdf#page=46) · low_script_token_share
+- [src_rpwd_access_rail_p0047](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/03/20240319927986249.pdf#page=47) · low_script_token_share
+- [src_rpwd_access_rail_p0049](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/03/20240319927986249.pdf#page=49) · low_script_token_share
+- [src_rpwd_access_rail_p0050](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/03/20240319927986249.pdf#page=50) · low_script_token_share
+- [src_rpwd_access_rural_p0003](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311301414819462.pdf#page=3) · low_script_token_share
+- [src_rpwd_access_rural_p0004](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311301414819462.pdf#page=4) · No source extraction passed the Indic quality gate
+- [src_rpwd_access_health_p0012](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311291347281424.pdf#page=12) · No source extraction passed the Indic quality gate
+- [src_rpwd_access_bus_p0024](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311301582343149.pdf#page=24) · low_script_token_share
+- [src_rpwd_access_bus_p0063](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311301582343149.pdf#page=63) · low_letter_density, low_script_token_share
+- [src_rpwd_access_bus_p0064](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311301582343149.pdf#page=64) · No source extraction passed the Indic quality gate
+- [src_rpwd_access_bus_p0079](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311301582343149.pdf#page=79) · low_letter_density, low_script_token_share
+- [src_rpwd_access_bus_p0148](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311301582343149.pdf#page=148) · low_script_token_share
+- [src_rpwd_access_bus_p0149](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311301582343149.pdf#page=149) · low_script_token_share
+- [src_rpwd_access_bus_p0151](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311301582343149.pdf#page=151) · low_script_token_share
+- [src_rpwd_access_bus_p0154](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311301582343149.pdf#page=154) · low_script_token_share
+- [src_rpwd_access_bus_p0156](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311301582343149.pdf#page=156) · too_short, low_letter_density, low_script_token_share
+- [src_rpwd_access_bus_p0157](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311301582343149.pdf#page=157) · low_letter_density, low_script_token_share
+- [src_rpwd_access_bus_p0159](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311301582343149.pdf#page=159) · low_letter_density, low_script_token_share
+- [src_rpwd_access_bus_p0160](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311301582343149.pdf#page=160) · too_short
+- [src_rpwd_access_bus_p0196](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311301582343149.pdf#page=196) · low_script_token_share
+- [src_rpwd_access_bus_p0200](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311301582343149.pdf#page=200) · low_letter_density, low_script_token_share
+- [src_rpwd_access_bus_p0222](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311301582343149.pdf#page=222) · low_script_token_share
+- [src_rpwd_access_bus_p0223](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311301582343149.pdf#page=223) · low_script_token_share
+- [src_rpwd_access_bus_p0224](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311301582343149.pdf#page=224) · low_script_token_share
+- [src_rpwd_access_bus_p0225](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311301582343149.pdf#page=225) · low_script_token_share
+- [src_rpwd_access_bus_p0231](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311301582343149.pdf#page=231) · low_script_token_share
+- [src_rpwd_rules_gazette_p0001](https://cdnbbsr.s3waas.gov.in/s395192c98732387165bf8e396c0f2dad2/uploads/2023/04/2023040646.pdf#page=1) · low_script_token_share
+- [src_rpwd_access_water_p0026](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/01/20240131517680300.pdf#page=26) · No source extraction passed the Indic quality gate
+- [src_rpwd_access_ict_p0002](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311291533057741.pdf#page=2) · low_script_token_share
+- [src_rpwd_access_ict_p0006](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311291533057741.pdf#page=6) · low_script_token_share
+- [src_rpwd_access_ict_p0008](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311291533057741.pdf#page=8) · low_script_token_share
+- [src_rpwd_access_ict_p0010](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311291533057741.pdf#page=10) · low_script_token_share
+- [src_rpwd_access_ict_p0011](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311291533057741.pdf#page=11) · low_script_token_share
+- [src_rpwd_access_ict_p0013](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311291533057741.pdf#page=13) · too_short, low_letter_density
+- [src_rpwd_access_ict_p0017](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311291533057741.pdf#page=17) · too_short, low_letter_density
+- [src_rpwd_access_ict_p0067](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311291533057741.pdf#page=67) · low_script_token_share
+- [src_rpwd_access_ict_p0068](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311291533057741.pdf#page=68) · low_script_token_share
+- [src_rpwd_access_ict_p0069](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311291533057741.pdf#page=69) · low_script_token_share
+- [src_rpwd_access_ict_p0070](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311291533057741.pdf#page=70) · low_letter_density, low_script_token_share
+- [src_rpwd_access_ict_p0071](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311291533057741.pdf#page=71) · low_letter_density, low_script_token_share
+- [src_rpwd_access_ict_p0072](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311291533057741.pdf#page=72) · low_letter_density, low_script_token_share
+- [src_rpwd_access_ict_p0073](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311291533057741.pdf#page=73) · low_letter_density, low_script_token_share
+- [src_rpwd_access_ict_p0074](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311291533057741.pdf#page=74) · low_script_token_share
+- [src_rpwd_access_ict_p0075](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311291533057741.pdf#page=75) · low_letter_density, low_script_token_share
+- [src_rpwd_access_ict_p0076](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311291533057741.pdf#page=76) · low_script_token_share
+- [src_rpwd_access_ict_p0077](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311291533057741.pdf#page=77) · low_script_token_share
+- [src_rpwd_access_ict_p0078](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311291533057741.pdf#page=78) · low_letter_density, low_script_token_share
+- [src_rpwd_access_ict_p0081](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311291533057741.pdf#page=81) · low_letter_density, low_script_token_share
+- [src_rpwd_access_ict_p0087](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311291533057741.pdf#page=87) · too_short, low_letter_density
+- [src_rpwd_access_ict_p0088](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311291533057741.pdf#page=88) · too_short, low_letter_density
+- [src_rpwd_access_ict_p0090](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311291533057741.pdf#page=90) · low_script_token_share
+- [src_rpwd_access_ict_p0092](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311291533057741.pdf#page=92) · low_script_token_share
+- [src_rpwd_access_ict_p0093](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311291533057741.pdf#page=93) · No source extraction passed the Indic quality gate
+- [src_rpwd_access_ict_p0169](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311291533057741.pdf#page=169) · too_many_long_tokens
+- [src_rpwd_access_ict_p0170](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311291533057741.pdf#page=170) · No source extraction passed the Indic quality gate
+- [src_rpwd_handbook_p0001](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/09/20240930824409118.pdf#page=1) · low_script_token_share
+- [src_rpwd_handbook_p0002](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/09/20240930824409118.pdf#page=2) · too_short
+- [src_rpwd_handbook_p0003](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/09/20240930824409118.pdf#page=3) · low_letter_density, too_many_long_tokens
+- [src_rpwd_handbook_p0004](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/09/20240930824409118.pdf#page=4) · low_letter_density, too_many_long_tokens
+- [src_ccpd_portal_4f24f0bd15_p0001](https://ccpd.nic.in/circular-no-cc-1102241-7-2026-dated-01-06-2026/) · too_short
+- [src_od_complaint_p0002](https://sambalpur.odisha.gov.in/en/more/serviceshow-file-complain-disability-commission-0#block-pagetitle) · too_short, too_many_long_tokens
+- [src_od_sambalpur_bus_p0003](https://sambalpur.odisha.gov.in/en) · too_short
+- [src_od_marriage_bhadrak_form_p0001](https://bhadrak.odisha.gov.in/sites/default/files/2023-06/2018032685.pdf#page=1) · No source extraction passed the Indic quality gate
+- [src_od_marriage_bhadrak_form_p0002](https://bhadrak.odisha.gov.in/sites/default/files/2023-06/2018032685.pdf#page=2) · No source extraction passed the Indic quality gate
+- [src_od_marriage_bhadrak_form_p0003](https://bhadrak.odisha.gov.in/sites/default/files/2023-06/2018032685.pdf#page=3) · No source extraction passed the Indic quality gate
+- [src_od_marriage_bhadrak_form_p0004](https://bhadrak.odisha.gov.in/sites/default/files/2023-06/2018032685.pdf#page=4) · No source extraction passed the Indic quality gate
+- [src_od_marriage_bhadrak_form_p0005](https://bhadrak.odisha.gov.in/sites/default/files/2023-06/2018032685.pdf#page=5) · No source extraction passed the Indic quality gate
+- [src_od_igndps_or_form_p0001](https://bhadrak.odisha.gov.in/sites/default/files/2023-06/2018032658.pdf#page=1) · No source extraction passed the Indic quality gate
+- [src_od_igndps_or_form_p0002](https://bhadrak.odisha.gov.in/sites/default/files/2023-06/2018032658.pdf#page=2) · No source extraction passed the Indic quality gate
+- [src_od_mbpy_or_form_p0001](https://bhadrak.odisha.gov.in/sites/default/files/2023-06/2018032655.pdf#page=1) · No source extraction passed the Indic quality gate
+- [src_od_mbpy_or_form_p0002](https://bhadrak.odisha.gov.in/sites/default/files/2023-06/2018032655.pdf#page=2) · No source extraction passed the Indic quality gate
+- [src_od_banishree_or_form_p0001](https://bhadrak.odisha.gov.in/sites/default/files/2023-06/2018032610.pdf#page=1) · No source extraction passed the Indic quality gate
+- [src_od_banishree_or_form_p0002](https://bhadrak.odisha.gov.in/sites/default/files/2023-06/2018032610.pdf#page=2) · No source extraction passed the Indic quality gate
+- [src_od_disability_scholarship_or_form_p0001](https://bhadrak.odisha.gov.in/sites/default/files/2023-06/2018032695.pdf#page=1) · No source extraction passed the Indic quality gate
+- [src_od_disability_scholarship_or_form_p0002](https://bhadrak.odisha.gov.in/sites/default/files/2023-06/2018032695.pdf#page=2) · No source extraction passed the Indic quality gate
+- [src_sipda_p0001](https://depwd.gov.in/en/sipda/) · too_short
+- [src_top_class_fellowship_p0001](https://depwd.gov.in/en/scholarship-top-class-fellowship/) · too_short
+- [src_niramaya_p0001](https://cdnbbsr.s3waas.gov.in/s3300891a62162b960cf02ce3827bb363c/uploads/2025/12/202512191727137408.pdf#page=1) · low_letter_density, too_many_long_tokens
+- [src_alimco_distribution_p0001](https://alimco.in/#overlayModalTitle) · too_short
+- [src_alimco_distribution_p0008](https://alimco.in/) · too_short
+- [src_alimco_distribution_p0010](https://alimco.in/) · too_short
+- [src_alimco_distribution_p0015](https://alimco.in/) · too_short
+- [src_alimco_distribution_p0017](https://alimco.in/) · too_short
+- [src_alimco_distribution_p0018](https://alimco.in/) · too_short
+- [src_depwd_materials_p0001](https://depwd.gov.in/en/dalm-project-2/) · too_short
+- [src_depwd_materials_p0008](https://depwd.gov.in/en/dalm-project-2/) · too_many_long_tokens
+- [src_depwd_materials_p0009](https://depwd.gov.in/en/dalm-project-2/) · too_short
+- [src_depwd_fund_p0001](https://depwd.gov.in/en/national-fund-for-persons-with-disabilities/) · too_short
+- [src_depwd_fund_p0004](https://depwd.gov.in/en/national-fund-for-persons-with-disabilities/) · too_short
+- [src_depwd_fund_p0007](https://depwd.gov.in/en/national-fund-for-persons-with-disabilities/) · too_short
+- [src_ddrs_guidelines_p0060](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/09/202410081280011808.pdf#page=60) · low_script_token_share
+- [src_ddrs_guidelines_p0132](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/09/202410081280011808.pdf#page=132) · low_script_token_share
+- [src_ddrc_guidelines_p0001](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2026/04/20260401316377355.pdf#page=1) · low_script_token_share
+- [src_ddrc_guidelines_p0049](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2026/04/20260401316377355.pdf#page=49) · low_letter_density, low_script_token_share
+- [src_ddrc_guidelines_p0071](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2026/04/20260401316377355.pdf#page=71) · low_letter_density, low_script_token_share
+- [src_ddrc_guidelines_p0072](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2026/04/20260401316377355.pdf#page=72) · low_letter_density, low_script_token_share
+- [src_ddrc_guidelines_p0095](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2026/04/20260401316377355.pdf#page=95) · low_script_token_share
+- [src_ag_pk_status_p0002](https://pmkisan.gov.in/BeneficiaryStatus_New.aspx#exampleModalLabel) · too_short
+- [src_ag_pk_status_p0003](https://pmkisan.gov.in/BeneficiaryStatus_New.aspx#exampleModalLabelEKYC) · too_short
+- [src_ag_pk_hi_note_p0008](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/aug/doc202581597301.pdf#page=8) · low_script_token_share, too_many_long_tokens
+- [src_ag_pk_en_note_p0007](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/feb/doc2025217504301.pdf#page=7) · low_script_token_share, too_many_long_tokens
+- [src_ag_kcc_rajasthan_p0001](https://rajkisan.rajasthan.gov.in/WebsiteNew/kcc.html) · too_short
+- [src_ag_kcc_rajasthan_p0005](https://rajkisan.rajasthan.gov.in/WebsiteNew/kcc.html) · too_short
+- [src_ag_kcc_pib_p0001](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=157771&id=157771&lang=2&reg=48) · too_short, low_script_token_share
+- [src_ag_kcc_pib_p0002](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=157771&id=157771&lang=2&reg=48) · too_short
+- [src_ag_kcc_pib_hi_p0001](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2330416&lang=2&reg=48#Titleh2) · too_short
+- [src_ag_kcc_pib_en_p0001](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238004&lang=1&reg=3#Titleh2) · too_short
+- [src_ag_fb_native_hi_more_p0001](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=158966&lang=2&reg=48) · too_short, low_script_token_share
+- [src_ag_fb_native_hi_more_p0002](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=158966&lang=2&reg=48) · too_short, low_script_token_share
+- [src_ag_kmy_pib_guide_p0005](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/sep/doc202499390501.pdf#page=5) · too_many_long_tokens
+- [src_ag_kmy_pib_recent_p0001](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=159959&lang=1&reg=48) · too_short
+- [src_ag_kmy_pib_recent_p0002](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=159959&lang=1&reg=48) · too_short
+- [src_ag_kmy_pib_recent_hi_p0001](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2309204&lang=2&reg=48#Titleh2) · too_short, low_script_token_share
+- [src_ag_kmy_pib_hi_mar_p0017](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026327834701.pdf#page=17) · low_script_token_share, too_many_long_tokens
+- [src_ag_kmy_pib_hi_mar_p0018](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026327834701.pdf#page=18) · low_script_token_share, too_many_long_tokens
+- [src_ag_kmy_release_hi_2_p0001](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2309450&lang=2&reg=6#Titleh2) · too_short
+- [src_ag_pk_pib_recent_p0001](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=157883&lang=1&reg=46) · too_short
+- [src_ag_pk_pib_recent_p0002](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=157883&lang=1&reg=46) · too_short
+- [src_ag_pk_hi_brief_p0011](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251120700501.pdf#page=11) · low_script_token_share, too_many_long_tokens
+- [src_ag_fb_hi_note_p0001](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=157951&lang=2&reg=48) · too_short, low_script_token_share
+- [src_ag_fb_hi_note_p0002](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=157951&lang=2&reg=48) · too_short
+- [src_ag_fb_pib_2026_hi_p0001](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2304549&lang=2&reg=48#ContentPlaceHolder1_Titleh2) · too_short, low_script_token_share
+- [src_ag_fb_pib_2026_p0001](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=159760&id=159760&lang=1&reg=3) · too_short
+- [src_ag_fb_pib_2026_p0002](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=159760&id=159760&lang=1&reg=3) · too_short
+- [src_ag_pk_odia_pib_p0001](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=156164&id=156164&lang=2&reg=48) · too_short, low_script_token_share
+- [src_ag_pk_odia_pib_p0002](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=156164&id=156164&lang=2&reg=48) · too_short
+- [src_ag_odcm_gazette_p0002](https://egazette.odisha.gov.in/extraordinary_archival_dept/79/11) · too_short
+- [src_ag_odcm_gazette_p0004](https://egazette.odisha.gov.in/extraordinary_archival_dept/79/11) · too_short
+- [src_ag_odcm_gazette_p0005](https://egazette.odisha.gov.in/extraordinary_archival_dept/79/11) · too_short, low_letter_density, low_script_token_share, too_many_long_tokens
+- [src_ag_odcm_gazette_p0006](https://egazette.odisha.gov.in/extraordinary_archival_dept/79/11) · too_short
+- [src_ag_yavatmal_disabled_farm_p0002](https://zpyavatmal.gov.in/en/scheme/social-welfare/) · too_short
+- [src_ag_od_units_p0044](https://www.lbsnaa.gov.in/pdfs/1770357039_Glossary%20of%20Revenue%20Terms.pdf#page=44) · low_script_token_share
+- [src_ag_od_units_p0053](https://www.lbsnaa.gov.in/pdfs/1770357039_Glossary%20of%20Revenue%20Terms.pdf#page=53) · low_script_token_share
+- [src_ag_od_units_p0093](https://www.lbsnaa.gov.in/pdfs/1770357039_Glossary%20of%20Revenue%20Terms.pdf#page=93) · low_script_token_share
+- [src_ag_od_units_p0102](https://www.lbsnaa.gov.in/pdfs/1770357039_Glossary%20of%20Revenue%20Terms.pdf#page=102) · low_script_token_share
+- [src_ag_od_units_p0121](https://www.lbsnaa.gov.in/pdfs/1770357039_Glossary%20of%20Revenue%20Terms.pdf#page=121) · low_script_token_share
+- [src_ag_od_units_p0122](https://www.lbsnaa.gov.in/pdfs/1770357039_Glossary%20of%20Revenue%20Terms.pdf#page=122) · low_script_token_share
+- [src_ag_od_units_p0146](https://www.lbsnaa.gov.in/pdfs/1770357039_Glossary%20of%20Revenue%20Terms.pdf#page=146) · low_script_token_share
+- [src_ag_od_demarcation_p0007](https://odisharevenueservices.nic.in/Doc/Procedure%20to%20apply%20for%20demarcation%20of%20%20land_Private%20Individual.pdf#page=7) · low_script_token_share
+- [src_ag_pdm_prior_p0013](https://pmksy.gov.in/microirrigation/Archive/Revised%20PDMC%20GL%202021.pdf#page=13) · low_letter_density
+- [src_ag_smam_uk_p0001](https://agriculture.uk.gov.in/scheme/sub-mission-on-agriculture-mechanization-smam/) · too_short
+- [src_ag_smam_uk_p0004](https://agriculture.uk.gov.in/scheme/sub-mission-on-agriculture-mechanization-smam/) · too_short
+- [src_ag_smam_uk_p0005](https://agriculture.uk.gov.in/scheme/sub-mission-on-agriculture-mechanization-smam/) · too_short
+- [src_ag_smam_uk_p0006](https://agriculture.uk.gov.in/scheme/sub-mission-on-agriculture-mechanization-smam/) · too_short
+- [src_ag_enam_registration_p0002](https://enam.gov.in/resources/registration-guideline) · too_short
+- [src_ag_enam_registration_p0008](https://enam.gov.in/resources/registration-guideline) · too_short
+- [src_ag_od_dist_ag_p0002](https://malkangiri.odisha.gov.in/en/departments/agriculture#block-pagetitle) · too_short
+- [src_ag_od_dist_ag_p0005](https://malkangiri.odisha.gov.in/en/departments/agriculture) · too_short
+- [src_ag_od_dist_ag_p0008](https://malkangiri.odisha.gov.in/en/departments/agriculture) · too_short
+- [src_ag_od_dist_ag_p0010](https://malkangiri.odisha.gov.in/en/departments/agriculture) · low_letter_density, low_script_token_share
+- [src_ag_od_dist_ag_p0012](https://malkangiri.odisha.gov.in/en/departments/agriculture) · too_short
+- [src_ag_od_dist_ag_p0013](https://malkangiri.odisha.gov.in/en/departments/agriculture) · too_short, too_many_long_tokens
+- [src_ag_od_dist_ag_p0014](https://malkangiri.odisha.gov.in/en/departments/agriculture) · too_short, too_many_long_tokens
+- [src_ag_od_dist_ag_p0016](https://malkangiri.odisha.gov.in/en/departments/agriculture) · too_short, too_many_long_tokens
+- [src_ag_soil_manual_p0001](https://soilhealth.dac.gov.in/files/Manual/Updated_140723FinalDraftManualClasses6_8.pdf#page=1) · low_script_token_share
+- [src_ag_soil_manual_p0003](https://soilhealth.dac.gov.in/files/Manual/Updated_140723FinalDraftManualClasses6_8.pdf#page=3) · low_letter_density, too_many_long_tokens
+- [src_ag_soil_manual_p0013](https://soilhealth.dac.gov.in/files/Manual/Updated_140723FinalDraftManualClasses6_8.pdf#page=13) · low_letter_density, low_script_token_share
+- [src_ag_soil_portal_p0008](https://ies.gov.in/arthapedia/concept/soil-health-card-shc) · too_short, too_many_long_tokens
+- [src_ag_pkvy_regenerative_p0001](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=159690&lang=1&reg=3) · too_short
+- [src_ag_units_uttarakhand_p0036](https://uaoa.gov.in/sites/default/files/2025-09/Revenue%20Records%20and%20Arrangement%20of%20Holdings.pdf#page=36) · low_letter_density, low_script_token_share
+- [src_ag_units_mdds_p0009](https://docs.apisetu.gov.in/document-central/mdds/Annexure.html#b-sample-values-in-code-directories) · low_script_token_share
+- [src_ag_pdm_mh_p0003](https://mahadbt.maharashtra.gov.in/Farmer/SchemeData/SchemeData?str=E9DDFA703C38E51AC7B56240D6D84F28) · too_short
+- [src_ag_pdm_mh_p0004](https://mahadbt.maharashtra.gov.in/Farmer/SchemeData/SchemeData?str=E9DDFA703C38E51AC7B56240D6D84F28) · too_short
+- [src_ag_pdm_mh_p0005](https://mahadbt.maharashtra.gov.in/Farmer/SchemeData/SchemeData?str=E9DDFA703C38E51AC7B56240D6D84F28) · too_short
+- [src_ag_pdm_mh_p0006](https://mahadbt.maharashtra.gov.in/Farmer/SchemeData/SchemeData?str=E9DDFA703C38E51AC7B56240D6D84F28) · too_short
+- [src_ag_pdm_mh_p0008](https://mahadbt.maharashtra.gov.in/Farmer/SchemeData/SchemeData?str=E9DDFA703C38E51AC7B56240D6D84F28) · too_short
+- [src_ag_pdm_mh_p0009](https://mahadbt.maharashtra.gov.in/Farmer/SchemeData/SchemeData?str=E9DDFA703C38E51AC7B56240D6D84F28) · too_short
+- [src_ag_pdm_mh_p0010](https://mahadbt.maharashtra.gov.in/Farmer/SchemeData/SchemeData?str=E9DDFA703C38E51AC7B56240D6D84F28) · too_short
+- [src_ag_pdm_mh_p0011](https://mahadbt.maharashtra.gov.in/Farmer/SchemeData/SchemeData?str=E9DDFA703C38E51AC7B56240D6D84F28) · too_short
+- [src_ag_pdm_mh_p0014](https://mahadbt.maharashtra.gov.in/Farmer/SchemeData/SchemeData?str=E9DDFA703C38E51AC7B56240D6D84F28) · too_short
+- [src_ag_pkvy_faq_pib_p0001](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=4&NoteId=155374&reg=48&lang=2) · too_short, low_script_token_share
+- [src_ag_enam_farmers_faq_p0002](https://enam.gov.in/stakeholders-Involved/farmers) · too_short
+- [src_ag_enam_farmers_faq_p0010](https://enam.gov.in/stakeholders-Involved/farmers) · too_short
+- [src_ag_enam_elearning_p0001](https://elearning.enam.gov.in/local/staticpage/view.php?page=guest) · too_short
+- [src_ag_sdrf_rules_p0015](https://mha.gov.in/files/policies_guidelines_document/DMGuideline_20082024.pdf#page=15) · low_letter_density, low_script_token_share
+- [src_ag_sdrf_rules_p0021](https://mha.gov.in/files/policies_guidelines_document/DMGuideline_20082024.pdf#page=21) · low_script_token_share
+- [src_ag_sdrf_rules_p0022](https://mha.gov.in/files/policies_guidelines_document/DMGuideline_20082024.pdf#page=22) · low_script_token_share
+- [src_ag_sdrf_rules_p0027](https://mha.gov.in/files/policies_guidelines_document/DMGuideline_20082024.pdf#page=27) · low_script_token_share
+- [src_ag_sdrf_rules_p0028](https://mha.gov.in/files/policies_guidelines_document/DMGuideline_20082024.pdf#page=28) · low_script_token_share
+- [src_ag_sdrf_rules_p0031](https://mha.gov.in/files/policies_guidelines_document/DMGuideline_20082024.pdf#page=31) · low_script_token_share
+- [src_ag_sdrf_rules_p0033](https://mha.gov.in/files/policies_guidelines_document/DMGuideline_20082024.pdf#page=33) · low_script_token_share
+- [src_ag_sdrf_rules_p0034](https://mha.gov.in/files/policies_guidelines_document/DMGuideline_20082024.pdf#page=34) · low_script_token_share
+- [src_ag_sdrf_rules_p0035](https://mha.gov.in/files/policies_guidelines_document/DMGuideline_20082024.pdf#page=35) · low_script_token_share
+- [src_ag_sdrf_rules_p0036](https://mha.gov.in/files/policies_guidelines_document/DMGuideline_20082024.pdf#page=36) · low_script_token_share
+- [src_ag_sdrf_rules_p0037](https://mha.gov.in/files/policies_guidelines_document/DMGuideline_20082024.pdf#page=37) · low_script_token_share
+- [src_ag_sdrf_rules_p0038](https://mha.gov.in/files/policies_guidelines_document/DMGuideline_20082024.pdf#page=38) · No source extraction passed the Indic quality gate
+- [src_ag_sdrf_rules_p0039](https://mha.gov.in/files/policies_guidelines_document/DMGuideline_20082024.pdf#page=39) · too_short, low_script_token_share
+- [src_ag_sdrf_rules_p0040](https://mha.gov.in/files/policies_guidelines_document/DMGuideline_20082024.pdf#page=40) · low_letter_density, low_script_token_share
+- [src_ag_sdrf_rules_p0041](https://mha.gov.in/files/policies_guidelines_document/DMGuideline_20082024.pdf#page=41) · low_letter_density, low_script_token_share
+- [src_ag_sdrf_rules_p0042](https://mha.gov.in/files/policies_guidelines_document/DMGuideline_20082024.pdf#page=42) · No source extraction passed the Indic quality gate
+- [src_ag_sdrf_rules_p0043](https://mha.gov.in/files/policies_guidelines_document/DMGuideline_20082024.pdf#page=43) · low_script_token_share
+
+## Baseline retrieval before the repair
+
+| Language | Source hit @5 | Answerable |
+| --- | ---: | ---: |
+| en | 16 | 26 |
+| hi | 7 | 26 |
+| hinglish | 16 | 26 |
+| or | 18 | 26 |

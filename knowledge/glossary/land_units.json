@@ -1,0 +1,242 @@
+{
+  "domain": "agriculture",
+  "units": [
+    {
+      "unit": "hectare",
+      "aliases": [
+        "ha",
+        "हेक्टेयर",
+        "ହେକ୍ଟର"
+      ],
+      "verified_conversions": [
+        {
+          "region": "India",
+          "hectares_per_unit": 1,
+          "interpretation": "Canonical unit",
+          "source_id": "src_ag_od_units",
+          "url": "https://www.lbsnaa.gov.in/pdfs/1770357039_Glossary%20of%20Revenue%20Terms.pdf#page=53",
+          "fetched_at": "2026-11-28T10:11:53+00:00",
+          "sha256": "ba9c78d7db8f7bb1333a95faf3a4a9e0746715d3ec4c32069db37cbf6405dc2e",
+          "page_id": "src_ag_od_units_p0053",
+          "quote": "hectare"
+        }
+      ],
+      "local_unit_warning": null
+    },
+    {
+      "unit": "acre",
+      "aliases": [
+        "ac",
+        "एकड़",
+        "ଏକର"
+      ],
+      "verified_conversions": [
+        {
+          "region": "India",
+          "hectares_per_unit": 0.4047,
+          "interpretation": "Approximate factor explicitly stated by the source",
+          "source_id": "src_ag_od_units",
+          "url": "https://www.lbsnaa.gov.in/pdfs/1770357039_Glossary%20of%20Revenue%20Terms.pdf#page=93",
+          "fetched_at": "2026-11-28T10:11:53+00:00",
+          "sha256": "ba9c78d7db8f7bb1333a95faf3a4a9e0746715d3ec4c32069db37cbf6405dc2e",
+          "page_id": "src_ag_od_units_p0093",
+          "quote": "0.4047 hectare"
+        }
+      ],
+      "local_unit_warning": null
+    },
+    {
+      "unit": "bigha",
+      "aliases": [
+        "बीघा",
+        "ବିଘା"
+      ],
+      "verified_conversions": [
+        {
+          "region": "Assam",
+          "hectares_per_unit": 0.1337803776,
+          "interpretation": "14400 square feet using the exact international foot",
+          "source_id": "src_ag_od_units",
+          "url": "https://www.lbsnaa.gov.in/pdfs/1770357039_Glossary%20of%20Revenue%20Terms.pdf#page=44",
+          "fetched_at": "2026-11-28T10:11:53+00:00",
+          "sha256": "ba9c78d7db8f7bb1333a95faf3a4a9e0746715d3ec4c32069db37cbf6405dc2e",
+          "page_id": "src_ag_od_units_p0044",
+          "quote": "14400 Sq. Ft. is equal to 1 bigha in Assam"
+        },
+        {
+          "region": "Uttarakhand local example",
+          "hectares_per_unit": 0.0632,
+          "interpretation": "Training example for the 82.5-foot bigha",
+          "source_id": "src_ag_units_uttarakhand",
+          "url": "https://uaoa.gov.in/sites/default/files/2025-09/Revenue%20Records%20and%20Arrangement%20of%20Holdings.pdf#page=36",
+          "fetched_at": "2026-11-28T10:55:22+00:00",
+          "sha256": "8cad32fdb76306d5e833d9875a57809b915ae319e19915afc2e63f5f9d8a1734",
+          "page_id": "src_ag_units_uttarakhand_p0036",
+          "quote": "1 Bigha = 82.5x 82.5 sq ft = 20 Biswa = 0.0632 Hectare"
+        }
+      ],
+      "local_unit_warning": "Check the applicable state and district before converting."
+    },
+    {
+      "unit": "biswa",
+      "aliases": [
+        "बिस्वा",
+        "ବିସ୍ୱା"
+      ],
+      "verified_conversions": [
+        {
+          "region": "Uttarakhand local example",
+          "hectares_per_unit": 0.00316,
+          "interpretation": "One twentieth of the documented 0.0632-hectare bigha",
+          "source_id": "src_ag_units_uttarakhand",
+          "url": "https://uaoa.gov.in/sites/default/files/2025-09/Revenue%20Records%20and%20Arrangement%20of%20Holdings.pdf#page=36",
+          "fetched_at": "2026-11-28T10:55:22+00:00",
+          "sha256": "8cad32fdb76306d5e833d9875a57809b915ae319e19915afc2e63f5f9d8a1734",
+          "page_id": "src_ag_units_uttarakhand_p0036",
+          "quote": "1 Bigha = 82.5x 82.5 sq ft = 20 Biswa = 0.0632 Hectare"
+        }
+      ],
+      "local_unit_warning": "Check the applicable state and district before converting."
+    },
+    {
+      "unit": "katha",
+      "aliases": [
+        "kattha",
+        "कट्ठा",
+        "କଠା"
+      ],
+      "verified_conversions": [
+        {
+          "region": "Assam",
+          "hectares_per_unit": 0.02675607552,
+          "interpretation": "2880 square feet using the exact international foot",
+          "source_id": "src_ag_od_units",
+          "url": "https://www.lbsnaa.gov.in/pdfs/1770357039_Glossary%20of%20Revenue%20Terms.pdf#page=44",
+          "fetched_at": "2026-11-28T10:11:53+00:00",
+          "sha256": "ba9c78d7db8f7bb1333a95faf3a4a9e0746715d3ec4c32069db37cbf6405dc2e",
+          "page_id": "src_ag_od_units_p0044",
+          "quote": "2880 Sq. ft. is equal to one katha in Assam"
+        }
+      ],
+      "local_unit_warning": "Check the applicable state and district before converting."
+    },
+    {
+      "unit": "guntha",
+      "aliases": [
+        "gunta",
+        "गुंठा",
+        "ଗୁଣ୍ଠା"
+      ],
+      "verified_conversions": [
+        {
+          "region": "Gujarat",
+          "hectares_per_unit": 0.0101175,
+          "interpretation": "One fortieth of an acre using the approximate acre factor",
+          "source_id": "src_ag_od_units",
+          "url": "https://www.lbsnaa.gov.in/pdfs/1770357039_Glossary%20of%20Revenue%20Terms.pdf#page=93",
+          "fetched_at": "2026-11-28T10:11:53+00:00",
+          "sha256": "ba9c78d7db8f7bb1333a95faf3a4a9e0746715d3ec4c32069db37cbf6405dc2e",
+          "page_id": "src_ag_od_units_p0093",
+          "quote": "1 Guntha = 1/40 acre"
+        }
+      ],
+      "local_unit_warning": "Check the applicable state and district before converting."
+    },
+    {
+      "unit": "decimal",
+      "aliases": [
+        "dismil",
+        "डिसमिल",
+        "ଡିସିମିଲ୍"
+      ],
+      "verified_conversions": [
+        {
+          "region": "Bihar",
+          "hectares_per_unit": 0.004047,
+          "interpretation": "One hundredth of an acre using the approximate acre factor",
+          "source_id": "src_ag_od_units",
+          "url": "https://www.lbsnaa.gov.in/pdfs/1770357039_Glossary%20of%20Revenue%20Terms.pdf#page=53",
+          "fetched_at": "2026-11-28T10:11:53+00:00",
+          "sha256": "ba9c78d7db8f7bb1333a95faf3a4a9e0746715d3ec4c32069db37cbf6405dc2e",
+          "page_id": "src_ag_od_units_p0053",
+          "quote": "1 decimal = 1/100 acre"
+        },
+        {
+          "region": "Jharkhand",
+          "hectares_per_unit": 0.004047,
+          "interpretation": "One hundredth of an acre using the approximate acre factor",
+          "source_id": "src_ag_od_units",
+          "url": "https://www.lbsnaa.gov.in/pdfs/1770357039_Glossary%20of%20Revenue%20Terms.pdf#page=121",
+          "fetched_at": "2026-11-28T10:11:53+00:00",
+          "sha256": "ba9c78d7db8f7bb1333a95faf3a4a9e0746715d3ec4c32069db37cbf6405dc2e",
+          "page_id": "src_ag_od_units_p0121",
+          "quote": "1 Decimal = 1/100 of an Acre"
+        }
+      ],
+      "local_unit_warning": null
+    },
+    {
+      "unit": "cent",
+      "aliases": [
+        "सेंट",
+        "ସେଣ୍ଟ"
+      ],
+      "verified_conversions": [
+        {
+          "region": "Kerala",
+          "hectares_per_unit": 0.0040468,
+          "interpretation": "40.468 square metres",
+          "source_id": "src_ag_od_units",
+          "url": "https://www.lbsnaa.gov.in/pdfs/1770357039_Glossary%20of%20Revenue%20Terms.pdf#page=146",
+          "fetched_at": "2026-11-28T10:11:53+00:00",
+          "sha256": "ba9c78d7db8f7bb1333a95faf3a4a9e0746715d3ec4c32069db37cbf6405dc2e",
+          "page_id": "src_ag_od_units_p0146",
+          "quote": "commonly used in Kerala land measurement, 40.468"
+        }
+      ],
+      "local_unit_warning": null
+    },
+    {
+      "unit": "kanal",
+      "aliases": [
+        "कनाल",
+        "କନାଲ୍"
+      ],
+      "verified_conversions": [
+        {
+          "region": "Haryana",
+          "hectares_per_unit": 0.0505875,
+          "interpretation": "One eighth of an acre using the approximate acre factor",
+          "source_id": "src_ag_od_units",
+          "url": "https://www.lbsnaa.gov.in/pdfs/1770357039_Glossary%20of%20Revenue%20Terms.pdf#page=102",
+          "fetched_at": "2026-11-28T10:11:53+00:00",
+          "sha256": "ba9c78d7db8f7bb1333a95faf3a4a9e0746715d3ec4c32069db37cbf6405dc2e",
+          "page_id": "src_ag_od_units_p0102",
+          "quote": "1 acre = 8 kanals"
+        }
+      ],
+      "local_unit_warning": "Check the applicable state and district before converting."
+    },
+    {
+      "unit": "marla",
+      "aliases": [
+        "मरला",
+        "ମର୍ଲା"
+      ],
+      "verified_conversions": [
+        {
+          "region": "Haryana after settlement",
+          "hectares_per_unit": 0.002529375,
+          "interpretation": "One twentieth of a kanal and one one-hundred-sixtieth of an acre",
+          "source_id": "src_ag_units_mdds",
+          "url": "https://docs.apisetu.gov.in/document-central/mdds/Annexure.html#b-sample-values-in-code-directories",
+          "fetched_at": "2026-11-28T10:55:20+00:00",
+          "sha256": "0757285935215abd6142142b5de3cefd2c79f633170de19c26d268d1baa27cc2",
+          "page_id": "src_ag_units_mdds_p0009",
+          "quote": "20 Marla = 1 Kanal (Haryana) 8 Kanal = 1 Acre"
+        }
+      ],
+      "local_unit_warning": "Check the applicable state and district before converting."
+    }
+  ]
+}

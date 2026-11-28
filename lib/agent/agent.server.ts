@@ -1,0 +1,398 @@
+/**
+ * Sahayak agent (Google ADK for TypeScript + Gemini). Server-only.
+ *
+ * The LLM is the conversation manager; our deterministic code stays the source of truth:
+ *  - every user turn first goes through the same parser/state machine as the keyless app,
+ *  - the agent can only change facts through tools (numbers stay unconfirmed until read back),
+ *  - eligibility comes only from the rules engine (check_eligibility),
+ *  - free-form answers come only from search_knowledge results.
+ * Nothing is stored: each request is one ephemeral run over the session the phone sends.
+ */
+import "server-only";
+import { FunctionTool, InMemoryRunner, LlmAgent, isFinalResponse } from "@google/adk";
+import { z } from "zod";
+import { headline, OUTCOME_STYLE, summarize as summarizeTemplate } from "../core/explain";
+import { loc } from "../core/i18n";
+import { incomeDisplay, evaluateAll } from "../core/rules";
+import { ageDisplay, applyInput, classDisplay, nextStep, promptFor, type Session } from "../core/session";
+import type { Fact, FieldId, Lang, Need } from "../core/types";
+import { searchKnowledge, type Hit } from "../knowledge/search";
+import { ensureCorpus } from "../knowledge/corpus.server";
+import { parseLand } from "../core/farm";
+import { sectorOf } from "../core/sectors";
+import { checkClaims, isClean, UNSURE } from "../safety/claims";
+
+export const agentKey = () => process.env.GEMINI_API_KEY?.trim() || process.env.GOOGLE_GENAI_API_KEY?.trim() || process.env.GOOGLE_API_KEY?.trim() || null;
+export const agentModel = () => process.env.GEMINI_MODEL?.trim() || "gemini-3.5-flash-lite";
+
+/**
+ * Journeys that never go to the Gemini agent (deterministic rules + templates only).
+ * Default "education": scholarship journeys are the ones most likely used directly by students under 18,
+ * and the Gemini API terms restrict apps likely to be accessed by minors. Override with AGENT_SKIP_NEEDS
+ * (comma-separated needs, or "none").
+ */
+export function agentSkippedNeeds(): Need[] {
+  const v = (process.env.AGENT_SKIP_NEEDS ?? "education").trim();
+  return v === "none" || !v ? [] : (v.split(",").map((x) => x.trim()) as Need[]);
+}
+export const agentSkips = (needs: Need[]) => needs.some((n) => agentSkippedNeeds().includes(n));
+
+export interface AgentTurn {
+  reply: string;
+  session: Session;
+  understood: boolean;
+  sources: { title: string; url: string }[];
+  tools: string[];
+  model: string;
+  ms: number;
+  /** Personal spoken summary when this turn finished the questions (rules-engine facts only). */
+  summary?: string;
+}
+
+const LANG_NAME: Record<Lang, string> = {
+  hi: "Hindi in Devanagari script (simple spoken Hindi; English words like 'certificate' are fine) — even if the person typed in Roman letters",
+  en: "simple Indian English",
+  or: "Odia in Odia script (simple spoken Odia) — even if the person typed in Roman letters",
+};
+
+const INSTRUCTION = `You are "Sahayak", the voice helper inside Sahayak Setu, an app that helps people in India find government benefits in two sectors: (1) persons with disabilities and their families (disability certificate/UDID, assistive devices/ADIP, disability pension/IGNDPS, pre/post-matric scholarships) and (2) farmers, tenant farmers and farm labourers (PM-KISAN income support, Odisha CM-KISAN, PMFBY crop insurance, Kisan Credit Card, PM Kisan Maandhan pension). Many users cannot read; everything you write is spoken aloud.
+
+Each user message gives you: LANGUAGE, what the person SAID, what the app's PARSER understood, the FACTS known so far, and the NEXT_QUESTION the app needs answered (or DONE).
+
+How to reply:
+- Write ONLY in the given LANGUAGE. At most 2 short, warm sentences. No lists, no markdown, no emojis.
+- Do NOT ask the next question yourself and do not ask any other question: the app adds NEXT_QUESTION after your words. Write only a short acknowledgement, or the answer to what they asked.
+- Never say you noted or saved something unless a tool result says saved: true. If a tool returns a note (e.g. land said in bigha), tell the person that briefly.
+- If NEXT_QUESTION is DONE and the person asked something, answer it (search_knowledge). Otherwise say one short sentence that the answer is on the screen. Do not list schemes.
+- Make it feel like a kind, attentive person: notice what they told you (who it is for — son, mother, husband; their worry) and reflect it briefly. Never sound like a form.
+
+Rules you must never break:
+- Never say or hint whether someone will get help ("mil sakti hai", "milegi", "you can get", "eligible"), and never promise money. Only the check_eligibility tool decides, and the screen shows its result. Just acknowledge what they said.
+- Never state a fact, amount, office, phone number or website that is not in a tool result. If search_knowledge returns nothing useful, say you don't know and suggest the helpline or the office shown on screen.
+- Never ask for Aadhaar number, bank account, phone number or address.
+- Stay on disability and farmer benefits. For anything else, politely bring the person back.
+- "My PM-KISAN money stopped" is common: search_knowledge for eKYC, land seeding and Aadhaar–bank linking, and explain the checks in plain words.
+
+When to use tools:
+- The person asked a question (how, where, which papers, fee, who can get it...) -> call search_knowledge, answer in one sentence from the result, then ask NEXT_QUESTION.
+- PARSER says "not understood" but the person clearly gave information (age, certificate, %, class, income, BPL card, how they farm, land size with its unit, state, income tax, KCC, what help they need) -> call set_facts with ONLY what they said. Then ask the next question the tool returns.
+- NEXT_QUESTION is a read-back that was ALREADY asked in the previous turn and the person now said yes/no in words the parser missed -> call answer_confirmation. Never confirm a number the person just said; it must be read back to them first.
+- The person gives a different or corrected value (e.g. the parser caught 40 but they said 42) -> call set_facts with the value they actually meant; it replaces the unconfirmed one.
+- Use check_eligibility only if the person asks what they can get.
+- When NEXT_QUESTION is a normal question (not a read-back), you may call phrase_question once to word it more naturally for this person (e.g. "और आपके बेटे की उम्र कितनी है?"). It must ask exactly the same thing, short, in LANGUAGE, ending with "?". If you don't, the app asks its standard wording.`;
+
+function describeFacts(s: Session): string {
+  const parts: string[] = [];
+  if (s.needs.length) parts.push(`needs=${s.needs.join(",")}`);
+  for (const [k, f] of Object.entries(s.facts) as [FieldId, Fact][]) {
+    parts.push(`${k}=${f.display ?? JSON.stringify(f.value)}${f.confirmed ? "" : " (not yet confirmed)"}`);
+  }
+  if (s.asked.length) parts.push(`unknown=${s.asked.join(",")}`);
+  return parts.join("; ") || "none";
+}
+
+function nextQuestionText(s: Session): string {
+  const st = nextStep(s);
+  return st.kind === "done" ? "DONE" : promptFor(s, st);
+}
+
+/** Build per-request tools over a mutable session holder. */
+/**
+ * @param askedConfirm the read-back the person was actually asked BEFORE this turn (if any).
+ *   Only that one may be confirmed — a number the parser caught this turn must be read back first.
+ */
+type TurnState = { session: Session; sources: Hit[]; changed: boolean; used: string[]; phrased?: { field: FieldId; question: string }; ruleLines: string[] };
+
+const SCRIPT: Record<Lang, RegExp> = { hi: /[\u0900-\u097F]/, or: /[\u0B00-\u0B7F]/, en: /^[^\u0900-\u097F\u0B00-\u0B7F]*$/ };
+
+function makeTools(state: TurnState, askedConfirm: FieldId | null) {
+  const lang = () => state.session.lang;
+
+  const setFacts = new FunctionTool({
+    name: "set_facts",
+    description:
+      "Record facts the person explicitly said that the parser missed. Only include fields they actually stated. Numbers are read back to the person before use. Returns the next question to ask.",
+    parameters: z.object({
+      needs: z
+        .array(z.enum(["udid", "device", "pension", "education", "farm_income", "crop_insurance", "farm_credit", "farm_pension"]))
+        .optional()
+        .describe("Kinds of help asked for. pension = disability pension; farm_pension = PM Kisan Maandhan"),
+      age: z.number().int().min(0).max(120).optional().describe("Age in years of the person who needs help"),
+      certificate: z.enum(["yes", "no", "applied"]).optional().describe("Do they have the disability certificate / UDID card"),
+      disabilityPercent: z.number().min(0).max(100).optional().describe("Percentage written on the certificate"),
+      studyClass: z.number().int().min(1).max(13).optional().describe("School class 1-12, or 13 for college/ITI"),
+      income: z.number().min(0).optional().describe("Household income amount in rupees"),
+      incomePeriod: z.enum(["monthly", "annual"]).optional().describe("Whether income is per month or per year"),
+      bpl: z.boolean().optional().describe("Household has a BPL card"),
+      farmerType: z.enum(["owner", "tenant", "labourer"]).optional().describe("Farms own land, rented/sharecropped land, or is a farm labourer"),
+      landAmount: z.number().min(0).optional().describe("Land size as the person said it"),
+      landUnit: z.enum(["acre", "hectare", "decimal", "guntha", "cent", "bigha"]).optional().describe("Unit of landAmount"),
+      inOdisha: z.boolean().optional().describe("Lives in Odisha"),
+      incomeTaxPayer: z.boolean().optional().describe("Someone in the family paid income tax last year"),
+      hasKcc: z.boolean().optional().describe("Already has a Kisan Credit Card"),
+    }),
+    execute: (a) => {
+      state.used.push("set_facts");
+      let landNote = "";
+      const s = structuredClone(state.session);
+      const L = s.lang;
+      const put = (f: FieldId, fact: Fact) => {
+        if (s.facts[f]?.confirmed) return;
+        s.facts[f] = fact;
+        s.asked = s.asked.filter((x) => x !== f);
+        state.changed = true;
+      };
+      for (const n of a.needs ?? []) if (!s.needs.includes(n as Need)) (s.needs.push(n as Need), (state.changed = true));
+      if (a.age !== undefined) put("age", { value: a.age, confirmed: false, source: "voice", display: ageDisplay(a.age, L) });
+      if (a.certificate) put("certificate", { value: a.certificate, confirmed: true, source: "voice", display: a.certificate });
+      if (a.disabilityPercent !== undefined) put("disabilityPercent", { value: a.disabilityPercent, confirmed: false, source: "voice", display: `${a.disabilityPercent}%` });
+      if (a.studyClass !== undefined) put("studyClass", { value: a.studyClass, confirmed: false, source: "voice", display: classDisplay(a.studyClass, L) });
+      if (a.income !== undefined) {
+        const period = a.incomePeriod ?? (a.income >= 100000 ? "annual" : "monthly");
+        const monthly = Math.round(period === "annual" ? a.income / 12 : a.income);
+        put("monthlyIncome", { value: monthly, confirmed: false, source: "voice", display: incomeDisplay(a.income, period, L) });
+      }
+      if (a.bpl !== undefined) put("bpl", { value: a.bpl, confirmed: true, source: "voice", display: String(a.bpl) });
+      if (a.farmerType) put("farmerType", { value: a.farmerType, confirmed: true, source: "voice", display: a.farmerType });
+      if (a.landAmount !== undefined && a.landUnit) {
+        // Same converter as the parser: bigha differs by state, so it is never converted.
+        const land = parseLand(`${a.landAmount} ${a.landUnit}`, L);
+        if (land && land.hectares !== null) put("landHectares", { value: land.hectares, confirmed: false, source: "voice", display: land.display });
+        else landNote = "Land in bigha was NOT saved: a bigha is a different size in different states. Ask them to say it in acres or hectares, or tap a button.";
+      }
+      for (const k of ["inOdisha", "incomeTaxPayer", "hasKcc"] as const) if (a[k] !== undefined) put(k, { value: a[k]!, confirmed: true, source: "voice", display: String(a[k]) });
+      state.session = s;
+      return { saved: state.changed, ...(landNote ? { note: landNote } : {}), facts_now: describeFacts(s), next_question: nextQuestionText(s) };
+    },
+  });
+
+  const answerConfirmation = new FunctionTool({
+    name: "answer_confirmation",
+    description: "The person answered the read-back question with yes (correct) or no (wrong). Returns the next question.",
+    parameters: z.object({ yes: z.boolean() }),
+    execute: ({ yes }) => {
+      state.used.push("answer_confirmation");
+      const st = nextStep(state.session);
+      if (st.kind !== "confirm" || st.field !== askedConfirm) {
+        return { ok: false, note: "The person has not been asked this read-back yet. Do not confirm for them — ask NEXT_QUESTION.", next_question: nextQuestionText(state.session) };
+      }
+      const r = applyInput(state.session, { type: "confirm", yes });
+      if (r.understood) {
+        state.session = r.session;
+        state.changed = true;
+      }
+      return { ok: r.understood, next_question: nextQuestionText(state.session) };
+    },
+  });
+
+  const search = new FunctionTool({
+    name: "search_knowledge",
+    description:
+      "Search the official scheme information (benefits, conditions, papers needed, where to apply, fees, helplines). Use for any question the person asks. Returns short passages with sources; answer only from them.",
+    parameters: z.object({
+      query: z.string().describe("The question in the person's own words or keywords"),
+      scheme: z.enum(["udid", "adip", "pension", "pre_matric", "post_matric", "pm_kisan", "od_cm_kisan", "pmfby", "kcc", "pm_kmy"]).optional(),
+    }),
+    execute: ({ query, scheme }) => {
+      state.used.push("search_knowledge");
+      // Search the sector this conversation is about; before a need is known, both.
+      const domain = sectorOf(state.session.needs);
+      const hits = searchKnowledge(query, { lang: lang(), scheme, k: 3, domain });
+      for (const h of hits) if (!state.sources.some((x) => x.id === h.id)) state.sources.push(h);
+      return hits.length ? { results: hits.map((h) => ({ text: h.text, source: h.source_url })) } : { results: [], note: "nothing found" };
+    },
+  });
+
+  const eligibility = new FunctionTool({
+    name: "check_eligibility",
+    description: "Run the official rules engine on the confirmed facts. The only allowed source for what the person can get.",
+    parameters: z.object({}),
+    execute: () => {
+      state.used.push("check_eligibility");
+      const s = state.session;
+      if (!s.needs.length) return { results: [], note: "need not known yet" };
+      const results = evaluateAll(s.needs, s.facts).map((r) => ({ scheme: r.scheme.id, outcome: r.outcome, say: headline(r, s.lang).full }));
+      state.ruleLines.push(...results.map((r) => r.say));
+      return { results };
+    },
+  });
+
+  const phrase = new FunctionTool({
+    name: "phrase_question",
+    description:
+      "Optional: give a warmer, more personal wording of NEXT_QUESTION for this person. Must ask exactly the same thing (same field). Not for read-backs.",
+    parameters: z.object({
+      field: z.string().describe("The field id shown in NEXT_QUESTION (field=...)"),
+      question: z.string().describe("The question, in the person's language, ending with ?"),
+    }),
+    execute: ({ field, question }) => {
+      state.used.push("phrase_question");
+      const st = nextStep(state.session);
+      const q = question.replace(/\s+/g, " ").trim();
+      if (st.kind !== "ask") return { ok: false, note: "No normal question is pending (read-backs use the exact app wording)." };
+      if (st.field !== field) return { ok: false, note: `NEXT_QUESTION is about field=${st.field}, not ${field}.` };
+      // One question only: no extra sentence before it (that belongs in your reply, not in the question).
+      if (!/[?？]$/.test(q) || q.length > 140 || !SCRIPT[state.session.lang].test(q) || /[।.!]/.test(q.replace(/[?？]$/, "")))
+        return { ok: false, note: "Keep it ONE short question in the person's language, ending with ? — no other sentence." };
+      state.phrased = { field: st.field, question: q };
+      return { ok: true };
+    },
+  });
+
+  return [setFacts, answerConfirmation, search, eligibility, phrase];
+}
+
+function withTimeout<T>(p: Promise<T>, ms: number): Promise<T> {
+  return new Promise((resolve, reject) => {
+    const t = setTimeout(() => reject(new Error("agent_timeout")), ms);
+    p.then((v) => (clearTimeout(t), resolve(v)), (e) => (clearTimeout(t), reject(e)));
+  });
+}
+
+export async function runAgentTurn(input: { session: Session; text: string; history?: { role: "user" | "assistant"; text: string }[] }): Promise<AgentTurn> {
+  const t0 = Date.now();
+  ensureCorpus();
+  // 1) Deterministic first — same parser and state machine as the keyless app.
+  const before = nextStep(input.session);
+  const askedConfirm = before.kind === "confirm" ? before.field : null;
+  const det = applyInput(input.session, { type: "text", text: input.text });
+  const state: TurnState = { session: det.session, sources: [], changed: false, used: [], ruleLines: [] };
+  const wasDone = nextStep(input.session).kind === "done";
+  const lang = state.session.lang;
+  const model = agentModel();
+
+  const agent = new LlmAgent({
+    name: "sahayak",
+    model,
+    instruction: INSTRUCTION,
+    tools: makeTools(state, askedConfirm),
+    generateContentConfig: { temperature: 0.3, maxOutputTokens: 400 },
+  });
+  const runner = new InMemoryRunner({ agent, appName: "sahayak_setu" });
+
+  const history = (input.history ?? []).slice(-6).map((h) => `${h.role === "user" ? "Person" : "Sahayak"}: ${h.text}`).join("\n");
+  const message = [
+    `LANGUAGE: ${LANG_NAME[lang]}`,
+    history ? `RECENT CONVERSATION:\n${history}` : "",
+    `SAID: ${JSON.stringify(input.text)}`,
+    `PARSER: ${det.understood ? "understood" : "not understood"}`,
+    `FACTS: ${describeFacts(state.session)}`,
+    `NEXT_QUESTION${nextStep(state.session).kind === "ask" ? ` (field=${(nextStep(state.session) as { field: string }).field})` : ""}: ${nextQuestionText(state.session)}`,
+  ]
+    .filter(Boolean)
+    .join("\n");
+
+  const run = async (msg = message) => {
+    let text = "";
+    for await (const ev of runner.runEphemeral({ userId: "anon", newMessage: { role: "user", parts: [{ text: msg }] } })) {
+      if (process.env.AGENT_DEBUG === "1") {
+        const kinds = (ev.content?.parts ?? []).map((p) => (p.functionCall ? `call:${p.functionCall.name}` : p.functionResponse ? "resp" : p.thought ? "thought" : p.text ? "text" : "?"));
+        console.info(`[agent:debug] +${Date.now() - t0}ms ${ev.author} ${kinds.join(",")} ${ev.errorMessage ?? ""}`);
+      }
+      if (ev.errorMessage) throw new Error(`model_error: ${ev.errorMessage.slice(0, 160)}`);
+      if (isFinalResponse(ev)) {
+        const t = (ev.content?.parts ?? [])
+          .filter((p) => !p.thought)
+          .map((p) => p.text ?? "")
+          .join("")
+          .trim();
+        if (t) text = t;
+      }
+    }
+    return text;
+  };
+
+  let said = await withTimeout(run(), Number(process.env.AGENT_TIMEOUT_MS) || 9000);
+  // Wrong script (e.g. Roman Hindi for a Hindi session) → one retry with an explicit reminder.
+  if (lang !== "en" && said && !SCRIPT[lang].test(said)) {
+    const retry = await withTimeout(run(`${message}
+
+IMPORTANT: write your reply in ${lang === "hi" ? "Devanagari (Hindi)" : "Odia"} script only.`), 6000).catch(() => "");
+    if (retry && SCRIPT[lang].test(retry)) said = retry;
+  }
+  said = said.replace(/[*_#`]/g, "").replace(/\s+/g, " ").trim();
+  // The model never asks questions: drop any trailing question it wrote anyway…
+  for (let i = 0; i < 3 && /\?\s*$/.test(said); i++) said = said.replace(/[^।.!?]*\?\s*$/, "").trim();
+
+  // Claim check: numbers and time periods must come from the person, the facts, the rules engine or the
+  // retrieved official passages. One retry with the offending claims named; then an honest "I don't know".
+  const backing = () => [input.text, ...(input.history ?? []).map((h) => h.text), describeFacts(state.session), nextQuestionText(state.session), ...state.ruleLines, ...state.sources.map((h) => h.text)];
+  let claims = checkClaims(said, backing());
+  if (!isClean(claims)) {
+    const what = [...claims.numbers.map(String), ...claims.durations.map((d) => `a time period in ${d}s`)].join(", ");
+    const retry = await withTimeout(
+      run(`${message}\n\nIMPORTANT: your previous answer mentioned ${what}, which is NOT in the tool results. Answer again using ONLY numbers and time periods that appear in the results. If the results don't say, say you don't have the exact information and suggest the office or helpline on the screen.`),
+      6000,
+    ).catch(() => "");
+    const cleaned = retry.replace(/[*_#`]/g, "").replace(/\s+/g, " ").trim().replace(/[^।.!?]*\?\s*$/, "").trim();
+    claims = checkClaims(cleaned, backing());
+    said = cleaned && isClean(claims) && (lang === "en" || SCRIPT[lang].test(cleaned)) ? cleaned : UNSURE[lang];
+    state.used.push(said === UNSURE[lang] ? "claims:unsure" : "claims:retried");
+  }
+  // …and the app appends its own next question (exact read-back included), so nothing can be skipped or invented.
+  // Natural wording only if it still targets the field the app needs next.
+  const st = nextStep(state.session);
+  const next = st.kind === "ask" && state.phrased?.field === st.field ? state.phrased.question : nextQuestionText(state.session);
+  const reply = next === "DONE" ? said : `${said} ${next}`.trim();
+  // Finished the questions this turn → a personal spoken summary (falls back to the template on any doubt).
+  const summary = st.kind === "done" && !wasDone ? await summarizeForSpeech(state.session, [...(input.history ?? []).filter((h) => h.role === "user").map((h) => h.text), input.text]).catch(() => undefined) : undefined;
+
+  return {
+    reply,
+    session: state.session,
+    understood: det.understood || state.changed || state.sources.length > 0,
+    sources: [...new Map(state.sources.map((h) => [h.source_url, { title: h.id, url: h.source_url }])).values()].slice(0, 2),
+    tools: state.used,
+    model,
+    ms: Date.now() - t0,
+    summary,
+  };
+}
+
+// ---------------------------------------------------------------- personal spoken summary
+
+const SUMMARY_INSTRUCTION = `You turn an eligibility result into what a kind helper would SAY aloud to a person who cannot read. Use ONLY the facts given. 2 or 3 short sentences, in the given language, no lists, no markdown.
+- Start with the single most useful next step (where to go / what to get first).
+- Mention at most two schemes, using the given outcome words honestly ("likely eligible", "after the certificate", "confirm with the office", "not right now"). Never promise money or approval.
+- Only use amounts, places and numbers that appear in the input.
+- Warm and personal (e.g. "आपके बेटे के लिए…") if the input says who it is for; otherwise neutral.
+- End by saying the papers list is on the screen and they can ask anything.`;
+
+function numbersIn(t: string): string[] {
+  return (t.match(/\d[\d,.]*/g) ?? []).map((n) => n.replace(/[,.]+$/, "").replace(/,/g, ""));
+}
+
+/** Rules-engine results → 2–3 spoken sentences. Returns undefined (use the template) if anything looks off. */
+export async function summarizeForSpeech(session: Session, conversation: string[] = []): Promise<string | undefined> {
+  const L = session.lang;
+  const sum = summarizeTemplate(session);
+  const facts = {
+    language: LANG_NAME[L],
+    who: describeFacts(session),
+    // What the person said, so the summary can say "for your mother" etc. (not a source of facts).
+    person_said: conversation.slice(-4),
+    next_step: sum.nextStep,
+    results: sum.results.map((r) => ({ scheme: loc(r.scheme, "name", L), outcome: OUTCOME_STYLE[r.outcome][L === "or" ? "or" : L === "hi" ? "hi" : "en"], detail: headline(r, L).full })),
+    papers: sum.documents.map((d) => (L === "hi" ? d.info.hi : L === "or" ? d.info.or ?? d.info.en : d.info.en)),
+  };
+  const agent = new LlmAgent({ name: "sahayak_summary", model: agentModel(), instruction: SUMMARY_INSTRUCTION, generateContentConfig: { temperature: 0.4, maxOutputTokens: 300 } });
+  const runner = new InMemoryRunner({ agent, appName: "sahayak_setu_summary" });
+  let text = "";
+  const run = async () => {
+    for await (const ev of runner.runEphemeral({ userId: "anon", newMessage: { role: "user", parts: [{ text: JSON.stringify(facts) }] } })) {
+      if (ev.errorMessage) throw new Error(ev.errorMessage);
+      if (isFinalResponse(ev)) text = (ev.content?.parts ?? []).filter((p) => !p.thought).map((p) => p.text ?? "").join("").trim();
+    }
+    return text;
+  };
+  const out = (await withTimeout(run(), 7000)).replace(/[*_#`]/g, "").replace(/\s+/g, " ").trim();
+  // Guards: right script, sane length, and no number that isn't in the rules-engine output.
+  const source = JSON.stringify(facts);
+  if (!out || out.length > 520 || out.length < 60 || !SCRIPT[L].test(out)) return undefined;
+  // Must read like speech, not leaked field names / JSON ("nextstep: …", "{", "outcome").
+  if (/[{}[]_]|(next_?step|outcome|scheme|results?|papers|who)s*:/i.test(out)) return undefined;
+  if ((out.match(/[।.!?]/g) ?? []).length < 2) return undefined;
+  const allowed = new Set(numbersIn(source));
+  if (numbersIn(out).some((n) => !allowed.has(n))) return undefined;
+  return out;
+}

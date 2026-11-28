@@ -1,0 +1,102 @@
+schemes:
+  pm_kisan:
+    name: [PM-KISAN Samman Nidhi, प्रधानमंत्री किसान सम्मान निधि, ପ୍ରଧାନମନ୍ତ୍ରୀ କିଷାନ ସମ୍ମାନ ନିଧି]
+    spoken: PM kisaan kist
+    aliases: PM Kisan, Kisan Samman Nidhi
+    department: Department of Agriculture and Farmers Welfare
+    status: active
+    portal: https://pmkisan.gov.in/
+    sources: [src_ag_pk_portal, src_ag_pk_rules, src_ag_pk_pib_recent, src_ag_pk_hi_operations]
+    summary: [Income support for eligible landholding farmer families., पात्र भूमिधारक किसान परिवारों के लिए आय सहायता।, ଯୋଗ୍ୟ ଜମିଧାରୀ ଚାଷୀ ପରିବାର ପାଇଁ ଆୟ ସହାୟତା।]
+    where: [Official PM-KISAN service portal, आधिकारिक पीएम-किसान पोर्टल, ସରକାରୀ ପିଏମ୍ କିଷାନ ପୋର୍ଟାଲ୍]
+    docs: [ag_land_record, ag_aadhaar_card, ag_bank_account_details]
+  pmfby:
+    name: [Pradhan Mantri Fasal Bima Yojana, प्रधानमंत्री फसल बीमा योजना, ପ୍ରଧାନମନ୍ତ୍ରୀ ଫସଲ ବୀମା ଯୋଜନା]
+    spoken: fasal bima
+    aliases: PMFBY, crop insurance
+    department: Department of Agriculture and Farmers Welfare
+    status: active
+    portal: https://pmfby.gov.in/
+    sources: [src_ag_fb_rules_2023, src_ag_fb_rules, src_ag_fb_pib, src_ag_fb_pib_hi2]
+    summary: [Crop insurance under the applicable seasonal notification., लागू मौसमी अधिसूचना के अनुसार फसल बीमा।, ଲାଗୁ ଋତୁକାଳୀନ ଅଧିସୂଚନା ଅନୁସାରେ ଫସଲ ବୀମା।]
+    where: [National Crop Insurance Portal and the channels named in the seasonal notice, राष्ट्रीय फसल बीमा पोर्टल और मौसमी सूचना में बताए गए माध्यम, ଜାତୀୟ ଫସଲ ବୀମା ପୋର୍ଟାଲ୍ ଓ ଋତୁକାଳୀନ ସୂଚନାରେ ଦିଆଯାଇଥିବା ମାଧ୍ୟମ]
+  rwbcis:
+    name: [Restructured Weather Based Crop Insurance Scheme, पुनर्गठित मौसम आधारित फसल बीमा योजना, ପୁନର୍ଗଠିତ ପାଣିପାଗ ଭିତ୍ତିକ ଫସଲ ବୀମା ଯୋଜନା]
+    sources: [src_ag_rwbcis_2026_pib, src_ag_fb_pib_2026, src_ag_rwbcis_current_portal, src_ag_rwbcis_continuation]
+    status: active
+  kcc:
+    name: [Kisan Credit Card, किसान क्रेडिट कार्ड, କିଷାନ କ୍ରେଡିଟ୍ କାର୍ଡ]
+    spoken: KCC loan kisan card
+    aliases: KCC, farmer credit card
+    department: Department of Financial Services and participating banks
+    status: active
+    sources: [src_ag_kcc_rules, src_ag_kcc_hi, src_ag_kcc_pib, src_ag_kcc_pib_en]
+    summary: [Credit for eligible farming and allied activities., पात्र खेती और उससे जुड़े कामों के लिए ऋण।, ଯୋଗ୍ୟ ଚାଷ ଓ ସହଯୋଗୀ କାମ ପାଇଁ ଋଣ।]
+    where: [Participating bank branch, भाग लेने वाली बैंक शाखा, ଅଂଶଗ୍ରହଣ କରୁଥିବା ବ୍ୟାଙ୍କ ଶାଖା]
+  pm_kmy:
+    name: [Pradhan Mantri Kisan Maan Dhan Yojana, प्रधानमंत्री किसान मानधन योजना, ପ୍ରଧାନମନ୍ତ୍ରୀ କିଷାନ ମାନଧନ ଯୋଜନା]
+    spoken: kisan maandhan pension
+    aliases: PM-KMY, farmer pension
+    department: Department of Agriculture and Farmers Welfare
+    status: active
+    portal: https://www.pmkisan.gov.in/Sitemap.aspx
+    sources: [src_ag_kmy_rules, src_ag_kmy_pib_recent, src_ag_kmy_pib_recent_hi, src_ag_kmy_hi]
+    summary: [Contribution-based old-age pension for eligible small and marginal farmers., पात्र छोटे और सीमांत किसानों के लिए अंशदान वाली वृद्धावस्था पेंशन।, ଯୋଗ୍ୟ କ୍ଷୁଦ୍ର ଓ ସୀମାନ୍ତ ଚାଷୀଙ୍କ ପାଇଁ ଅଂଶଦାନ ଭିତ୍ତିକ ବାର୍ଦ୍ଧକ୍ୟ ପେନସନ।]
+  od_cm_kisan:
+    name: [Odisha CM-KISAN, ओडिशा सीएम-किसान, ଓଡ଼ିଶା ସିଏମ୍ କିଷାନ]
+    spoken: Odisha CM kisaan
+    sources: [src_ag_odcm_rules, src_ag_odcm_portal, src_ag_odcm_notice_or, src_ag_odcm_gazette]
+    portal: https://cmkisan.odisha.gov.in/
+    status: active
+  od_kalia:
+    name: [KALIA (earlier Odisha scheme name), कालिया (ओडिशा का पुराना योजना नाम), କାଳିଆ (ଓଡ଼ିଶା ଯୋଜନାର ପୂର୍ବ ନାମ)]
+    sources: [src_ag_odcm_gazette, src_ag_odcm_notice_en, src_ag_odcm_notice_or]
+    status: revised
+  soil_health_card:
+    name: [Soil Health Card, मृदा स्वास्थ्य कार्ड, ମୃତ୍ତିକା ସ୍ୱାସ୍ଥ୍ୟ କାର୍ଡ]
+    sources: [src_ag_soil_rules, src_ag_soil_assam, src_ag_soil_portal]
+    status: active
+  pm_kusum:
+    name: [PM-KUSUM solar pumps, पीएम-कुसुम सौर पंप, ପିଏମ୍ କୁସୁମ ସୌର ପମ୍ପ]
+    sources: [src_ag_kusum_extension_2026, src_ag_kusum_national, src_ag_kusum_portal, src_ag_kusum_rules]
+    status: revised
+  smam:
+    name: [Sub-Mission on Agricultural Mechanisation, कृषि मशीनीकरण उप-मिशन, କୃଷି ଯାନ୍ତ୍ରିକୀକରଣ ଉପମିଶନ]
+    sources: [src_ag_smam_rules, src_ag_smam_pib]
+    status: active
+  pdmc:
+    name: [Per Drop More Crop, प्रति बूंद अधिक फसल, ପ୍ରତି ବୁନ୍ଦରେ ଅଧିକ ଫସଲ]
+    sources: [src_ag_pdm_rules, src_ag_pdm_manage, src_ag_pdm_mh, src_ag_pdm_puducherry, src_ag_pdm_prior]
+    status: active
+  pkvy:
+    name: [Paramparagat Krishi Vikas Yojana, परंपरागत कृषि विकास योजना, ପାରମ୍ପରିକ କୃଷି ବିକାଶ ଯୋଜନା]
+    sources: [src_ag_pkvy_pib_active, src_ag_pkvy_faq_pib, src_ag_pkvy_implementation_pib, src_ag_pkvy_regenerative, src_ag_pkvy_sikkim, src_ag_pkvy_assam_guidelines, src_ag_pkvy_manual, src_ag_pkvy_assam]
+    status: active
+  pmmsy:
+    name: [Pradhan Mantri Matsya Sampada Yojana, प्रधानमंत्री मत्स्य संपदा योजना, ପ୍ରଧାନମନ୍ତ୍ରୀ ମତ୍ସ୍ୟ ସମ୍ପଦ ଯୋଜନା]
+    sources: [src_ag_pmmsy_august_2026, src_ag_pmmsy_july_2026, src_ag_pmmsy_rules, src_ag_pmmsy_revisions]
+    status: unclear
+  enam:
+    name: [National Agriculture Market e-NAM, राष्ट्रीय कृषि बाज़ार ई-नाम, ଜାତୀୟ କୃଷି ବଜାର ଇ-ନାମ]
+    sources: [src_ag_enam_farmers_faq, src_ag_enam_pib_process, src_ag_enam_functions_2026, src_ag_enam_elearning, src_ag_enam_portal, src_ag_enam_resources, src_ag_enam_rules]
+    status: active
+  mh_disabled_farm_support:
+    name: [Yavatmal agricultural implements for farmers with disabilities, यवतमाल में दिव्यांग किसानों के लिए कृषि उपकरण, ୟବତମାଲରେ ଦିବ୍ୟାଙ୍ଗ ଚାଷୀଙ୍କ ପାଇଁ କୃଷି ଯନ୍ତ୍ରପାତି]
+    sources: [src_ag_yavatmal_disabled_farm, src_yavatmal_disabled_farm]
+    status: unclear
+  sdrf_crop_relief:
+    name: [SDRF and NDRF crop-loss assistance, एसडीआरएफ और एनडीआरएफ फसल नुकसान सहायता, ଏସଡିଆରଏଫ୍ ଓ ଏନଡିଆରଏଫ୍ ଫସଲ କ୍ଷତି ସହାୟତା]
+    sources: [src_ag_sdrf_rules, src_ag_sdrf_mha, src_ag_sdrf_od]
+    status: unclear
+rules:
+  - [pm_kisan, owns_cultivable_land, eq, true, [src_ag_pk_rules, src_ag_pk_portal, src_ag_pk_pib_recent], 'landholding farmer famil(?:y|ies) having cultivable land|all landholding farmers.{0,50}cultivable land', operational]
+  - [pm_kisan, income_tax_payer, eq, false, [src_ag_pk_rules], 'All Persons who paid Income Tax in last assessment year', operational]
+  - [pm_kisan, institutional_landholder, eq, false, [src_ag_pk_rules], 'All Institutional Land holders', operational]
+  - [pm_kisan, constitutional_post_holder, eq, false, [src_ag_pk_rules], 'Former and present holders of constitutional posts', operational]
+  - [pm_kisan, registered_professional, eq, false, [src_ag_pk_rules], 'Professionals like Doctors.{0,110}Architects.{0,100}Professional bodies', operational]
+  - [pmfby, notified_crop_and_area, eq, true, [src_ag_fb_rules_2023, src_ag_fb_rules], 'notified crops in a notified area', operational]
+  - [pm_kmy, age, '>=', 18, [src_ag_kmy_rules, src_ag_kmy_pib_recent], 'age (?:group|of) (?:between )?18\s*(?:to|[-–])\s*40 years', operational]
+  - [pm_kmy, age, '<=', 40, [src_ag_kmy_rules, src_ag_kmy_pib_recent], 'age (?:group|of) (?:between )?18\s*(?:to|[-–])\s*40 years', operational]
+  - [pm_kmy, landholding_hectares, '<=', 2, [src_ag_kmy_rules, src_ag_kmy_pib_recent], 'cultivable land\s*(?:holding\s*)?up to 2 hectares', operational]
+  - [od_cm_kisan, residence_state, eq, Odisha, [src_ag_odcm_rules], 'agriculture households of the State|farmers.{0,30}State of Odisha', dated_baseline]
+conflicts: []

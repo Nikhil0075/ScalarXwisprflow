@@ -1,0 +1,34 @@
+units:
+  hectare: [ha, हेक्टेयर, ହେକ୍ଟର]
+  acre: [ac, एकड़, ଏକର]
+  bigha: [बीघा, ବିଘା]
+  biswa: [बिस्वा, ବିସ୍ୱା]
+  katha: [kattha, कट्ठा, କଠା]
+  guntha: [gunta, गुंठा, ଗୁଣ୍ଠା]
+  decimal: [dismil, डिसमिल, ଡିସିମିଲ୍]
+  cent: [सेंट, ସେଣ୍ଟ]
+  kanal: [कनाल, କନାଲ୍]
+  marla: [मरला, ମର୍ଲା]
+conversions:
+  bigha:
+    - [14400 square feet using the exact international foot, Assam, 0.1337803776, [src_ag_od_units], '14400 Sq\. ft\. is equal to 1 bigha in Assam']
+    - [Training example for the 82.5-foot bigha, Uttarakhand local example, 0.0632, [src_ag_units_uttarakhand], '1 Bigha[\s\S]{0,80}0\.0632 Hectare']
+  biswa:
+    - [One twentieth of the documented 0.0632-hectare bigha, Uttarakhand local example, 0.00316, [src_ag_units_uttarakhand], '1 Bigha[\s\S]{0,80}20 Biswa[\s\S]{0,80}0\.0632 Hectare']
+  katha:
+    - [2880 square feet using the exact international foot, Assam, 0.02675607552, [src_ag_od_units], '2880 Sq\. ft\. is equal to one katha in Assam']
+  guntha:
+    - [One fortieth of an acre using the approximate acre factor, Gujarat, 0.0101175, [src_ag_od_units], '1 Guntha\s*=\s*1/40 acre']
+  kanal:
+    - [One eighth of an acre using the approximate acre factor, Haryana, 0.0505875, [src_ag_od_units], '1 acre\s*=\s*8 kanals']
+  marla:
+    - [One twentieth of a kanal and one one-hundred-sixtieth of an acre, Haryana after settlement, 0.002529375, [src_ag_units_mdds], '20 Marla\s*=\s*1 Kanal \(Haryana\)[\s\S]{0,100}8 Kanal\s*=\s*1 Acre']
+  cent:
+    - [40.468 square metres, Kerala, 0.0040468, [src_ag_od_units], 'commonly used in Kerala land measurement,.{0,18}40\.468']
+  hectare:
+    - [Canonical unit, India, 1, [src_ag_od_units], 'Hectare']
+  acre:
+    - [Approximate factor explicitly stated by the source, India, 0.4047, [src_ag_od_units, src_ag_units_od_manual], '0\.4047\s*(?:hectare|ha)\b']
+  decimal:
+    - [One hundredth of an acre using the approximate acre factor, Bihar, 0.004047, [src_ag_od_units], '1 decimal\s*=\s*1/100 acre']
+    - [One hundredth of an acre using the approximate acre factor, Jharkhand, 0.004047, [src_ag_od_units], '1 Decimal\s*=\s*1/100 of an Acre']
