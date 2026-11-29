@@ -12,7 +12,7 @@ import type { Endpointing } from "../conversation/endpoint-policy";
 const DEFAULT_ENDPOINT: Endpointing = { silenceMs: 1200, maxMs: 12_000, startTimeoutMs: 6_000 };
 
 export class SpeechError extends Error {
-  constructor(public code: "no-speech" | "not-allowed" | "unavailable" | "aborted" | "network") {
+  constructor(public code: "no-speech" | "not-allowed" | "unavailable" | "aborted" | "network" | "mic-silent") {
     super(code);
   }
 }
@@ -324,43 +324,131 @@ function browserListen(lang: Lang, onInterim?: (text: string) => void): Promise<
   });
 }
 
-/** Record until the person stops (adaptive silence, see endpoint-policy.ts), then send to Sarvam. */
-async function recordUtterance(onLevel?: (level: number) => void, ep: Endpointing = DEFAULT_ENDPOINT): Promise<Blob> {
-  let stream: MediaStream;
-  try {
-    stream = await navigator.mediaDevices.getUserMedia({ audio: { channelCount: 1, echoCancellation: true, noiseSuppression: true, autoGainControl: true } });
-  } catch {
-    throw new SpeechError("not-allowed");
+// ---------------------------------------------------------------- the microphone (one per conversation)
+
+/**
+ * One mic stream + one AudioContext, shared by listening, live words and barge-in.
+ * Android Chrome can hand back a silent track when a page opens the mic repeatedly with different
+ * settings, or creates/closes many AudioContexts — so we open once, reuse, and release after a pause.
+ */
+type Mic = { stream: MediaStream; ctx: AudioContext; source: MediaStreamAudioSourceNode; sink: GainNode };
+let mic: Mic | null = null;
+let micOpening: Promise<Mic> | null = null;
+let releaseTimer: ReturnType<typeof setTimeout> | undefined;
+const MIC_CONSTRAINTS: MediaTrackConstraints = { channelCount: 1, echoCancellation: true, noiseSuppression: true, autoGainControl: true };
+
+function micAlive(m: Mic | null): m is Mic {
+  return !!m && m.ctx.state !== "closed" && m.stream.getAudioTracks().some((t) => t.readyState === "live" && t.enabled);
+}
+
+async function acquireMic(): Promise<Mic> {
+  clearTimeout(releaseTimer);
+  if (micAlive(mic)) {
+    if (mic.ctx.state === "suspended") await mic.ctx.resume().catch(() => {});
+    return mic;
   }
-  const mime = ["audio/webm;codecs=opus", "audio/webm", "audio/mp4", "audio/ogg"].find((m) => MediaRecorder.isTypeSupported(m));
-  const recorder = new MediaRecorder(stream, mime ? { mimeType: mime } : undefined);
+  releaseMic();
+  micOpening ??= (async () => {
+    let stream: MediaStream;
+    try {
+      stream = await navigator.mediaDevices.getUserMedia({ audio: MIC_CONSTRAINTS });
+    } catch {
+      throw new SpeechError("not-allowed");
+    }
+    const ctx = new AudioContext();
+    if (ctx.state === "suspended") await ctx.resume().catch(() => {});
+    const source = ctx.createMediaStreamSource(stream);
+    // Keep the graph pulled on every browser: route analysis nodes into a silent output.
+    const sink = ctx.createGain();
+    sink.gain.value = 0;
+    sink.connect(ctx.destination);
+    return { stream, ctx, source, sink };
+  })().finally(() => (micOpening = null));
+  mic = await micOpening;
+  return mic;
+}
+
+/** Close the mic now (reset, leaving voice mode, page hidden). */
+export function releaseMic() {
+  clearTimeout(releaseTimer);
+  if (!mic) return;
+  mic.stream.getTracks().forEach((t) => t.stop());
+  try {
+    mic.source.disconnect();
+  } catch {}
+  void mic.ctx.close().catch(() => {});
+  mic = null;
+}
+/** Keep the mic open briefly between turns (no re-open glitches), then close it. */
+function releaseMicSoon(ms = 15_000) {
+  clearTimeout(releaseTimer);
+  releaseTimer = setTimeout(releaseMic, ms);
+}
+if (typeof document !== "undefined") {
+  document.addEventListener("visibilitychange", () => document.hidden && releaseMic());
+}
+
+/** What happened on the last listen — shown on the mic check screen (?mic=1). */
+export type ListenInfo = { path: "live" | "upload" | "browser"; ms: number; error?: string; peak: number; sampleRate?: number };
+export let lastListen: ListenInfo | null = null;
+const note = (info: ListenInfo) => (lastListen = info);
+
+function analyser(m: Mic) {
+  const an = m.ctx.createAnalyser();
+  an.fftSize = 1024;
+  m.source.connect(an);
+  an.connect(m.sink);
+  const buf = new Float32Array(an.fftSize);
+  return {
+    rms() {
+      an.getFloatTimeDomainData(buf);
+      let sum = 0;
+      for (const x of buf) sum += x * x;
+      return Math.sqrt(sum / buf.length);
+    },
+    stop() {
+      try {
+        m.source.disconnect(an);
+        an.disconnect();
+      } catch {}
+    },
+  };
+}
+
+/** A mic that delivers (near-)digital silence is broken, not a quiet person. */
+const DEAD_MIC_RMS = 0.0002;
+let micSilentStrikes = 0; // after a dead mic, the next turns use the phone's own recogniser
+
+/** Record until the person stops (adaptive silence, see endpoint-policy.ts), then send to Sarvam. */
+async function recordUtterance(onLevel?: (level: number) => void, ep: Endpointing = DEFAULT_ENDPOINT): Promise<{ blob: Blob; peak: number }> {
+  const m = await acquireMic();
+  const mime = ["audio/webm;codecs=opus", "audio/webm", "audio/mp4", "audio/ogg"].find((t) => MediaRecorder.isTypeSupported(t));
+  const recorder = new MediaRecorder(m.stream, mime ? { mimeType: mime } : undefined);
   const chunks: BlobPart[] = [];
   recorder.ondataavailable = (e) => e.data.size && chunks.push(e.data);
+  const level = analyser(m);
 
-  const ctx = new AudioContext();
-  const analyser = ctx.createAnalyser();
-  analyser.fftSize = 1024;
-  ctx.createMediaStreamSource(stream).connect(analyser);
-  const buf = new Float32Array(analyser.fftSize);
-
-  return new Promise<Blob>((resolve, reject) => {
+  return new Promise((resolve, reject) => {
     let heardSpeech = false;
     let speechMs = 0;
+    let peak = 0;
+    let floor = 0;
+    let samples = 0;
     let lastLoud = performance.now();
     const startedAt = performance.now();
     let aborted = false;
 
     const cleanup = () => {
       clearInterval(timer);
-      stream.getTracks().forEach((t) => t.stop());
-      ctx.close().catch(() => {});
+      level.stop();
       activeRecorderStop = null;
+      releaseMicSoon();
     };
     recorder.onstop = () => {
       cleanup();
       if (aborted) return reject(new SpeechError("aborted"));
-      if (!heardSpeech) return reject(new SpeechError("no-speech"));
-      resolve(new Blob(chunks, { type: recorder.mimeType || "audio/webm" }));
+      if (!heardSpeech) return reject(new SpeechError(peak < DEAD_MIC_RMS ? "mic-silent" : "no-speech"));
+      resolve({ blob: new Blob(chunks, { type: recorder.mimeType || "audio/webm" }), peak });
     };
     activeRecorderStop = () => {
       aborted = true;
@@ -368,13 +456,14 @@ async function recordUtterance(onLevel?: (level: number) => void, ep: Endpointin
     };
 
     const timer = setInterval(() => {
-      analyser.getFloatTimeDomainData(buf);
-      let sum = 0;
-      for (const x of buf) sum += x * x;
-      const rms = Math.sqrt(sum / buf.length);
+      const rms = level.rms();
+      peak = Math.max(peak, rms);
       onLevel?.(Math.min(1, rms * 8));
       const now = performance.now();
-      if (rms > 0.02) {
+      // Adaptive threshold: a little above this room's background level (first ~0.4 s), within sane bounds.
+      if (samples < 4) floor = (floor * samples + rms) / ++samples;
+      const threshold = Math.min(0.045, Math.max(0.012, floor * 2.5));
+      if (rms > threshold) {
         heardSpeech = true;
         speechMs += 100;
         lastLoud = now;
@@ -382,7 +471,9 @@ async function recordUtterance(onLevel?: (level: number) => void, ep: Endpointin
       const silentFor = now - lastLoud;
       // A very short burst ("उम्म…") is often a hesitation: give a little longer before ending the turn.
       const needed = ep.silenceMs + (speechMs < 500 ? 400 : 0);
-      if ((heardSpeech && silentFor > needed) || now - startedAt > ep.maxMs || (!heardSpeech && now - startedAt > ep.startTimeoutMs)) {
+      // A dead mic (pure silence) is detected quickly instead of waiting out the whole timeout.
+      const dead = !heardSpeech && peak < DEAD_MIC_RMS && now - startedAt > 2500;
+      if ((heardSpeech && silentFor > needed) || now - startedAt > ep.maxMs || (!heardSpeech && now - startedAt > ep.startTimeoutMs) || dead) {
         if (recorder.state !== "inactive") recorder.stop();
       }
     }, 100);
@@ -391,15 +482,17 @@ async function recordUtterance(onLevel?: (level: number) => void, ep: Endpointin
 }
 
 async function sarvamListen(lang: Lang, onLevel?: (l: number) => void, onProcessing?: () => void, ep?: Endpointing): Promise<string> {
-  const audio = await recordUtterance(onLevel, ep);
+  const t0 = performance.now();
+  const { blob, peak } = await recordUtterance(onLevel, ep);
   onProcessing?.();
-  if (audio.size > 2_000_000) throw new SpeechError("no-speech");
+  if (blob.size > 2_000_000) throw new SpeechError("no-speech");
   const form = new FormData();
-  form.append("file", audio, audio.type.includes("mp4") ? "speech.m4a" : "speech.webm");
+  form.append("file", blob, blob.type.includes("mp4") ? "speech.m4a" : "speech.webm");
   form.append("lang", lang);
   const r = await fetch("/api/stt", { method: "POST", body: form });
   if (!r.ok) throw new SpeechError("network");
   const { transcript } = (await r.json()) as { transcript?: string };
+  note({ path: "upload", ms: Math.round(performance.now() - t0), peak, sampleRate: mic?.ctx.sampleRate, error: transcript?.trim() ? undefined : "empty transcript" });
   if (!transcript?.trim()) throw new SpeechError("no-speech");
   return transcript.trim();
 }
@@ -436,6 +529,7 @@ class Pcm16 extends AudioWorkletProcessor {
   }
 }
 registerProcessor("pcm16", Pcm16);`;
+const workletLoaded = new WeakSet<AudioContext>();
 
 class LiveUnavailable extends Error {}
 
@@ -452,6 +546,7 @@ async function liveListen(
   onProcessing?: () => void,
   ep: Endpointing = DEFAULT_ENDPOINT,
 ): Promise<string> {
+  const t0 = performance.now();
   const ws = new WebSocket(url);
   ws.binaryType = "arraybuffer";
   try {
@@ -466,27 +561,28 @@ async function liveListen(
   }
   ws.send(JSON.stringify({ type: "start", lang, silenceMs: ep.silenceMs }));
 
-  let stream: MediaStream;
+  let m: Mic;
   try {
-    stream = await navigator.mediaDevices.getUserMedia({ audio: { channelCount: 1, echoCancellation: true, noiseSuppression: true, autoGainControl: true } });
-  } catch {
+    m = await acquireMic();
+  } catch (e) {
     ws.close();
-    throw new SpeechError("not-allowed");
+    throw e;
   }
-  const ctx = new AudioContext();
-  const moduleUrl = URL.createObjectURL(new Blob([PCM_WORKLET], { type: "application/javascript" }));
-  try {
-    await ctx.audioWorklet.addModule(moduleUrl);
-  } catch {
-    stream.getTracks().forEach((t) => t.stop());
-    void ctx.close();
-    ws.close();
-    throw new LiveUnavailable();
-  } finally {
-    URL.revokeObjectURL(moduleUrl);
+  if (!workletLoaded.has(m.ctx)) {
+    const moduleUrl = URL.createObjectURL(new Blob([PCM_WORKLET], { type: "application/javascript" }));
+    try {
+      await m.ctx.audioWorklet.addModule(moduleUrl);
+      workletLoaded.add(m.ctx);
+    } catch {
+      ws.close();
+      throw new LiveUnavailable();
+    } finally {
+      URL.revokeObjectURL(moduleUrl);
+    }
   }
-  const node = new AudioWorkletNode(ctx, "pcm16");
-  ctx.createMediaStreamSource(stream).connect(node);
+  const node = new AudioWorkletNode(m.ctx, "pcm16");
+  m.source.connect(node);
+  node.connect(m.sink);
 
   return new Promise<string>((resolve, reject) => {
     const startedAt = performance.now();
@@ -495,67 +591,77 @@ async function liveListen(
     let latest = "";
     let finalText = "";
     let done = false;
-    const end = (fn: () => void) => {
+    let peak = 0;
+    let ending = false;
+    const end = (fn: () => void, error?: string) => {
       if (done) return;
       done = true;
       clearInterval(timer);
       node.port.onmessage = null;
-      node.disconnect();
-      stream.getTracks().forEach((t) => t.stop());
-      void ctx.close().catch(() => {});
+      try {
+        m.source.disconnect(node);
+        node.disconnect();
+      } catch {}
       try {
         if (ws.readyState === WebSocket.OPEN) ws.send(JSON.stringify({ type: "end" }));
         ws.close();
       } catch {}
       activeRecorderStop = null;
+      releaseMicSoon();
+      note({ path: "live", ms: Math.round(performance.now() - t0), peak, sampleRate: m.ctx.sampleRate, error });
       fn();
     };
     const resolveText = () => {
       const t = (finalText || latest).trim();
-      end(() => (t ? resolve(t) : reject(new SpeechError("no-speech"))));
+      end(() => (t ? resolve(t) : reject(new SpeechError("no-speech"))), t ? undefined : "no words");
     };
-    activeRecorderStop = () => end(() => reject(new SpeechError("aborted")));
+    activeRecorderStop = () => end(() => reject(new SpeechError("aborted")), "aborted");
 
     node.port.onmessage = (e: MessageEvent<{ level?: number; pcm?: ArrayBuffer }>) => {
-      if (e.data.level !== undefined) onLevel?.(Math.min(1, e.data.level * 8));
+      if (e.data.level !== undefined) {
+        peak = Math.max(peak, e.data.level);
+        onLevel?.(Math.min(1, e.data.level * 8));
+      }
       if (e.data.pcm && ws.readyState === WebSocket.OPEN) ws.send(e.data.pcm);
     };
     ws.onmessage = (e) => {
-      let m: { type?: string; text?: string; code?: string };
+      let msg: { type?: string; text?: string; code?: string };
       try {
-        m = JSON.parse(String(e.data));
+        msg = JSON.parse(String(e.data));
       } catch {
         return;
       }
-      if (m.type === "ready") ready = true;
-      else if (m.type === "speech_start") heard = true;
-      else if (m.type === "partial" && m.text) {
+      if (msg.type === "ready") ready = true;
+      else if (msg.type === "speech_start") heard = true;
+      else if (msg.type === "partial" && msg.text) {
         heard = true;
-        latest = m.text;
+        latest = msg.text;
         onInterim?.(latest);
-      } else if (m.type === "speech_end") onProcessing?.();
-      else if (m.type === "final") {
-        if (m.text?.trim()) {
-          finalText = (finalText ? finalText + " " : "") + m.text.trim();
+      } else if (msg.type === "speech_end") onProcessing?.();
+      else if (msg.type === "final") {
+        if (msg.text?.trim()) {
+          finalText = (finalText ? finalText + " " : "") + msg.text.trim();
           resolveText();
         } else if (heard) resolveText();
-      } else if (m.type === "error") {
+      } else if (msg.type === "error") {
         // Before any speech: let the caller fall back. After: keep what we have.
-        if (!heard) end(() => reject(new LiveUnavailable()));
+        if (!heard) end(() => reject(new LiveUnavailable()), `server ${msg.code ?? "error"}`);
         else resolveText();
       }
     };
     ws.onclose = () => {
       if (done) return;
-      if (!heard) end(() => reject(new LiveUnavailable()));
+      if (!heard) end(() => reject(new LiveUnavailable()), "socket closed");
       else resolveText();
     };
     const timer = setInterval(() => {
       const now = performance.now() - startedAt;
-      if (!ready && now > 4000) end(() => reject(new LiveUnavailable()));
-      else if (!heard && now > ep.startTimeoutMs) end(() => reject(new SpeechError("no-speech")));
-      else if (now > ep.maxMs) {
-        // Ask for the last final, then give up waiting shortly after.
+      if (!ready && now > 4000) end(() => reject(new LiveUnavailable()), "server not ready");
+      else if (!heard && peak < DEAD_MIC_RMS && now > 2500) end(() => reject(new SpeechError("mic-silent")), "mic silent");
+      // Voice clearly reached the mic but the service never heard words → the live path isn't working here.
+      else if (!heard && now > ep.startTimeoutMs) end(() => reject(peak > 0.03 ? new LiveUnavailable() : new SpeechError("no-speech")), peak > 0.03 ? "voice but no words" : "no speech");
+      else if (now > ep.maxMs && !ending) {
+        ending = true;
         try {
           ws.send(JSON.stringify({ type: "end" }));
         } catch {}
@@ -569,24 +675,39 @@ export async function listen(
   lang: Lang,
   opts: { sarvam: boolean; onLevel?: (l: number) => void; onInterim?: (text: string) => void; onProcessing?: () => void; endpoint?: Endpointing },
 ): Promise<string> {
-  if (opts.sarvam && canRecordAudio()) {
-    const url = liveBroken ? null : liveSttUrl();
-    if (url) {
-      try {
-        return await liveListen(url, lang, opts.onLevel, opts.onInterim, opts.onProcessing, opts.endpoint);
-      } catch (e) {
-        if (!(e instanceof LiveUnavailable)) throw e;
-        liveBroken = true; // fall back to record-then-upload for the rest of this visit
-      }
-    }
+  // After the mic delivered pure silence, use the phone's own recogniser (it opens the mic its own way).
+  if (opts.sarvam && canRecordAudio() && !(micSilentStrikes > 0 && browserSttAvailable())) {
     try {
+      const url = liveBroken ? null : liveSttUrl();
+      if (url) {
+        try {
+          return await liveListen(url, lang, opts.onLevel, opts.onInterim, opts.onProcessing, opts.endpoint);
+        } catch (e) {
+          if (!(e instanceof LiveUnavailable)) throw e;
+          liveBroken = true; // fall back to record-then-upload for the rest of this visit
+        }
+      }
       return await sarvamListen(lang, opts.onLevel, opts.onProcessing, opts.endpoint);
     } catch (e) {
-      if (e instanceof SpeechError && (e.code === "no-speech" || e.code === "aborted" || e.code === "not-allowed")) throw e;
+      if (e instanceof SpeechError && e.code === "mic-silent") {
+        micSilentStrikes++;
+        releaseMic(); // re-open fresh next time
+        if (!browserSttAvailable()) throw new SpeechError("no-speech");
+        /* fall through to the phone's recogniser now */
+      } else if (e instanceof SpeechError && (e.code === "no-speech" || e.code === "aborted" || e.code === "not-allowed")) throw e;
       /* network / server error → try the browser recogniser */
     }
   }
-  return browserListen(lang, opts.onInterim);
+  const t0 = performance.now();
+  releaseMic(); // the browser recogniser needs the mic to itself
+  try {
+    const text = await browserListen(lang, opts.onInterim);
+    note({ path: "browser", ms: Math.round(performance.now() - t0), peak: -1 });
+    return text;
+  } catch (e) {
+    note({ path: "browser", ms: Math.round(performance.now() - t0), peak: -1, error: e instanceof SpeechError ? e.code : "error" });
+    throw e;
+  }
 }
 
 export function speechInputAvailable(sarvam: boolean) {
@@ -597,31 +718,22 @@ export function speechInputAvailable(sarvam: boolean) {
 
 /**
  * While the assistant is speaking, listen for the person talking over it. Sustained voice above an
- * echo-safe level (~0.35 s) calls onSpeech once. Returns a stop function. Uses the browser's echo
- * cancellation; never records or sends audio. If the mic can't open, it silently does nothing.
+ * echo-safe level (~0.35 s) calls onSpeech once. Returns a stop function. Uses the shared, echo-cancelled
+ * mic; never records or sends audio. If the mic can't open, it silently does nothing.
  */
 export function watchForBargeIn(onSpeech: () => void, opts: { threshold?: number; holdMs?: number } = {}): () => void {
-  const threshold = opts.threshold ?? 0.06;
-  const holdMs = opts.holdMs ?? 350;
+  const threshold = opts.threshold ?? 0.08; // the shared mic has auto-gain, so stay well above echo
+  const holdMs = opts.holdMs ?? 400;
   let stopped = false;
   let cleanup = () => {};
-  if (typeof navigator === "undefined" || !navigator.mediaDevices?.getUserMedia) return () => {};
-  navigator.mediaDevices
-    .getUserMedia({ audio: { channelCount: 1, echoCancellation: true, noiseSuppression: true, autoGainControl: false } })
-    .then((stream) => {
-      if (stopped) return stream.getTracks().forEach((t) => t.stop());
-      const ctx = new AudioContext();
-      const an = ctx.createAnalyser();
-      an.fftSize = 1024;
-      ctx.createMediaStreamSource(stream).connect(an);
-      const buf = new Float32Array(an.fftSize);
+  if (typeof navigator === "undefined" || !navigator.mediaDevices?.getUserMedia || micSilentStrikes > 0) return () => {};
+  acquireMic()
+    .then((m) => {
+      if (stopped) return releaseMicSoon();
+      const level = analyser(m);
       let loudFor = 0;
       const timer = setInterval(() => {
-        an.getFloatTimeDomainData(buf);
-        let sum = 0;
-        for (const x of buf) sum += x * x;
-        const rms = Math.sqrt(sum / buf.length);
-        loudFor = rms > threshold ? loudFor + 50 : 0;
+        loudFor = level.rms() > threshold ? loudFor + 50 : 0;
         if (loudFor >= holdMs) {
           cleanup();
           onSpeech();
@@ -629,8 +741,8 @@ export function watchForBargeIn(onSpeech: () => void, opts: { threshold?: number
       }, 50);
       cleanup = () => {
         clearInterval(timer);
-        stream.getTracks().forEach((t) => t.stop());
-        void ctx.close().catch(() => {});
+        level.stop();
+        releaseMicSoon();
         cleanup = () => {};
       };
       if (stopped) cleanup();
@@ -639,5 +751,22 @@ export function watchForBargeIn(onSpeech: () => void, opts: { threshold?: number
   return () => {
     stopped = true;
     cleanup();
+  };
+}
+
+// ---------------------------------------------------------------- mic check (?mic=1)
+
+/** Live mic diagnostics for the check screen: opens the shared mic and reports its level every 100 ms. */
+export async function micProbe(onTick: (t: { rms: number; ctxState: string; sampleRate: number; track: string; settings: string }) => void): Promise<() => void> {
+  const m = await acquireMic();
+  const level = analyser(m);
+  const track = m.stream.getAudioTracks()[0];
+  const st = track?.getSettings?.() ?? {};
+  const settings = `ec=${String(st.echoCancellation)} ns=${String(st.noiseSuppression)} agc=${String(st.autoGainControl)} rate=${String(st.sampleRate ?? "?")}`;
+  const timer = setInterval(() => onTick({ rms: level.rms(), ctxState: m.ctx.state, sampleRate: m.ctx.sampleRate, track: `${track?.label || "mic"} (${track?.readyState}${track?.muted ? ", muted" : ""})`, settings }), 100);
+  return () => {
+    clearInterval(timer);
+    level.stop();
+    releaseMicSoon(2000);
   };
 }

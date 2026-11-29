@@ -5,6 +5,7 @@ import { detectLang, findNumbers, parseCertificate, parseClass, parseIncome, par
 import { incomeDisplay, requiredFields } from "./rules";
 import type { Fact, FactValue, Facts, FieldId, Lang, Need } from "./types";
 import { mentionsOdisha, parseFarmerType, parseLand } from "./farm";
+import { detectRelation, type Relation } from "./relation";
 
 /**
  * The whole conversation as a pure state machine.
@@ -24,6 +25,8 @@ export interface Session {
   name?: string;
   /** State / district from an Aadhaar scan, to say where to go. */
   place?: { state: string; district: string };
+  /** Who the help is for ("mera beta" → son), from the first time it is said. Kept for the whole conversation. */
+  about?: Relation;
 }
 
 /** What a confirmed Aadhaar scan contributes. See lib/aadhaar. */
@@ -201,6 +204,7 @@ export function applyInput(prev: Session, input: Input): { session: Session; und
   if (!text) return { session: s, understood: false };
 
   if (step.kind === "need" && s.autoLang) s.lang = detectLang(text);
+  s.about ??= detectRelation(text);
 
   if (step.kind === "confirm") {
     const parsed = parseField(step.field, text, s.lang);

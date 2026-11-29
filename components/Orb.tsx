@@ -14,7 +14,8 @@ const MicIcon = ({ size }: { size: number }) => (
 function Arcs({ side, level }: { side: "left" | "right"; level: number }) {
   const flip = side === "left" ? "scale(-1,1)" : undefined;
   return (
-    <svg width="54" height="120" viewBox="0 0 54 120" className="absolute top-1/2 -translate-y-1/2" style={{ [side]: -6, transform: `translateY(-50%) ${flip ?? ""}` }} aria-hidden>
+    // Centred with top + one inline transform only (Tailwind v4's translate utilities would add a second shift).
+    <svg width="54" height="120" viewBox="0 0 54 120" className="absolute" style={{ top: "50%", [side]: -6, transform: `translateY(-50%) ${flip ?? ""}` }} aria-hidden>
       {[0, 1, 2].map((i) => (
         <path
           key={i}

@@ -44,8 +44,8 @@ export async function POST(req: Request) {
   const history = Array.isArray(body.history)
     ? body.history
         .filter((h): h is { role: "user" | "assistant"; text: string } => !!h && typeof h === "object" && (h.role === "user" || h.role === "assistant") && typeof h.text === "string")
-        .slice(-6)
-        .map((h) => ({ role: h.role, text: h.text.slice(0, 300) }))
+        .slice(-10)
+        .map((h) => ({ role: h.role, text: h.text.slice(0, 400) }))
     : [];
 
   try {

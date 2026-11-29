@@ -126,6 +126,26 @@ describe.skipIf(!live)("Sahayak agent (live Gemini)", () => {
     expect(t.summary).toBeUndefined(); // already finished: answer only, no new summary
   });
 
+  it("on the results screen: follow-ups keep the context, name the scheme and remember who it is for", async () => {
+    let s = applyInput(newSession("hi"), { type: "text", text: "mera bhai chal nahi sakta, usko wheelchair chahiye" }).session;
+    s = applyInput(s, { type: "text", text: "nahi bana" }).session;
+    s = applyInput(s, { type: "text", text: "pandrah hazaar mahina" }).session;
+    if (nextStep(s).kind === "confirm") s = applyInput(s, { type: "confirm", yes: true }).session;
+    expect(nextStep(s).kind).toBe("done");
+    expect(s.about).toBe("brother");
+    const q1 = "wheelchair wali yojana ke baare mein detail mein batao";
+    const t1 = await runAgentTurn({ session: s, text: q1 });
+    console.log(`[1 ${t1.ms}ms ${t1.tools}] ${t1.reply}`);
+    const q2 = "aur isme kaun se kagaz lagenge?";
+    const t2 = await runAgentTurn({ session: t1.session, text: q2, history: [{ role: "user", text: q1 }, { role: "assistant", text: t1.reply }] });
+    console.log(`[2 ${t2.ms}ms ${t2.tools}] ${t2.reply}`);
+    for (const t of [t1, t2]) {
+      expect(t.reply).toMatch(DEVANAGARI);
+      expect(t.reply).not.toMatch(/^[^।]*स्क्रीन पर (दिख|है)[^।]*।?$/); // not just "it's on the screen"
+    }
+    expect(t1.reply).toMatch(/ADIP|एडीआईपी|उपकरण|व्हीलचेयर/);
+  });
+
   it("may word the next question naturally — but only for the field the app needs", async () => {
     const t = await runAgentTurn({ session: newSession("hi"), text: "meri maa ko pension chahiye" });
     console.log(`[${t.model} ${t.ms}ms ${t.tools}] ${t.reply}`);

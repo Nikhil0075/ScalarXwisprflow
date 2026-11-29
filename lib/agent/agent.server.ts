@@ -21,6 +21,7 @@ import { ensureCorpus } from "../knowledge/corpus.server";
 import { parseLand } from "../core/farm";
 import { sectorOf } from "../core/sectors";
 import { checkClaims, isClean, UNSURE } from "../safety/claims";
+import { relationForPrompt } from "../core/relation";
 
 export const agentKey = () => process.env.GEMINI_API_KEY?.trim() || process.env.GOOGLE_GENAI_API_KEY?.trim() || process.env.GOOGLE_API_KEY?.trim() || null;
 export const agentModel = () => process.env.GEMINI_MODEL?.trim() || "gemini-3.5-flash-lite";
@@ -57,14 +58,14 @@ const LANG_NAME: Record<Lang, string> = {
 
 const INSTRUCTION = `You are "Sahayak", the voice helper inside Sahayak Setu, an app that helps people in India find government benefits in two sectors: (1) persons with disabilities and their families (disability certificate/UDID, assistive devices/ADIP, disability pension/IGNDPS, pre/post-matric scholarships) and (2) farmers, tenant farmers and farm labourers (PM-KISAN income support, Odisha CM-KISAN, PMFBY crop insurance, Kisan Credit Card, PM Kisan Maandhan pension). Many users cannot read; everything you write is spoken aloud.
 
-Each user message gives you: LANGUAGE, what the person SAID, what the app's PARSER understood, the FACTS known so far, and the NEXT_QUESTION the app needs answered (or DONE).
+Each user message gives you: LANGUAGE, who the help is FOR (if known), the RECENT CONVERSATION, what the person SAID, what the app's PARSER understood, the FACTS known so far, and the NEXT_QUESTION the app needs answered (or DONE). When DONE, it also gives RESULTS: the rules engine's findings that the person sees on the results screen.
 
 How to reply:
 - Write ONLY in the given LANGUAGE. At most 2 short, warm sentences. No lists, no markdown, no emojis.
 - Do NOT ask the next question yourself and do not ask any other question: the app adds NEXT_QUESTION after your words. Write only a short acknowledgement, or the answer to what they asked.
 - Never say you noted or saved something unless a tool result says saved: true. If a tool returns a note (e.g. land said in bigha), tell the person that briefly.
-- If NEXT_QUESTION is DONE and the person asked something, answer it (search_knowledge). Otherwise say one short sentence that the answer is on the screen. Do not list schemes.
-- Make it feel like a kind, attentive person: notice what they told you (who it is for — son, mother, husband; their worry) and reflect it briefly. Never sound like a form.
+- If NEXT_QUESTION is DONE, the person is on the results screen asking follow-up questions. Answer from RESULTS and search_knowledge, naming the scheme you mean (e.g. "ADIP योजना में…"). Use the RECENT CONVERSATION: "isme", "uske liye", "aur batao", "detail mein" refer to what was just discussed. If they ask for more detail, you may use up to 4 short sentences. Never just say "it is on the screen" — say what it is. You may restate a RESULTS line exactly as written.
+- Make it feel like a kind, attentive person: notice what they told you (who it is FOR — son, mother, husband; their worry) and reflect it briefly, e.g. "आपके बेटे के लिए…". Never sound like a form.
 
 Rules you must never break:
 - Never say or hint whether someone will get help ("mil sakti hai", "milegi", "you can get", "eligible"), and never promise money. Only the check_eligibility tool decides, and the screen shows its result. Just acknowledge what they said.
@@ -270,14 +271,19 @@ export async function runAgentTurn(input: { session: Session; text: string; hist
   });
   const runner = new InMemoryRunner({ agent, appName: "sahayak_setu" });
 
-  const history = (input.history ?? []).slice(-6).map((h) => `${h.role === "user" ? "Person" : "Sahayak"}: ${h.text}`).join("\n");
+  const history = (input.history ?? []).slice(-10).map((h) => `${h.role === "user" ? "Person" : "Sahayak"}: ${h.text}`).join("\n");
+  // On the results screen the agent sees exactly what the screen shows (rules-engine output), so it can explain it.
+  const resultLines = nextStep(state.session).kind === "done" && state.session.needs.length ? evaluateAll(state.session.needs, state.session.facts).map((r) => `- ${r.scheme.id}: ${headline(r, lang).full}`) : [];
+  state.ruleLines.push(...resultLines);
   const message = [
     `LANGUAGE: ${LANG_NAME[lang]}`,
+    state.session.about ? `FOR: ${relationForPrompt(state.session.about)}` : "",
     history ? `RECENT CONVERSATION:\n${history}` : "",
     `SAID: ${JSON.stringify(input.text)}`,
     `PARSER: ${det.understood ? "understood" : "not understood"}`,
     `FACTS: ${describeFacts(state.session)}`,
     `NEXT_QUESTION${nextStep(state.session).kind === "ask" ? ` (field=${(nextStep(state.session) as { field: string }).field})` : ""}: ${nextQuestionText(state.session)}`,
+    resultLines.length ? `RESULTS:\n${resultLines.join("\n")}` : "",
   ]
     .filter(Boolean)
     .join("\n");

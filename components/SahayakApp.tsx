@@ -14,7 +14,8 @@ import { cue } from "@/lib/feedback";
 import { ACKS, ackFor } from "@/lib/conversation/acks";
 import { isSimpleAnswer, voiceCommand, type VoiceCommand } from "@/lib/conversation/fast-path";
 import { endpointFor } from "@/lib/conversation/endpoint-policy";
-import { detectSarvam, listen, playFiller, speak, SpeechError, speechInputAvailable, stopListening, stopSpeaking, watchForBargeIn } from "@/lib/speech";
+import { relationLabel } from "@/lib/core/relation";
+import { detectSarvam, listen, playFiller, speak, SpeechError, speechInputAvailable, releaseMic, stopListening, stopSpeaking, watchForBargeIn } from "@/lib/speech";
 import { factChips, isKeyword, progress } from "@/lib/ui/chips";
 import AadhaarSheet from "./AadhaarSheet";
 import Logo from "./Logo";
@@ -95,6 +96,13 @@ export default function SahayakApp() {
   const agent = useRef(false);
   const agentFailures = useRef(0);
   const history = useRef<HistoryItem[]>([]);
+  /** Questions asked on the results screen, shown as a conversation (newest last). */
+  const [thread, setThread] = useState<{ q: string; a: string; sources: { title: string; url: string }[] }[]>([]);
+  /** Asking by voice on the results screen: keep listening for follow-ups until the person goes quiet. */
+  const followUp = useRef(false);
+  useEffect(() => {
+    if (thread.length) document.getElementById("thread-end")?.scrollIntoView({ block: "center", behavior: "smooth" });
+  }, [thread.length]);
 
   const lang = session.lang;
   const hi = lang === "hi";
@@ -186,7 +194,7 @@ export default function SahayakApp() {
       setTimeout(() => run === runId.current && handle({ type: "text", text: line }, true), 900);
       return;
     }
-    if (voiceMode.current && st.kind !== "done" && canListen) startListening();
+    if (voiceMode.current && (st.kind !== "done" || followUp.current) && canListen) startListening();
   }
 
   function advance(s: Session, aiSummary?: string, ack?: string) {
@@ -305,12 +313,13 @@ export default function SahayakApp() {
       return;
     }
     agentFailures.current = 0;
-    history.current = [...history.current, { role: "user" as const, text }, { role: "assistant" as const, text: res.reply }].slice(-8);
+    history.current = [...history.current, { role: "user" as const, text }, { role: "assistant" as const, text: res.reply }].slice(-10);
     setSession(res.session);
     const st = nextStep(res.session);
     if (st.kind === "done" && wasDone) {
       // A question asked on the results screen: show and speak the answer, keep the results.
-      setAgentReply({ text: res.reply, key: "done", sources: res.sources });
+      setAgentReply(null);
+      setThread((t) => [...t, { q: text, a: res.reply, sources: res.sources }].slice(-12));
       say(res.reply);
       return;
     }
@@ -378,6 +387,11 @@ export default function SahayakApp() {
       setLevel(0);
       const code = e instanceof SpeechError ? e.code : "no-speech";
       if (code === "aborted") return;
+      if (followUp.current && nextStep(sessionRef.current).kind === "done" && code === "no-speech") {
+        followUp.current = false;
+        voiceMode.current = false;
+        return;
+      }
       if (code === "not-allowed" || code === "unavailable") {
         voiceMode.current = false;
         setCanListen(false);
@@ -437,6 +451,7 @@ export default function SahayakApp() {
   function onOrb() {
     if (status === "listening") {
       stopListening();
+      releaseMic();
       voiceMode.current = false;
       setStatus("idle");
       return;
@@ -462,10 +477,13 @@ export default function SahayakApp() {
     runId.current++;
     stopSpeaking();
     stopListening();
+    releaseMic();
     demo.current = null;
     voiceMode.current = false;
     misses.current = 0;
     history.current = [];
+    setThread([]);
+    followUp.current = false;
     setAgentReply(null);
     const fresh = newSession(sessionRef.current.lang);
     fresh.autoLang = sessionRef.current.autoLang;
@@ -512,6 +530,8 @@ export default function SahayakApp() {
     setDocState({});
     setStatus("idle");
     history.current = [];
+    setThread([]);
+    followUp.current = false;
     setStarted(true);
     window.scrollTo({ top: 0, behavior: "smooth" });
     say(T.askNeed[fresh.lang]);
@@ -557,6 +577,7 @@ export default function SahayakApp() {
     if (!t) return;
     setTyped("");
     voiceMode.current = false;
+    followUp.current = false;
     handle({ type: "text", text: t });
   }
 
@@ -634,32 +655,49 @@ export default function SahayakApp() {
       <main className="relative z-10 flex flex-1 flex-col px-4 pb-40">
         {summary && agentOn && (
           <section className="no-print mt-3 flex flex-col gap-2" aria-label={L("सवाल पूछिए", "Ask a question", "ପ୍ରଶ୍ନ ପଚାରନ୍ତୁ")}>
-            {agentReply?.key === "done" && (
-              <div className="pop-in flex items-start gap-3">
-                <img src="/illustrations/helper.svg" alt="" className="h-11 w-11 shrink-0 rounded-full bg-tile-peach object-cover" />
-                <div className="flex-1 rounded-[22px] rounded-tl-md bg-ink px-4 py-3 text-[18px] font-semibold leading-snug text-white shadow-lg">
-                  {agentReply.text}
-                  {agentReply.sources.length > 0 && (
-                    <span className="mt-1.5 flex flex-wrap gap-1.5">
-                      {agentReply.sources.map((src) => (
-                        <a key={src.url} href={src.url} target="_blank" rel="noreferrer" className="rounded-full bg-white/15 px-2.5 py-0.5 text-xs underline">
-                          📄 {src.url.replace(/^https?:\/\/(www\.)?/, "").split("/")[0]}
-                        </a>
-                      ))}
-                    </span>
-                  )}
+            {session.about && (
+              <p className="text-center text-sm font-semibold text-ink-soft">
+                👤 {L("किसके लिए", "For", "କାହା ପାଇଁ")}: {relationLabel(session.about, lang)}
+              </p>
+            )}
+            {thread.map((m, i) => (
+              <div key={i} className="flex flex-col gap-2">
+                <div className="pop-in ml-10 self-end rounded-[22px] rounded-tr-md bg-white px-4 py-2.5 text-[17px] font-semibold text-ink shadow-sm">{m.q}</div>
+                <div className="pop-in flex items-start gap-3">
+                  <img src="/illustrations/helper.svg" alt="" className="h-11 w-11 shrink-0 rounded-full bg-tile-peach object-cover" />
+                  <div className="flex-1 rounded-[22px] rounded-tl-md bg-ink px-4 py-3 text-[18px] font-semibold leading-snug text-white shadow-lg">
+                    {m.a}
+                    {m.sources.length > 0 && (
+                      <span className="mt-1.5 flex flex-wrap gap-1.5">
+                        {m.sources.map((src) => (
+                          <a key={src.url} href={src.url} target="_blank" rel="noreferrer" className="rounded-full bg-white/15 px-2.5 py-0.5 text-xs underline">
+                            📄 {src.url.replace(/^https?:\/\/(www\.)?/, "").split("/")[0]}
+                          </a>
+                        ))}
+                      </span>
+                    )}
+                    {i === thread.length - 1 && (
+                      <button onClick={() => say(m.a, { record: false })} className="ml-1 align-middle text-base opacity-80" aria-label={L("फिर से सुनें", "Listen again", "ପୁଣି ଶୁଣନ୍ତୁ")}>
+                        🔊
+                      </button>
+                    )}
+                  </div>
                 </div>
               </div>
-            )}
+            ))}
+            <span id="thread-end" aria-hidden />
             <button
               onClick={() => {
                 if (status === "listening") {
                   stopListening();
+                  followUp.current = false;
+                  voiceMode.current = false;
                   setStatus("idle");
                   return;
                 }
                 cue("tap");
-                voiceMode.current = false; // one question at a time here
+                voiceMode.current = true;
+                followUp.current = true; // keep listening after each answer until the person goes quiet
                 startListening();
               }}
               className={`press flex items-center justify-center gap-2 rounded-full px-4 py-3 text-[17px] font-bold shadow-md ${status === "listening" ? "bg-coral text-white" : "bg-white text-ink"}`}
@@ -669,7 +707,9 @@ export default function SahayakApp() {
                 ? L("सुन रही हूँ…", "Listening…", "ଶୁଣୁଛି…")
                 : status === "thinking"
                   ? L("देख रही हूँ…", "Checking…", "ଦେଖୁଛି…")
-                  : L("और कुछ पूछना है? दबाकर पूछिए", "Anything else? Tap and ask", "ଆଉ କିଛି ପଚାରିବେ? ଦବାଇ ପଚାରନ୍ତୁ")}
+                  : thread.length
+                    ? L("और पूछिए — जैसे \"इसके बारे में और बताइए\"", "Ask more — e.g. \"tell me more about this\"", "ଆହୁରି ପଚାରନ୍ତୁ — ଯେପରି \"ଏହା ବିଷୟରେ ଆହୁରି କୁହନ୍ତୁ\"")
+                    : L("और कुछ पूछना है? दबाकर पूछिए", "Anything else? Tap and ask", "ଆଉ କିଛି ପଚାରିବେ? ଦବାଇ ପଚାରନ୍ତୁ")}
             </button>
             <form onSubmit={submitTyped} className="flex gap-2">
               <input
