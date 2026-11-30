@@ -1,5 +1,7 @@
 # Sahayak Setu — Architecture
 
+> **Note:** this is the early design document. The current architecture (agent, live speech, knowledge base, guardrails) is in the [README's Architecture section](../README.md#architecture).
+
 > Voice-first disability benefits guide for India.
 > **Design rule #1: zero onboarding.** Open the link → speak. No signup, no login, no language picker, no tutorial, no consent wall.
 

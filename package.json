@@ -15,7 +15,8 @@
     "stt:gateway": "node --env-file=.env ./node_modules/jiti/lib/jiti-cli.mjs scripts/stt-gateway.ts",
     "odia:review": "node ./node_modules/jiti/lib/jiti-cli.mjs scripts/odia-review.ts",
     "odia:apply": "node ./node_modules/jiti/lib/jiti-cli.mjs scripts/odia-apply.ts",
-    "live:check": "node --env-file=.env ./node_modules/jiti/lib/jiti-cli.mjs scripts/live-check.ts"
+    "live:check": "node --env-file=.env ./node_modules/jiti/lib/jiti-cli.mjs scripts/live-check.ts",
+    "sample:qr": "node ./node_modules/jiti/lib/jiti-cli.mjs scripts/sample-qr.ts"
   },
   "dependencies": {
     "@google/adk": "^2.5.0",
@@ -31,9 +32,11 @@
   "devDependencies": {
     "@tailwindcss/postcss": "^4.1.0",
     "@types/node": "^22.0.0",
+    "@types/qrcode": "^1.5.5",
     "@types/react": "^19.1.0",
     "@types/react-dom": "^19.1.0",
     "@types/ws": "^8.18.2",
+    "qrcode": "^1.5.4",
     "tailwindcss": "^4.1.0",
     "typescript": "^5.6.0",
     "vitest": "^4.1.12"

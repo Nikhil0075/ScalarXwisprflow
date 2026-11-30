@@ -20,3 +20,12 @@ knowledge/manual_inbox/*
 
 # local Claude Code settings
 .claude/settings.local.json
+
+# Demo video media (large files, not pushed)
+video/clips/*
+!video/clips/.gitkeep
+video/voice/*
+!video/voice/.gitkeep
+video/sample-aadhaar-qr.png
+video/*.mp4
+video/youtube-thumbnail.png
