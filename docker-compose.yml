@@ -1,0 +1,13 @@
+# Start the app:  docker compose up --build   →  http://localhost:3000
+# Works with no keys and no .env file. To switch on the optional AI layers, put
+# SARVAM_API_KEY / GEMINI_API_KEY in a .env file next to this one (see .env.example).
+services:
+  app:
+    build: .
+    image: sahayak-setu
+    ports:
+      - "3000:3000"
+    environment:
+      SARVAM_API_KEY: ${SARVAM_API_KEY:-}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+    restart: unless-stopped

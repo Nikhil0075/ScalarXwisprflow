@@ -65,12 +65,22 @@ Built hands-free with **[Wispr Flow](https://wisprflow.ai)** for the Scaler × W
 
 ## Run it (no keys needed)
 
+**With Docker (one command):**
+
+```bash
+docker compose up --build
+```
+
+Open http://localhost:3000. No `.env`, no database, no account. (Checked on every push by the [Docker start check](.github/workflows/docker.yml).)
+
+**Or with Node 22:**
+
 ```bash
 npm install
 npm run dev
 ```
 
-Open http://localhost:3000. That's it: no `.env`, no database, no account.
+To switch on the optional AI layers, copy `.env.example` to `.env` and fill in the keys. Docker Compose and Next.js both read it.
 
 - **Demo mode:** tap ▶ next to the mic (or open `/?demo=1`) and pick a sample journey. It plays fictional sentences through the *same* logic as real speech.
 - **Tests:** `npm test` (rules, Hindi number parsing, and all demo journeys end-to-end).
@@ -432,6 +442,7 @@ Copy `.env.example` → `.env.local` and set `SARVAM_API_KEY`. The app then uses
 - **Live words while speaking** (optional): the mic streams to Sarvam's realtime speech-to-text through a WebSocket relay (`/api/stt-live`, key stays on the server). Measured: first words after ~0.5–1 s; final text ~1 s after the person stops.
   - On Vercel (Fluid compute): set `NEXT_PUBLIC_STT_LIVE=1`.
   - Locally: `npm run stt:gateway`, then start the app with `NEXT_PUBLIC_STT_LIVE_URL=ws://localhost:3008`.
+  - In Docker, live words are off; speech uses record-then-upload, which works the same.
   - Off by default; any failure falls back to record-then-upload for the rest of the visit.
 
 ### Optional: UIDAI signature check

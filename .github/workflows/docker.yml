@@ -1,0 +1,43 @@
+# Proves the judges' path works: fresh clone, no .env, `docker compose up --build`, app on port 3000.
+name: Docker start check
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  compose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: No .env in the clone
+        run: test ! -f .env
+
+      - name: docker compose up --build
+        run: docker compose up -d --build
+
+      - name: Main screen is served on port 3000
+        run: |
+          for i in $(seq 1 60); do
+            if curl -fsS http://localhost:3000 -o page.html; then break; fi
+            sleep 2
+          done
+          grep -q "सहायक सेतु" page.html
+          echo "Main screen OK"
+
+      - name: Runs with no keys
+        run: |
+          curl -fsS http://localhost:3000/api/capabilities | tee caps.json
+          grep -q '"sarvam":false' caps.json
+          grep -q '"agent":false' caps.json
+
+      - name: Logs
+        if: always()
+        run: docker compose logs --no-color | tail -50
+
+      - name: Stop
+        if: always()
+        run: docker compose down
