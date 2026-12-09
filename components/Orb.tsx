@@ -1,5 +1,7 @@
 "use client";
 
+import { useRef } from "react";
+
 export type OrbStatus = "idle" | "listening" | "thinking" | "speaking";
 
 const MicIcon = ({ size }: { size: number }) => (
@@ -37,18 +39,57 @@ export default function Orb({
   level,
   size = "lg",
   onClick,
+  onPressStart,
+  onPressEnd,
   label,
 }: {
   status: OrbStatus;
   level: number;
   size?: "lg" | "md";
+  /** Keyboard / assistive activation (Enter, Space, switch access) — behaves like a tap. */
   onClick: () => void;
+  /** Finger or mouse goes down: listening can start at once, so no words are lost. */
+  onPressStart?: () => void;
+  /** Finger or mouse lifts: heldMs tells a tap from hold-to-talk. */
+  onPressEnd?: (heldMs: number) => void;
   label: string;
 }) {
   const px = size === "lg" ? 150 : 112;
   const box = px * 1.55;
+  const downAt = useRef(0);
+  const release = () => {
+    if (!downAt.current) return;
+    const held = performance.now() - downAt.current;
+    downAt.current = 0;
+    onPressEnd?.(held);
+  };
+  const pointer = !!(onPressStart && onPressEnd);
   return (
-    <button type="button" onClick={onClick} aria-label={label} className="relative grid shrink-0 place-items-center outline-none" style={{ width: box, height: box }}>
+    <button
+      type="button"
+      aria-label={label}
+      className="relative grid shrink-0 place-items-center outline-none select-none"
+      style={{ width: box, height: box, touchAction: "none", WebkitTouchCallout: "none", WebkitUserSelect: "none" }}
+      onPointerDown={
+        pointer
+          ? (e) => {
+              if (e.button !== 0) return;
+              try {
+                e.currentTarget.setPointerCapture(e.pointerId); // keep the release even if the finger slides off
+              } catch {}
+              downAt.current = performance.now();
+              onPressStart?.();
+            }
+          : undefined
+      }
+      onPointerUp={pointer ? release : undefined}
+      onPointerCancel={pointer ? release : undefined}
+      onContextMenu={(e) => e.preventDefault()} // long-press must not open the phone's menu
+      // Pointer presses are handled above; a click with detail 0 comes from the keyboard or assistive tech.
+      onClick={(e) => {
+        if (!pointer || e.detail === 0) onClick();
+      }}
+    >
       <span className="orb-halo absolute rounded-full" style={{ width: px * 1.55, height: px * 1.55 }} aria-hidden />
       {status === "listening" &&
         [0, 1, 2].map((i) => (

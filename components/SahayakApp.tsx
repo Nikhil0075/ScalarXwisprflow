@@ -15,7 +15,8 @@ import { ACKS, ackFor } from "@/lib/conversation/acks";
 import { isSimpleAnswer, voiceCommand, type VoiceCommand } from "@/lib/conversation/fast-path";
 import { endpointFor } from "@/lib/conversation/endpoint-policy";
 import { relationLabel } from "@/lib/core/relation";
-import { detectSarvam, listen, playFiller, speak, SpeechError, speechInputAvailable, releaseMic, stopListening, stopSpeaking, watchForBargeIn } from "@/lib/speech";
+import { detectSarvam, finishListening, holdListening, listen, playFiller, speak, SpeechError, speechInputAvailable, releaseMic, stopListening, stopSpeaking, watchForBargeIn } from "@/lib/speech";
+import { keytermsFor } from "@/lib/speech/keyterms";
 import { factChips, isKeyword, progress } from "@/lib/ui/chips";
 import AadhaarSheet from "./AadhaarSheet";
 import Logo from "./Logo";
@@ -39,9 +40,12 @@ const SECTOR_TABS: { id: Sector; icon: string; hi: string; en: string; or: strin
   { id: "agriculture", icon: "🌾", hi: "किसान योजना", en: "Farmer schemes", or: "କୃଷକ ଯୋଜନା" },
 ];
 
+/** A press at least this long is hold-to-talk (release sends); shorter is a tap (tap again to send). */
+const HOLD_MS = 450;
+
 const STATUS_TEXT: Record<OrbStatus, [string, string, string]> = {
   idle: ["दबाकर बोलिए", "Tap and speak", "ଦବାଇ କୁହନ୍ତୁ"],
-  listening: ["मैं सुन रही हूँ… बोलते रहिए", "I'm listening… keep talking", "ମୁଁ ଶୁଣୁଛି… କହିଚାଲନ୍ତୁ"],
+  listening: ["सुन रही हूँ… बोल लें तो फिर दबाइए", "Listening… tap again when you're done", "ଶୁଣୁଛି… କହିସାରିଲେ ପୁଣି ଦବାନ୍ତୁ"],
   thinking: ["समझ रही हूँ…", "Understanding…", "ବୁଝୁଛି…"],
   speaking: ["बोल रही हूँ…", "Speaking…", "କହୁଛି…"],
 };
@@ -92,6 +96,8 @@ export default function SahayakApp() {
   const lastSpoken = useRef("");
   const lastParts = useRef<string[]>([]);
   const extendedTime = useRef(false);
+  /** The current press on the mic: did it start listening (then release = hold-to-talk or tap)? */
+  const press = useRef<{ startedListening: boolean } | null>(null);
   const chipCount = useRef(0);
   const agent = useRef(false);
   const agentFailures = useRef(0);
@@ -362,7 +368,8 @@ export default function SahayakApp() {
     advance(s, undefined, input.type === "text" && !isDemo ? ackFor(prev, s, input) : undefined);
   }
 
-  async function startListening() {
+  /** manual: the person decides when they're done (tap again / release), not a pause. */
+  async function startListening(opts: { manual?: boolean } = {}) {
     const run = runId.current;
     stopSpeaking();
     setHint(null);
@@ -374,7 +381,8 @@ export default function SahayakApp() {
         onLevel: setLevel,
         onInterim: (t) => run === runId.current && setHeard({ text: t, live: true }),
         onProcessing: () => run === runId.current && setStatus("thinking"),
-        endpoint: endpointFor(nextStep(sessionRef.current), extendedTime.current),
+        endpoint: endpointFor(nextStep(sessionRef.current), extendedTime.current, opts.manual),
+        keyterms: keytermsFor(sessionRef.current.lang, nextStep(sessionRef.current)),
       });
       if (run !== runId.current) return;
       setStatus("idle");
@@ -448,12 +456,11 @@ export default function SahayakApp() {
     onOrb();
   }
 
+  /** Keyboard / assistive activation, and the first tap (consent, greeting). While listening: send now. */
   function onOrb() {
     if (status === "listening") {
-      stopListening();
-      releaseMic();
-      voiceMode.current = false;
-      setStatus("idle");
+      cue("tap");
+      finishListening();
       return;
     }
     cue("tap");
@@ -471,6 +478,46 @@ export default function SahayakApp() {
     demo.current = null;
     if (!started) return begin();
     startListening();
+  }
+
+  // ------------------------------------------------------------ talk button: tap, or hold to talk
+
+  /** Finger down. Start listening at once (no lost words) when we can; otherwise decide on release. */
+  function onPressStart() {
+    if (status === "listening") {
+      holdListening(true); // holding while already listening: don't end on a pause; release sends
+      press.current = { startedListening: false };
+      return;
+    }
+    if (!canListen || !started || !hasVoiceConsent() || status === "thinking") {
+      press.current = { startedListening: false };
+      return;
+    }
+    runId.current++; // cancels speech in progress and anything queued after it
+    voiceMode.current = true;
+    misses.current = 0;
+    demo.current = null;
+    press.current = { startedListening: true };
+    holdListening(true);
+    startListening({ manual: true });
+  }
+
+  /** Finger up. Held → send what was said. Quick tap → keep listening until tapped again (or a long pause). */
+  function onPressEnd(heldMs: number) {
+    const p = press.current;
+    press.current = null;
+    if (!p) return;
+    if (p.startedListening) {
+      if (heldMs >= HOLD_MS) finishListening();
+      else holdListening(false);
+      return;
+    }
+    if (status === "listening") {
+      cue("tap");
+      finishListening();
+      return;
+    }
+    if (status !== "thinking") onOrb();
   }
 
   function reset() {
@@ -689,10 +736,8 @@ export default function SahayakApp() {
             <button
               onClick={() => {
                 if (status === "listening") {
-                  stopListening();
-                  followUp.current = false;
-                  voiceMode.current = false;
-                  setStatus("idle");
+                  cue("tap");
+                  finishListening(); // send what was said
                   return;
                 }
                 cue("tap");
@@ -812,7 +857,7 @@ export default function SahayakApp() {
 
             {/* Orb */}
             <div className="mt-2 flex flex-col items-center">
-              <Orb status={status} level={level} size={home ? "lg" : "md"} onClick={onOrb} label={statusText} />
+              <Orb status={status} level={level} size={home ? "lg" : "md"} onClick={onOrb} onPressStart={onPressStart} onPressEnd={onPressEnd} label={statusText} />
               <p className="-mt-4 text-[19px] font-bold text-ink" aria-live="polite">
                 {canListen || status !== "idle" ? statusText : L("लिखकर या बटन से बताइए", "Type or tap to answer", "ଲେଖି ବା ବଟନରେ ଜଣାନ୍ତୁ")}
               </p>

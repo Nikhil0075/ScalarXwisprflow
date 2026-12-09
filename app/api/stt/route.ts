@@ -1,4 +1,5 @@
 import { sarvamConfig, sarvamFetch, sarvamKey, sarvamLocale } from "@/lib/sarvam.server";
+import { cleanKeyterms } from "@/lib/speech/keyterms";
 
 export const runtime = "nodejs";
 export const maxDuration = 30;
@@ -55,6 +56,9 @@ export async function POST(req: Request) {
   out.append("model", cfg.sttModel);
   out.append("language_code", sarvamLocale(lang));
   if (cfg.sttMode) out.append("mode", cfg.sttMode);
+  // Expected words for this question (scheme names, units, yes/no) — saaras:v4 only.
+  const keyterms = cleanKeyterms(form?.get("keyterms"));
+  if (keyterms.length && process.env.SARVAM_KEYTERMS !== "0" && cfg.sttModel === "saaras:v4") out.append("keyterms", JSON.stringify(keyterms));
 
   try {
     const r = await sarvamFetch("/speech-to-text", { method: "POST", body: out });

@@ -20,3 +20,20 @@ describe("adaptive end-of-speech timing", () => {
     expect(x.startTimeoutMs).toBeGreaterThan(n.startTimeoutMs);
   });
 });
+
+describe("tap / hold to talk", () => {
+  it("manual mode never ends on a short pause, but a long pause still closes the mic", () => {
+    const m = endpointFor({ kind: "confirm", field: "age" }, false, true);
+    expect(m.manual).toBe(true);
+    expect(m.silenceMs).toBeGreaterThanOrEqual(3_000);
+    expect(m.graceMs).toBeGreaterThanOrEqual(3_000);
+    expect(m.maxMs).toBeGreaterThanOrEqual(25_000);
+  });
+
+  it("live grace keeps ordering and is never negative", () => {
+    const confirm = endpointFor({ kind: "confirm", field: "age" }).graceMs;
+    const open = endpointFor({ kind: "need" }).graceMs;
+    expect(confirm).toBeGreaterThan(0);
+    expect(confirm).toBeLessThan(open);
+  });
+});

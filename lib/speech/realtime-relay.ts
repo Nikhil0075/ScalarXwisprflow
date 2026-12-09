@@ -2,7 +2,7 @@
  * Live transcription relay: browser ⇄ this server ⇄ Sarvam realtime STT (WebSocket).
  * The Sarvam key stays on the server. Audio is relayed, never stored or logged.
  *
- * Browser → server:  first a JSON text frame {"type":"start","lang":"hi"|"en"|"or","silenceMs":number},
+ * Browser → server:  first a JSON text frame {"type":"start","lang":"hi"|"en"|"or","silenceMs":number,"keyterms"?:string[]},
  *                    then binary frames of 16 kHz mono 16-bit PCM (~100 ms each),
  *                    and optionally {"type":"end"} when the client gives up.
  * Server → browser:  {"type":"ready"} | {"type":"speech_start"} | {"type":"speech_end"}
@@ -12,23 +12,27 @@
  * No "server-only" import so the local script can load it too — never import this from client code.
  */
 import WebSocket from "ws";
+import { cleanKeyterms } from "./keyterms";
 
 const SARVAM_WS = "wss://api.sarvam.ai/speech-to-text-realtime/ws";
 /** The realtime endpoint uses ISO "or-IN" for Odia (the REST endpoints use "od-IN"). */
 const realtimeLocale = (lang: string) => (lang === "en" ? "en-IN" : lang === "or" ? "or-IN" : "hi-IN");
 const MAX_SESSION_MS = 60_000; // one utterance, never an open mic
 
-export function sarvamRealtimeUrl(lang: string, silenceMs: number) {
+export function sarvamRealtimeUrl(lang: string, silenceMs: number, keyterms: string[] = []) {
   const q = new URLSearchParams({
     language_code: realtimeLocale(lang),
     model: process.env.SARVAM_STT_MODEL || "saaras:v4",
     mode: process.env.SARVAM_STT_MODE || "codemix",
-    stream_type: "fast",
+    // "balanced" partials are a little slower than "fast" but more accurate on phone audio.
+    stream_type: process.env.SARVAM_STT_STREAM_TYPE || "balanced",
     encoding: "linear16",
     sample_rate: "16000",
     endpointing: "vad",
     silence_duration_ms: String(Math.round(Math.min(3000, Math.max(400, silenceMs || 900)))),
   });
+  // Expected words (scheme names, units, yes/no) — saaras:v4 only; set SARVAM_KEYTERMS=0 to switch off.
+  if (keyterms.length && process.env.SARVAM_KEYTERMS !== "0" && q.get("model") === "saaras:v4") q.set("keyterms", JSON.stringify(keyterms));
   return `${SARVAM_WS}?${q}`;
 }
 
@@ -43,12 +47,13 @@ export function relayToSarvam(client: Client, key: string | null) {
   let upstream: WebSocket | null = null;
   let pending: Buffer[] = [];
   let closed = false;
+  let ending = false; // client said "done": close right after the next final
   const finish = (code = 1000) => {
     if (closed) return;
     closed = true;
     clearTimeout(cap);
     try {
-      if (upstream?.readyState === WebSocket.OPEN) upstream.send(JSON.stringify({ event: "end" }));
+      if (!ending && upstream?.readyState === WebSocket.OPEN) upstream.send(JSON.stringify({ event: "end" }));
       upstream?.close();
     } catch {}
     if (client.readyState === WebSocket.OPEN) client.close(code);
@@ -65,14 +70,14 @@ export function relayToSarvam(client: Client, key: string | null) {
   client.on("message", (data: WebSocket.RawData, isBinary: boolean) => {
     if (closed) return;
     if (!isBinary) {
-      let msg: { type?: string; lang?: string; silenceMs?: number } = {};
+      let msg: { type?: string; lang?: string; silenceMs?: number; keyterms?: unknown } = {};
       try {
         msg = JSON.parse(String(data));
       } catch {
         return;
       }
       if (msg.type === "start" && !upstream) {
-        upstream = new WebSocket(sarvamRealtimeUrl(String(msg.lang ?? "hi"), Number(msg.silenceMs)), {
+        upstream = new WebSocket(sarvamRealtimeUrl(String(msg.lang ?? "hi"), Number(msg.silenceMs), cleanKeyterms(msg.keyterms)), {
           headers: { "api-subscription-key": key },
         });
         upstream.on("open", () => {
@@ -92,7 +97,10 @@ export function relayToSarvam(client: Client, key: string | null) {
           if (name === "vad.speech_start") send({ type: "speech_start" });
           else if (name === "vad.speech_end") send({ type: "speech_end" });
           else if (name === "transcript.partial" && text) send({ type: "partial", text });
-          else if (name === "transcript.final") send({ type: "final", text });
+          else if (name === "transcript.final") {
+            send({ type: "final", text });
+            if (ending) setTimeout(() => finish(), 150);
+          }
           else if (name === "error") {
             send({ type: "error", code: ev.code ?? "upstream" });
             if (ev.is_fatal !== false) finish(1011);
@@ -104,8 +112,12 @@ export function relayToSarvam(client: Client, key: string | null) {
         });
         upstream.on("close", () => finish());
       } else if (msg.type === "end") {
-        if (upstream?.readyState === WebSocket.OPEN) upstream.send(JSON.stringify({ event: "flush" }));
-        setTimeout(() => finish(), 1500); // let the last final arrive
+        // "flush" only works with manual endpointing; in vad mode a graceful "end" makes Sarvam finalize
+        // the words still in its buffer. Keep the socket open until it closes or the last final arrives.
+        if (upstream?.readyState === WebSocket.OPEN) upstream.send(JSON.stringify({ event: "end" }));
+        else return finish();
+        ending = true;
+        setTimeout(() => finish(), 2500);
       }
       return;
     }

@@ -7,9 +7,9 @@
  */
 import type { Lang } from "../core/types";
 import { phraseKey, type FillerKind } from "../audio/phrases";
-import type { Endpointing } from "../conversation/endpoint-policy";
+import { SERVER_SILENCE_MS, type Endpointing } from "../conversation/endpoint-policy";
 
-const DEFAULT_ENDPOINT: Endpointing = { silenceMs: 1200, maxMs: 12_000, startTimeoutMs: 6_000 };
+const DEFAULT_ENDPOINT: Endpointing = { silenceMs: 1300, graceMs: 700, maxMs: 12_000, startTimeoutMs: 6_000 };
 
 export class SpeechError extends Error {
   constructor(public code: "no-speech" | "not-allowed" | "unavailable" | "aborted" | "network" | "mic-silent") {
@@ -271,12 +271,31 @@ export async function speak(text: string, lang: Lang, opts: { sarvam: boolean; s
 
 let activeRecognition: AnyRecognition | null = null;
 let activeRecorderStop: (() => void) | null = null;
+/** Ends the current utterance and sends what was said (unlike stopListening, which throws it away). */
+let activeFinish: (() => void) | null = null;
+/** True while the person holds the mic button: no automatic end at all. */
+let holding = false;
 
+/** Cancel listening: nothing that was said is used. */
 export function stopListening() {
   activeRecognition?.abort();
   activeRecognition = null;
   activeRecorderStop?.();
   activeRecorderStop = null;
+  activeFinish = null;
+  holding = false;
+}
+
+/** "I'm done": stop listening now and use what was said (tap the mic, or release it after holding). */
+export function finishListening() {
+  holding = false;
+  if (activeFinish) return activeFinish();
+  activeRecognition?.stop(); // the phone's recogniser delivers its result on stop()
+}
+
+/** Hold-to-talk: while held, the turn never ends by itself. */
+export function holdListening(on: boolean) {
+  holding = on;
 }
 
 function browserListen(lang: Lang, onInterim?: (text: string) => void): Promise<string> {
@@ -421,6 +440,7 @@ let micSilentStrikes = 0; // after a dead mic, the next turns use the phone's ow
 
 /** Record until the person stops (adaptive silence, see endpoint-policy.ts), then send to Sarvam. */
 async function recordUtterance(onLevel?: (level: number) => void, ep: Endpointing = DEFAULT_ENDPOINT): Promise<{ blob: Blob; peak: number }> {
+  // (manual mode: the person ends the turn; a long pause is only a safety net, and never while holding)
   const m = await acquireMic();
   const mime = ["audio/webm;codecs=opus", "audio/webm", "audio/mp4", "audio/ogg"].find((t) => MediaRecorder.isTypeSupported(t));
   const recorder = new MediaRecorder(m.stream, mime ? { mimeType: mime } : undefined);
@@ -437,21 +457,28 @@ async function recordUtterance(onLevel?: (level: number) => void, ep: Endpointin
     let lastLoud = performance.now();
     const startedAt = performance.now();
     let aborted = false;
+    let finished = false;
 
     const cleanup = () => {
       clearInterval(timer);
       level.stop();
       activeRecorderStop = null;
+      activeFinish = null;
       releaseMicSoon();
     };
     recorder.onstop = () => {
       cleanup();
       if (aborted) return reject(new SpeechError("aborted"));
-      if (!heardSpeech) return reject(new SpeechError(peak < DEAD_MIC_RMS ? "mic-silent" : "no-speech"));
+      // When the person says "done", send even quiet speech the level meter missed: Sarvam decides.
+      if (!heardSpeech && !(finished && peak >= DEAD_MIC_RMS * 20)) return reject(new SpeechError(peak < DEAD_MIC_RMS ? "mic-silent" : "no-speech"));
       resolve({ blob: new Blob(chunks, { type: recorder.mimeType || "audio/webm" }), peak });
     };
     activeRecorderStop = () => {
       aborted = true;
+      if (recorder.state !== "inactive") recorder.stop();
+    };
+    activeFinish = () => {
+      finished = true;
       if (recorder.state !== "inactive") recorder.stop();
     };
 
@@ -470,10 +497,11 @@ async function recordUtterance(onLevel?: (level: number) => void, ep: Endpointin
       }
       const silentFor = now - lastLoud;
       // A very short burst ("उम्म…") is often a hesitation: give a little longer before ending the turn.
-      const needed = ep.silenceMs + (speechMs < 500 ? 400 : 0);
+      const needed = holding ? Infinity : ep.silenceMs + (speechMs < 500 ? 400 : 0);
       // A dead mic (pure silence) is detected quickly instead of waiting out the whole timeout.
       const dead = !heardSpeech && peak < DEAD_MIC_RMS && now - startedAt > 2500;
-      if ((heardSpeech && silentFor > needed) || now - startedAt > ep.maxMs || (!heardSpeech && now - startedAt > ep.startTimeoutMs) || dead) {
+      const waitedTooLong = !heardSpeech && !holding && now - startedAt > ep.startTimeoutMs;
+      if ((heardSpeech && silentFor > needed) || now - startedAt > ep.maxMs || waitedTooLong || dead) {
         if (recorder.state !== "inactive") recorder.stop();
       }
     }, 100);
@@ -481,7 +509,7 @@ async function recordUtterance(onLevel?: (level: number) => void, ep: Endpointin
   });
 }
 
-async function sarvamListen(lang: Lang, onLevel?: (l: number) => void, onProcessing?: () => void, ep?: Endpointing): Promise<string> {
+async function sarvamListen(lang: Lang, onLevel?: (l: number) => void, onProcessing?: () => void, ep?: Endpointing, keyterms?: string[]): Promise<string> {
   const t0 = performance.now();
   const { blob, peak } = await recordUtterance(onLevel, ep);
   onProcessing?.();
@@ -489,6 +517,7 @@ async function sarvamListen(lang: Lang, onLevel?: (l: number) => void, onProcess
   const form = new FormData();
   form.append("file", blob, blob.type.includes("mp4") ? "speech.m4a" : "speech.webm");
   form.append("lang", lang);
+  if (keyterms?.length) form.append("keyterms", JSON.stringify(keyterms));
   const r = await fetch("/api/stt", { method: "POST", body: form });
   if (!r.ok) throw new SpeechError("network");
   const { transcript } = (await r.json()) as { transcript?: string };
@@ -545,6 +574,7 @@ async function liveListen(
   onInterim?: (t: string) => void,
   onProcessing?: () => void,
   ep: Endpointing = DEFAULT_ENDPOINT,
+  keyterms: string[] = [],
 ): Promise<string> {
   const t0 = performance.now();
   const ws = new WebSocket(url);
@@ -559,7 +589,8 @@ async function liveListen(
     ws.close();
     throw e;
   }
-  ws.send(JSON.stringify({ type: "start", lang, silenceMs: ep.silenceMs }));
+  // Sarvam closes short segments quickly; this side decides when the turn is over (grace / manual).
+  ws.send(JSON.stringify({ type: "start", lang, silenceMs: SERVER_SILENCE_MS, keyterms }));
 
   let m: Mic;
   try {
@@ -593,10 +624,14 @@ async function liveListen(
     let done = false;
     let peak = 0;
     let ending = false;
+    let lastVoice = 0; // last time Sarvam reported speech or words
+    let grace: ReturnType<typeof setTimeout> | undefined;
     const end = (fn: () => void, error?: string) => {
       if (done) return;
       done = true;
       clearInterval(timer);
+      clearTimeout(grace);
+      activeFinish = null;
       node.port.onmessage = null;
       try {
         m.source.disconnect(node);
@@ -612,10 +647,22 @@ async function liveListen(
       fn();
     };
     const resolveText = () => {
-      const t = (finalText || latest).trim();
+      const t = [finalText, latest].filter(Boolean).join(" ").trim();
       end(() => (t ? resolve(t) : reject(new SpeechError("no-speech"))), t ? undefined : "no words");
     };
     activeRecorderStop = () => end(() => reject(new SpeechError("aborted")), "aborted");
+    /** Send now: ask Sarvam for the last words (flush), then use everything heard. */
+    const finishNow = () => {
+      if (done || ending) return;
+      ending = true;
+      clearTimeout(grace);
+      onProcessing?.();
+      try {
+        ws.send(JSON.stringify({ type: "end" }));
+      } catch {}
+      setTimeout(resolveText, 2600); // normally the last final arrives well before this
+    };
+    activeFinish = finishNow;
 
     node.port.onmessage = (e: MessageEvent<{ level?: number; pcm?: ArrayBuffer }>) => {
       if (e.data.level !== undefined) {
@@ -631,18 +678,32 @@ async function liveListen(
       } catch {
         return;
       }
+      const now = performance.now();
       if (msg.type === "ready") ready = true;
-      else if (msg.type === "speech_start") heard = true;
-      else if (msg.type === "partial" && msg.text) {
+      else if (msg.type === "speech_start") {
         heard = true;
+        lastVoice = now;
+        clearTimeout(grace); // they kept talking after a pause: same turn
+      } else if (msg.type === "partial" && msg.text) {
+        heard = true;
+        lastVoice = now;
+        clearTimeout(grace);
         latest = msg.text;
-        onInterim?.(latest);
-      } else if (msg.type === "speech_end") onProcessing?.();
-      else if (msg.type === "final") {
-        if (msg.text?.trim()) {
-          finalText = (finalText ? finalText + " " : "") + msg.text.trim();
-          resolveText();
-        } else if (heard) resolveText();
+        onInterim?.([finalText, latest].filter(Boolean).join(" "));
+      } else if (msg.type === "speech_end") {
+        if (!ep.manual) onProcessing?.();
+      } else if (msg.type === "final") {
+        lastVoice = now;
+        if (msg.text?.trim()) finalText = (finalText ? finalText + " " : "") + msg.text.trim();
+        latest = "";
+        if (finalText) onInterim?.(finalText);
+        if (ending) resolveText();
+        // A pause closed a segment. Automatic mode: wait a little for more speech, then send.
+        // Manual mode: keep listening until the person taps / releases (or the long safety pause).
+        else if (!ep.manual && !holding && (finalText || heard)) {
+          clearTimeout(grace);
+          grace = setTimeout(resolveText, ep.graceMs);
+        }
       } else if (msg.type === "error") {
         // Before any speech: let the caller fall back. After: keep what we have.
         if (!heard) end(() => reject(new LiveUnavailable()), `server ${msg.code ?? "error"}`);
@@ -659,21 +720,17 @@ async function liveListen(
       if (!ready && now > 4000) end(() => reject(new LiveUnavailable()), "server not ready");
       else if (!heard && peak < DEAD_MIC_RMS && now > 2500) end(() => reject(new SpeechError("mic-silent")), "mic silent");
       // Voice clearly reached the mic but the service never heard words → the live path isn't working here.
-      else if (!heard && now > ep.startTimeoutMs) end(() => reject(peak > 0.03 ? new LiveUnavailable() : new SpeechError("no-speech")), peak > 0.03 ? "voice but no words" : "no speech");
-      else if (now > ep.maxMs && !ending) {
-        ending = true;
-        try {
-          ws.send(JSON.stringify({ type: "end" }));
-        } catch {}
-        setTimeout(resolveText, 1500);
-      }
+      else if (!heard && !holding && now > ep.startTimeoutMs) end(() => reject(peak > 0.03 ? new LiveUnavailable() : new SpeechError("no-speech")), peak > 0.03 ? "voice but no words" : "no speech");
+      else if (now > ep.maxMs) finishNow();
+      // Manual mode safety net: a long pause (not while the button is held) sends what was said.
+      else if (ep.manual && heard && !holding && performance.now() - lastVoice > ep.silenceMs) finishNow();
     }, 200);
   });
 }
 
 export async function listen(
   lang: Lang,
-  opts: { sarvam: boolean; onLevel?: (l: number) => void; onInterim?: (text: string) => void; onProcessing?: () => void; endpoint?: Endpointing },
+  opts: { sarvam: boolean; onLevel?: (l: number) => void; onInterim?: (text: string) => void; onProcessing?: () => void; endpoint?: Endpointing; keyterms?: string[] },
 ): Promise<string> {
   // After the mic delivered pure silence, use the phone's own recogniser (it opens the mic its own way).
   if (opts.sarvam && canRecordAudio() && !(micSilentStrikes > 0 && browserSttAvailable())) {
@@ -681,13 +738,13 @@ export async function listen(
       const url = liveBroken ? null : liveSttUrl();
       if (url) {
         try {
-          return await liveListen(url, lang, opts.onLevel, opts.onInterim, opts.onProcessing, opts.endpoint);
+          return await liveListen(url, lang, opts.onLevel, opts.onInterim, opts.onProcessing, opts.endpoint, opts.keyterms);
         } catch (e) {
           if (!(e instanceof LiveUnavailable)) throw e;
           liveBroken = true; // fall back to record-then-upload for the rest of this visit
         }
       }
-      return await sarvamListen(lang, opts.onLevel, opts.onProcessing, opts.endpoint);
+      return await sarvamListen(lang, opts.onLevel, opts.onProcessing, opts.endpoint, opts.keyterms);
     } catch (e) {
       if (e instanceof SpeechError && e.code === "mic-silent") {
         micSilentStrikes++;

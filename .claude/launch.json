@@ -4,8 +4,20 @@
     {
       "name": "sahayak-setu",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["run", "dev"],
+      "runtimeArgs": [
+        "run",
+        "dev"
+      ],
       "port": 3000
+    },
+    {
+      "name": "sahayak-check",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "-e",
+        "process.env.NEXT_DIST_DIR='.next-check';process.env.NEXT_PUBLIC_STT_LIVE_URL='ws://localhost:3008';require('child_process').execSync('npx next dev -p 3007',{stdio:'inherit',env:process.env})"
+      ],
+      "port": 3007
     }
   ]
 }
