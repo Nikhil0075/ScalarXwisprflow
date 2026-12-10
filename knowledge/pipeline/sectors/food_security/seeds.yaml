@@ -1129,5 +1129,50 @@
     "state": "IN-MP",
     "jurisdiction": "state",
     "native_only": true
+  },
+  {
+    "id": "src_r2_or_free_grain",
+    "domain": "food_security",
+    "schemes": [
+      "pmgkay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2179691&lang=2&reg=48",
+    "publisher": "Ministry of Consumer Affairs, Food and Public Distribution",
+    "title": "NFSA and PM Garib Kalyan Anna foodgrain coverage in Odia",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "alternate_of": "src_wave1_official_16"
+  },
+  {
+    "id": "src_r2_or_food_portability",
+    "domain": "food_security",
+    "schemes": [
+      "onorc",
+      "nfsa",
+      "pmgkay",
+      "aay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=155591&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "National food security and interstate ration portability in Odia",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "alternate_of": "src_r2_onorc_factsheet"
   }
 ]

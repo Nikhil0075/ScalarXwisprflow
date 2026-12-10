@@ -59,5 +59,9 @@ def add_labels(chunks, schemes):
                 chunk["scheme_ids"] = keys = explicit
         if len(keys) == 1:
             scheme = expanded[keys[0]]
-            labels = list(dict.fromkeys([*scheme["name"].values(), *variants().get(keys[0], {}).get("en", [])]))
+            alternate = variants().get(keys[0], {})
+            labels = list(dict.fromkeys([
+                *scheme["name"].values(), *alternate.get("en", []),
+                *alternate.get("hi", [])[:2], *alternate.get("or", [])[:2],
+            ]))
             chunk["title"] = " · ".join([chunk["title"], *(label for label in labels if label not in chunk["title"])])

@@ -138,5 +138,26 @@
       87,
       88
     ]
+  },
+  {
+    "id": "src_r2_or_koraput_pilgrimage",
+    "domain": "tourism",
+    "schemes": [
+      "or_senior_pilgrimage"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://koraput.odisha.gov.in/or/tourism/tourist--packages",
+    "publisher": "Koraput district administration",
+    "title": "Odisha senior pilgrimage overview in Odia",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "alternate_of": "src_or_bntyy_revised"
   }
 ]

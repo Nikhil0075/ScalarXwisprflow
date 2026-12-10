@@ -121,5 +121,28 @@
         ]
       }
     ]
+  },
+  "mission_vatsalya": {
+    "eligibility": [
+      {
+        "text_en": "The scheme provides services for children in difficult circumstances, including children who have lost their parents.",
+        "evidence": [
+          "src_mission_vatsalya",
+          2,
+          "to deliver various services for children in difficult circumstances including orphan children"
+        ]
+      }
+    ],
+    "helpline": {
+      "value": {
+        "number": "1098",
+        "label": "Child Helpline"
+      },
+      "evidence": [
+        "src_mission_vatsalya",
+        2,
+        "Toll-free Child Helpline (#1098)"
+      ]
+    }
   }
 }

@@ -148,7 +148,10 @@ def validate(sources, pages, chunks, terms, schemes, documents, offices, disabil
     for domain in sorted(registered - LEGACY):
         fixtures = [q for q in questions if q["domain"] == domain]
         add(f"Welfare evaluation fixtures · {domain}", len(fixtures) >= 40 and any(q["scope"] == "out_of_scope" for q in fixtures)
-            and {q["lang"] for q in fixtures} == {"en", "hi", "hinglish", "or"}, f"{len(fixtures)} questions")
+            and {q["lang"] for q in fixtures} == {"en", "hi", "hinglish", "or"}
+            and all(q.get("review") == "native_speaker_needed" for q in fixtures if q["lang"] == "or")
+            and {"eligibility", "papers_or_office", "status_or_complaint", "state_specific", "out_of_scope"}
+            <= {q.get("intent") for q in fixtures}, f"{len(fixtures)} questions with independent language rows")
         for lang in ("en", "hi", "hinglish", "or"):
             hits, total = (retrieval or {}).get((domain, lang), (0, 0))
             add(f"Top-five source coverage · {domain} · {lang}", bool(total and hits / total >= .85), f"{hits}/{total}")

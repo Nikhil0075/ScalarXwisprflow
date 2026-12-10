@@ -340,5 +340,25 @@
       29,
       30
     ]
+  },
+  {
+    "id": "src_r2_pauni_programme",
+    "domain": "business",
+    "schemes": [
+      "ct_pauni_pasari"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://jansampark.cg.gov.in/dprnewsportal/NewsPopup.aspx?param=a2lU8Kk94ls%3D&type=TQwAi5bC7eg%3D",
+    "publisher": "Chhattisgarh Directorate of Public Relations",
+    "title": "Chhattisgarh Pauni Pasari market implementation",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-CT",
+    "jurisdiction": "state",
+    "native_only": true
   }
 ]

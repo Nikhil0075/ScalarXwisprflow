@@ -1,12 +1,12 @@
 # Corpus statistics
 
-- Official sources retained: **489**
+- Official sources retained: **493**
 - Raw source payload: **229.57 MB**
-- RAG chunks: **7,373** · **18.22 MB**
-- Page/section records: **7,504** · OCR: **857**
+- RAG chunks: **7,387** · **18.58 MB**
+- Page/section records: **7,514** · OCR: **857**
 - Glossary concepts: **1,085**
 - Schemes: **142** · Office entries: **61**
-- Useful links: **2,407** · Media references: **400** · Local visual files: **3**
+- Useful links: **2,409** · Media references: **400** · Local visual files: **3**
 - Open policy conflicts: **3**
 - Byte-identical source aliases: **2**
 
@@ -15,8 +15,8 @@
 | Value | Count |
 | --- | ---: |
 | en | 6,111 |
-| hi | 1,143 |
-| or | 119 |
+| hi | 1,147 |
+| or | 129 |
 
 ## Level
 
@@ -24,22 +24,23 @@
 | --- | ---: |
 | L0 | 12 |
 | L1 | 187 |
-| L2 | 1,836 |
+| L2 | 1,850 |
 | L3 | 5,338 |
 
 ## Scheme
 
 | Value | Count |
 | --- | ---: |
-| aay | 10 |
+| aay | 13 |
 | adip | 413 |
 | apy | 15 |
 | avyay | 9 |
 | bocw | 7 |
 | common_service_centres | 9 |
 | ct_kanya_marriage | 1 |
+| ct_pauni_pasari | 3 |
 | ct_saksham_suraksha | 1 |
-| ct_slum_health | 1 |
+| ct_slum_health | 2 |
 | dbt | 8 |
 | ddu_gky | 5 |
 | digilocker | 83 |
@@ -73,7 +74,7 @@
 | nalsa_victim_compensation | 4 |
 | naps | 12 |
 | ncs | 11 |
-| nfsa | 166 |
+| nfsa | 169 |
 | nikshay_poshan | 2 |
 | nmms | 13 |
 | nsap_family | 144 |
@@ -88,7 +89,7 @@
 | od_madhu_babu_pension | 20 |
 | od_marriage_incentive | 11 |
 | one_stop_centre | 5 |
-| onorc | 104 |
+| onorc | 106 |
 | or_aahaar_overview | 3 |
 | or_abadana | 14 |
 | or_artist_pension | 15 |
@@ -124,7 +125,7 @@
 | pmegp | 6 |
 | pmfby | 648 |
 | pmgdisha | 5 |
-| pmgkay | 8 |
+| pmgkay | 19 |
 | pmjay | 46 |
 | pmjay_vay_vandana | 13 |
 | pmjdy | 15 |
@@ -161,7 +162,7 @@
 | up_cm_yuva | 4 |
 | up_migrant_support | 4 |
 | up_yuva_swarojgar | 5 |
-| vb_g_ram_g | 20 |
+| vb_g_ram_g | 16 |
 
 ## Category
 
@@ -178,7 +179,7 @@
 | farmer_pension | 110 |
 | financial_aid | 4 |
 | fisheries | 16 |
-| general | 2,671 |
+| general | 2,685 |
 | grievance | 53 |
 | income_support | 114 |
 | inputs_subsidy | 14 |
@@ -194,7 +195,7 @@
 | Value | Count |
 | --- | ---: |
 | P0 | 190 |
-| P1 | 213 |
+| P1 | 217 |
 | P2 | 72 |
 | P3 | 14 |
 
@@ -501,6 +502,7 @@
 - [Odisha co-branded Ayushman cards in Odia](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2121064&lang=2&reg=3) · src_r2_or_gjay_launch · 173,264 bytes · 2026-12-10T19:29:08+00:00
 - [Odisha Ayushman implementation in Odia](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2092625&lang=2&reg=3) · src_r2_or_pmjay_join · 214,781 bytes · 2026-12-10T19:29:09+00:00
 - [Odisha convergence of health assistance in Odia](https://cm.odisha.gov.in/or/latest-news/ayausamaana-bhaarata-gaopabanadhau-jana-araogaya-yaojanaa-o-ayausamaana-bayao-banadanaa) · src_r2_or_odisha_health · 58,072 bytes · 2026-12-10T19:29:02+00:00
+- [Chhattisgarh slum health beneficiaries in Hindi](https://mohla-manpur-ambagarhchowki.cg.gov.in/scheme/%E0%A4%AE%E0%A5%81%E0%A4%96%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80-%E0%A4%B8%E0%A5%8D%E0%A4%B2%E0%A4%AE-%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A5/) · src_r2_hi_cg_slum_health · 141,165 bytes · 2026-12-10T19:52:35+00:00
 - [National Food Security Act ration](https://nfsa.gov.in/acts-rules) · src_nfsa · 30,697 bytes · 2026-12-10T12:40:23+00:00
 - [Department food portability explainer](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10448_20261112_11530101.pdf) · src_wave1_official_16 · 1,146,379 bytes · 2026-12-10T12:47:30+00:00
 - [Public distribution and ration reforms overview](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/oct/doc20251015667601.pdf) · src_wave1_official_17 · 2,884,798 bytes · 2026-12-10T12:47:31+00:00
@@ -551,6 +553,8 @@
 - [Food and ration-card citizen services in Odia](https://food.odisha.gov.in/citizen-information/citizen-services) · src_r2_or_food_services · 55,012 bytes · 2026-12-10T19:29:03+00:00
 - [Antyodaya eligibility categories and NFSA entitlements](https://www.nfsa.gov.in/portal/Coverage_Entitlements_NFSA_AA) · src_r2_aay_nfsa · 274,603 bytes · 2026-12-10T19:37:39+00:00
 - [Madhya Pradesh Antyodaya and priority family ration application in Hindi](https://cmhelpline.mp.gov.in/KnowYourEntitleDetail.aspx?Schemeid=109&pointvalue=0&status=BySchemeFor) · src_r2_hi_aay_mp · 101,002 bytes · 2026-12-10T19:37:33+00:00
+- [NFSA and PM Garib Kalyan Anna foodgrain coverage in Odia](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2179691&lang=2&reg=48) · src_r2_or_free_grain · 169,478 bytes · 2026-12-10T19:55:35+00:00
+- [National food security and interstate ration portability in Odia](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=155591&lang=2&reg=48) · src_r2_or_food_portability · 239,581 bytes · 2026-12-10T19:55:36+00:00
 - [PMAY Gramin](https://pmayg.dord.gov.in/netiayHome/Uploaded/Guidelines-English_Book_Final.pdf) · src_pmay_g · 6,702,111 bytes · 2026-12-10T12:40:24+00:00
 - [PMAY Urban 2.0 operational guidelines](https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf) · src_pmay_urban_guidelines · 5,771,975 bytes · 2026-12-10T12:42:05+00:00
 - [Ministry PMAY Urban operational guideline index](https://pmay-urban.gov.in/index.php/guideline) · src_pmay_u_guidance · 111,236 bytes · 2026-12-10T12:42:13+00:00
@@ -653,6 +657,7 @@
 - [Prime Minister Employment Generation Programme eligibility and subsidy](https://www.pib.gov.in/newsite/archiveContent.aspx?lang=2&reg=48&relid=286631) · src_pmegp_pib_eligibility · 20,020 bytes · 2026-12-10T14:29:21+00:00
 - [PM SVANidhi revised scheme eligibility and application FAQ](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=4&NoteId=158727&lang=1&reg=3) · src_r2_svanidhi_faq · 164,826 bytes · 2026-12-10T19:19:20+00:00
 - [PM Vishwakarma official implementation guidance](https://s3fd5a3f16c2001a93d9d64a1ec1d6196e.s3waas.gov.in/scheme/pm-vishwakarma/) · src_r2_vishwakarma_documents · 106,452 bytes · 2026-12-10T19:19:20+00:00
+- [Chhattisgarh Pauni Pasari market implementation](https://jansampark.cg.gov.in/dprnewsportal/NewsPopup.aspx?param=a2lU8Kk94ls%3D&type=TQwAi5bC7eg%3D) · src_r2_pauni_programme · 46,596 bytes · 2026-12-10T19:52:35+00:00
 - [Pradhan Mantri Ujjwala Yojana](https://pmuy.gov.in/faq.html) · src_pmuy · 71,987 bytes · 2026-12-10T13:00:12+00:00
 - [PM Surya Ghar Muft Bijli Yojana](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/mar/doc2025313520001.pdf) · src_pm_surya_ghar · 471,133 bytes · 2026-12-10T13:00:14+00:00
 - [Swachh Bharat Mission Gramin](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc202611750301.pdf) · src_sbm_g · 2,885,923 bytes · 2026-12-10T13:00:15+00:00

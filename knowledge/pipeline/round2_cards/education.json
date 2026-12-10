@@ -102,5 +102,29 @@
         "the Union Ministry of Social Justice and Empowerment implements a comprehensive range of scholarship schemes"
       ]
     }
+  },
+  "pm_poshan": {
+    "eligibility": [
+      {
+        "text_en": "Children in Bal Vatika or classes 1–8 at government and government-aided schools are covered.",
+        "evidence": [
+          "src_poshan_school_reply",
+          1,
+          "all children studying in Bal Vatika (just before class 1) and classes I to VIII of Government and Government aided schools"
+        ]
+      }
+    ],
+    "benefit_summary": {
+      "value": [
+        "Eligible children receive a hot cooked meal on school days.",
+        "पात्र बच्चों को स्कूल खुलने के दिनों में गरम पका भोजन मिलता है।",
+        "ଯୋଗ୍ୟ ପିଲାମାନେ ସ୍କୁଲ ଖୋଲା ଦିନରେ ଗରମ ରନ୍ଧା ଭୋଜନ ପାଆନ୍ତି।"
+      ],
+      "evidence": [
+        "src_poshan_school_reply",
+        1,
+        "one hot cooked meal is provided to all eligible children on all school working days"
+      ]
+    }
   }
 }

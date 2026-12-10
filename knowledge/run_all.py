@@ -324,7 +324,9 @@ def run(args):
     jsonl("catalog/schemes.jsonl", schemes)
     jsonl("catalog/documents.jsonl", documents)
     jsonl("catalog/offices.jsonl", offices)
-    jsonl("eval/questions.jsonl", ({k: v for k, v in q.items() if k != "intent"} for q in eval_questions))
+    jsonl("eval/questions.jsonl", (
+        {k: v for k, v in q.items() if k != "intent" or q["domain"] not in LEGACY} for q in eval_questions
+    ))
     jsonl("reports/conflicts.jsonl", conflicts)
     jsonl("reports/duplicates.jsonl", (
         row for checker in duplicate_by_domain.values() for row in checker.removed

@@ -336,5 +336,53 @@
         ]
       }
     ]
+  },
+  "or_mbp_pension": {
+    "eligibility": [
+      {
+        "text_en": "The old-age category starts at age 60.",
+        "evidence": [
+          "src_r2_mbp_eligible",
+          2,
+          "is of 60 years of age and above"
+        ]
+      },
+      {
+        "text_en": "The widow category has no age minimum.",
+        "evidence": [
+          "src_r2_mbp_eligible",
+          2,
+          "is a widow (irrespective of age) (WP)"
+        ]
+      },
+      {
+        "text_en": "Applicants must be permanent residents of Odisha.",
+        "evidence": [
+          "src_r2_mbp_eligible",
+          2,
+          "a permanent resident / domicile of Odisha"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Apply online, through a Common Service Centre, or at your Block Development Officer’s office.",
+        "ऑनलाइन, कॉमन सर्विस सेंटर या खंड विकास अधिकारी के कार्यालय में आवेदन करें।",
+        "ଅନଲାଇନ୍, ସାଧାରଣ ସେବା କେନ୍ଦ୍ର କିମ୍ବା ଗୋଷ୍ଠୀ ଉନ୍ନୟନ ଅଧିକାରୀଙ୍କ କାର୍ଯ୍ୟାଳୟରେ ଆବେଦନ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r2_mbp_cm",
+        1,
+        "Eligible applicants can apply online directly or through Common Service Centres (CSCs) or Block Development Officer (BDO) offices"
+      ]
+    },
+    "status": {
+      "value": "revised",
+      "evidence": [
+        "src_r2_mbp_cm",
+        1,
+        "launched the saturation drive for social security pensions under the Madhubabu Pension Yojana (MBPY)"
+      ]
+    }
   }
 }

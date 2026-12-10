@@ -1,13 +1,41 @@
-khelo_india|src_khelo_india,src_khelo_india_guidelines_index|How can I apply for Khelo India sports development?|खेलो इंडिया खेल विकास के लिए आवेदन कैसे करूँ?|Khelo India sports development mein apply kaise karu?|ଖେଲୋ ଇଣ୍ଡିଆ କ୍ରୀଡ଼ା ବିକାଶ ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
-sportsperson_welfare|src_sportsperson_welfare,src_sports_welfare_assistance|How can I apply for National welfare for sportspersons?|राष्ट्रीय खिलाड़ी कल्याण के लिए आवेदन कैसे करूँ?|National welfare for sportspersons mein apply kaise karu?|ଜାତୀୟ ଖେଳାଳି କଲ୍ୟାଣ ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
-sportsperson_pension|src_sportsperson_pension|How can I apply for Pension to meritorious sportspersons?|मेधावी खिलाड़ियों की पेंशन के लिए आवेदन कैसे करूँ?|Pension to meritorious sportspersons mein apply kaise karu?|ମେଧାବୀ ଖେଳାଳିଙ୍କ ପେନସନ ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
-or_artist_pension|src_or_artist_pension|How can I apply for Odisha Mukhyamantri Kalakar Sahayata?|ओडिशा मुख्यमंत्री कलाकार सहायता के लिए आवेदन कैसे करूँ?|Odisha Mukhyamantri Kalakar Sahayata mein apply kaise karu?|ଓଡ଼ିଶା ମୁଖ୍ୟମନ୍ତ୍ରୀ କଳାକାର ସହାୟତା ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
-khelo_india|src_khelo_india,src_khelo_india_guidelines_index|Who can get help under Khelo India sports development?|खेलो इंडिया खेल विकास का लाभ किसे मिलता है?|Khelo India sports development ka fayda kise milta hai?|ଖେଲୋ ଇଣ୍ଡିଆ କ୍ରୀଡ଼ା ବିକାଶର ସୁବିଧା କିଏ ପାଇବେ?
-sportsperson_welfare|src_sportsperson_welfare,src_sports_welfare_assistance|Who can get help under National welfare for sportspersons?|राष्ट्रीय खिलाड़ी कल्याण का लाभ किसे मिलता है?|National welfare for sportspersons ka fayda kise milta hai?|ଜାତୀୟ ଖେଳାଳି କଲ୍ୟାଣର ସୁବିଧା କିଏ ପାଇବେ?
-sportsperson_pension|src_sportsperson_pension|Who can get help under Pension to meritorious sportspersons?|मेधावी खिलाड़ियों की पेंशन का लाभ किसे मिलता है?|Pension to meritorious sportspersons ka fayda kise milta hai?|ମେଧାବୀ ଖେଳାଳିଙ୍କ ପେନସନର ସୁବିଧା କିଏ ପାଇବେ?
-or_artist_pension|src_or_artist_pension|Who can get help under Odisha Mukhyamantri Kalakar Sahayata?|ओडिशा मुख्यमंत्री कलाकार सहायता का लाभ किसे मिलता है?|Odisha Mukhyamantri Kalakar Sahayata ka fayda kise milta hai?|ଓଡ଼ିଶା ମୁଖ୍ୟମନ୍ତ୍ରୀ କଳାକାର ସହାୟତାର ସୁବିଧା କିଏ ପାଇବେ?
-khelo_india|src_khelo_india,src_khelo_india_guidelines_index|Which papers are needed for Khelo India sports development?|खेलो इंडिया खेल विकास के लिए कौन से कागज़ चाहिए?|Khelo India sports development ke liye kya kagaz lagenge?|ଖେଲୋ ଇଣ୍ଡିଆ କ୍ରୀଡ଼ା ବିକାଶ ପାଇଁ କେଉଁ କାଗଜ ଦରକାର?
-sportsperson_welfare|src_sportsperson_welfare,src_sports_welfare_assistance|Which papers are needed for National welfare for sportspersons?|राष्ट्रीय खिलाड़ी कल्याण के लिए कौन से कागज़ चाहिए?|National welfare for sportspersons ke liye kya kagaz lagenge?|ଜାତୀୟ ଖେଳାଳି କଲ୍ୟାଣ ପାଇଁ କେଉଁ କାଗଜ ଦରକାର?
-sportsperson_pension|src_sportsperson_pension|Which papers are needed for Pension to meritorious sportspersons?|मेधावी खिलाड़ियों की पेंशन के लिए कौन से कागज़ चाहिए?|Pension to meritorious sportspersons ke liye kya kagaz lagenge?|ମେଧାବୀ ଖେଳାଳିଙ୍କ ପେନସନ ପାଇଁ କେଉଁ କାଗଜ ଦରକାର?
-||Can you tell me tomorrow's weather?|कल का मौसम बता सकते हो?|kal barish hogi kya?|କାଲିର ପାଣିପାଗ କହିବେ କି?
-||How do I fix a cracked phone screen?|टूटी फोन स्क्रीन कैसे ठीक करूँ?|phone ki screen toot gayi kya karu?|ଫୋନ୍ ସ୍କ୍ରିନ୍ ଭାଙ୍ଗିଛି କେମିତି ଠିକ କରିବି?
+# language | intent | target scheme | expected source ids | independently written question
+en|eligibility|khelo_india|src_khelo_india,src_khelo_india_guidelines_index|I’m a school runner. Does Khelo India offer talent identification for young athletes?
+en|eligibility|sportsperson_welfare|src_sportsperson_welfare,src_sports_welfare_assistance|Does the sportsperson welfare fund help former athletes with medical expenses?
+en|eligibility|sportsperson_pension|src_sportsperson_pension|I won a medal at a state event. Which competitions count for the meritorious sportsperson pension?
+en|eligibility|or_artist_pension|src_or_artist_pension|I’m a folk musician. Who can apply for Odisha’s Kalakar Sahayata?
+en|papers_or_office|khelo_india|src_khelo_india,src_khelo_india_guidelines_index|Where can my coach find the official Khelo India guidelines?
+en|papers_or_office|sportsperson_welfare|src_sportsperson_welfare,src_sports_welfare_assistance|What papers are mentioned for the sportsperson welfare assistance application?
+en|papers_or_office|sportsperson_pension|src_sportsperson_pension|Where does a retired medal winner find the government pension form?
+en|status_or_complaint|sportsperson_welfare|src_sportsperson_welfare,src_sports_welfare_assistance|I sent my sports welfare application months ago. Which department can check it?
+en|state_specific|or_artist_pension|src_or_artist_pension|I live in Puri. Where does a folk artist submit the Odisha artist assistance application?
+en|out_of_scope|||Who will win the next cricket match?
+hi|eligibility|khelo_india|src_khelo_india,src_khelo_india_guidelines_index|स्कूल में दौड़ में भाग लेता हूँ। खेलो इंडिया में छोटे खिलाड़ियों की प्रतिभा कैसे चुनी जाती है?
+hi|eligibility|sportsperson_welfare|src_sportsperson_welfare,src_sports_welfare_assistance|पुराने खिलाड़ी के इलाज में राष्ट्रीय खेल कल्याण सहायता मिल सकती है?
+hi|eligibility|sportsperson_pension|src_sportsperson_pension|राज्य स्तर का पदक है। मेधावी खिलाड़ी पेंशन के लिए किन प्रतियोगिताओं का पदक मानते हैं?
+hi|eligibility|or_artist_pension|src_or_artist_pension|मैं लोकनृत्य करती हूँ। ओडिशा की कलाकार सहायता किस उम्र या स्थिति में मिलती है?
+hi|papers_or_office|sportsperson_welfare|src_sportsperson_welfare,src_sports_welfare_assistance|खिलाड़ी कल्याण सहायता की अर्जी में इलाज के कौन से कागज लगाने हैं?
+hi|papers_or_office|khelo_india|src_khelo_india,src_khelo_india_guidelines_index|खेलो इंडिया की प्रतिभा योजना के नियम कहाँ डाउनलोड करूँ?
+hi|papers_or_office|sportsperson_pension|src_sportsperson_pension|मेधावी खिलाड़ी पेंशन का सरकारी फॉर्म कहाँ मिल सकता है?
+hi|status_or_complaint|sportsperson_pension|src_sportsperson_pension|खिलाड़ी पेंशन की अर्जी का जवाब नहीं आया। किस विभाग से पूछूँ?
+hi|state_specific|or_artist_pension|src_or_artist_pension|ओडिशा में जिला स्तर पर कलाकार सहायता का आवेदन कहाँ देना है?
+hi|out_of_scope|||आज की क्रिकेट टीम के लिए कप्तान कौन चुनूँ?
+hinglish|eligibility|khelo_india|src_khelo_india,src_khelo_india_guidelines_index|district level athlete ko Khelo India talent selection me try karne ka chance hai?
+hinglish|eligibility|sportsperson_welfare|src_sportsperson_welfare,src_sports_welfare_assistance|ex player ko sports welfare se medical help kis condition me milti hai?
+hinglish|eligibility|sportsperson_pension|src_sportsperson_pension|sirf state medal hai, meritorious sportsperson pension me kaunsa medal count hota hai?
+hinglish|eligibility|or_artist_pension|src_or_artist_pension|Odisha ke folk singer ke liye kalakar sahayata ke eligibility rules kya hain?
+hinglish|papers_or_office|khelo_india|src_khelo_india,src_khelo_india_guidelines_index|coach ko Khelo India ke official trials ya guidelines kahan milenge?
+hinglish|papers_or_office|sportsperson_welfare|src_sportsperson_welfare,src_sports_welfare_assistance|sports welfare claim ke liye form aur papers ka list kahan milega?
+hinglish|status_or_complaint|sportsperson_welfare|src_sportsperson_welfare,src_sports_welfare_assistance|welfare ki application pending hai, sports ministry ke kis office se puchna hai?
+hinglish|status_or_complaint|sportsperson_pension|src_sportsperson_pension|meritorious player pension approve hui ya nahi, official contact kya hai?
+hinglish|state_specific|or_artist_pension|src_or_artist_pension|Cuttack me artist assistance form district culture office ko dena hai kya?
+hinglish|out_of_scope|||match ka fix score pehle se bata dena.
+or|eligibility|khelo_india|src_khelo_india,src_khelo_india_guidelines_index|ସ୍କୁଲରେ ଦୌଡ଼ ପ୍ରତିଯୋଗିତା କରେ। ଖେଲୋ ଇଣ୍ଡିଆରେ ଛୋଟ ଖେଳାଳିଙ୍କ ଚୟନ ହୁଏ କି?
+or|eligibility|sportsperson_welfare|src_sportsperson_welfare,src_sports_welfare_assistance|ପୁରୁଣା ଖେଳାଳିଙ୍କ ଚିକିତ୍ସା ପାଇଁ ଖେଳାଳି କଲ୍ୟାଣ ପାଣ୍ଠିରୁ ସହାୟତା ମିଳେ କି?
+or|eligibility|sportsperson_pension|src_sportsperson_pension|ରାଜ୍ୟ ଖେଳରେ ପଦକ ପାଇଛି। ଖେଳାଳି ପେନସନ ପାଇଁ କେଉଁ ପଦକ ଚଳିବ?
+or|eligibility|or_artist_pension|src_or_artist_pension|ମୁଁ ଲୋକଗୀତ ଗାଏ। କଳାକାର ସହାୟତା ପାଇଁ କେଉଁ କଳାକାର ଯୋଗ୍ୟ?
+or|papers_or_office|khelo_india|src_khelo_india,src_khelo_india_guidelines_index|ଖେଲୋ ଇଣ୍ଡିଆର ସରକାରୀ ନିୟମ କେଉଁଠି ମିଳିବ?
+or|papers_or_office|sportsperson_welfare|src_sportsperson_welfare,src_sports_welfare_assistance|ଖେଳାଳି କଲ୍ୟାଣ ଫର୍ମ ସହ ଚିକିତ୍ସାର କେଉଁ କାଗଜ ଦରକାର?
+or|status_or_complaint|sportsperson_pension|src_sportsperson_pension|ଖେଳାଳି ପେନସନ ଆବେଦନ ଦେଇଛି, ସ୍ଥିତି କାହାକୁ ପଚାରିବି?
+or|status_or_complaint|sportsperson_welfare|src_sportsperson_welfare,src_sports_welfare_assistance|ଖେଳାଳି ସହାୟତା ଉତ୍ତର ଆସୁନି। କେଉଁ ବିଭାଗ ସହ କଥା ହେବି?
+or|state_specific|or_artist_pension|src_or_artist_pension|ପୁରୀରେ କଳାକାର ଭତ୍ତା ପାଇଁ କାହା ପାଖରେ ଫର୍ମ ଦେବି?
+or|out_of_scope|||କାଲିର ମ୍ୟାଚ୍‌ର ସ୍କୋର ଆଗୁଆ କହିବେ?

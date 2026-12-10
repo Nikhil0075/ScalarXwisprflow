@@ -41,7 +41,17 @@
         2,
         "Apply for new ration card under NFSA"
       ]
-    }
+    },
+    "eligibility": [
+      {
+        "text_en": "Antyodaya covers households classified among the poorest of the poor.",
+        "evidence": [
+          "src_r2_aay_nfsa",
+          2,
+          "AAY households, which constitute poorest of the poor"
+        ]
+      }
+    ]
   },
   "onorc": {
     "documents": [

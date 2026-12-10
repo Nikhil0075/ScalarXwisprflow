@@ -227,6 +227,7 @@
 - Odisha Baristha Nagarika Tirtha Yatra · src_or_senior_pilgrimage · robots.txt returned HTTP 403 · [https://dot.odisha.gov.in/en/baristha-nagarika-tirtha-yatra-yojana-bntyy](https://dot.odisha.gov.in/en/baristha-nagarika-tirtha-yatra-yojana-bntyy)
 - Madhya Pradesh Mukhyamantri Tirth Darshan · src_mp_senior_pilgrimage · robots.txt unavailable (SSLError) · [https://dharmasva.mp.gov.in/schemes/view/Z1cwQVVEeE5ZSEg1T3ZrTnV6S0FsZz09](https://dharmasva.mp.gov.in/schemes/view/Z1cwQVVEeE5ZSEg1T3ZrTnV6S0FsZz09)
 - Hunar Se Rozgar Tak tourism training · src_hsrt · HTTP 404 · [https://tourism.gov.in/sites/default/files/2023-07/EOI%20for%20imparting%20HSRT%20training%20under%20CBSP%20Scheme_1.pdf](https://tourism.gov.in/sites/default/files/2023-07/EOI%20for%20imparting%20HSRT%20training%20under%20CBSP%20Scheme_1.pdf)
+- Odisha senior pilgrimage overview in Odia · src_r2_or_koraput_pilgrimage · HTTP 404 · [https://koraput.odisha.gov.in/or/tourism/tourist--packages](https://koraput.odisha.gov.in/or/tourism/tourist--packages)
 
 ## Official excerpts
 

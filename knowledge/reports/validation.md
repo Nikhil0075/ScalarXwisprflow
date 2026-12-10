@@ -9,20 +9,20 @@
 | PASS | Record citations resolve to source and hash |  |
 | PASS | Glossary, catalog, and disability cross-references |  |
 | PASS | Closed taxonomies, scheme and page IDs |  |
-| PASS | Chunk word limits and documented short clauses | 2,862 short page/section exceptions |
+| PASS | Chunk word limits and documented short clauses | 2,865 short page/section exceptions |
 | PASS | Duplicate and near-duplicate chunks | 0 duplicates |
 | PASS | Chunk script agrees with language | 0 mismatches |
 | PASS | Verbatim chunk, eligibility and conflict quotes |  |
 | PASS | Verbatim scheme card field and document quotes |  |
-| GAP | scheme card completeness · social_welfare | eligibility 6/14 (43%), documents 3/14 (21%), where_to_apply 6/14 (43%), portal 10/14 (71%), helpline 0/14 (0%), department 7/14 (50%), benefit_summary 6/14 (43%) |
-| GAP | scheme card completeness | eligibility 39/107 (36%), documents 24/107 (22%), where_to_apply 40/107 (37%), portal 78/107 (73%), helpline 6/107 (6%), department 30/107 (28%), benefit_summary 49/107 (46%) |
+| GAP | scheme card completeness · social_welfare | eligibility 7/14 (50%), documents 3/14 (21%), where_to_apply 7/14 (50%), portal 10/14 (71%), helpline 0/14 (0%), department 7/14 (50%), benefit_summary 6/14 (43%) |
+| GAP | scheme card completeness | eligibility 43/107 (40%), documents 24/107 (22%), where_to_apply 41/107 (38%), portal 78/107 (73%), helpline 7/107 (7%), department 30/107 (28%), benefit_summary 49/107 (46%) |
 | GAP | scheme card completeness · health | eligibility 5/10 (50%), documents 0/10 (0%), where_to_apply 3/10 (30%), portal 10/10 (100%), helpline 1/10 (10%), department 1/10 (10%), benefit_summary 6/10 (60%) |
-| GAP | scheme card completeness · food_security | eligibility 0/7 (0%), documents 1/7 (14%), where_to_apply 4/7 (57%), portal 6/7 (86%), helpline 0/7 (0%), department 0/7 (0%), benefit_summary 3/7 (43%) |
+| GAP | scheme card completeness · food_security | eligibility 1/7 (14%), documents 1/7 (14%), where_to_apply 4/7 (57%), portal 6/7 (86%), helpline 0/7 (0%), department 0/7 (0%), benefit_summary 3/7 (43%) |
 | GAP | scheme card completeness · housing | eligibility 1/4 (25%), documents 2/4 (50%), where_to_apply 3/4 (75%), portal 4/4 (100%), helpline 0/4 (0%), department 2/4 (50%), benefit_summary 3/4 (75%) |
 | GAP | scheme card completeness · labour | eligibility 6/11 (55%), documents 5/11 (45%), where_to_apply 6/11 (55%), portal 9/11 (82%), helpline 1/11 (9%), department 5/11 (45%), benefit_summary 4/11 (36%) |
 | GAP | scheme card completeness · banking_insurance | eligibility 4/5 (80%), documents 4/5 (80%), where_to_apply 4/5 (80%), portal 5/5 (100%), helpline 0/5 (0%), department 2/5 (40%), benefit_summary 2/5 (40%) |
-| GAP | scheme card completeness · women_child | eligibility 3/9 (33%), documents 2/9 (22%), where_to_apply 1/9 (11%), portal 5/9 (56%), helpline 1/9 (11%), department 3/9 (33%), benefit_summary 4/9 (44%) |
-| GAP | scheme card completeness · education | eligibility 3/10 (30%), documents 0/10 (0%), where_to_apply 1/10 (10%), portal 7/10 (70%), helpline 0/10 (0%), department 6/10 (60%), benefit_summary 5/10 (50%) |
+| GAP | scheme card completeness · women_child | eligibility 4/9 (44%), documents 2/9 (22%), where_to_apply 1/9 (11%), portal 5/9 (56%), helpline 2/9 (22%), department 3/9 (33%), benefit_summary 4/9 (44%) |
+| GAP | scheme card completeness · education | eligibility 4/10 (40%), documents 0/10 (0%), where_to_apply 1/10 (10%), portal 7/10 (70%), helpline 0/10 (0%), department 6/10 (60%), benefit_summary 5/10 (50%) |
 | GAP | scheme card completeness · skills_employment | eligibility 2/6 (33%), documents 0/6 (0%), where_to_apply 2/6 (33%), portal 3/6 (50%), helpline 1/6 (17%), department 1/6 (17%), benefit_summary 3/6 (50%) |
 | GAP | scheme card completeness · business | eligibility 3/9 (33%), documents 3/9 (33%), where_to_apply 3/9 (33%), portal 7/9 (78%), helpline 0/9 (0%), department 2/9 (22%), benefit_summary 3/9 (33%) |
 | GAP | scheme card completeness · utility_sanitation | eligibility 3/5 (60%), documents 1/5 (20%), where_to_apply 3/5 (60%), portal 4/5 (80%), helpline 0/5 (0%), department 1/5 (20%), benefit_summary 4/5 (80%) |
@@ -62,88 +62,88 @@
 | PASS | Disability Hindi coverage target | 538 usable chunks |
 | GAP | Disability Odia coverage target | 20 usable chunks |
 | PASS | Requested record domains |  |
-| PASS | Welfare evaluation fixtures · banking_insurance | 52 questions |
-| PASS | Top-five source coverage · banking_insurance · en | 11/11 |
-| PASS | Top-five source coverage · banking_insurance · hi | 11/11 |
-| PASS | Top-five source coverage · banking_insurance · hinglish | 11/11 |
-| PASS | Top-five source coverage · banking_insurance · or | 11/11 |
-| PASS | Welfare evaluation fixtures · business | 56 questions |
-| GAP | Top-five source coverage · business · en | 10/12 |
-| GAP | Top-five source coverage · business · hi | 10/12 |
-| GAP | Top-five source coverage · business · hinglish | 10/12 |
-| GAP | Top-five source coverage · business · or | 10/12 |
-| PASS | Welfare evaluation fixtures · education | 80 questions |
-| PASS | Top-five source coverage · education · en | 17/18 |
-| PASS | Top-five source coverage · education · hi | 18/18 |
-| PASS | Top-five source coverage · education · hinglish | 18/18 |
-| PASS | Top-five source coverage · education · or | 18/18 |
-| PASS | Welfare evaluation fixtures · food_security | 52 questions |
-| PASS | Top-five source coverage · food_security · en | 11/11 |
-| PASS | Top-five source coverage · food_security · hi | 11/11 |
-| PASS | Top-five source coverage · food_security · hinglish | 11/11 |
-| PASS | Top-five source coverage · food_security · or | 11/11 |
-| PASS | Welfare evaluation fixtures · health | 72 questions |
-| PASS | Top-five source coverage · health · en | 16/16 |
-| PASS | Top-five source coverage · health · hi | 16/16 |
-| PASS | Top-five source coverage · health · hinglish | 16/16 |
-| PASS | Top-five source coverage · health · or | 16/16 |
-| PASS | Welfare evaluation fixtures · housing | 52 questions |
-| GAP | Top-five source coverage · housing · en | 7/11 |
-| GAP | Top-five source coverage · housing · hi | 7/11 |
-| GAP | Top-five source coverage · housing · hinglish | 7/11 |
-| GAP | Top-five source coverage · housing · or | 7/11 |
-| PASS | Welfare evaluation fixtures · labour | 64 questions |
-| PASS | Top-five source coverage · labour · en | 12/14 |
-| PASS | Top-five source coverage · labour · hi | 12/14 |
-| PASS | Top-five source coverage · labour · hinglish | 12/14 |
-| PASS | Top-five source coverage · labour · or | 12/14 |
-| PASS | Welfare evaluation fixtures · public_safety_justice | 56 questions |
-| GAP | Top-five source coverage · public_safety_justice · en | 6/12 |
-| GAP | Top-five source coverage · public_safety_justice · hi | 6/12 |
-| GAP | Top-five source coverage · public_safety_justice · hinglish | 6/12 |
-| GAP | Top-five source coverage · public_safety_justice · or | 6/12 |
-| PASS | Welfare evaluation fixtures · science_it | 52 questions |
-| GAP | Top-five source coverage · science_it · en | 9/11 |
-| GAP | Top-five source coverage · science_it · hi | 9/11 |
-| GAP | Top-five source coverage · science_it · hinglish | 9/11 |
-| GAP | Top-five source coverage · science_it · or | 9/11 |
-| PASS | Welfare evaluation fixtures · skills_employment | 56 questions |
-| PASS | Top-five source coverage · skills_employment · en | 12/12 |
-| PASS | Top-five source coverage · skills_employment · hi | 12/12 |
-| PASS | Top-five source coverage · skills_employment · hinglish | 12/12 |
-| PASS | Top-five source coverage · skills_employment · or | 12/12 |
-| PASS | Welfare evaluation fixtures · social_welfare | 88 questions |
-| PASS | Top-five source coverage · social_welfare · en | 18/20 |
-| PASS | Top-five source coverage · social_welfare · hi | 18/20 |
-| PASS | Top-five source coverage · social_welfare · hinglish | 18/20 |
-| PASS | Top-five source coverage · social_welfare · or | 18/20 |
-| PASS | Welfare evaluation fixtures · sports_culture | 52 questions |
-| PASS | Top-five source coverage · sports_culture · en | 11/11 |
-| PASS | Top-five source coverage · sports_culture · hi | 11/11 |
-| PASS | Top-five source coverage · sports_culture · hinglish | 11/11 |
-| PASS | Top-five source coverage · sports_culture · or | 11/11 |
-| PASS | Welfare evaluation fixtures · tourism | 52 questions |
-| GAP | Top-five source coverage · tourism · en | 8/11 |
-| GAP | Top-five source coverage · tourism · hi | 8/11 |
-| GAP | Top-five source coverage · tourism · hinglish | 8/11 |
-| GAP | Top-five source coverage · tourism · or | 8/11 |
-| PASS | Welfare evaluation fixtures · transport | 52 questions |
-| GAP | Top-five source coverage · transport · en | 9/11 |
-| GAP | Top-five source coverage · transport · hi | 9/11 |
-| GAP | Top-five source coverage · transport · hinglish | 9/11 |
-| GAP | Top-five source coverage · transport · or | 9/11 |
-| PASS | Welfare evaluation fixtures · utility_sanitation | 52 questions |
-| PASS | Top-five source coverage · utility_sanitation · en | 11/11 |
-| PASS | Top-five source coverage · utility_sanitation · hi | 11/11 |
-| PASS | Top-five source coverage · utility_sanitation · hinglish | 11/11 |
-| PASS | Top-five source coverage · utility_sanitation · or | 11/11 |
-| PASS | Welfare evaluation fixtures · women_child | 72 questions |
-| PASS | Top-five source coverage · women_child · en | 16/16 |
-| PASS | Top-five source coverage · women_child · hi | 16/16 |
-| PASS | Top-five source coverage · women_child · hinglish | 16/16 |
-| PASS | Top-five source coverage · women_child · or | 16/16 |
+| PASS | Welfare evaluation fixtures · banking_insurance | 40 questions with independent language rows |
+| PASS | Top-five source coverage · banking_insurance · en | 9/9 |
+| GAP | Top-five source coverage · banking_insurance · hi | 7/9 |
+| PASS | Top-five source coverage · banking_insurance · hinglish | 9/9 |
+| PASS | Top-five source coverage · banking_insurance · or | 8/9 |
+| PASS | Welfare evaluation fixtures · business | 40 questions with independent language rows |
+| PASS | Top-five source coverage · business · en | 9/9 |
+| PASS | Top-five source coverage · business · hi | 9/9 |
+| PASS | Top-five source coverage · business · hinglish | 9/9 |
+| GAP | Top-five source coverage · business · or | 6/9 |
+| PASS | Welfare evaluation fixtures · education | 40 questions with independent language rows |
+| PASS | Top-five source coverage · education · en | 9/9 |
+| PASS | Top-five source coverage · education · hi | 9/9 |
+| PASS | Top-five source coverage · education · hinglish | 9/9 |
+| PASS | Top-five source coverage · education · or | 9/9 |
+| PASS | Welfare evaluation fixtures · food_security | 40 questions with independent language rows |
+| PASS | Top-five source coverage · food_security · en | 9/9 |
+| PASS | Top-five source coverage · food_security · hi | 8/9 |
+| PASS | Top-five source coverage · food_security · hinglish | 9/9 |
+| PASS | Top-five source coverage · food_security · or | 9/9 |
+| PASS | Welfare evaluation fixtures · health | 40 questions with independent language rows |
+| PASS | Top-five source coverage · health · en | 9/9 |
+| PASS | Top-five source coverage · health · hi | 9/9 |
+| PASS | Top-five source coverage · health · hinglish | 9/9 |
+| PASS | Top-five source coverage · health · or | 9/9 |
+| PASS | Welfare evaluation fixtures · housing | 40 questions with independent language rows |
+| PASS | Top-five source coverage · housing · en | 9/9 |
+| GAP | Top-five source coverage · housing · hi | 7/9 |
+| PASS | Top-five source coverage · housing · hinglish | 8/9 |
+| PASS | Top-five source coverage · housing · or | 8/9 |
+| PASS | Welfare evaluation fixtures · labour | 40 questions with independent language rows |
+| PASS | Top-five source coverage · labour · en | 9/9 |
+| GAP | Top-five source coverage · labour · hi | 4/9 |
+| PASS | Top-five source coverage · labour · hinglish | 9/9 |
+| PASS | Top-five source coverage · labour · or | 9/9 |
+| PASS | Welfare evaluation fixtures · public_safety_justice | 40 questions with independent language rows |
+| PASS | Top-five source coverage · public_safety_justice · en | 9/9 |
+| PASS | Top-five source coverage · public_safety_justice · hi | 9/9 |
+| PASS | Top-five source coverage · public_safety_justice · hinglish | 9/9 |
+| PASS | Top-five source coverage · public_safety_justice · or | 8/9 |
+| PASS | Welfare evaluation fixtures · science_it | 40 questions with independent language rows |
+| PASS | Top-five source coverage · science_it · en | 9/9 |
+| PASS | Top-five source coverage · science_it · hi | 9/9 |
+| PASS | Top-five source coverage · science_it · hinglish | 8/9 |
+| PASS | Top-five source coverage · science_it · or | 8/9 |
+| PASS | Welfare evaluation fixtures · skills_employment | 40 questions with independent language rows |
+| PASS | Top-five source coverage · skills_employment · en | 9/9 |
+| PASS | Top-five source coverage · skills_employment · hi | 8/9 |
+| PASS | Top-five source coverage · skills_employment · hinglish | 9/9 |
+| GAP | Top-five source coverage · skills_employment · or | 7/9 |
+| PASS | Welfare evaluation fixtures · social_welfare | 40 questions with independent language rows |
+| PASS | Top-five source coverage · social_welfare · en | 9/9 |
+| PASS | Top-five source coverage · social_welfare · hi | 8/9 |
+| PASS | Top-five source coverage · social_welfare · hinglish | 8/9 |
+| PASS | Top-five source coverage · social_welfare · or | 9/9 |
+| PASS | Welfare evaluation fixtures · sports_culture | 40 questions with independent language rows |
+| PASS | Top-five source coverage · sports_culture · en | 9/9 |
+| PASS | Top-five source coverage · sports_culture · hi | 9/9 |
+| PASS | Top-five source coverage · sports_culture · hinglish | 9/9 |
+| PASS | Top-five source coverage · sports_culture · or | 9/9 |
+| PASS | Welfare evaluation fixtures · tourism | 40 questions with independent language rows |
+| PASS | Top-five source coverage · tourism · en | 8/9 |
+| PASS | Top-five source coverage · tourism · hi | 8/9 |
+| PASS | Top-five source coverage · tourism · hinglish | 8/9 |
+| PASS | Top-five source coverage · tourism · or | 9/9 |
+| PASS | Welfare evaluation fixtures · transport | 40 questions with independent language rows |
+| PASS | Top-five source coverage · transport · en | 8/9 |
+| PASS | Top-five source coverage · transport · hi | 8/9 |
+| PASS | Top-five source coverage · transport · hinglish | 9/9 |
+| PASS | Top-five source coverage · transport · or | 9/9 |
+| PASS | Welfare evaluation fixtures · utility_sanitation | 40 questions with independent language rows |
+| PASS | Top-five source coverage · utility_sanitation · en | 9/9 |
+| PASS | Top-five source coverage · utility_sanitation · hi | 9/9 |
+| PASS | Top-five source coverage · utility_sanitation · hinglish | 9/9 |
+| PASS | Top-five source coverage · utility_sanitation · or | 9/9 |
+| PASS | Welfare evaluation fixtures · women_child | 40 questions with independent language rows |
+| PASS | Top-five source coverage · women_child · en | 9/9 |
+| PASS | Top-five source coverage · women_child · hi | 9/9 |
+| PASS | Top-five source coverage · women_child · hinglish | 9/9 |
+| PASS | Top-five source coverage · women_child · or | 9/9 |
 | PASS | 21 Schedule disability types | 21 verified labels |
 | PASS | 300 glossary concepts with all four language labels | 544 glossary concepts |
 | PASS | 120 questions, 30 per language, around 15 out of scope | 124 questions, 16 designed out of scope, 20 unanswerable in this build |
 | PASS | Answerable question references resolve |  |
-| PASS | Unpacked package size recorded | 329.39 MB |
+| PASS | Unpacked package size recorded | 330.38 MB |

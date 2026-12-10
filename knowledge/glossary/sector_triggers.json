@@ -4803,13 +4803,16 @@
       "PMSMA",
       "Ni-kshay Poshan Yojana",
       "Nikshay Poshan",
+      "TB nutrition support",
       "Rashtriya Bal Swasthya Karyakram",
       "RBSK",
       "Odisha Gopabandhu Jan Arogya Yojana",
       "GJAY",
       "Gopabandhu Jan Arogya",
       "Odisha Niramaya free medicines",
-      "Chhattisgarh Chief Minister Slum Health Scheme"
+      "Chhattisgarh Chief Minister Slum Health Scheme",
+      "Mukhyamantri Slum Swasthya Yojana",
+      "Slum mobile medical unit"
     ],
     "hi": [
       "आयुष्मान कार्ड",
@@ -4834,6 +4837,7 @@
       "सुरक्षित मातृत्व अभियान",
       "नि-क्षय पोषण योजना",
       "निक्षय पोषण",
+      "निक्षय",
       "टीबी पोषण योजना",
       "राष्ट्रीय बाल स्वास्थ्य कार्यक्रम",
       "बाल स्वास्थ्य कार्यक्रम",
@@ -4842,7 +4846,9 @@
       "गोपबंधु कार्ड",
       "गोपबंधु जन आरोग्य",
       "ओडिशा निरामय मुफ्त दवाएँ",
-      "छत्तीसगढ़ मुख्यमंत्री स्लम स्वास्थ्य योजना"
+      "छत्तीसगढ़ मुख्यमंत्री स्लम स्वास्थ्य योजना",
+      "मुख्यमंत्री स्लम स्वास्थ्य योजना",
+      "बस्ती मोबाइल स्वास्थ्य यूनिट"
     ],
     "hinglish": [
       "ayushmaan card",
@@ -4881,6 +4887,7 @@
       "gjay card",
       "Odisha Gopabandhu Jan Arogya Yojana",
       "Odisha Niramaya free medicines",
+      "slum swasthya yojana",
       "Chhattisgarh Chief Minister Slum Health Scheme"
     ],
     "or": [
@@ -4911,7 +4918,8 @@
       "ଗୋପବନ୍ଧୁ କାର୍ଡ",
       "ଗୋପବନ୍ଧୁ ଜନ ଆରୋଗ୍ୟ",
       "ଓଡ଼ିଶା ନିରାମୟ ମାଗଣା ଔଷଧ",
-      "ଛତିଶଗଡ଼ ମୁଖ୍ୟମନ୍ତ୍ରୀ ବସ୍ତି ସ୍ୱାସ୍ଥ୍ୟ ଯୋଜନା"
+      "ଛତିଶଗଡ଼ ମୁଖ୍ୟମନ୍ତ୍ରୀ ବସ୍ତି ସ୍ୱାସ୍ଥ୍ୟ ଯୋଜନା",
+      "ବସ୍ତି ସ୍ୱାସ୍ଥ୍ୟ ଯୋଜନା"
     ],
     "review": {
       "or": "native_speaker_needed"
@@ -4931,9 +4939,12 @@
       "NFSA ration",
       "Pradhan Mantri Garib Kalyan Anna Yojana",
       "PMGKAY",
+      "PM Garib Kalyan Anna",
+      "Free foodgrains",
       "One Nation One Ration Card",
       "ONORC",
       "Ration portability",
+      "Portable ration card",
       "Antyodaya Anna Yojana",
       "AAY",
       "Antyodaya ration",
@@ -4943,7 +4954,9 @@
       "Odisha Aahaar programme",
       "Odisha Aahaar",
       "Aahaar centre",
-      "Rajasthan Shree Annapurna Rasoi Yojana"
+      "Rajasthan Shree Annapurna Rasoi Yojana",
+      "Annapurna Rasoi",
+      "Shree Annapurna Rasoi"
     ],
     "hi": [
       "राशन",
@@ -4970,7 +4983,8 @@
       "एसएफएसएस",
       "ओडिशा आहार कार्यक्रम",
       "ओडिशा आहार केंद्र",
-      "राजस्थान श्री अन्नपूर्णा रसोई योजना"
+      "राजस्थान श्री अन्नपूर्णा रसोई योजना",
+      "अन्नपूर्णा रसोई"
     ],
     "hinglish": [
       "rashan card",
@@ -4990,6 +5004,7 @@
       "Pradhan Mantri Garib Kalyan Anna Yojana",
       "one nation one ration",
       "dusre rajya me ration",
+      "home-state ration card",
       "One Nation One Ration Card",
       "antyodaya ration",
       "antyodaya card",
@@ -4999,6 +5014,7 @@
       "Odisha State Food Security Scheme",
       "odisha aahar kendra",
       "Odisha Aahaar programme",
+      "annapurna rasoi yojana",
       "Rajasthan Shree Annapurna Rasoi Yojana"
     ],
     "or": [
@@ -5013,6 +5029,8 @@
       "ଖାଦ୍ୟ ସୁରକ୍ଷା କାର୍ଡ",
       "ପ୍ରଧାନମନ୍ତ୍ରୀ ଗରିବ କଲ୍ୟାଣ ଅନ୍ନ ଯୋଜନା",
       "ଗରିବ କଲ୍ୟାଣ ଅନ୍ନ",
+      "ମାଗଣା ଚାଉଳ",
+      "ମାଗଣା ଖାଦ୍ୟଶସ୍ୟ",
       "ଏକ ଦେଶ ଏକ ରାସନ କାର୍ଡ",
       "ଏକ ଦେଶ ଏକ ରାସନ",
       "ଅନ୍ୟ ରାଜ୍ୟରେ ରାସନ",
@@ -5025,7 +5043,8 @@
       "ଓଡ଼ିଶା ଆହାର କାର୍ଯ୍ୟକ୍ରମ",
       "ଆହାର କେନ୍ଦ୍ର",
       "ଆହାର ଯୋଜନା",
-      "ରାଜସ୍ଥାନ ଶ୍ରୀ ଅନ୍ନପୂର୍ଣ୍ଣା ରୋଷେଇ ଯୋଜନା"
+      "ରାଜସ୍ଥାନ ଶ୍ରୀ ଅନ୍ନପୂର୍ଣ୍ଣା ରୋଷେଇ ଯୋଜନା",
+      "ଅନ୍ନପୂର୍ଣ୍ଣା ରୋଷେଇ"
     ],
     "review": {
       "or": "native_speaker_needed"
@@ -5140,6 +5159,7 @@
       "Odisha construction worker registration",
       "Odisha BOCW",
       "Odisha Labour Card",
+      "Odisha construction worker card",
       "Odisha construction worker death and funeral assistance",
       "Uttar Pradesh migrant worker support",
       "UP migrant worker",
@@ -5349,6 +5369,7 @@
       "One Stop Centre for women",
       "One Stop Centre",
       "Sakhi Centre",
+      "Domestic violence support",
       "Mission Vatsalya child protection",
       "Mission Vatsalya",
       "Saksham Anganwadi and Poshan 2.0",
@@ -5391,6 +5412,7 @@
       "सुकन्या समृद्धि",
       "ओडिशा सुभद्रा योजना",
       "सुभद्रा योजना",
+      "सुभद्रा",
       "ओडिशा ममता पीएमएमवीवाई",
       "ओडिशा ममता योजना",
       "ममता पीएमएमवीवाई",
@@ -5449,6 +5471,7 @@
       "ମହିଳାଙ୍କ ୱାନ୍ ଷ୍ଟପ୍ ସେଣ୍ଟର",
       "ସଖୀ କେନ୍ଦ୍ର",
       "ୱାନ ଷ୍ଟପ ସେଣ୍ଟର",
+      "ଘରୋଇ ହିଂସା",
       "ମିଶନ ବାତ୍ସଲ୍ୟ ଶିଶୁ ସୁରକ୍ଷା",
       "ମିଶନ ବାତ୍ସଲ୍ୟ",
       "ସକ୍ଷମ ଅଙ୍ଗନବାଡ଼ି ଓ ପୋଷଣ ୨.୦",
@@ -5459,8 +5482,12 @@
       "ସୁକନ୍ୟା ସମୃଦ୍ଧି",
       "ଓଡ଼ିଶା ସୁଭଦ୍ରା ଯୋଜନା",
       "ସୁଭଦ୍ରା ଯୋଜନା",
+      "ସୁଭଦ୍ରା",
+      "ସୁଭଦ୍ରାର",
       "ଓଡ଼ିଶା ମମତା ପିଏମଏମଭିୱାଇ",
       "ମମତା ଯୋଜନା",
+      "ମମତା",
+      "ମମତାରେ",
       "ମମତା ପିଏମଏମଭିୱାଇ",
       "ଛତିଶଗଡ଼ ମୁଖ୍ୟମନ୍ତ୍ରୀ କନ୍ୟା ବିବାହ ଯୋଜନା"
     ],
@@ -5628,10 +5655,17 @@
       "job seeker",
       "VB-G RAM G rural employment guarantee",
       "MGNREGA job card and transition",
+      "MGNREGA",
+      "NREGA",
+      "Rural employment guarantee",
       "Pradhan Mantri Kaushal Vikas Yojana 4.0",
+      "PMKVY",
+      "Skill India Training",
       "Deen Dayal Upadhyaya Grameen Kaushalya Yojana",
       "National Career Service",
-      "National Apprenticeship Promotion Scheme"
+      "National Apprenticeship Promotion Scheme",
+      "NAPS",
+      "Apprenticeship Training"
     ],
     "hi": [
       "जॉब कार्ड",
@@ -5644,10 +5678,16 @@
       "नौकरी खोजने वाला",
       "वीबी जी राम जी ग्रामीण रोज़गार गारंटी",
       "मनरेगा जॉब कार्ड और बदलाव",
+      "मनरेगा",
+      "ग्रामीण मजदूरी",
       "प्रधानमंत्री कौशल विकास योजना 4.0",
+      "पीएमकेवीवाई",
+      "पीएम कौशल विकास",
       "दीन दयाल उपाध्याय ग्रामीण कौशल्य योजना",
       "राष्ट्रीय करियर सेवा",
-      "राष्ट्रीय प्रशिक्षुता प्रोत्साहन योजना"
+      "राष्ट्रीय प्रशिक्षुता प्रोत्साहन योजना",
+      "अप्रेंटिसशिप",
+      "अप्रेंटिसशिप पोर्टल"
     ],
     "hinglish": [
       "job card",
@@ -5663,10 +5703,15 @@
       "job seeker",
       "VB-G RAM G rural employment guarantee",
       "manrega job card",
+      "manrega",
+      "nrega job card",
       "MGNREGA job card and transition",
+      "pm kaushal vikas",
       "Pradhan Mantri Kaushal Vikas Yojana 4.0",
       "Deen Dayal Upadhyaya Grameen Kaushalya Yojana",
       "National Career Service",
+      "apprenticeship portal",
+      "ITI apprenticeship",
       "National Apprenticeship Promotion Scheme"
     ],
     "or": [
@@ -5678,10 +5723,16 @@
       "ଚାକିରି ଖୋଜୁଥିବା",
       "ଭିବି ଜି ରାମ ଜି ଗ୍ରାମୀଣ ରୋଜଗାର ଗ୍ୟାରେଣ୍ଟି",
       "ମନରେଗା ଜବ୍ କାର୍ଡ ଓ ପରିବର୍ତ୍ତନ",
+      "ମନରେଗା",
+      "ଗ୍ରାମୀଣ କାମ",
       "ପ୍ରଧାନମନ୍ତ୍ରୀ କୌଶଳ ବିକାଶ ଯୋଜନା ୪.୦",
+      "ପିଏମ୍ କୌଶଳ ବିକାଶ",
+      "ପିଏମକେଭିୱାଇ",
       "ଦୀନ ଦୟାଲ ଉପାଧ୍ୟାୟ ଗ୍ରାମୀଣ କୌଶଳ ଯୋଜନା",
       "ଜାତୀୟ କ୍ୟାରିଅର ସେବା",
-      "ଜାତୀୟ ଶିକ୍ଷାନବିଶ ପ୍ରୋତ୍ସାହନ ଯୋଜନା"
+      "ଜାତୀୟ ଶିକ୍ଷାନବିଶ ପ୍ରୋତ୍ସାହନ ଯୋଜନା",
+      "ଆପ୍ରେଣ୍ଟିସସିପ",
+      "ଆପ୍ରେଣ୍ଟିସଶିପ"
     ],
     "review": {
       "or": "native_speaker_needed"
@@ -5826,6 +5877,7 @@
       "बिजली",
       "छत पर सौर ऊर्जा",
       "प्रधानमंत्री उज्ज्वला योजना",
+      "उज्ज्वला",
       "उज्ज्वला गैस",
       "उज्वला योजना",
       "पीएम सूर्य घर मुफ्त बिजली योजना",
@@ -5964,6 +6016,7 @@
       "Railway concession card",
       "Indian Railways concession forms",
       "Railway concession form",
+      "Concession certificate form",
       "Odisha bus fare concessions",
       "Chennai student bus pass",
       "MTC Student Bus Pass"
@@ -5977,6 +6030,8 @@
       "रेल दिव्यांगजन कार्ड",
       "रेलवे रियायत",
       "भारतीय रेल रियायत फॉर्म",
+      "रियायत प्रमाणपत्र",
+      "रियायत फॉर्म",
       "रेल रियायत फॉर्म",
       "ओडिशा बस किराया रियायत",
       "ओडिशा बस रियायत",

@@ -9,74 +9,74 @@ Scores measure whether a cited source appears in the top five. They do not measu
 | agriculture | hi | — | 12/32 |
 | agriculture | hinglish | — | 17/32 |
 | agriculture | or | — | 14/32 |
-| banking_insurance | en | — | 11/11 |
-| banking_insurance | hi | — | 11/11 |
-| banking_insurance | hinglish | — | 11/11 |
-| banking_insurance | or | — | 11/11 |
-| business | en | — | 10/10 |
-| business | hi | — | 10/10 |
-| business | hinglish | — | 10/10 |
-| business | or | — | 10/10 |
+| banking_insurance | en | — | 9/9 |
+| banking_insurance | hi | — | 7/9 |
+| banking_insurance | hinglish | — | 9/9 |
+| banking_insurance | or | — | 8/9 |
+| business | en | — | 9/9 |
+| business | hi | — | 9/9 |
+| business | hinglish | — | 9/9 |
+| business | or | — | 6/9 |
 | disability | en | 16/26 | 16/26 |
 | disability | hi | 7/26 | 6/26 |
 | disability | hinglish | 16/26 | 16/26 |
 | disability | or | 18/26 | 16/26 |
-| education | en | — | 17/18 |
-| education | hi | — | 18/18 |
-| education | hinglish | — | 18/18 |
-| education | or | — | 18/18 |
-| food_security | en | — | 11/11 |
-| food_security | hi | — | 11/11 |
-| food_security | hinglish | — | 11/11 |
-| food_security | or | — | 11/11 |
-| health | en | — | 16/16 |
-| health | hi | — | 16/16 |
-| health | hinglish | — | 16/16 |
-| health | or | — | 16/16 |
-| housing | en | — | 7/7 |
-| housing | hi | — | 7/7 |
-| housing | hinglish | — | 7/7 |
-| housing | or | — | 7/7 |
-| labour | en | — | 12/12 |
-| labour | hi | — | 12/12 |
-| labour | hinglish | — | 12/12 |
-| labour | or | — | 12/12 |
-| public_safety_justice | en | — | 6/6 |
-| public_safety_justice | hi | — | 6/6 |
-| public_safety_justice | hinglish | — | 6/6 |
-| public_safety_justice | or | — | 6/6 |
+| education | en | — | 9/9 |
+| education | hi | — | 9/9 |
+| education | hinglish | — | 9/9 |
+| education | or | — | 9/9 |
+| food_security | en | — | 9/9 |
+| food_security | hi | — | 8/9 |
+| food_security | hinglish | — | 9/9 |
+| food_security | or | — | 9/9 |
+| health | en | — | 9/9 |
+| health | hi | — | 9/9 |
+| health | hinglish | — | 9/9 |
+| health | or | — | 9/9 |
+| housing | en | — | 9/9 |
+| housing | hi | — | 7/9 |
+| housing | hinglish | — | 8/8 |
+| housing | or | — | 8/8 |
+| labour | en | — | 9/9 |
+| labour | hi | — | 4/9 |
+| labour | hinglish | — | 9/9 |
+| labour | or | — | 9/9 |
+| public_safety_justice | en | — | 9/9 |
+| public_safety_justice | hi | — | 9/9 |
+| public_safety_justice | hinglish | — | 9/9 |
+| public_safety_justice | or | — | 8/9 |
 | science_it | en | — | 9/9 |
 | science_it | hi | — | 9/9 |
-| science_it | hinglish | — | 9/9 |
-| science_it | or | — | 9/9 |
-| skills_employment | en | — | 12/12 |
-| skills_employment | hi | — | 12/12 |
-| skills_employment | hinglish | — | 12/12 |
-| skills_employment | or | — | 12/12 |
-| social_welfare | en | — | 18/18 |
-| social_welfare | hi | — | 18/18 |
-| social_welfare | hinglish | — | 18/18 |
-| social_welfare | or | — | 18/18 |
-| sports_culture | en | — | 11/11 |
-| sports_culture | hi | — | 11/11 |
-| sports_culture | hinglish | — | 11/11 |
-| sports_culture | or | — | 11/11 |
+| science_it | hinglish | — | 8/9 |
+| science_it | or | — | 8/9 |
+| skills_employment | en | — | 9/9 |
+| skills_employment | hi | — | 8/9 |
+| skills_employment | hinglish | — | 9/9 |
+| skills_employment | or | — | 7/9 |
+| social_welfare | en | — | 9/9 |
+| social_welfare | hi | — | 8/9 |
+| social_welfare | hinglish | — | 8/8 |
+| social_welfare | or | — | 9/9 |
+| sports_culture | en | — | 9/9 |
+| sports_culture | hi | — | 9/9 |
+| sports_culture | hinglish | — | 9/9 |
+| sports_culture | or | — | 9/9 |
 | tourism | en | — | 8/8 |
 | tourism | hi | — | 8/8 |
 | tourism | hinglish | — | 8/8 |
-| tourism | or | — | 8/8 |
-| transport | en | — | 9/9 |
-| transport | hi | — | 9/9 |
+| tourism | or | — | 9/9 |
+| transport | en | — | 8/8 |
+| transport | hi | — | 8/8 |
 | transport | hinglish | — | 9/9 |
 | transport | or | — | 9/9 |
-| utility_sanitation | en | — | 11/11 |
-| utility_sanitation | hi | — | 11/11 |
-| utility_sanitation | hinglish | — | 11/11 |
-| utility_sanitation | or | — | 11/11 |
-| women_child | en | — | 16/16 |
-| women_child | hi | — | 16/16 |
-| women_child | hinglish | — | 16/16 |
-| women_child | or | — | 16/16 |
+| utility_sanitation | en | — | 9/9 |
+| utility_sanitation | hi | — | 9/9 |
+| utility_sanitation | hinglish | — | 9/9 |
+| utility_sanitation | or | — | 9/9 |
+| women_child | en | — | 9/9 |
+| women_child | hi | — | 9/9 |
+| women_child | hinglish | — | 9/9 |
+| women_child | or | — | 9/9 |
 
 ## Answerable queries to improve
 
@@ -195,7 +195,27 @@ Scores measure whether a cited source appears in the top five. They do not measu
 - en · Flood ruined my field. Where can I read about relief?
 - hi · बाढ़ में खेत खराब हुआ। राहत की जानकारी कहाँ मिलेगी?
 - or · ବନ୍ୟାରେ ଫସଲ ନଷ୍ଟ। ରିଲିଫ ବିଷୟରେ କେଉଁଠି ଜାଣିବି?
-- en · Who can get help under National Scholarship Portal?
+- hi · जिसकी कमाई से घर चलता था, उनका देहांत हो गया। परिवार लाभ योजना में किसे मदद मिलती है?
+- hi · दुकानदार कह रहा है अनाज उठा लिया है, हमें मिला नहीं। शिकायत का नंबर कहाँ है?
+- hi · अपनी जमीन पर मकान बनाना है। पीएम आवास शहरी में जमीन का कागज़ किस घटक में चाहिए?
+- hi · पीएम आवास शहरी का आवेदन करने के लिए सरकारी पोर्टल कौन-सा है?
+- hi · निर्माण मज़दूर बोर्ड में नाम लिखाने के लिए साल भर में कितने दिन काम किया होना चाहिए?
+- hi · ई-श्रम पंजीकरण में आधार देना है। फ़ोन आधार से जुड़ा न हो तो कहाँ जाऊँ?
+- hi · मानधन के लिए बैंक की कौन-सी जानकारी लेकर सेवा केंद्र जाना चाहिए?
+- hi · ओडिशा में पंजीकृत निर्माण मज़दूर की मृत्यु के बाद परिवार दावा कहाँ जमा करे?
+- hi · ई-श्रम पोर्टल बार-बार लॉगिन पर अटक रहा है। मदद का नंबर कौन-सा है?
+- hi · जीवन ज्योति बीमे की रजामंदी का फ़ॉर्म किससे मिलेगा?
+- hi · सरकारी अनुदान की स्थिति भुगतान दिखा रही है, खाते में नहीं आया। डीबीटी का रिकॉर्ड कहाँ देखूँ?
+- or · ସରକାରୀ ଟଙ୍କା ଆସିନି, ଡିବିଟି ସ୍ଥିତି କେଉଁଠି ଦେଖିବି?
+- hi · एनसीएस के नाम से रजिस्ट्रेशन फीस माँगी। शिकायत की हेल्पलाइन कहाँ है?
+- or · ଏନସିଏସ ନାଁରେ ପଞ୍ଜୀକରଣ ପାଇଁ ଟଙ୍କା ମାଗିଲେ ଅଭିଯୋଗ କେଉଁଠି ଦେବି?
+- or · କୋରାପୁଟରେ କାମ ମାଗିବାକୁ ପଞ୍ଚାୟତରେ ଦରଖାସ୍ତ ଦେବି କି?
+- or · ବିଶ୍ୱକର୍ମାରେ ନାଁ ଲେଖାଇବାକୁ ସେବା କେନ୍ଦ୍ରକୁ କେଉଁ କାଗଜ ନେବି?
+- or · ସ୍ୱନିଧିର ଆବେଦନ ଅନଲାଇନରେ ନ ପାରିଲେ ପୌର କାର୍ଯ୍ୟାଳୟକୁ ଯିବି କି?
+- or · ଉତ୍ତର ପ୍ରଦେଶର ସିଏମ୍ ଯୁବାରେ ନୂଆ ବ୍ୟବସାୟ ପାଇଁ ବୟସ ଶର୍ତ୍ତ କଣ?
+- or · ନାଲସାରେ ଦରଖାସ୍ତ ଦେଇଛି, ଉତ୍ତର ଆସିନି। ସରକାରୀ ହେଲ୍ପଲାଇନ କେଉଁଟା?
+- hinglish · Odisha ke block me CSC location official tareeke se kaise check karu?
+- or · ପିଏମଜିଦିଶା ତାଲିମର ପ୍ରମାଣପତ୍ର ମିଳିନି। ସରକାରୀ ରେକର୍ଡଟା କେଉଁଠି ଦେଖିବି?
 
 ## Unanswerable in-scope queries
 
@@ -203,95 +223,11 @@ Scores measure whether a cited source appears in the top five. They do not measu
 - disability · hi · पेंशन के आवेदन के बारे में कहाँ पूछूँ?
 - disability · hinglish · Pension ka application puchhne kahan jaun?
 - disability · or · ପେନସନ ଆବେଦନ ବିଷୟରେ କେଉଁଠି ପଚାରିବି?
-- social_welfare · en · How can I apply for Bihar Mukhyamantri Vridhjan Pension?
-- social_welfare · hi · बिहार मुख्यमंत्री वृद्धजन पेंशन के लिए आवेदन कैसे करूँ?
-- social_welfare · hinglish · Bihar Mukhyamantri Vridhjan Pension mein apply kaise karu?
-- social_welfare · or · ବିହାର ମୁଖ୍ୟମନ୍ତ୍ରୀ ବୃଦ୍ଧଜନ ଭତ୍ତା ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
-- social_welfare · en · Who can get help under Bihar Mukhyamantri Vridhjan Pension?
-- social_welfare · hi · बिहार मुख्यमंत्री वृद्धजन पेंशन का लाभ किसे मिलता है?
-- social_welfare · hinglish · Bihar Mukhyamantri Vridhjan Pension ka fayda kise milta hai?
-- social_welfare · or · ବିହାର ମୁଖ୍ୟମନ୍ତ୍ରୀ ବୃଦ୍ଧଜନ ଭତ୍ତାର ସୁବିଧା କିଏ ପାଇବେ?
-- housing · en · How can I apply for Odisha Antyodaya Gruha Yojana?
-- housing · hi · ओडिशा अंत्योदय गृह योजना के लिए आवेदन कैसे करूँ?
-- housing · hinglish · Odisha Antyodaya Gruha Yojana mein apply kaise karu?
-- housing · or · ଓଡ଼ିଶା ଅନ୍ତ୍ୟୋଦୟ ଗୃହ ଯୋଜନା ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
-- housing · en · How can I apply for Odisha Nirman Shramik Pucca Ghar?
-- housing · hi · ओडिशा निर्माण श्रमिक पक्का घर के लिए आवेदन कैसे करूँ?
-- housing · hinglish · Odisha Nirman Shramik Pucca Ghar mein apply kaise karu?
-- housing · or · ଓଡ଼ିଶା ନିର୍ମାଣ ଶ୍ରମିକ ପକ୍କା ଘର ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
-- housing · en · Who can get help under Odisha Antyodaya Gruha Yojana?
-- housing · hi · ओडिशा अंत्योदय गृह योजना का लाभ किसे मिलता है?
-- housing · hinglish · Odisha Antyodaya Gruha Yojana ka fayda kise milta hai?
-- housing · or · ଓଡ଼ିଶା ଅନ୍ତ୍ୟୋଦୟ ଗୃହ ଯୋଜନାର ସୁବିଧା କିଏ ପାଇବେ?
-- housing · en · Who can get help under Odisha Nirman Shramik Pucca Ghar?
-- housing · hi · ओडिशा निर्माण श्रमिक पक्का घर का लाभ किसे मिलता है?
-- housing · hinglish · Odisha Nirman Shramik Pucca Ghar ka fayda kise milta hai?
-- housing · or · ଓଡ଼ିଶା ନିର୍ମାଣ ଶ୍ରମିକ ପକ୍କା ଘରର ସୁବିଧା କିଏ ପାଇବେ?
-- labour · en · How can I apply for Bonded labour rehabilitation?
-- labour · hi · बंधुआ मज़दूर पुनर्वास के लिए आवेदन कैसे करूँ?
-- labour · hinglish · Bonded labour rehabilitation mein apply kaise karu?
-- labour · or · ବନ୍ଧୁଆ ଶ୍ରମିକ ପୁନର୍ବାସ ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
-- labour · en · Who can get help under Bonded labour rehabilitation?
-- labour · hi · बंधुआ मज़दूर पुनर्वास का लाभ किसे मिलता है?
-- labour · hinglish · Bonded labour rehabilitation ka fayda kise milta hai?
-- labour · or · ବନ୍ଧୁଆ ଶ୍ରମିକ ପୁନର୍ବାସର ସୁବିଧା କିଏ ପାଇବେ?
-- business · en · How can I apply for Odisha Mission Shakti Loan?
-- business · hi · ओडिशा मिशन शक्ति ऋण के लिए आवेदन कैसे करूँ?
-- business · hinglish · Odisha Mission Shakti Loan mein apply kaise karu?
-- business · or · ଓଡ଼ିଶା ମିଶନ ଶକ୍ତି ଋଣ ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
-- business · en · Who can get help under Odisha Mission Shakti Loan?
-- business · hi · ओडिशा मिशन शक्ति ऋण का लाभ किसे मिलता है?
-- business · hinglish · Odisha Mission Shakti Loan ka fayda kise milta hai?
-- business · or · ଓଡ଼ିଶା ମିଶନ ଶକ୍ତି ଋଣର ସୁବିଧା କିଏ ପାଇବେ?
-- public_safety_justice · en · How can I apply for Tele-Law legal advice?
-- public_safety_justice · hi · टेली लॉ कानूनी सलाह के लिए आवेदन कैसे करूँ?
-- public_safety_justice · hinglish · Tele-Law legal advice mein apply kaise karu?
-- public_safety_justice · or · ଟେଲି ଲ ଆଇନ ପରାମର୍ଶ ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
-- public_safety_justice · en · How can I apply for Nyaya Bandhu pro bono legal services?
-- public_safety_justice · hi · न्याय बंधु निःशुल्क विधिक सेवा के लिए आवेदन कैसे करूँ?
-- public_safety_justice · hinglish · Nyaya Bandhu pro bono legal services mein apply kaise karu?
-- public_safety_justice · or · ନ୍ୟାୟ ବନ୍ଧୁ ମାଗଣା ଆଇନ ସେବା ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
-- public_safety_justice · en · How can I apply for Odisha State Legal Services assistance?
-- public_safety_justice · hi · ओडिशा राज्य विधिक सेवा सहायता के लिए आवेदन कैसे करूँ?
-- public_safety_justice · hinglish · Odisha State Legal Services assistance mein apply kaise karu?
-- public_safety_justice · or · ଓଡ଼ିଶା ରାଜ୍ୟ ଆଇନ ସେବା ସହାୟତା ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
-- public_safety_justice · en · Who can get help under Tele-Law legal advice?
-- public_safety_justice · hi · टेली लॉ कानूनी सलाह का लाभ किसे मिलता है?
-- public_safety_justice · hinglish · Tele-Law legal advice ka fayda kise milta hai?
-- public_safety_justice · or · ଟେଲି ଲ ଆଇନ ପରାମର୍ଶର ସୁବିଧା କିଏ ପାଇବେ?
-- public_safety_justice · en · Who can get help under Nyaya Bandhu pro bono legal services?
-- public_safety_justice · hi · न्याय बंधु निःशुल्क विधिक सेवा का लाभ किसे मिलता है?
-- public_safety_justice · hinglish · Nyaya Bandhu pro bono legal services ka fayda kise milta hai?
-- public_safety_justice · or · ନ୍ୟାୟ ବନ୍ଧୁ ମାଗଣା ଆଇନ ସେବାର ସୁବିଧା କିଏ ପାଇବେ?
-- public_safety_justice · en · Who can get help under Odisha State Legal Services assistance?
-- public_safety_justice · hi · ओडिशा राज्य विधिक सेवा सहायता का लाभ किसे मिलता है?
-- public_safety_justice · hinglish · Odisha State Legal Services assistance ka fayda kise milta hai?
-- public_safety_justice · or · ଓଡ଼ିଶା ରାଜ୍ୟ ଆଇନ ସେବା ସହାୟତାର ସୁବିଧା କିଏ ପାଇବେ?
-- transport · en · How can I apply for Delhi DTC bus pass?
-- transport · hi · दिल्ली डीटीसी बस पास के लिए आवेदन कैसे करूँ?
-- transport · hinglish · Delhi DTC bus pass mein apply kaise karu?
-- transport · or · ଦିଲ୍ଲୀ ଡିଟିସି ବସ୍ ପାସ୍ ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
-- transport · en · Who can get help under Delhi DTC bus pass?
-- transport · hi · दिल्ली डीटीसी बस पास का लाभ किसे मिलता है?
-- transport · hinglish · Delhi DTC bus pass ka fayda kise milta hai?
-- transport · or · ଦିଲ୍ଲୀ ଡିଟିସି ବସ୍ ପାସ୍ର ସୁବିଧା କିଏ ପାଇବେ?
-- science_it · en · How can I apply for National Academic Depository?
-- science_it · hi · राष्ट्रीय शैक्षणिक डिपॉजिटरी के लिए आवेदन कैसे करूँ?
-- science_it · hinglish · National Academic Depository mein apply kaise karu?
-- science_it · or · ଜାତୀୟ ଶିକ୍ଷାଗତ ଦଲିଲ ଭଣ୍ଡାର ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
-- science_it · en · Who can get help under National Academic Depository?
-- science_it · hi · राष्ट्रीय शैक्षणिक डिपॉजिटरी का लाभ किसे मिलता है?
-- science_it · hinglish · National Academic Depository ka fayda kise milta hai?
-- science_it · or · ଜାତୀୟ ଶିକ୍ଷାଗତ ଦଲିଲ ଭଣ୍ଡାରର ସୁବିଧା କିଏ ପାଇବେ?
-- tourism · en · How can I apply for Madhya Pradesh Mukhyamantri Tirth Darshan?
-- tourism · hi · मध्य प्रदेश मुख्यमंत्री तीर्थ दर्शन के लिए आवेदन कैसे करूँ?
-- tourism · hinglish · Madhya Pradesh Mukhyamantri Tirth Darshan mein apply kaise karu?
-- tourism · or · ମଧ୍ୟପ୍ରଦେଶ ମୁଖ୍ୟମନ୍ତ୍ରୀ ତୀର୍ଥ ଦର୍ଶନ ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
-- tourism · en · Who can get help under Madhya Pradesh Mukhyamantri Tirth Darshan?
-- tourism · hi · मध्य प्रदेश मुख्यमंत्री तीर्थ दर्शन का लाभ किसे मिलता है?
-- tourism · hinglish · Madhya Pradesh Mukhyamantri Tirth Darshan ka fayda kise milta hai?
-- tourism · or · ମଧ୍ୟପ୍ରଦେଶ ମୁଖ୍ୟମନ୍ତ୍ରୀ ତୀର୍ଥ ଦର୍ଶନର ସୁବିଧା କିଏ ପାଇବେ?
-- tourism · en · Which papers are needed for Madhya Pradesh Mukhyamantri Tirth Darshan?
-- tourism · hi · मध्य प्रदेश मुख्यमंत्री तीर्थ दर्शन के लिए कौन से कागज़ चाहिए?
-- tourism · hinglish · Madhya Pradesh Mukhyamantri Tirth Darshan ke liye kya kagaz lagenge?
-- tourism · or · ମଧ୍ୟପ୍ରଦେଶ ମୁଖ୍ୟମନ୍ତ୍ରୀ ତୀର୍ଥ ଦର୍ଶନ ପାଇଁ କେଉଁ କାଗଜ ଦରକାର?
+- social_welfare · hinglish · Bihar me vridhjan pension ke naye registration mein voter ID bhi verify karna padega?
+- housing · hinglish · Odisha me antyodaya gruha yojana ke original eligibility rules kahan milenge?
+- housing · or · ଓଡ଼ିଶାର ନିର୍ମାଣ ଶ୍ରମିକ ପକ୍କା ଘର ପାଇଁ ଶ୍ରମିକ କାର୍ଡ ଦରକାର କି?
+- transport · en · Is there a DTC student bus concession in Delhi and where do I find its rules?
+- transport · hi · दिल्ली में डीटीसी छात्र पास की शर्तें किस सरकारी साइट पर हैं?
+- tourism · en · What age condition applies to MP’s Mukhyamantri Tirth Darshan?
+- tourism · hi · मध्य प्रदेश मुख्यमंत्री तीर्थ दर्शन का आवेदन कहाँ मिलता है?
+- tourism · hinglish · MP tirth darshan mein Sehore ke resident ka form kahan jama hota hai?

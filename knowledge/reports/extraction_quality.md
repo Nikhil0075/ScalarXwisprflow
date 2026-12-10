@@ -332,6 +332,7 @@ Repaired OCR figures remain visible in the page transcription and are omitted fr
 | [src_r2_or_gjay_launch](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2121064&lang=2&reg=3) | or | 2 | 100% → 100% | official_html (2) |
 | [src_r2_or_pmjay_join](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2092625&lang=2&reg=3) | or | 2 | 100% → 100% | official_html (2) |
 | [src_r2_or_odisha_health](https://cm.odisha.gov.in/or/latest-news/ayausamaana-bhaarata-gaopabanadhau-jana-araogaya-yaojanaa-o-ayausamaana-bayao-banadanaa) | or | 4 | 100% → 100% | official_html (4) |
+| [src_r2_hi_cg_slum_health](https://mohla-manpur-ambagarhchowki.cg.gov.in/scheme/%E0%A4%AE%E0%A5%81%E0%A4%96%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80-%E0%A4%B8%E0%A5%8D%E0%A4%B2%E0%A4%AE-%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A5/) | hi | 4 | 50% → 50% | official_html (4) |
 | [src_nfsa](https://nfsa.gov.in/acts-rules) | en | 11 | 100% → 100% | official_html (11) |
 | [src_wave1_official_16](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10448_20261112_11530101.pdf) | hi | 4 | 50% → 75% | pdf_text (3), mupdf_ligatures (1) |
 | [src_wave1_official_17](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/oct/doc20251015667601.pdf) | en | 9 | 89% → 89% | pdf_text (9) |
@@ -382,6 +383,8 @@ Repaired OCR figures remain visible in the page transcription and are omitted fr
 | [src_r2_or_food_services](https://food.odisha.gov.in/citizen-information/citizen-services) | or | 4 | 0% → 0% | official_html (4) |
 | [src_r2_aay_nfsa](https://www.nfsa.gov.in/portal/Coverage_Entitlements_NFSA_AA) | en | 2 | 50% → 50% | official_html (2) |
 | [src_r2_hi_aay_mp](https://cmhelpline.mp.gov.in/KnowYourEntitleDetail.aspx?Schemeid=109&pointvalue=0&status=BySchemeFor) | hi | 1 | 100% → 100% | official_html (1) |
+| [src_r2_or_free_grain](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2179691&lang=2&reg=48) | or | 2 | 50% → 50% | official_html (2) |
+| [src_r2_or_food_portability](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=155591&lang=2&reg=48) | or | 3 | 33% → 33% | official_html (3) |
 | [src_pmay_g](https://pmayg.dord.gov.in/netiayHome/Uploaded/Guidelines-English_Book_Final.pdf) | en | 152 | 97% → 97% | pdf_text (152) |
 | [src_pmay_urban_guidelines](https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf) | en | 53 | 100% → 100% | pdf_text (53) |
 | [src_pmay_u_guidance](https://pmay-urban.gov.in/index.php/guideline) | en | 2 | 100% → 100% | official_html (2) |
@@ -484,6 +487,7 @@ Repaired OCR figures remain visible in the page transcription and are omitted fr
 | [src_pmegp_pib_eligibility](https://www.pib.gov.in/newsite/archiveContent.aspx?lang=2&reg=48&relid=286631) | en | 1 | 100% → 100% | official_html (1) |
 | [src_r2_svanidhi_faq](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=4&NoteId=158727&lang=1&reg=3) | en | 3 | 33% → 33% | official_html (3) |
 | [src_r2_vishwakarma_documents](https://s3fd5a3f16c2001a93d9d64a1ec1d6196e.s3waas.gov.in/scheme/pm-vishwakarma/) | en | 14 | 64% → 64% | official_html (14) |
+| [src_r2_pauni_programme](https://jansampark.cg.gov.in/dprnewsportal/NewsPopup.aspx?param=a2lU8Kk94ls%3D&type=TQwAi5bC7eg%3D) | hi | 1 | 100% → 100% | official_html (1) |
 | [src_pmuy](https://pmuy.gov.in/faq.html) | en | 52 | 81% → 81% | official_html (52) |
 | [src_pm_surya_ghar](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/mar/doc2025313520001.pdf) | en | 7 | 86% → 86% | pdf_text (7) |
 | [src_sbm_g](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc202611750301.pdf) | en | 58 | 97% → 97% | pdf_text (58) |
@@ -1053,6 +1057,8 @@ Repaired OCR figures remain visible in the page transcription and are omitted fr
 - [src_r2_hi_health_services_p0001](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=159179&id=159179&lang=2&reg=48) · too_short, low_script_token_share
 - [src_r2_hi_maternal_care_p0001](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=158832&id=158832&lang=2&reg=48) · too_short, low_script_token_share
 - [src_r2_hi_maternal_care_p0002](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=158832&id=158832&lang=2&reg=48) · too_short
+- [src_r2_hi_cg_slum_health_p0003](https://mohla-manpur-ambagarhchowki.cg.gov.in/scheme/%E0%A4%AE%E0%A5%81%E0%A4%96%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80-%E0%A4%B8%E0%A5%8D%E0%A4%B2%E0%A4%AE-%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A5/) · too_short
+- [src_r2_hi_cg_slum_health_p0004](https://mohla-manpur-ambagarhchowki.cg.gov.in/scheme/%E0%A4%AE%E0%A5%81%E0%A4%96%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80-%E0%A4%B8%E0%A5%8D%E0%A4%B2%E0%A4%AE-%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A5/) · too_short
 - [src_wave1_official_16_p0004](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10448_20261112_11530101.pdf#page=4) · low_script_token_share
 - [src_wave1_official_17_p0010](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/oct/doc20251015667601.pdf#page=10) · low_script_token_share, too_many_long_tokens
 - [src_nfsa_region_or_p0001](https://nfsa.gov.in/State/OD) · too_short
@@ -2035,6 +2041,9 @@ Repaired OCR figures remain visible in the page transcription and are omitted fr
 - [src_r2_or_food_services_p0003](https://food.odisha.gov.in/citizen-information/citizen-services) · too_short
 - [src_r2_or_food_services_p0004](https://food.odisha.gov.in/citizen-information/citizen-services) · low_script_token_share
 - [src_r2_aay_nfsa_p0001](https://www.nfsa.gov.in/portal/Coverage_Entitlements_NFSA_AA) · too_short
+- [src_r2_or_free_grain_p0001](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2179691&lang=2&reg=48#Titleh2) · too_short
+- [src_r2_or_food_portability_p0001](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=155591&lang=2&reg=48) · too_short, low_script_token_share
+- [src_r2_or_food_portability_p0002](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=155591&lang=2&reg=48) · too_short
 - [src_pmay_g_p0001](https://pmayg.dord.gov.in/netiayHome/Uploaded/Guidelines-English_Book_Final.pdf#page=1) · too_short
 - [src_pmay_g_p0140](https://pmayg.dord.gov.in/netiayHome/Uploaded/Guidelines-English_Book_Final.pdf#page=140) · too_short
 - [src_pmay_g_p0141](https://pmayg.dord.gov.in/netiayHome/Uploaded/Guidelines-English_Book_Final.pdf#page=141) · low_script_token_share
