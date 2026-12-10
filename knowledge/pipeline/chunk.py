@@ -5,7 +5,8 @@ from collections import defaultdict
 
 from .clean import NOISE, PAGE_NUMBER, clean_text, language, remove_contacts, separate_languages
 from .common import cite, sha
-from .quality import OCR_REPAIRS
+from .quality import OCR_REPAIRS, usable
+from .sector import LEGACY
 from .tag import tags
 
 MIN = 150
@@ -111,12 +112,14 @@ def normalize_hash(text):
 
 class DuplicateCheck:
     def __init__(self):
-        self.exact = set()
+        self.exact = {}
         self.buckets = defaultdict(list)
+        self.removed = []
 
-    def accept(self, text):
+    def accept(self, text, item=None):
         norm_hash = normalize_hash(text)
         if norm_hash in self.exact:
+            self.record_duplicate(item, self.exact[norm_hash])
             return False
         tokens = re.findall(r"\S+", text.casefold())
         if len(tokens) >= 65:
@@ -129,17 +132,23 @@ class DuplicateCheck:
                         continue
                     compared.add(candidate_id)
                     if len(hashes & previous) >= 0.92 * len(hashes | previous):
+                        self.record_duplicate(item, self.exact[candidate_id])
                         return False
             for value in signatures:
                 self.buckets[value].append((norm_hash, hashes))
-        self.exact.add(norm_hash)
+        self.exact[norm_hash] = item
         return True
+
+    def record_duplicate(self, item, original):
+        if item and original and item["chunk_id"] != original["chunk_id"]:
+            self.removed.append({**item, "duplicate_of": original["chunk_id"]})
 
 
 def build_chunks(seed, source, pages, disabilities, duplicate_check):
     if (seed["priority"] == "P3" and seed.get("domain") != "agriculture") or seed.get("index_only") or seed.get("office_directory"):
         return []
     rows = []
+    legacy = source["domain"] in LEGACY
     for page in pages:
         if page.get("garble_score") and page.get("extraction_lang") in {"hi", "or"}:
             continue
@@ -147,7 +156,7 @@ def build_chunks(seed, source, pages, disabilities, duplicate_check):
             count = len(text.split())
             lang = language(text, lang)
             short_official = bool(seed.get("only_matching_blocks")) and 5 <= count < 12
-            if (count < 12 and not short_official) or not duplicate_check.accept(text):
+            if (count < 12 and not short_official) or legacy and not duplicate_check.accept(text):
                 continue
             labels = tags(seed, heading, text, disabilities)
             level = "L3"
@@ -182,5 +191,10 @@ def build_chunks(seed, source, pages, disabilities, duplicate_check):
             }
             if count < MIN:
                 row["length_exception"] = "page or section boundary"
+            if not legacy:
+                if not usable({**row, "extraction_method": page.get("extraction_method")}) or not duplicate_check.accept(text, {
+                    k: row[k] for k in ("domain", "chunk_id", "source_id", "page_id", "url")
+                }):
+                    continue
             rows.append(row)
     return rows

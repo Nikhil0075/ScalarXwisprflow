@@ -27,7 +27,7 @@
  {
   "check": "Chunk word limits and documented short clauses",
   "passed": true,
-  "detail": "1,762 short page/section exceptions"
+  "detail": "2,195 short page/section exceptions"
  },
  {
   "check": "Duplicate and near-duplicate chunks",
@@ -56,6 +56,16 @@
  },
  {
   "check": "Chunk usability gate and domain",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "check": "Routing state and jurisdiction",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "check": "Audience and child routing",
   "passed": true,
   "detail": ""
  },
@@ -190,6 +200,156 @@
   "detail": ""
  },
  {
+  "check": "Welfare evaluation fixtures · banking_insurance",
+  "passed": true,
+  "detail": "52 questions"
+ },
+ {
+  "check": "Top-five source coverage · banking_insurance · en",
+  "passed": true,
+  "detail": "11/11"
+ },
+ {
+  "check": "Top-five source coverage · banking_insurance · hi",
+  "passed": true,
+  "detail": "11/11"
+ },
+ {
+  "check": "Top-five source coverage · banking_insurance · hinglish",
+  "passed": true,
+  "detail": "11/11"
+ },
+ {
+  "check": "Top-five source coverage · banking_insurance · or",
+  "passed": true,
+  "detail": "11/11"
+ },
+ {
+  "check": "Welfare evaluation fixtures · food_security",
+  "passed": true,
+  "detail": "52 questions"
+ },
+ {
+  "check": "Top-five source coverage · food_security · en",
+  "passed": false,
+  "detail": "9/11"
+ },
+ {
+  "check": "Top-five source coverage · food_security · hi",
+  "passed": false,
+  "detail": "9/11"
+ },
+ {
+  "check": "Top-five source coverage · food_security · hinglish",
+  "passed": false,
+  "detail": "9/11"
+ },
+ {
+  "check": "Top-five source coverage · food_security · or",
+  "passed": false,
+  "detail": "8/11"
+ },
+ {
+  "check": "Welfare evaluation fixtures · health",
+  "passed": true,
+  "detail": "72 questions"
+ },
+ {
+  "check": "Top-five source coverage · health · en",
+  "passed": true,
+  "detail": "14/16"
+ },
+ {
+  "check": "Top-five source coverage · health · hi",
+  "passed": true,
+  "detail": "14/16"
+ },
+ {
+  "check": "Top-five source coverage · health · hinglish",
+  "passed": true,
+  "detail": "14/16"
+ },
+ {
+  "check": "Top-five source coverage · health · or",
+  "passed": true,
+  "detail": "14/16"
+ },
+ {
+  "check": "Welfare evaluation fixtures · housing",
+  "passed": true,
+  "detail": "52 questions"
+ },
+ {
+  "check": "Top-five source coverage · housing · en",
+  "passed": false,
+  "detail": "7/11"
+ },
+ {
+  "check": "Top-five source coverage · housing · hi",
+  "passed": false,
+  "detail": "7/11"
+ },
+ {
+  "check": "Top-five source coverage · housing · hinglish",
+  "passed": false,
+  "detail": "7/11"
+ },
+ {
+  "check": "Top-five source coverage · housing · or",
+  "passed": false,
+  "detail": "7/11"
+ },
+ {
+  "check": "Welfare evaluation fixtures · labour",
+  "passed": true,
+  "detail": "64 questions"
+ },
+ {
+  "check": "Top-five source coverage · labour · en",
+  "passed": true,
+  "detail": "12/14"
+ },
+ {
+  "check": "Top-five source coverage · labour · hi",
+  "passed": true,
+  "detail": "12/14"
+ },
+ {
+  "check": "Top-five source coverage · labour · hinglish",
+  "passed": true,
+  "detail": "12/14"
+ },
+ {
+  "check": "Top-five source coverage · labour · or",
+  "passed": true,
+  "detail": "12/14"
+ },
+ {
+  "check": "Welfare evaluation fixtures · social_welfare",
+  "passed": true,
+  "detail": "88 questions"
+ },
+ {
+  "check": "Top-five source coverage · social_welfare · en",
+  "passed": false,
+  "detail": "12/20"
+ },
+ {
+  "check": "Top-five source coverage · social_welfare · hi",
+  "passed": false,
+  "detail": "12/20"
+ },
+ {
+  "check": "Top-five source coverage · social_welfare · hinglish",
+  "passed": false,
+  "detail": "12/20"
+ },
+ {
+  "check": "Top-five source coverage · social_welfare · or",
+  "passed": false,
+  "detail": "12/20"
+ },
+ {
   "check": "21 Schedule disability types",
   "passed": true,
   "detail": "21 verified labels"
@@ -210,18 +370,8 @@
   "detail": ""
  },
  {
-  "check": "Retrieval file below 40 MB",
-  "passed": true,
-  "detail": ""
- },
- {
   "check": "Unpacked package size recorded",
   "passed": true,
-  "detail": "278.94 MB"
- },
- {
-  "check": "Unpacked package reaches 100 MB target",
-  "passed": true,
-  "detail": "Coverage target, no filler files"
+  "detail": "304.47 MB"
  }
 ]

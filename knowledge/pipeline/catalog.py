@@ -2,7 +2,8 @@ from collections import defaultdict
 import re
 
 from .clean import clean_text, remove_contacts
-from .common import cite, load_yaml, official, sha
+from .common import cite, official
+from .sector import configurations, metadata
 
 LANGS = ("en", "hi", "or")
 
@@ -28,15 +29,20 @@ def localize(words):
     return dict(zip(LANGS, words))
 
 
-def build_catalog(sources, pages, chunks, glossary_terms):
+def build_catalog(sources, pages, chunks, glossary_terms, discovered=None):
     pages_by_source = defaultdict(list)
     for page in pages:
         pages_by_source[page["source_id"]].append(page)
-    config = load_yaml("scheme_data.yaml")
-    farm = load_yaml("agriculture_catalog.yaml")
-    config["schemes"].update(farm["schemes"])
-    config["rules"] += farm["rules"]
-    config["conflicts"] += farm.get("conflicts", [])
+    inputs = configurations()
+    config = {"schemes": {}, "rules": [], "conflicts": []}
+    for section in inputs.values():
+        overlap = set(config["schemes"]) & set(section["schemes"])
+        if overlap:
+            raise ValueError(f"Scheme IDs must be globally unique: {sorted(overlap)}")
+        config["schemes"].update(section["schemes"])
+        config["rules"].extend(section.get("rules", []))
+        config["conflicts"].extend(section.get("conflicts", []))
+    config["schemes"].update(discovered or {})
     warnings = []
     rules_by_scheme = defaultdict(list)
     for scheme, field, op, value, source_ids, pattern, state in config["rules"]:
@@ -109,10 +115,12 @@ def build_catalog(sources, pages, chunks, glossary_terms):
 
     schemes = []
     exists = {doc["document_id"] for doc in docs}
+    refs_by_scheme = defaultdict(list)
+    for src in sources.values():
+        for key in src["scheme_ids"]:
+            refs_by_scheme[key].append(src["source_id"])
     for key, entry in config["schemes"].items():
-        refs = list(dict.fromkeys(entry.get("sources", []) + [
-            src["source_id"] for src in sources.values() if key in src["scheme_ids"]
-        ]))
+        refs = list(dict.fromkeys(entry.get("sources", []) + refs_by_scheme[key]))
         available = [sources[sid] for sid in refs if sid in sources]
         if not available:
             warnings.append(f"{key}: no accepted official source for catalog entry")
@@ -136,6 +144,9 @@ def build_catalog(sources, pages, chunks, glossary_terms):
             "source_ids": [src["source_id"] for src in available],
             "citations": [cite(src) for src in available], **cite(primary),
             "machine_translated": {"hi": True, "or": True}, "reviewed": False,
+            **({"aliases": entry.get("aliases", "").split(",") + [entry.get("spoken", "")]}
+               if primary["domain"] not in {"disability", "agriculture"} else {}),
+            **metadata(primary["domain"], key, entry),
         })
     by_id = {office["office_id"]: office for office in offices}
     return schemes, docs, list(by_id.values()), conflicts, warnings

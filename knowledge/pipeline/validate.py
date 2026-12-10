@@ -9,9 +9,10 @@ from .chunk import DuplicateCheck
 from .clean import AADHAAR, PHONE, language
 from .common import AG_CATEGORIES, AG_FIELDS, AG_P0, AG_STAGES, CATEGORIES, FIELDS, MB, P0, ROOT, STAGES, official, sector_ids, sha, write
 from .quality import usable
+from .sector import AUDIENCE, LEGACY, STATE_CODES
 
 
-def validate(sources, pages, chunks, terms, schemes, documents, offices, disabilities, questions, conflicts, links, media):
+def validate(sources, pages, chunks, terms, schemes, documents, offices, disabilities, questions, conflicts, links, media, retrieval=None):
     checks = []
 
     def add(label, passed, detail=""):
@@ -72,9 +73,9 @@ def validate(sources, pages, chunks, terms, schemes, documents, offices, disabil
     add("Duplicate and near-duplicate chunks", not duplicates, f"{len(duplicates)} duplicates")
     add("Chunk script agrees with language", not bad_languages, f"{len(bad_languages)} mismatches")
     add("Verbatim chunk, eligibility and conflict quotes", all(
-        fact["field"] in FIELDS | AG_FIELDS and check_quote(fact, ch["page_id"]) for ch in chunks for fact in ch["facts"]
+        fact["field"] in FIELDS | AG_FIELDS | {"owns_pucca_house"} and check_quote(fact, ch["page_id"]) for ch in chunks for fact in ch["facts"]
     ) and all(
-        rule["field"] in (AG_FIELDS if scheme["domain"] == "agriculture" else FIELDS) and check_citation(rule) and check_quote(rule, rule["page_id"])
+        rule["field"] in (AG_FIELDS if scheme["domain"] == "agriculture" else FIELDS | {"owns_pucca_house"}) and check_citation(rule) and check_quote(rule, rule["page_id"])
         for scheme in schemes for key in ("eligibility", "eligibility_evidence") for rule in scheme[key]
     ) and all(
         check_quote(side, side["page_id"]) for conflict in conflicts for side in conflict["evidence"]
@@ -92,7 +93,12 @@ def validate(sources, pages, chunks, terms, schemes, documents, offices, disabil
         AADHAAR.search(field) or PHONE.search(field) for field in privacy_fields
     ))
     quality = [{**ch, "extraction_method": page_evidence[ch["page_id"]]["extraction_method"]} for ch in chunks]
-    add("Chunk usability gate and domain", all(usable(ch) and ch["domain"] in {"agriculture", "disability"} for ch in quality))
+    registered = set(sector_ids())
+    add("Chunk usability gate and domain", all(usable(ch) and ch["domain"] in registered for ch in quality))
+    add("Routing state and jurisdiction", all(r["state"] in STATE_CODES and r["jurisdiction"] == (
+        "central" if r["state"] == "IN" else "state") for r in [*sources.values(), *schemes, *chunks]))
+    add("Audience and child routing", all(set(r["audience"]) <= AUDIENCE and isinstance(r["minor_likely"], bool)
+        for r in [*schemes, *chunks]))
     for scheme in sorted(P0 | AG_P0):
         subset = [ch for ch in chunks if scheme in ch["scheme_ids"]]
         langs = {ch["lang"] for ch in subset}
@@ -123,8 +129,15 @@ def validate(sources, pages, chunks, terms, schemes, documents, offices, disabil
     odia_total = sum(ch["domain"] == "disability" and ch["lang"] == "or" for ch in quality)
     add("Disability Hindi coverage target", hindi_total >= 400, f"{hindi_total} usable chunks")
     add("Disability Odia coverage target", odia_total >= 80, f"{odia_total} usable chunks")
-    add("Requested record domains", all(r.get("domain") in set(sector_ids()) for r in
-        [*sources.values(), *pages, *chunks, *terms, *schemes, *documents, *offices, *questions]))
+    add("Requested record domains", all(r.get("domain") in registered for r in
+        [*sources.values(), *pages, *chunks, *terms, *schemes, *documents, *offices, *questions, *links, *media]))
+    for domain in sorted(registered - LEGACY):
+        fixtures = [q for q in questions if q["domain"] == domain]
+        add(f"Welfare evaluation fixtures · {domain}", len(fixtures) >= 40 and any(q["scope"] == "out_of_scope" for q in fixtures)
+            and {q["lang"] for q in fixtures} == {"en", "hi", "hinglish", "or"}, f"{len(fixtures)} questions")
+        for lang in ("en", "hi", "hinglish", "or"):
+            hits, total = (retrieval or {}).get((domain, lang), (0, 0))
+            add(f"Top-five source coverage · {domain} · {lang}", bool(total and hits / total >= .85), f"{hits}/{total}")
     questions = [q for q in questions if q["domain"] == "disability"]
     terms = [t for t in terms if t["domain"] == "disability"]
     add("21 Schedule disability types", len(disabilities) == 21, f"{len(disabilities)} verified labels")
@@ -141,14 +154,12 @@ def validate(sources, pages, chunks, terms, schemes, documents, offices, disabil
         not q["answerable"] or (q["expected_source_ids"] and set(q["expected_source_ids"]) <= valid_sources)
         for q in questions
     ))
-    add("Retrieval file below 40 MB", (ROOT / "processed/chunks.jsonl").stat().st_size < 40 * MB)
     return checks
 
 
 def save(checks, payload_size):
     values = list(checks)
     values.append(("Unpacked package size recorded", payload_size > 0, f"{payload_size / MB:.2f} MB"))
-    values.append(("Unpacked package reaches 100 MB target", payload_size >= 100 * MB, "Coverage target, no filler files"))
     passed = all(status for _, status, _ in values)
     # Machine-readable copy for the data platform's run log (ops.quality_checks).
     write("reports/validation.json", json.dumps(

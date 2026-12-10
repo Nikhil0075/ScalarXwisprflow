@@ -9,10 +9,34 @@ Scores measure whether a cited source appears in the top five. They do not measu
 | agriculture | hi | — | 12/32 |
 | agriculture | hinglish | — | 17/32 |
 | agriculture | or | — | 14/32 |
+| banking_insurance | en | — | 11/11 |
+| banking_insurance | hi | — | 11/11 |
+| banking_insurance | hinglish | — | 11/11 |
+| banking_insurance | or | — | 11/11 |
 | disability | en | 16/26 | 16/26 |
 | disability | hi | 7/26 | 6/26 |
 | disability | hinglish | 16/26 | 16/26 |
 | disability | or | 18/26 | 16/26 |
+| food_security | en | — | 9/9 |
+| food_security | hi | — | 9/9 |
+| food_security | hinglish | — | 9/9 |
+| food_security | or | — | 8/9 |
+| health | en | — | 14/14 |
+| health | hi | — | 14/14 |
+| health | hinglish | — | 14/14 |
+| health | or | — | 14/14 |
+| housing | en | — | 7/7 |
+| housing | hi | — | 7/7 |
+| housing | hinglish | — | 7/7 |
+| housing | or | — | 7/7 |
+| labour | en | — | 12/12 |
+| labour | hi | — | 12/12 |
+| labour | hinglish | — | 12/12 |
+| labour | or | — | 12/12 |
+| social_welfare | en | — | 12/16 |
+| social_welfare | hi | — | 12/16 |
+| social_welfare | hinglish | — | 12/16 |
+| social_welfare | or | — | 12/16 |
 
 ## Answerable queries to improve
 
@@ -131,3 +155,83 @@ Scores measure whether a cited source appears in the top five. They do not measu
 - en · Flood ruined my field. Where can I read about relief?
 - hi · बाढ़ में खेत खराब हुआ। राहत की जानकारी कहाँ मिलेगी?
 - or · ବନ୍ୟାରେ ଫସଲ ନଷ୍ଟ। ରିଲିଫ ବିଷୟରେ କେଉଁଠି ଜାଣିବି?
+- en · How can I apply for Odisha Madhu Babu Pension Yojana?
+- hi · ओडिशा मधु बाबू पेंशन योजना के लिए आवेदन कैसे करूँ?
+- hinglish · Odisha Madhu Babu Pension Yojana mein apply kaise karu?
+- or · ଓଡ଼ିଶା ମଧୁ ବାବୁ ପେନସନ ଯୋଜନା ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
+- en · How can I apply for Odisha ABADANA senior citizen support?
+- hi · ओडिशा अबदाना वरिष्ठ नागरिक सहायता के लिए आवेदन कैसे करूँ?
+- hinglish · Odisha ABADANA senior citizen support mein apply kaise karu?
+- or · ଓଡ଼ିଶା ଅବଦାନ ବରିଷ୍ଠ ନାଗରିକ ସହାୟତା ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
+- en · Who can get help under Odisha Madhu Babu Pension Yojana?
+- hi · ओडिशा मधु बाबू पेंशन योजना का लाभ किसे मिलता है?
+- hinglish · Odisha Madhu Babu Pension Yojana ka fayda kise milta hai?
+- or · ଓଡ଼ିଶା ମଧୁ ବାବୁ ପେନସନ ଯୋଜନାର ସୁବିଧା କିଏ ପାଇବେ?
+- en · Who can get help under Odisha ABADANA senior citizen support?
+- hi · ओडिशा अबदाना वरिष्ठ नागरिक सहायता का लाभ किसे मिलता है?
+- hinglish · Odisha ABADANA senior citizen support ka fayda kise milta hai?
+- or · ଓଡ଼ିଶା ଅବଦାନ ବରିଷ୍ଠ ନାଗରିକ ସହାୟତାର ସୁବିଧା କିଏ ପାଇବେ?
+- or · ଅନ୍ତ୍ୟୋଦୟ ଅନ୍ନ ଯୋଜନାର ସୁବିଧା କିଏ ପାଇବେ?
+
+## Unanswerable in-scope queries
+
+- disability · en · Where can I ask about my pension application?
+- disability · hi · पेंशन के आवेदन के बारे में कहाँ पूछूँ?
+- disability · hinglish · Pension ka application puchhne kahan jaun?
+- disability · or · ପେନସନ ଆବେଦନ ବିଷୟରେ କେଉଁଠି ପଚାରିବି?
+- social_welfare · en · How can I apply for SMILE social inclusion scheme?
+- social_welfare · hi · स्माइल सामाजिक समावेशन योजना के लिए आवेदन कैसे करूँ?
+- social_welfare · hinglish · SMILE social inclusion scheme mein apply kaise karu?
+- social_welfare · or · ସ୍ମାଇଲ୍ ସାମାଜିକ ଅନ୍ତର୍ଭୁକ୍ତି ଯୋଜନା ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
+- social_welfare · en · How can I apply for Bihar Mukhyamantri Vridhjan Pension?
+- social_welfare · hi · बिहार मुख्यमंत्री वृद्धजन पेंशन के लिए आवेदन कैसे करूँ?
+- social_welfare · hinglish · Bihar Mukhyamantri Vridhjan Pension mein apply kaise karu?
+- social_welfare · or · ବିହାର ମୁଖ୍ୟମନ୍ତ୍ରୀ ବୃଦ୍ଧଜନ ଭତ୍ତା ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
+- social_welfare · en · Who can get help under SMILE social inclusion scheme?
+- social_welfare · hi · स्माइल सामाजिक समावेशन योजना का लाभ किसे मिलता है?
+- social_welfare · hinglish · SMILE social inclusion scheme ka fayda kise milta hai?
+- social_welfare · or · ସ୍ମାଇଲ୍ ସାମାଜିକ ଅନ୍ତର୍ଭୁକ୍ତି ଯୋଜନାର ସୁବିଧା କିଏ ପାଇବେ?
+- social_welfare · en · Who can get help under Bihar Mukhyamantri Vridhjan Pension?
+- social_welfare · hi · बिहार मुख्यमंत्री वृद्धजन पेंशन का लाभ किसे मिलता है?
+- social_welfare · hinglish · Bihar Mukhyamantri Vridhjan Pension ka fayda kise milta hai?
+- social_welfare · or · ବିହାର ମୁଖ୍ୟମନ୍ତ୍ରୀ ବୃଦ୍ଧଜନ ଭତ୍ତାର ସୁବିଧା କିଏ ପାଇବେ?
+- health · en · How can I apply for Odisha Gopabandhu Jan Arogya Yojana?
+- health · hi · ओडिशा गोपबंधु जन आरोग्य योजना के लिए आवेदन कैसे करूँ?
+- health · hinglish · Gopabandhu Jan Arogya BSKY card mein apply kaise karu?
+- health · or · ଓଡ଼ିଶା ଗୋପବନ୍ଧୁ ଜନ ଆରୋଗ୍ୟ ଯୋଜନା ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
+- health · en · Who can get help under Odisha Gopabandhu Jan Arogya Yojana?
+- health · hi · ओडिशा गोपबंधु जन आरोग्य योजना का लाभ किसे मिलता है?
+- health · hinglish · Gopabandhu Jan Arogya BSKY card ka fayda kise milta hai?
+- health · or · ଓଡ଼ିଶା ଗୋପବନ୍ଧୁ ଜନ ଆରୋଗ୍ୟ ଯୋଜନାର ସୁବିଧା କିଏ ପାଇବେ?
+- food_security · en · How can I apply for Odisha State Food Security Scheme?
+- food_security · hi · ओडिशा राज्य खाद्य सुरक्षा योजना के लिए आवेदन कैसे करूँ?
+- food_security · hinglish · Odisha State Food Security Scheme mein apply kaise karu?
+- food_security · or · ଓଡ଼ିଶା ରାଜ୍ୟ ଖାଦ୍ୟ ସୁରକ୍ଷା ଯୋଜନା ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
+- food_security · en · Who can get help under Odisha State Food Security Scheme?
+- food_security · hi · ओडिशा राज्य खाद्य सुरक्षा योजना का लाभ किसे मिलता है?
+- food_security · hinglish · Odisha State Food Security Scheme ka fayda kise milta hai?
+- food_security · or · ଓଡ଼ିଶା ରାଜ୍ୟ ଖାଦ୍ୟ ସୁରକ୍ଷା ଯୋଜନାର ସୁବିଧା କିଏ ପାଇବେ?
+- housing · en · How can I apply for Odisha Antyodaya Gruha Yojana?
+- housing · hi · ओडिशा अंत्योदय गृह योजना के लिए आवेदन कैसे करूँ?
+- housing · hinglish · Odisha Antyodaya Gruha Yojana mein apply kaise karu?
+- housing · or · ଓଡ଼ିଶା ଅନ୍ତ୍ୟୋଦୟ ଗୃହ ଯୋଜନା ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
+- housing · en · How can I apply for Odisha Nirman Shramik Pucca Ghar?
+- housing · hi · ओडिशा निर्माण श्रमिक पक्का घर के लिए आवेदन कैसे करूँ?
+- housing · hinglish · Odisha Nirman Shramik Pucca Ghar mein apply kaise karu?
+- housing · or · ଓଡ଼ିଶା ନିର୍ମାଣ ଶ୍ରମିକ ପକ୍କା ଘର ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
+- housing · en · Who can get help under Odisha Antyodaya Gruha Yojana?
+- housing · hi · ओडिशा अंत्योदय गृह योजना का लाभ किसे मिलता है?
+- housing · hinglish · Odisha Antyodaya Gruha Yojana ka fayda kise milta hai?
+- housing · or · ଓଡ଼ିଶା ଅନ୍ତ୍ୟୋଦୟ ଗୃହ ଯୋଜନାର ସୁବିଧା କିଏ ପାଇବେ?
+- housing · en · Who can get help under Odisha Nirman Shramik Pucca Ghar?
+- housing · hi · ओडिशा निर्माण श्रमिक पक्का घर का लाभ किसे मिलता है?
+- housing · hinglish · Odisha Nirman Shramik Pucca Ghar ka fayda kise milta hai?
+- housing · or · ଓଡ଼ିଶା ନିର୍ମାଣ ଶ୍ରମିକ ପକ୍କା ଘରର ସୁବିଧା କିଏ ପାଇବେ?
+- labour · en · How can I apply for Bonded labour rehabilitation?
+- labour · hi · बंधुआ मज़दूर पुनर्वास के लिए आवेदन कैसे करूँ?
+- labour · hinglish · Bonded labour rehabilitation mein apply kaise karu?
+- labour · or · ବନ୍ଧୁଆ ଶ୍ରମିକ ପୁନର୍ବାସ ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
+- labour · en · Who can get help under Bonded labour rehabilitation?
+- labour · hi · बंधुआ मज़दूर पुनर्वास का लाभ किसे मिलता है?
+- labour · hinglish · Bonded labour rehabilitation ka fayda kise milta hai?
+- labour · or · ବନ୍ଧୁଆ ଶ୍ରମିକ ପୁନର୍ବାସର ସୁବିଧା କିଏ ପାଇବେ?

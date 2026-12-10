@@ -48,7 +48,7 @@
 - Madhu Babu Pension guidelines and resolutions · src_od_madhu_current · robots.txt returned HTTP 403 · [https://ssepd.odisha.gov.in/sites/default/files/2026-03/18%20GUIDELINES%20ON%20MADHU%20BABU%20PENSION%20YOJNA%20%28MBPY%29_0.pdf](https://ssepd.odisha.gov.in/sites/default/files/2026-03/18%20GUIDELINES%20ON%20MADHU%20BABU%20PENSION%20YOJNA%20%28MBPY%29_0.pdf)
 - Madhu Babu Pension original rules · src_od_madhu_rules · robots.txt returned HTTP 403 · [https://ssepd.odisha.gov.in/sites/default/files/2024-04/GUIDELINE%20ON%20MADHU%20BABU%20PENSION%20YOJANA%20%28MBPY%29.pdf](https://ssepd.odisha.gov.in/sites/default/files/2024-04/GUIDELINE%20ON%20MADHU%20BABU%20PENSION%20YOJANA%20%28MBPY%29.pdf)
 - Madhu Babu Pension revisions to disability criteria · src_od_madhu_amend · robots.txt returned HTTP 403 · [https://ssepd.odisha.gov.in/sites/default/files/2024-01/GUIDELINE%20ON%20MADHU%20BABU%20PENSION%20YOJANA%20%28MBPY%29.pdf](https://ssepd.odisha.gov.in/sites/default/files/2024-01/GUIDELINE%20ON%20MADHU%20BABU%20PENSION%20YOJANA%20%28MBPY%29.pdf)
-- Madhu Babu Pension scheme page · src_od_madhu_web · robots.txt returned HTTP 403 · [https://ssepd.odisha.gov.in/index.php/en/schemes-programmes/schemes/madhu-babu-pension-yojna-mbpy](https://ssepd.odisha.gov.in/index.php/en/schemes-programmes/schemes/madhu-babu-pension-yojna-mbpy)
+- Madhu Babu Pension scheme page · src_od_madhu_web · not available in offline cache · [https://ssepd.odisha.gov.in/index.php/en/schemes-programmes/schemes/madhu-babu-pension-yojna-mbpy](https://ssepd.odisha.gov.in/index.php/en/schemes-programmes/schemes/madhu-babu-pension-yojna-mbpy)
 - Madhu Babu Pension Odia portal version · src_od_madhu_or · robots.txt returned HTTP 403 · [https://ssepd.odisha.gov.in/or/schemes-programmes/schemes/madhau-baabau-paenasana-yaojanaa](https://ssepd.odisha.gov.in/or/schemes-programmes/schemes/madhau-baabau-paenasana-yaojanaa)
 - Banishree scholarship amendment and application form · src_od_banishree_resolution · robots.txt returned HTTP 403 · [https://ssepd.odisha.gov.in/sites/default/files/2022-05/8841%20Resolution%20on%20Banishree.pdf](https://ssepd.odisha.gov.in/sites/default/files/2022-05/8841%20Resolution%20on%20Banishree.pdf)
 - Bhima Bhoi programme guidelines and blank forms · src_od_bbsa · robots.txt returned HTTP 403 · [https://ssepd.odisha.gov.in/sites/default/files/2024-01/GUIDELINES%20ON%20BHIMA%20BHOI%20BHINNAKSHYAMA%20SAMARTHYA%20ABHIYAN%20%28BBSA%29%20Revised%20as%20on%2001%2004%202018.pdf](https://ssepd.odisha.gov.in/sites/default/files/2024-01/GUIDELINES%20ON%20BHIMA%20BHOI%20BHINNAKSHYAMA%20SAMARTHYA%20ABHIYAN%20%28BBSA%29%20Revised%20as%20on%2001%2004%202018.pdf)
@@ -76,7 +76,7 @@
 - DAHD KCC application resources · src_ag_kcc_portal · HTTP 404 · [https://www.dahd.gov.in/en/division/kcc](https://www.dahd.gov.in/en/division/kcc)
 - DAHD campaign guidelines for KCC · src_ag_kcc_rules · HTTP 404 · [https://www.dahd.gov.in/sites/default/files/2023-08/AHDF-KCCGuidelines.pdf](https://www.dahd.gov.in/sites/default/files/2023-08/AHDF-KCCGuidelines.pdf)
 - Department of Fisheries Hindi handbook · src_ag_kcc_dof_hi · file exceeds 36 MB intake limit · [https://www.dof.gov.in/static/uploads/2026/05/92a7bc2fb6b6e0802bc7463b92ea48a6.pdf](https://www.dof.gov.in/static/uploads/2026/05/92a7bc2fb6b6e0802bc7463b92ea48a6.pdf)
-- MyScheme farmer pension eligibility and process · src_ag_kmy_myscheme · no accessible public body or links · [https://www.myscheme.gov.in/schemes/pmkmy](https://www.myscheme.gov.in/schemes/pmkmy)
+- MyScheme farmer pension eligibility and process · src_ag_kmy_myscheme · source host or URL is outside the approved intake policy · [https://www.myscheme.gov.in/schemes/pmkmy](https://www.myscheme.gov.in/schemes/pmkmy)
 - Uttarakhand government copy of PMFBY operational guidelines · src_ag_fb_uk_rules · HTTP 404 · [https://agriculture.uk.gov.in/files/PMFBY_Revised_Operational_Guidelines.pdf](https://agriculture.uk.gov.in/files/PMFBY_Revised_Operational_Guidelines.pdf)
 - Department of Financial Services agricultural credit · src_ag_kcc_finance · network error (SSLError) · [https://www.financialservices.gov.in/agriculture-credit](https://www.financialservices.gov.in/agriculture-credit)
 - Department of Fisheries Kisan Credit Card · src_ag_kcc_fisheries · no accessible public body or links · [https://www.dof.gov.in/offerings/schemes-and-services/details/kisan-credit-card-2-ITMyUTMtQWa](https://www.dof.gov.in/offerings/schemes-and-services/details/kisan-credit-card-2-ITMyUTMtQWa)
@@ -114,6 +114,63 @@
 - Official explainer on e-NAM trading, quality assessment, and payments · src_ag_enam_pib_process · potential Aadhaar-like identifier; excluded for privacy review · [https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=158169&lang=1&reg=3](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=158169&lang=1&reg=3)
 - Ministry answer on crop damage assistance · src_ag_sdrf_mha · HTTP 404 · [https://www.mha.gov.in/MHA1/Par2017/pdfs/par2023-pdfs/LS28032023/4594.pdf](https://www.mha.gov.in/MHA1/Par2017/pdfs/par2023-pdfs/LS28032023/4594.pdf)
 - MHA crop loss explanation · src_ag_sdrf_mha2 · HTTP 404 · [https://www.mha.gov.in/MHA1/Par2017/pdfs/par2023-pdfs/LS28032023/4452.pdf](https://www.mha.gov.in/MHA1/Par2017/pdfs/par2023-pdfs/LS28032023/4452.pdf)
+- National Old Age Pension · src_nsap_old_age · robots.txt unavailable (ConnectionError) · [https://nsap.nic.in/circular.do?method=showguidlines](https://nsap.nic.in/circular.do?method=showguidlines)
+- Atal Vayo Abhyuday Yojana · src_avyay · robots.txt unavailable (SSLError) · [https://scw.dosje.gov.in/public/uploads/documents/AVYAY%20Scheme%20document%20FY%202021-26%20%28including%20IPSrC%20scheme%29.pdf](https://scw.dosje.gov.in/public/uploads/documents/AVYAY%20Scheme%20document%20FY%202021-26%20%28including%20IPSrC%20scheme%29.pdf)
+- SMILE social inclusion scheme · src_smile · robots.txt unavailable (ConnectTimeout) · [https://socialjustice.gov.in/schemes/99](https://socialjustice.gov.in/schemes/99)
+- PM Anusuchit Jaati Abhyuday Yojana · src_pm_ajay · robots.txt unavailable (SSLError) · [https://pmajay.dosje.gov.in/](https://pmajay.dosje.gov.in/)
+- Bihar Mukhyamantri Vridhjan Pension · src_br_old_age_pension · no accessible public body or links · [https://www.sspmis.bihar.gov.in/BNP/Home/aboutUs](https://www.sspmis.bihar.gov.in/BNP/Home/aboutUs)
+- Official scheme directory khordha · src_directory_khordha · robots.txt unavailable (ConnectionError) · [https://khordha.odisha.gov.in/schemes/](https://khordha.odisha.gov.in/schemes/)
+- Official scheme directory patna · src_directory_patna · robots.txt returned HTTP 204 · [https://patna.nic.in/schemes/](https://patna.nic.in/schemes/)
+- Official scheme directory jaipur · src_directory_jaipur · no accessible public body or links · [https://jaipur.rajasthan.gov.in/schemes/](https://jaipur.rajasthan.gov.in/schemes/)
+- Official scheme directory ranchi · src_directory_ranchi · robots.txt returned HTTP 204 · [https://ranchi.nic.in/schemes/](https://ranchi.nic.in/schemes/)
+- Official scheme directory raipur · src_directory_raipur · robots.txt returned HTTP 204 · [https://raipur.gov.in/schemes/](https://raipur.gov.in/schemes/)
+- Official scheme directory andamannicobar · src_directory_andamannicobar · too many redirects · [https://andamannicobar.gov.in/schemes/](https://andamannicobar.gov.in/schemes/)
+- Official scheme directory guntur · src_directory_guntur · robots.txt unavailable (SSLError) · [https://guntur.ap.gov.in/schemes/](https://guntur.ap.gov.in/schemes/)
+- Official scheme directory kamrupmetro · src_directory_kamrupmetro · HTTP 404 · [https://kamrupmetro.assam.gov.in/schemes/](https://kamrupmetro.assam.gov.in/schemes/)
+- Official scheme directory ahmedabad · src_directory_ahmedabad · robots.txt returned HTTP 204 · [https://ahmedabad.nic.in/schemes/](https://ahmedabad.nic.in/schemes/)
+- Official scheme directory lakshadweep · src_directory_lakshadweep · robots.txt returned HTTP 204 · [https://lakshadweep.gov.in/schemes/](https://lakshadweep.gov.in/schemes/)
+- Official scheme directory mumbai · src_directory_mumbai · robots.txt unavailable (ConnectionError) · [https://mumbai.nic.in/schemes/](https://mumbai.nic.in/schemes/)
+- Official scheme directory imphalwest · src_directory_imphalwest · robots.txt returned HTTP 204 · [https://imphalwest.nic.in/schemes/](https://imphalwest.nic.in/schemes/)
+- Official scheme directory aizawl · src_directory_aizawl · robots.txt unavailable (ConnectTimeout) · [https://aizawl.nic.in/schemes/](https://aizawl.nic.in/schemes/)
+- Official scheme directory kohima · src_directory_kohima · robots.txt returned HTTP 204 · [https://kohima.nic.in/schemes/](https://kohima.nic.in/schemes/)
+- Official scheme directory gangtokdistrict · src_directory_gangtokdistrict · robots.txt returned HTTP 204 · [https://gangtokdistrict.nic.in/schemes/](https://gangtokdistrict.nic.in/schemes/)
+- Official scheme directory dehradun · src_directory_dehradun · robots.txt returned HTTP 204 · [https://dehradun.nic.in/schemes/](https://dehradun.nic.in/schemes/)
+- Official scheme directory cuttack · src_directory_cuttack · robots.txt unavailable (ConnectionError) · [https://cuttack.odisha.gov.in/schemes/](https://cuttack.odisha.gov.in/schemes/)
+- Official scheme directory sundargarh · src_directory_sundargarh · robots.txt unavailable (ConnectionError) · [https://sundargarh.odisha.gov.in/schemes/](https://sundargarh.odisha.gov.in/schemes/)
+- Official scheme directory varanasi · src_directory_varanasi · robots.txt returned HTTP 204 · [https://varanasi.nic.in/schemes/](https://varanasi.nic.in/schemes/)
+- Official scheme directory ajmer · src_directory_ajmer · no accessible public body or links · [https://ajmer.rajasthan.gov.in/schemes/](https://ajmer.rajasthan.gov.in/schemes/)
+- Rajasthan Jan Soochna scheme directory · src_public_schemes_rj · not available in offline cache · [https://jansoochna.rajasthan.gov.in/Scheme/Index](https://jansoochna.rajasthan.gov.in/Scheme/Index)
+- Ayushman Vay Vandana · src_pmjay_vay_vandana · robots.txt disallows this URL · [https://nha.gov.in/img/resources/English_FAQs_related_to_the_benefits_for_senior_citizens.pdf](https://nha.gov.in/img/resources/English_FAQs_related_to_the_benefits_for_senior_citizens.pdf)
+- Janani Suraksha Yojana · src_jsy · robots.txt unavailable (ConnectTimeout) · [https://nhm.gov.in/nhm/nrhm.html/index1.php?lang=1&level=3&lid=309&sublinkid=841](https://nhm.gov.in/nhm/nrhm.html/index1.php?lang=1&level=3&lid=309&sublinkid=841)
+- Janani Shishu Suraksha Karyakram · src_jssk · robots.txt unavailable (ConnectTimeout) · [https://nhm.gov.in/nhm/index4.php?lang=1&level=0&lid=171&linkid=150](https://nhm.gov.in/nhm/index4.php?lang=1&level=0&lid=171&linkid=150)
+- Pradhan Mantri Surakshit Matritva Abhiyan · src_pmsma · Document is empty · [https://pmsma.mohfw.gov.in/?lang=h](https://pmsma.mohfw.gov.in/?lang=h)
+- Rashtriya Bal Swasthya Karyakram · src_rbsk · robots.txt unavailable (ConnectTimeout) · [https://nhm.gov.in/index1.php?lang=1&level=0&lid=773&linkid=499](https://nhm.gov.in/index1.php?lang=1&level=0&lid=773&linkid=499)
+- Odisha Gopabandhu Jan Arogya Yojana · src_or_gjay · robots.txt returned HTTP 403 · [https://gjaydashboard.odisha.gov.in/About](https://gjaydashboard.odisha.gov.in/About)
+- National Health Authority PM-JAY programme overview · src_pmjay_portal · robots.txt disallows this URL · [https://nha.gov.in/PM-JAY](https://nha.gov.in/PM-JAY)
+- Safe Motherhood campaign resources · src_maternity_resources · Document is empty · [https://pmsma.mohfw.gov.in/resources/](https://pmsma.mohfw.gov.in/resources/)
+- National Health Mission RBSK 2.0 operational guidelines · src_rbsk_2026_rules · robots.txt unavailable (ConnectTimeout) · [https://nhm.gov.in/images/pdf/programmes/RBSK/RBSK%202.0_Operational_Guidelines_2026_English.pdf](https://nhm.gov.in/images/pdf/programmes/RBSK/RBSK%202.0_Operational_Guidelines_2026_English.pdf)
+- Pradhan Mantri Garib Kalyan Anna Yojana · src_pmgkay · no accessible public body or links · [https://dfpd.gov.in/pradhan-mantri-garib-kalyan-anna-yojana/en](https://dfpd.gov.in/pradhan-mantri-garib-kalyan-anna-yojana/en)
+- One Nation One Ration Card · src_onorc · no accessible public body or links · [https://dfpd.gov.in/faqs/en](https://dfpd.gov.in/faqs/en)
+- Antyodaya Anna Yojana · src_aay · no accessible public body or links · [https://dfpd.gov.in/food-subsidy/en](https://dfpd.gov.in/food-subsidy/en)
+- Odisha State Food Security Scheme · src_or_sfss · robots.txt unavailable (SSLError) · [https://foodcommission.odisha.gov.in/faq/](https://foodcommission.odisha.gov.in/faq/)
+- Official food distribution FAQ covering NFSA entitlements and portability · src_food_nfsa_faq · no accessible public body or links · [https://dfpd.gov.in/faqs/en](https://dfpd.gov.in/faqs/en)
+- NFSA state services for Punjab · src_nfsa_region_pb · not available in offline cache · [https://nfsa.gov.in/State/PB](https://nfsa.gov.in/State/PB)
+- NFSA state services for Sikkim · src_nfsa_region_sk · not available in offline cache · [https://nfsa.gov.in/State/SK](https://nfsa.gov.in/State/SK)
+- NFSA state services for Tamil Nadu · src_nfsa_region_tn · not available in offline cache · [https://nfsa.gov.in/State/TN](https://nfsa.gov.in/State/TN)
+- NFSA state services for Telangana · src_nfsa_region_tg · not available in offline cache · [https://nfsa.gov.in/State/TG](https://nfsa.gov.in/State/TG)
+- NFSA state services for Tripura · src_nfsa_region_tr · not available in offline cache · [https://nfsa.gov.in/State/TR](https://nfsa.gov.in/State/TR)
+- NFSA state services for Uttarakhand · src_nfsa_region_uk · not available in offline cache · [https://nfsa.gov.in/State/UK](https://nfsa.gov.in/State/UK)
+- NFSA state services for West Bengal · src_nfsa_region_wb · not available in offline cache · [https://nfsa.gov.in/State/WB](https://nfsa.gov.in/State/WB)
+- PMAY Urban 2.0 · src_pmay_u · robots.txt unavailable (SSLError) · [https://www.pmaymis.gov.in/PMAYMIS2_2024/faq.html](https://www.pmaymis.gov.in/PMAYMIS2_2024/faq.html)
+- PM JANMAN housing · src_pm_janman_housing · no accessible public body or links · [https://tribal.gov.in/about/divisions/pm-janman](https://tribal.gov.in/about/divisions/pm-janman)
+- Odisha Antyodaya Gruha Yojana · src_or_antyodaya_gruha · robots.txt unavailable (ConnectionError) · [https://rh.odisha.gov.in/guidelines/Antyodaya_Gruha_Jojana_Guideline.pdf](https://rh.odisha.gov.in/guidelines/Antyodaya_Gruha_Jojana_Guideline.pdf)
+- Odisha Nirman Shramik Pucca Ghar · src_or_nirman_pucca · robots.txt unavailable (ConnectionError) · [https://rh.odisha.gov.in/aboutus.php](https://rh.odisha.gov.in/aboutus.php)
+- Operational PM JANMAN guidelines · src_janman_rules · HTTP 404 · [https://adiprasaran.tribal.gov.in/pm-janman01/janman_Download/PM-JANMAN-Operational%20Guidelines.pdf](https://adiprasaran.tribal.gov.in/pm-janman01/janman_Download/PM-JANMAN-Operational%20Guidelines.pdf)
+- Bonded labour rehabilitation · src_bonded_labour_rehab · no accessible public body or links · [https://www.labour.gov.in/ministry/our-division/details/child-bonded-and-women-labour-child-labour-kzN2QjMtQWa](https://www.labour.gov.in/ministry/our-division/details/child-bonded-and-women-labour-child-labour-kzN2QjMtQWa)
+- Official Shram Yogi Maandhan scheme notes · src_pmsym_rules · HTTP 404 · [https://labour.gov.in/sites/default/files/pmsym.pdf](https://labour.gov.in/sites/default/files/pmsym.pdf)
+- Jan Dhan bank account · src_pmjdy · robots.txt unavailable (SSLError) · [https://www.pmjdy.gov.in/scheme-detail.aspx](https://www.pmjdy.gov.in/scheme-detail.aspx)
+- Pradhan Mantri Jeevan Jyoti Bima Yojana · src_pmjjby · robots.txt unavailable (SSLError) · [https://www.jansuraksha.gov.in/hi-FORMS-PMJJBY.aspx](https://www.jansuraksha.gov.in/hi-FORMS-PMJJBY.aspx)
+- Atal Pension Yojana · src_apy · source host or URL is outside the approved intake policy · [https://pfrda.org.in/w/faqs/atal-pension-yojana](https://pfrda.org.in/w/faqs/atal-pension-yojana)
 
 ## Official excerpts
 
@@ -126,6 +183,21 @@
 - Per Drop More Crop revised operational guidelines 2023 · selected page extracts from [src_ag_pdm_rules](https://horticulture.bihar.gov.in/HORTMIS/PMKSY/Documents/Revised_PDMC_Operational_Guidelines2023.pdf)
 - Per Drop More Crop historical guidelines · selected page extracts from [src_ag_pdm_prior](https://pmksy.gov.in/microirrigation/Archive/Revised%20PDMC%20GL%202021.pdf)
 - Uttarakhand Academy of Administration land measurement example · selected page extracts from [src_ag_units_uttarakhand](https://uaoa.gov.in/sites/default/files/2025-09/Revenue%20Records%20and%20Arrangement%20of%20Holdings.pdf)
+- Odisha Sweekruti · selected page extracts from [src_or_sweekruti](https://ssepd.odisha.gov.in/sites/default/files/2026-02/SWEEKRUTI%20GAZETTE%20NOTIFICATION_0.pdf)
+- Ministry operational NSAP guidelines, October 2014 official mirror · selected page extracts from [src_nsap_welfare_manual](https://dsw.nagaland.gov.in/wp-content/uploads/2015/11/nsap_guidelines_oct2014.pdf)
+- Ministry evaluation of national and state social assistance · selected page extracts from [src_wave1_official_18](https://www.dord.gov.in/static/uploads/2026/05/2caa23517623f55bf4bc5521b2d3da5e.pdf)
+- Central TB Division historical nutrition benefit circular · selected page extracts from [src_tb_poshan_guideline](https://tbcindia.mohfw.gov.in/wp-content/uploads/2023/05/6851513623Nutrition-support-DBT-Scheme-details.pdf)
+- Maternal health programme summary · selected page extracts from [src_wave1_official_07](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc202666885701.pdf)
+- Department food portability explainer · selected page extracts from [src_wave1_official_16](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10448_20261112_11530101.pdf)
+- Public distribution and ration reforms overview · selected page extracts from [src_wave1_official_17](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/oct/doc20251015667601.pdf)
+- PMAY Gramin · selected page extracts from [src_pmay_g](https://pmayg.dord.gov.in/netiayHome/Uploaded/Guidelines-English_Book_Final.pdf)
+- PMAY Urban 2.0 operational guidelines · selected page extracts from [src_pmay_urban_guidelines](https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf)
+- 2 Affordable Housing in Partnership - Standard Operating Procedure (April, 2026) Click Here · selected page extracts from [src_pmay_u_guidance_87cb32e2bb](https://pmay-urban.gov.in/uploads/guidelines/AHP-SOP.pdf)
+- 3 PMAY-U 2.0 Scheme Guidelines - Hindi (September, 2024) Click Here · selected page extracts from [src_pmay_u_guidance_4688b36547](https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2-Hindi.pdf)
+- Pradhan Mantri Shram Yogi Maandhan · selected page extracts from [src_pm_sym](https://www.labour.gov.in/static/uploads/2025/07/cdc13db52c1398b561576094a81b7b7d.pdf)
+- Odisha construction worker death and funeral assistance · selected page extracts from [src_or_worker_death_funeral](https://labourdirectorate.odisha.gov.in/sites/default/files/2022-03/OB%26OCWWB-Death%20%26%20Funeral%20Benefits%20Schemes.pdf)
+- DBT Mission bank seeding process · selected page extracts from [src_dbt_adhar_seeding](https://dbtbharat.gov.in/data/aadhaar-uidai/Aadhaar-seeding-process.pdf)
+- Atal Pension Yojana features and access · selected page extracts from [src_wave1_official_19](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/may/doc202558551701.pdf)
 
 ## Quote and catalog coverage
 
@@ -135,8 +207,17 @@
 - pm_kmy · age · operational: no verified verbatim match
 - pm_kmy · landholding_hectares · operational: no verified verbatim match
 - od_cm_kisan · residence_state · dated_baseline: no verified verbatim match
+- pmay_u · owns_pucca_house · operational: no verified verbatim match
+- eshram · age · operational: no verified verbatim match
 - od_madhu_babu_pension · monthly_assistance: conflict report awaits evidence on both sides
 - od_travel_concession: no accepted official source for catalog entry
+- smile: no accepted official source for catalog entry
+- br_old_age_pension: no accepted official source for catalog entry
+- or_gjay: no accepted official source for catalog entry
+- or_sfss: no accepted official source for catalog entry
+- or_antyodaya_gruha: no accepted official source for catalog entry
+- or_nirman_pucca: no accepted official source for catalog entry
+- bonded_labour_rehab: no accepted official source for catalog entry
 
 ## Duplicate originals
 

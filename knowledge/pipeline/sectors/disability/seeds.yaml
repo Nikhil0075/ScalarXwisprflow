@@ -1,0 +1,3419 @@
+[
+  {
+    "id": "src_adip_hi_guide",
+    "domain": "disability",
+    "schemes": [
+      "adip"
+    ],
+    "categories": [
+      "devices"
+    ],
+    "url": "https://adip.depwd.gov.in/files/ADIP_Hindi.pdf",
+    "title": "Official revised ADIP guidelines in Hindi",
+    "language": "hi",
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "alternate_of": "src_adip_guidelines_en"
+  },
+  {
+    "id": "src_adip_hi_html",
+    "domain": "disability",
+    "schemes": [
+      "adip"
+    ],
+    "categories": [
+      "devices"
+    ],
+    "url": "https://depwd.gov.in/adip-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE/",
+    "title": "DEPwD ADIP official Hindi explanation",
+    "language": "hi",
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "portal_page",
+    "alternate_of": "src_adip_scheme"
+  },
+  {
+    "id": "src_adip_hi_orders",
+    "domain": "disability",
+    "schemes": [
+      "adip"
+    ],
+    "categories": [
+      "devices"
+    ],
+    "url": "https://depwd.gov.in/%E0%A4%8F%E0%A4%A1%E0%A4%BF%E0%A4%AA/",
+    "title": "DEPwD ADIP Hindi guidance and official documents",
+    "language": "hi",
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "portal_page"
+  },
+  {
+    "id": "src_adip_faq_en",
+    "domain": "disability",
+    "schemes": [
+      "adip"
+    ],
+    "categories": [
+      "devices"
+    ],
+    "url": "https://www.adip.depwd.gov.in/files/FAQ_English.pdf",
+    "title": "ARJUN ADIP official FAQ",
+    "language": "en",
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline"
+  },
+  {
+    "id": "src_udid_faq_portal",
+    "domain": "disability",
+    "schemes": [
+      "udid"
+    ],
+    "categories": [
+      "certificate"
+    ],
+    "url": "https://swavlambancard.gov.in/faqs",
+    "title": "UDID application and certification FAQ",
+    "language": "en",
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "portal_page"
+  },
+  {
+    "id": "src_nsap_nagaland_oct_2014",
+    "domain": "disability",
+    "schemes": [
+      "pension"
+    ],
+    "categories": [
+      "pension"
+    ],
+    "url": "https://dsw.nagaland.gov.in/wp-content/uploads/2015/11/nsap_guidelines_oct2014.pdf",
+    "title": "National Social Assistance Programme October 2014 guidelines, official Nagaland copy",
+    "language": "en",
+    "priority": "P0",
+    "publisher": "dsw.nagaland.gov.in",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "alternate_of": "src_nsap_guidelines"
+  },
+  {
+    "id": "src_nsap_hindi_2022",
+    "domain": "disability",
+    "schemes": [
+      "pension"
+    ],
+    "categories": [
+      "pension"
+    ],
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1887438&lang=2&reg=48",
+    "title": "Official Hindi note on pension and NSAP eligibility",
+    "language": "hi",
+    "priority": "P0",
+    "publisher": "www.pib.gov.in",
+    "jurisdiction": "central",
+    "doc_type": "portal_page"
+  },
+  {
+    "id": "src_adip_hindi_pib_overview",
+    "domain": "disability",
+    "schemes": [
+      "adip"
+    ],
+    "categories": [
+      "devices"
+    ],
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/sep/doc2024930405901.pdf",
+    "title": "Official Hindi overview of disability support schemes and ADIP",
+    "language": "hi",
+    "priority": "P0",
+    "publisher": "static.pib.gov.in",
+    "jurisdiction": "central",
+    "doc_type": "guideline"
+  },
+  {
+    "id": "src_adip_hindi_pib_latest",
+    "domain": "disability",
+    "schemes": [
+      "adip"
+    ],
+    "categories": [
+      "devices"
+    ],
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc2025122714001.pdf",
+    "title": "PIB Hindi explanation of assistive devices and ALIMCO",
+    "language": "hi",
+    "priority": "P0",
+    "publisher": "static.pib.gov.in",
+    "jurisdiction": "central",
+    "doc_type": "guideline"
+  },
+  {
+    "id": "src_disability_od_nayagarh",
+    "domain": "disability",
+    "schemes": [],
+    "categories": [
+      "education"
+    ],
+    "url": "https://nayagarh.odisha.gov.in/or/departments/saikasaa",
+    "title": "Nayagarh education department information in Odia",
+    "language": "or",
+    "priority": "P1",
+    "publisher": "nayagarh.odisha.gov.in",
+    "jurisdiction": "odisha",
+    "doc_type": "portal_page"
+  },
+  {
+    "id": "src_pm_kmy_disability_provision",
+    "domain": "disability",
+    "schemes": [
+      "pm_kmy"
+    ],
+    "categories": [
+      "pension",
+      "legal_rights"
+    ],
+    "url": "https://www.manage.gov.in/fpoacademy/CGSchemes/PM%20Kisan%20Man%20dhan%20Yojana.pdf",
+    "title": "PM-KMY provision for a subscriber who becomes permanently disabled",
+    "language": "en",
+    "priority": "P0",
+    "publisher": "www.manage.gov.in",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "only_matching_blocks": "permanently disabled|unable to continue to contribute"
+  },
+  {
+    "id": "src_yavatmal_disabled_farm",
+    "domain": "disability",
+    "schemes": [
+      "mh_disabled_farm_support"
+    ],
+    "categories": [
+      "financial_aid"
+    ],
+    "url": "https://zpyavatmal.gov.in/en/scheme/social-welfare/",
+    "title": "Yavatmal agricultural implements for farmers with disabilities",
+    "language": "en",
+    "priority": "P1",
+    "publisher": "zpyavatmal.gov.in",
+    "jurisdiction": "central",
+    "doc_type": "portal_page",
+    "only_matching_blocks": "Agricultural implements.*power weeder|disabled farmers"
+  },
+  {
+    "id": "src_od_pension_cm_quota",
+    "url": "https://cm.odisha.gov.in/index.php/or/latest-news/madhaubaabau-paenasana-yaojanaarae-aitaihaasaika-padakasaepa-kaotaa-bayabasathaara",
+    "title": "Odisha Chief Minister Odia announcement on pension access and payment",
+    "domain": "disability",
+    "schemes": [
+      "od_madhu_babu_pension"
+    ],
+    "categories": [
+      "pension"
+    ],
+    "language": "or",
+    "priority": "P0",
+    "jurisdiction": "odisha",
+    "doc_type": "portal_page",
+    "publisher": "cm.odisha.gov.in",
+    "policy_state": "dated_source"
+  },
+  {
+    "id": "src_od_pension_angul",
+    "url": "https://angul.odisha.gov.in/or/more/servicesmadhau-baabau-paenasana-yaojanaa-emabaipai-waai",
+    "title": "Angul District Odia guide to Madhu Babu Pension Yojana",
+    "domain": "disability",
+    "schemes": [
+      "od_madhu_babu_pension"
+    ],
+    "categories": [
+      "pension"
+    ],
+    "language": "or",
+    "priority": "P0",
+    "jurisdiction": "odisha",
+    "doc_type": "portal_page",
+    "publisher": "angul.odisha.gov.in"
+  },
+  {
+    "id": "src_adip_odia_pib_camp",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1604821&lang=2&reg=48",
+    "title": "PIB Bhubaneswar Odia report on assistive device distribution",
+    "domain": "disability",
+    "schemes": [
+      "adip"
+    ],
+    "categories": [
+      "devices"
+    ],
+    "language": "or",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "doc_type": "portal_page",
+    "publisher": "www.pib.gov.in",
+    "policy_state": "historical"
+  },
+  {
+    "id": "src_nsap_cabinet_odia",
+    "url": "https://www.pmindia.gov.in/ory/news_updates/%E0%AC%95%E0%AD%87%E0%AC%A8%E0%AD%8D%E0%AC%A6%E0%AD%8D%E0%AC%B0-%E0%AC%95%E0%AD%8D%E0%AD%9F%E0%AC%BE%E0%AC%AC%E0%AC%BF%E0%AC%A8%E0%AD%87%E0%AC%9F%E0%AD%8D-%E0%AC%A8%E0%AC%BF%E0%AC%B7%E0%AD%8D/?comment=disable",
+    "title": "Prime Minister's Office Odia NSAP Cabinet approval",
+    "language": "or",
+    "domain": "disability",
+    "schemes": [
+      "pension"
+    ],
+    "categories": [
+      "pension"
+    ],
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "www.pmindia.gov.in",
+    "alternate_of": "src_nsap_cabinet_full",
+    "policy_state": "approved_pending_implementation"
+  },
+  {
+    "id": "src_nsap_cabinet_odia_pib",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323552&lang=2&reg=48",
+    "title": "Press Information Bureau Odia NSAP Cabinet approval",
+    "language": "or",
+    "domain": "disability",
+    "schemes": [
+      "pension"
+    ],
+    "categories": [
+      "pension"
+    ],
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "Press Information Bureau",
+    "alternate_of": "src_nsap_cabinet_full",
+    "policy_state": "approved_pending_implementation"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "portal_page",
+    "language": "en",
+    "categories": [
+      "certificate"
+    ],
+    "schemes": [
+      "udid"
+    ],
+    "id": "src_udid_portal",
+    "url": "https://swavlambancard.gov.in/",
+    "title": "UDID application portal",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "portal_page",
+    "language": "en",
+    "categories": [
+      "certificate"
+    ],
+    "schemes": [
+      "udid"
+    ],
+    "id": "src_udid_scheme",
+    "url": "https://depwd.gov.in/en/udid-scheme/",
+    "title": "UDID scheme overview",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "faq",
+    "language": "en",
+    "categories": [
+      "certificate"
+    ],
+    "schemes": [
+      "udid"
+    ],
+    "id": "src_udid_faq",
+    "url": "https://depwd.gov.in/en/unique-disability-id-udid/",
+    "title": "UDID project and official procedures",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "portal_page",
+    "language": "en",
+    "categories": [
+      "certificate"
+    ],
+    "schemes": [
+      "udid"
+    ],
+    "id": "src_udid_depwd",
+    "url": "https://depwd.gov.in/en/document-category/udid/",
+    "title": "UDID official notices and procedures",
+    "discover": "(?=.*\\.pdf|.*View)(?!.*Data Sharing|.*Implementation agency|.*financial support)(?:assessment|rejection|rejected applications|e-KYC|Self-Service|appeal|renewal|below 40|disability (?:certificate|certification)|UDID card)",
+    "limit": 23,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "portal_page",
+    "language": "hi",
+    "categories": [
+      "certificate"
+    ],
+    "schemes": [
+      "udid"
+    ],
+    "id": "src_udid_depwd_hi",
+    "url": "https://depwd.gov.in/hi/document-category/udid-hi/",
+    "title": "UDID official Hindi notices",
+    "discover": "अधिसूचित|दिव्यांगता|प्रक्रिया|अस्वीकृति|प्रमाण पत्र",
+    "limit": 15,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "portal_page",
+    "language": "en",
+    "categories": [
+      "devices"
+    ],
+    "schemes": [
+      "adip"
+    ],
+    "id": "src_adip_scheme",
+    "url": "https://depwd.gov.in/en/adip-scheme/",
+    "title": "ADIP scheme overview",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "portal_page",
+    "language": "en",
+    "categories": [
+      "devices"
+    ],
+    "schemes": [
+      "adip"
+    ],
+    "id": "src_adip_notices",
+    "url": "https://depwd.gov.in/en/adip/",
+    "title": "ADIP orders and device lists",
+    "discover": "Accessible Version|Comprehensive List|Revised Scheme|Children with Special Needs|Device",
+    "limit": 13,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "portal_page",
+    "language": "en",
+    "categories": [
+      "devices"
+    ],
+    "schemes": [
+      "adip"
+    ],
+    "id": "src_adip_portal",
+    "url": "https://adip.depwd.gov.in/",
+    "title": "ARJUN application portal",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "portal_page",
+    "language": "en",
+    "categories": [
+      "devices"
+    ],
+    "schemes": [
+      "adip"
+    ],
+    "id": "src_adip_downloads",
+    "url": "https://adip.depwd.gov.in/downloads",
+    "title": "ARJUN applicant manuals and downloads",
+    "discover": "\\.pdf",
+    "limit": 16,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "devices"
+    ],
+    "schemes": [
+      "adip"
+    ],
+    "id": "src_adip_guidelines_en",
+    "url": "https://adip.depwd.gov.in/files/ADIP_English.pdf",
+    "title": "Revised ADIP guidelines",
+    "pdf": true,
+    "issue_date": "2024-09-26",
+    "effective_date": "2024-09-26",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "ALIMCO",
+    "jurisdiction": "central",
+    "doc_type": "catalog_page",
+    "language": "en",
+    "categories": [
+      "devices"
+    ],
+    "schemes": [
+      "adip"
+    ],
+    "id": "src_alimco_products",
+    "url": "https://alimco.in/ProductsDivyang",
+    "title": "ALIMCO assistive product range",
+    "visual_resources": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "ALIMCO",
+    "jurisdiction": "central",
+    "doc_type": "catalog_page",
+    "language": "en",
+    "categories": [
+      "devices"
+    ],
+    "schemes": [
+      "adip"
+    ],
+    "id": "src_alimco_product_list",
+    "url": "https://alimco.in/content/862_1_Product%20List",
+    "title": "ALIMCO product catalogue",
+    "discover": "\\.pdf",
+    "visual_resources": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "ALIMCO",
+    "jurisdiction": "central",
+    "doc_type": "faq",
+    "language": "en",
+    "categories": [
+      "devices"
+    ],
+    "schemes": [
+      "adip"
+    ],
+    "id": "src_alimco_faq",
+    "url": "https://alimco.in/content/5231_1_FAQ",
+    "title": "ALIMCO frequently asked questions",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "Ministry of Rural Development",
+    "jurisdiction": "central",
+    "doc_type": "portal_page",
+    "language": "en",
+    "categories": [
+      "pension"
+    ],
+    "schemes": [
+      "pension"
+    ],
+    "id": "src_nsap_portal",
+    "url": "https://nsap.nic.in/",
+    "title": "NSAP public programme portal",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "Ministry of Rural Development",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "pension"
+    ],
+    "schemes": [
+      "pension"
+    ],
+    "id": "src_nsap_guidelines",
+    "url": "https://rural.gov.in/sites/default/files/NSAP_Guidelines_English.pdf",
+    "title": "National Social Assistance Programme guidelines",
+    "pdf": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "Ministry of Rural Development",
+    "jurisdiction": "central",
+    "doc_type": "catalog_page",
+    "language": "en",
+    "categories": [
+      "pension"
+    ],
+    "schemes": [
+      "pension"
+    ],
+    "id": "src_nsap_directory",
+    "url": "https://nsapdemo.nic.in/circular.do?method=showguidlines",
+    "title": "NSAP circular archive",
+    "discover": "DISABILITY PENSION SCHEME|(?:NSAP|Social Assistance).*(?:guidelines|Hindi)|Guidelines.*(?:Hindi|हिंदी)",
+    "limit": 10,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "PIB",
+    "jurisdiction": "central",
+    "doc_type": "press_release",
+    "language": "en",
+    "categories": [
+      "pension"
+    ],
+    "schemes": [
+      "pension"
+    ],
+    "id": "src_nsap_approval",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323264&lang=1&reg=48",
+    "title": "Cabinet approval to continue NSAP and revise disability pension",
+    "issue_date": "2026-10-14",
+    "policy_state": "approved_pending_implementation",
+    "visual_resources": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "PIB",
+    "jurisdiction": "central",
+    "doc_type": "press_release",
+    "language": "en",
+    "categories": [
+      "pension"
+    ],
+    "schemes": [
+      "pension"
+    ],
+    "id": "src_nsap_pib",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2326529&lang=1&reg=3",
+    "title": "Disability pension revision and implementation",
+    "issue_date": "2026-10-22",
+    "policy_state": "approved_pending_implementation",
+    "visual_resources": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "PIB",
+    "jurisdiction": "central",
+    "doc_type": "press_release",
+    "language": "hi",
+    "categories": [
+      "pension"
+    ],
+    "schemes": [
+      "pension"
+    ],
+    "id": "src_nsap_pib_hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2326529&lang=2&reg=3",
+    "title": "Disability pension revision and implementation in Hindi",
+    "issue_date": "2026-10-22",
+    "policy_state": "approved_pending_implementation",
+    "visual_resources": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "PIB",
+    "jurisdiction": "central",
+    "doc_type": "press_release",
+    "language": "hi",
+    "categories": [
+      "pension"
+    ],
+    "schemes": [
+      "pension"
+    ],
+    "id": "src_nsap_approval_hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323264&lang=2&reg=3",
+    "title": "Cabinet approval to continue NSAP in Hindi",
+    "issue_date": "2026-10-14",
+    "policy_state": "approved_pending_implementation",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "PIB",
+    "jurisdiction": "central",
+    "doc_type": "press_release",
+    "language": "en",
+    "categories": [
+      "pension"
+    ],
+    "schemes": [
+      "pension"
+    ],
+    "id": "src_nsap_nov_note",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10400_20261106_19520601.pdf",
+    "title": "PIB November 2026 note on social assistance pensions",
+    "pdf": true,
+    "policy_state": "approved_pending_implementation",
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Odisha SSEPD",
+    "jurisdiction": "odisha",
+    "doc_type": "portal_page",
+    "language": "en",
+    "categories": [
+      "pension"
+    ],
+    "schemes": [
+      "pension"
+    ],
+    "id": "src_nsap_od_context",
+    "url": "https://ssepd.odisha.gov.in/en/guidelines",
+    "title": "Odisha SSEPD guidelines index including NSAP",
+    "discover": "Guidelines on National Social Assistance Programme",
+    "limit": 2,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "portal_page",
+    "language": "en",
+    "categories": [
+      "education"
+    ],
+    "schemes": [
+      "pre_matric",
+      "post_matric"
+    ],
+    "id": "src_scholarship_list",
+    "url": "https://depwd.gov.in/en/scholarship/",
+    "title": "DEPwD disability scholarships overview and orders",
+    "discover": "Revised guidelines|Revision of the existing guidelines|Pre.Matric.*Post.Matric|Aadhaar.*Scholarship|UDID.*Scholarship|Applications are invited|Opening of.*Portal",
+    "limit": 15,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "education"
+    ],
+    "schemes": [
+      "pre_matric",
+      "post_matric"
+    ],
+    "id": "src_scholarship_2023",
+    "url": "https://divyangjan.depwd.gov.in/upload/uploadfiles/files/Scholarship%20Scheme%20Guidelines%202023-24.pdf",
+    "title": "Scholarship scheme umbrella guidelines 2023",
+    "pdf": true,
+    "effective_date": "2023-04-01",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "portal_page",
+    "language": "en",
+    "categories": [
+      "education"
+    ],
+    "schemes": [
+      "pre_matric",
+      "post_matric"
+    ],
+    "id": "src_scholarship_revision_2024",
+    "url": "https://depwd.gov.in/en/revision-of-the-existing-guidelines-of-the-scheme-of-scholarship-for-students-with-disabilities/",
+    "title": "Revision of disability scholarship guidelines",
+    "issue_date": "2024-09-26",
+    "discover": "\\.pdf|Revision of the existing guidelines",
+    "limit": 3,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "portal_page",
+    "language": "en",
+    "categories": [
+      "education"
+    ],
+    "schemes": [
+      "pre_matric"
+    ],
+    "id": "src_pre_matric",
+    "url": "https://depwd.gov.in/en/scholership-schemes-pre-matric/",
+    "title": "DEPwD pre-matric scholarship",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "portal_page",
+    "language": "en",
+    "categories": [
+      "education"
+    ],
+    "schemes": [
+      "post_matric"
+    ],
+    "id": "src_post_matric",
+    "url": "https://depwd.gov.in/en/scholarship-post-matric/",
+    "title": "DEPwD post-matric scholarship",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "National Scholarship Portal",
+    "jurisdiction": "central",
+    "doc_type": "portal_page",
+    "language": "en",
+    "categories": [
+      "education"
+    ],
+    "schemes": [
+      "pre_matric",
+      "post_matric"
+    ],
+    "id": "src_scholarship_nsp",
+    "url": "https://scholarships.gov.in/",
+    "title": "National Scholarship Portal",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "National Scholarship Portal",
+    "jurisdiction": "central",
+    "doc_type": "catalog_page",
+    "language": "en",
+    "categories": [
+      "education"
+    ],
+    "schemes": [
+      "pre_matric",
+      "post_matric"
+    ],
+    "id": "src_scholarship_nsp_list",
+    "url": "https://scholarships.gov.in/All-Scholarships.action",
+    "title": "National Scholarship Portal scheme listing",
+    "narrow_tables": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "National Scholarship Portal",
+    "jurisdiction": "central",
+    "doc_type": "portal_page",
+    "language": "en",
+    "categories": [
+      "education"
+    ],
+    "schemes": [
+      "pre_matric",
+      "post_matric"
+    ],
+    "id": "src_scholarship_nsp_news",
+    "url": "https://scholarships.gov.in/fresh1819/ViewMoreAnnouncement",
+    "title": "National Scholarship Portal notices",
+    "narrow_tables": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "portal_page",
+    "language": "en",
+    "categories": [
+      "education"
+    ],
+    "schemes": [
+      "pre_matric",
+      "post_matric"
+    ],
+    "id": "src_scholarship_nsp_registration",
+    "url": "https://depwd.gov.in/en/national-scholarship-portal-is-now-open-for-students/",
+    "title": "DEPwD disability scholarship registration notice",
+    "issue_date": "2025-06-26",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "portal_page",
+    "language": "en",
+    "categories": [
+      "education"
+    ],
+    "schemes": [
+      "pre_matric",
+      "post_matric"
+    ],
+    "id": "src_scholarship_depwd_old",
+    "url": "https://depwd.gov.in/en/the-national-scholarship-portal-will-be-open-from-1st-june-2024-for-the-academic-year-2024-25/",
+    "title": "DEPwD historical 2024–25 registration notice",
+    "policy_state": "historical",
+    "domain": "disability"
+  },
+  {
+    "priority": "P1",
+    "publisher": "Government of India",
+    "jurisdiction": "central",
+    "doc_type": "act",
+    "language": "en",
+    "categories": [
+      "legal_rights",
+      "accessibility"
+    ],
+    "schemes": [],
+    "id": "src_rpwd_act",
+    "url": "https://upload.indiacode.nic.in/showfile?actid=AC_DL_64_796_00001_201649_1547618167086&filename=a2016-49_act.pdf&type=actfile",
+    "title": "RPwD Act 2016 and Schedule",
+    "pdf": true,
+    "issue_date": "2016-12-27",
+    "domain": "disability"
+  },
+  {
+    "priority": "P1",
+    "publisher": "Government of India",
+    "jurisdiction": "central",
+    "doc_type": "portal_page",
+    "language": "en",
+    "categories": [
+      "legal_rights",
+      "accessibility"
+    ],
+    "schemes": [],
+    "id": "src_rpwd_india_code",
+    "url": "https://www.indiacode.nic.in/handle/123456789/2155?locale=en",
+    "title": "India Code RPwD Act and section index",
+    "domain": "disability"
+  },
+  {
+    "priority": "P1",
+    "publisher": "Government of India",
+    "jurisdiction": "central",
+    "doc_type": "portal_page",
+    "language": "en",
+    "categories": [
+      "legal_rights",
+      "accessibility"
+    ],
+    "schemes": [],
+    "id": "src_rpwd_rules",
+    "url": "https://depwd.gov.in/en/rules-regulations/",
+    "title": "DEPwD Rules and Regulations",
+    "discover": "(Rights of Persons with Disabilities|RPwD).*(Rules, 2017|Amendment|Hindi|हिंदी)",
+    "limit": 14,
+    "domain": "disability"
+  },
+  {
+    "priority": "P1",
+    "publisher": "Government of India",
+    "jurisdiction": "central",
+    "doc_type": "rules",
+    "language": "en",
+    "categories": [
+      "legal_rights",
+      "accessibility"
+    ],
+    "schemes": [],
+    "id": "src_rpwd_rules_2024",
+    "url": "https://depwd.gov.in/en/the-rights-of-persons-with-disabilities-amendment-rules-2024/",
+    "title": "RPwD Amendment Rules 2024",
+    "discover": "\\.pdf",
+    "limit": 3,
+    "domain": "disability"
+  },
+  {
+    "priority": "P1",
+    "publisher": "Government of India",
+    "jurisdiction": "central",
+    "doc_type": "gazette",
+    "language": "en",
+    "categories": [
+      "legal_rights",
+      "accessibility"
+    ],
+    "schemes": [],
+    "id": "src_rpwd_rules_2023",
+    "url": "https://divyangjan.depwd.gov.in/content/upload/uploadfiles/Annex_2.pdf",
+    "title": "RPwD Rules amendment Gazette notification",
+    "pdf": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Odisha Government Gazette",
+    "jurisdiction": "odisha",
+    "doc_type": "rules",
+    "language": "en",
+    "categories": [
+      "legal_rights",
+      "grievance"
+    ],
+    "schemes": [],
+    "id": "src_od_rpwd",
+    "url": "https://ssepd.odisha.gov.in/sites/default/files/2022-05/146_1.pdf",
+    "title": "Odisha RPwD Rules and State Commissioner procedure",
+    "pdf": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P1",
+    "publisher": "CCPD",
+    "jurisdiction": "central",
+    "doc_type": "faq",
+    "language": "en",
+    "categories": [
+      "grievance"
+    ],
+    "schemes": [],
+    "id": "src_ccpd_faq",
+    "url": "https://ccpd.nic.in/faqs/",
+    "title": "Chief Commissioner complaint FAQ",
+    "domain": "disability"
+  },
+  {
+    "priority": "P1",
+    "publisher": "CCPD",
+    "jurisdiction": "central",
+    "doc_type": "portal_page",
+    "language": "en",
+    "categories": [
+      "grievance"
+    ],
+    "schemes": [],
+    "id": "src_ccpd_portal",
+    "url": "https://ccpd.nic.in/",
+    "title": "Chief Commissioner official portal",
+    "discover": "lodg.*complaint|guidelines.*complaint|complaint.*(?:form|file)|online.*complaint",
+    "limit": 7,
+    "domain": "disability"
+  },
+  {
+    "priority": "P1",
+    "publisher": "CCPD",
+    "jurisdiction": "central",
+    "doc_type": "faq",
+    "language": "en",
+    "categories": [
+      "grievance"
+    ],
+    "schemes": [],
+    "id": "src_ccpd_complaints",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2026/03/20260318937437154.pdf",
+    "title": "Chief Commissioner types of complaints and filing guide",
+    "pdf": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P1",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "faq",
+    "language": "en",
+    "categories": [
+      "grievance"
+    ],
+    "schemes": [],
+    "id": "src_depwd_grievance",
+    "url": "https://depwd.gov.in/en/public-grievance/",
+    "title": "DEPwD and CPGRAMS grievance channels",
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Sambalpur District Administration",
+    "jurisdiction": "odisha",
+    "doc_type": "faq",
+    "language": "en",
+    "categories": [
+      "grievance"
+    ],
+    "schemes": [],
+    "id": "src_od_complaint",
+    "url": "https://sambalpur.odisha.gov.in/en/more/serviceshow-file-complain-disability-commission-0",
+    "title": "Odisha Disability Commission complaint service",
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Odisha SSEPD",
+    "jurisdiction": "odisha",
+    "doc_type": "portal_page",
+    "language": "en",
+    "categories": [
+      "general"
+    ],
+    "schemes": [],
+    "id": "src_od_ssepd",
+    "url": "https://ssepd.odisha.gov.in/en",
+    "title": "SSEPD Odisha home",
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Odisha SSEPD",
+    "jurisdiction": "odisha",
+    "doc_type": "portal_page",
+    "language": "or",
+    "categories": [
+      "general"
+    ],
+    "schemes": [],
+    "id": "src_od_ssepd_or",
+    "url": "https://ssepd.odisha.gov.in/or",
+    "title": "SSEPD Odisha Odia home",
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Odisha SSEPD",
+    "jurisdiction": "odisha",
+    "doc_type": "portal_page",
+    "language": "en",
+    "categories": [
+      "general"
+    ],
+    "schemes": [],
+    "id": "src_od_about",
+    "url": "https://ssepd.odisha.gov.in/en/about-us/about-department",
+    "title": "Odisha department structure and office types",
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Odisha SSEPD",
+    "jurisdiction": "odisha",
+    "doc_type": "portal_page",
+    "language": "en",
+    "categories": [
+      "general"
+    ],
+    "schemes": [],
+    "id": "src_od_services",
+    "url": "https://ssepd.odisha.gov.in/en/ssedp-beneficiary-services",
+    "title": "SSEPD beneficiary service links",
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Odisha SSEPD",
+    "jurisdiction": "odisha",
+    "doc_type": "portal_page",
+    "language": "en",
+    "categories": [
+      "general"
+    ],
+    "schemes": [],
+    "id": "src_od_apply",
+    "url": "https://ssepd.odisha.gov.in/en/ssedpdepartmenthometabconten/apply-services",
+    "title": "SSEPD applications and tracking",
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Odisha SSEPD",
+    "jurisdiction": "odisha",
+    "doc_type": "portal_page",
+    "language": "en",
+    "categories": [
+      "general"
+    ],
+    "schemes": [],
+    "id": "src_od_guidelines",
+    "url": "https://ssepd.odisha.gov.in/en/guidelines",
+    "title": "SSEPD official disability scheme guidelines",
+    "discover": "Disability Sector|Guidelines On Banishree|Guidelines On Bhima Bhoi|Guidelines On Marriage Incentives|Guidelines On Special School|Guidelines On Free Laptop|Skills? Development Training For Pwds|State Commissioner|Rehabilitation|Transport Concession",
+    "limit": 15,
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Odisha SSEPD",
+    "jurisdiction": "odisha",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "pension"
+    ],
+    "schemes": [
+      "od_madhu_babu_pension"
+    ],
+    "id": "src_od_madhu_current",
+    "url": "https://ssepd.odisha.gov.in/sites/default/files/2026-03/18%20GUIDELINES%20ON%20MADHU%20BABU%20PENSION%20YOJNA%20%28MBPY%29_0.pdf",
+    "title": "Madhu Babu Pension guidelines and resolutions",
+    "pdf": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Odisha SSEPD",
+    "jurisdiction": "odisha",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "pension"
+    ],
+    "schemes": [
+      "od_madhu_babu_pension"
+    ],
+    "id": "src_od_madhu_rules",
+    "url": "https://ssepd.odisha.gov.in/sites/default/files/2024-04/GUIDELINE%20ON%20MADHU%20BABU%20PENSION%20YOJANA%20%28MBPY%29.pdf",
+    "title": "Madhu Babu Pension original rules",
+    "pdf": true,
+    "issue_date": "2008-01-04",
+    "policy_state": "historical",
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Odisha SSEPD",
+    "jurisdiction": "odisha",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "pension"
+    ],
+    "schemes": [
+      "od_madhu_babu_pension"
+    ],
+    "id": "src_od_madhu_amend",
+    "url": "https://ssepd.odisha.gov.in/sites/default/files/2024-01/GUIDELINE%20ON%20MADHU%20BABU%20PENSION%20YOJANA%20%28MBPY%29.pdf",
+    "title": "Madhu Babu Pension revisions to disability criteria",
+    "pdf": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Odisha SSEPD",
+    "jurisdiction": "odisha",
+    "doc_type": "portal_page",
+    "language": "en",
+    "categories": [
+      "pension"
+    ],
+    "schemes": [
+      "od_madhu_babu_pension"
+    ],
+    "id": "src_od_madhu_web",
+    "url": "https://ssepd.odisha.gov.in/index.php/en/schemes-programmes/schemes/madhu-babu-pension-yojna-mbpy",
+    "title": "Madhu Babu Pension scheme page",
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Odisha SSEPD",
+    "jurisdiction": "odisha",
+    "doc_type": "portal_page",
+    "language": "or",
+    "categories": [
+      "pension"
+    ],
+    "schemes": [
+      "od_madhu_babu_pension"
+    ],
+    "id": "src_od_madhu_or",
+    "url": "https://ssepd.odisha.gov.in/or/schemes-programmes/schemes/madhau-baabau-paenasana-yaojanaa",
+    "title": "Madhu Babu Pension Odia portal version",
+    "policy_state": "historical",
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Odisha SSEPD",
+    "jurisdiction": "odisha",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "education"
+    ],
+    "schemes": [
+      "od_banishree"
+    ],
+    "id": "src_od_banishree_resolution",
+    "url": "https://ssepd.odisha.gov.in/sites/default/files/2022-05/8841%20Resolution%20on%20Banishree.pdf",
+    "title": "Banishree scholarship amendment and application form",
+    "pdf": true,
+    "issue_date": "2018-11-28",
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Odisha SSEPD",
+    "jurisdiction": "odisha",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "devices",
+      "certificate"
+    ],
+    "schemes": [
+      "od_bhima_bhoi"
+    ],
+    "id": "src_od_bbsa",
+    "url": "https://ssepd.odisha.gov.in/sites/default/files/2024-01/GUIDELINES%20ON%20BHIMA%20BHOI%20BHINNAKSHYAMA%20SAMARTHYA%20ABHIYAN%20%28BBSA%29%20Revised%20as%20on%2001%2004%202018.pdf",
+    "title": "Bhima Bhoi programme guidelines and blank forms",
+    "pdf": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Odisha SSEPD",
+    "jurisdiction": "odisha",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "financial_aid"
+    ],
+    "schemes": [
+      "od_marriage_incentive"
+    ],
+    "id": "src_od_marriage_current",
+    "url": "https://ssepd.odisha.gov.in/sites/default/files/2025-08/2nd%20Revised%20Guideline%20Marriage%20Incentive%20between%20PwD%20and%20other%20person%207727%2014%207%2025.pdf",
+    "title": "Odisha marriage incentive second revised guidelines",
+    "pdf": true,
+    "issue_date": "2025-07-14",
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Odisha SSEPD",
+    "jurisdiction": "odisha",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "financial_aid"
+    ],
+    "schemes": [
+      "od_marriage_incentive"
+    ],
+    "id": "src_od_marriage_2021",
+    "url": "https://ssepd.odisha.gov.in/sites/default/files/2024-04/GUIDELINE%20ON%20MARRIAGE%20INCENTIVE.pdf",
+    "title": "Odisha marriage incentive earlier guidelines",
+    "pdf": true,
+    "issue_date": "2021-02-22",
+    "policy_state": "historical",
+    "superseded_by": "src_od_marriage_current",
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Odisha SSEPD",
+    "jurisdiction": "odisha",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "travel"
+    ],
+    "schemes": [
+      "od_travel_concession"
+    ],
+    "id": "src_od_schemes_2016",
+    "url": "https://ssepd.odisha.gov.in/sites/default/files/2024-01/SSEPD%20SCHEME%20AT%20A%20GLANCE%202016%2017.pdf",
+    "title": "Odisha historical scheme booklet including transport concessions",
+    "pdf": true,
+    "policy_state": "historical",
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Odisha SSEPD",
+    "jurisdiction": "odisha",
+    "doc_type": "portal_page",
+    "language": "en",
+    "categories": [
+      "general"
+    ],
+    "schemes": [],
+    "id": "src_od_rti_districts",
+    "url": "https://rtiodisha.gov.in/Departments/84",
+    "title": "Odisha public-authority directory for SSEPD offices",
+    "office_directory": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Odisha SSEPD",
+    "jurisdiction": "odisha",
+    "doc_type": "portal_page",
+    "language": "en",
+    "categories": [
+      "general"
+    ],
+    "schemes": [],
+    "id": "src_od_sambalpur_bus",
+    "url": "https://sambalpur.odisha.gov.in/en",
+    "title": "Sambalpur district administration",
+    "index_only": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P3",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "catalog_page",
+    "language": "en",
+    "categories": [
+      "health"
+    ],
+    "schemes": [
+      "ddrs"
+    ],
+    "id": "src_ddrs",
+    "url": "https://depwd.gov.in/en/ddrs/",
+    "title": "Deendayal Divyangjan Rehabilitation Scheme",
+    "domain": "disability"
+  },
+  {
+    "priority": "P3",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "catalog_page",
+    "language": "en",
+    "categories": [
+      "accessibility"
+    ],
+    "schemes": [
+      "sipda"
+    ],
+    "id": "src_sipda",
+    "url": "https://depwd.gov.in/en/sipda/",
+    "title": "Scheme for Implementation of the RPwD Act",
+    "domain": "disability"
+  },
+  {
+    "priority": "P3",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "catalog_page",
+    "language": "en",
+    "categories": [
+      "education"
+    ],
+    "schemes": [
+      "top_class",
+      "national_fellowship"
+    ],
+    "id": "src_top_class_fellowship",
+    "url": "https://depwd.gov.in/en/scholarship-top-class-fellowship/",
+    "title": "Top Class Education and Fellowship",
+    "domain": "disability"
+  },
+  {
+    "priority": "P3",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "catalog_page",
+    "language": "en",
+    "categories": [
+      "financial_aid"
+    ],
+    "schemes": [
+      "ndfdc_loans"
+    ],
+    "id": "src_ndfdc",
+    "url": "https://depwd.gov.in/en/organization/national-divyangjan-finance-and-development-corporation/",
+    "title": "NDFDC concessional financial assistance",
+    "domain": "disability"
+  },
+  {
+    "priority": "P3",
+    "publisher": "Indian Railways",
+    "jurisdiction": "central",
+    "doc_type": "catalog_page",
+    "language": "en",
+    "categories": [
+      "travel"
+    ],
+    "schemes": [
+      "railway_concession"
+    ],
+    "id": "src_railway_concession",
+    "url": "https://scr.indianrailways.gov.in/ministry/our-division/preview/1655",
+    "title": "South Central Railway disability concession card",
+    "domain": "disability"
+  },
+  {
+    "priority": "P3",
+    "publisher": "Indian Railways",
+    "jurisdiction": "central",
+    "doc_type": "catalog_page",
+    "language": "en",
+    "categories": [
+      "travel"
+    ],
+    "schemes": [
+      "railway_concession"
+    ],
+    "id": "src_railway_portal",
+    "url": "https://divyangjanid.indianrail.gov.in/",
+    "title": "Indian Railways Divyangjan ID portal",
+    "domain": "disability"
+  },
+  {
+    "priority": "P3",
+    "publisher": "National Trust",
+    "jurisdiction": "central",
+    "doc_type": "catalog_page",
+    "language": "en",
+    "categories": [
+      "health"
+    ],
+    "schemes": [
+      "niramaya"
+    ],
+    "id": "src_niramaya",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3300891a62162b960cf02ce3827bb363c/uploads/2025/12/202512191727137408.pdf",
+    "title": "National Trust Niramaya enrolment and renewal procedures",
+    "pdf": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P3",
+    "publisher": "ALIMCO",
+    "jurisdiction": "central",
+    "doc_type": "catalog_page",
+    "language": "en",
+    "categories": [
+      "devices"
+    ],
+    "schemes": [
+      "adip_camps"
+    ],
+    "id": "src_alimco_distribution",
+    "url": "https://alimco.in/",
+    "title": "ALIMCO public distribution and device services",
+    "domain": "disability"
+  },
+  {
+    "priority": "P3",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "catalog_page",
+    "language": "en",
+    "categories": [
+      "accessibility",
+      "education"
+    ],
+    "schemes": [
+      "dalm"
+    ],
+    "id": "src_depwd_materials",
+    "url": "https://depwd.gov.in/en/dalm-project-2/",
+    "title": "Development of Accessible Learning Materials",
+    "domain": "disability"
+  },
+  {
+    "priority": "P3",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "catalog_page",
+    "language": "en",
+    "categories": [
+      "financial_aid"
+    ],
+    "schemes": [
+      "national_disability_fund"
+    ],
+    "id": "src_depwd_fund",
+    "url": "https://depwd.gov.in/en/national-fund-for-persons-with-disabilities/",
+    "title": "National Fund for Persons with Disabilities",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "certificate"
+    ],
+    "schemes": [
+      "udid"
+    ],
+    "id": "src_udid_project",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2026/09/202609091153913762.pdf",
+    "title": "UDID project support and official procedures",
+    "pdf": true,
+    "issue_date": "2026-09-02",
+    "procedural": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "certificate"
+    ],
+    "schemes": [
+      "udid"
+    ],
+    "id": "src_udid_rejections",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2026/02/20260220714599628.pdf",
+    "title": "UDID application rejection and resubmission SOP",
+    "pdf": true,
+    "issue_date": "2026-02-20",
+    "procedural": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "certificate"
+    ],
+    "schemes": [
+      "udid"
+    ],
+    "id": "src_udid_fraud",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2025/11/202511251356091490.pdf",
+    "title": "UDID card safeguards advisory",
+    "pdf": true,
+    "issue_date": "2025-11-25",
+    "procedural": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "certificate"
+    ],
+    "schemes": [
+      "udid"
+    ],
+    "id": "src_udid_kyc",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2025/11/202511201194470018.pdf",
+    "title": "UDID e-KYC application SOP",
+    "pdf": true,
+    "issue_date": "2025-11-20",
+    "procedural": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "certificate"
+    ],
+    "schemes": [
+      "udid"
+    ],
+    "id": "src_udid_aadhaar_children",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2025/11/202511121358378388.pdf",
+    "title": "UIDAI enrolment procedure for children in difficult circumstances",
+    "pdf": true,
+    "issue_date": "2025-11-07",
+    "procedural": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "certificate"
+    ],
+    "schemes": [
+      "udid"
+    ],
+    "id": "src_udid_aadhaar_adults",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2025/11/20251112208469924.pdf",
+    "title": "UIDAI enrolment procedure for adults with disabilities in difficult circumstances",
+    "pdf": true,
+    "issue_date": "2025-11-07",
+    "procedural": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "certificate"
+    ],
+    "schemes": [
+      "udid"
+    ],
+    "id": "src_udid_self_service",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2025/10/202510302056014020.pdf",
+    "title": "UDID portal self-service and assisted features",
+    "pdf": true,
+    "issue_date": "2025-10-30",
+    "procedural": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "certificate"
+    ],
+    "schemes": [
+      "udid"
+    ],
+    "id": "src_udid_medical_board",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/09/20251015705074974.pdf",
+    "title": "Medical board grievance advisory and SOP",
+    "pdf": true,
+    "issue_date": "2025-10-15",
+    "procedural": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "certificate"
+    ],
+    "schemes": [
+      "udid"
+    ],
+    "id": "src_udid_deactivate",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2025/02/202502201996517096.pdf",
+    "title": "Disability certificate and UDID cancellation SOP",
+    "pdf": true,
+    "issue_date": "2025-02-01",
+    "procedural": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "rules",
+    "language": "en",
+    "categories": [
+      "certificate"
+    ],
+    "schemes": [
+      "udid"
+    ],
+    "id": "src_udid_rules_2024",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/10/20241023621746570.pdf",
+    "title": "RPwD Amendment Rules 2024 disability certification",
+    "pdf": true,
+    "issue_date": "2024-10-23",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "certificate"
+    ],
+    "schemes": [
+      "udid"
+    ],
+    "id": "src_udid_renewal",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/10/202410231048738934.pdf",
+    "title": "Disability certificate and UDID renewal SOP",
+    "pdf": true,
+    "issue_date": "2024-10-16",
+    "procedural": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "certificate"
+    ],
+    "schemes": [
+      "udid"
+    ],
+    "id": "src_udid_delivery_2024",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/03/20240923959426516.pdf",
+    "title": "UDID revised system of delivery of benefits",
+    "pdf": true,
+    "issue_date": "2024-09-18",
+    "procedural": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "certificate"
+    ],
+    "schemes": [
+      "udid"
+    ],
+    "id": "src_udid_below_40",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/07/202407301669930458.pdf",
+    "title": "Advisory on UDID and certificates where assessed disability is below 40 per cent",
+    "pdf": true,
+    "issue_date": "2024-07-05",
+    "procedural": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "certificate"
+    ],
+    "schemes": [
+      "udid"
+    ],
+    "id": "src_udid_appeal",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/07/202407031946305539.pdf",
+    "title": "Disability certificate appeal and reassessment under section 59",
+    "pdf": true,
+    "issue_date": "2024-07-01",
+    "procedural": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "certificate"
+    ],
+    "schemes": [
+      "udid"
+    ],
+    "id": "src_udid_change",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/09/20240918800561361.pdf",
+    "title": "UDID reassessment when type or disability percentage changes",
+    "pdf": true,
+    "issue_date": "2024-06-13",
+    "procedural": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "gazette",
+    "language": "en",
+    "categories": [
+      "certificate"
+    ],
+    "schemes": [
+      "udid"
+    ],
+    "id": "src_udid_assessment",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/03/20260223923270199.pdf:",
+    "title": "Gazette guidelines for assessing specified disabilities dated 14 March 2024",
+    "pdf": true,
+    "issue_date": "2024-03-14",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "certificate"
+    ],
+    "schemes": [
+      "udid"
+    ],
+    "id": "src_udid_aadhaar_notice_a",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/03/2024031982180002.pdf",
+    "title": "Gazette on Aadhaar for applying for adult UDID",
+    "pdf": true,
+    "issue_date": "2023-08-08",
+    "procedural": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "certificate"
+    ],
+    "schemes": [
+      "udid"
+    ],
+    "id": "src_udid_aadhaar_notice_c",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/03/202403191325681383.pdf",
+    "title": "Gazette on Aadhaar for applying for child UDID",
+    "pdf": true,
+    "issue_date": "2023-08-08",
+    "procedural": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "devices"
+    ],
+    "schemes": [
+      "adip"
+    ],
+    "id": "src_adip_revision_2024",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/09/202409271355861874.pdf",
+    "title": "ADIP revised official scheme guidelines",
+    "pdf": true,
+    "issue_date": "2024-09-26",
+    "effective_date": "2024-09-26",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "devices"
+    ],
+    "schemes": [
+      "adip"
+    ],
+    "id": "src_adip_device_schedule",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/07/20240806576348753.pdf",
+    "title": "ADIP notified comprehensive schedule of assistive devices",
+    "pdf": true,
+    "issue_date": "2024-07-09",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "devices"
+    ],
+    "schemes": [
+      "adip"
+    ],
+    "id": "src_adip_alimco_notice",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/02/202402191670048839.pdf",
+    "title": "ADIP clarification on purchase of ALIMCO aids",
+    "pdf": true,
+    "issue_date": "2024-02-16",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "devices"
+    ],
+    "schemes": [
+      "adip"
+    ],
+    "id": "src_adip_school_memo",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/12/202405091095844660.pdf",
+    "title": "ADIP SSA school benefit continuation memo",
+    "pdf": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "devices"
+    ],
+    "schemes": [
+      "adip"
+    ],
+    "id": "src_adip_implant_hospitals",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/12/202406281743840120.pdf",
+    "title": "ADIP institutional cochlear implant hospitals",
+    "pdf": true,
+    "issue_date": "2023-12-05",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "devices"
+    ],
+    "schemes": [
+      "adip"
+    ],
+    "id": "src_adip_aadhaar_adults",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/20240628430961117.pdf:",
+    "title": "ADIP Gazette notification for adults’ Aadhaar",
+    "pdf": true,
+    "issue_date": "2024-02-29",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "devices"
+    ],
+    "schemes": [
+      "adip"
+    ],
+    "id": "src_adip_aadhaar_children",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202406281912344122.pdf",
+    "title": "ADIP Gazette notification for children’s Aadhaar",
+    "pdf": true,
+    "issue_date": "2024-02-29",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "education"
+    ],
+    "schemes": [
+      "pre_matric",
+      "post_matric"
+    ],
+    "id": "src_scholarship_csc",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/09/20240902773215943.pdf",
+    "title": "National Scholarship Portal CSC service charges",
+    "pdf": true,
+    "issue_date": "2025-12-15",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "education"
+    ],
+    "schemes": [
+      "pre_matric",
+      "post_matric"
+    ],
+    "id": "src_scholarship_revision_2025",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2025/09/202509111852335844.pdf",
+    "title": "Revision of umbrella disability scholarship guidelines",
+    "pdf": true,
+    "issue_date": "2025-09-04",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "education"
+    ],
+    "schemes": [
+      "pre_matric",
+      "post_matric"
+    ],
+    "id": "src_scholarship_umbrella_2024",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/09/202409261656732428.pdf",
+    "title": "Revised Umbrella Disability Scholarship guidelines",
+    "pdf": true,
+    "issue_date": "2024-09-25",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "education"
+    ],
+    "schemes": [
+      "pre_matric",
+      "post_matric"
+    ],
+    "id": "src_scholarship_om_2024",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/09/20240924971476317.pdf:",
+    "title": "Revision of existing umbrella disability scholarship guidelines",
+    "pdf": true,
+    "issue_date": "2024-09-20",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "education"
+    ],
+    "schemes": [
+      "pre_matric",
+      "post_matric"
+    ],
+    "id": "src_scholarship_aadhaar_kids",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/20240627464634976.pdf",
+    "title": "Scholarship Aadhaar notification for children",
+    "pdf": true,
+    "issue_date": "2024-05-12",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "education"
+    ],
+    "schemes": [
+      "pre_matric",
+      "post_matric"
+    ],
+    "id": "src_scholarship_aadhaar_adults",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202406271755784991.pdf",
+    "title": "Scholarship Aadhaar notification for adults",
+    "pdf": true,
+    "issue_date": "2024-03-12",
+    "domain": "disability"
+  },
+  {
+    "priority": "P1",
+    "publisher": "Government of India",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "legal_rights",
+      "accessibility"
+    ],
+    "schemes": [],
+    "id": "src_rpwd_access_education",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/06/202410102111550415.pdf",
+    "title": "Accessibility Code for Educational Institutions",
+    "pdf": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P1",
+    "publisher": "Government of India",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "legal_rights",
+      "accessibility"
+    ],
+    "schemes": [],
+    "id": "src_rpwd_access_rail",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/03/20240319927986249.pdf",
+    "title": "Accessibility Guidelines for Railway Stations",
+    "pdf": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P1",
+    "publisher": "Government of India",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "legal_rights",
+      "accessibility"
+    ],
+    "schemes": [],
+    "id": "src_rpwd_access_rural",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311301414819462.pdf",
+    "title": "Rural Sector Harmonized Accessibility Standards",
+    "pdf": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P1",
+    "publisher": "Government of India",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "legal_rights",
+      "accessibility"
+    ],
+    "schemes": [],
+    "id": "src_rpwd_access_health",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311291347281424.pdf",
+    "title": "Health Care Accessibility Standards",
+    "pdf": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P1",
+    "publisher": "Government of India",
+    "jurisdiction": "central",
+    "doc_type": "rules",
+    "language": "en",
+    "categories": [
+      "legal_rights",
+      "accessibility"
+    ],
+    "schemes": [],
+    "id": "src_rpwd_rules_2017",
+    "url": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_25_54_00002_201649_1517807328299&filename=Rules_notified_15.06.pdf&type=rule:",
+    "title": "Rights of Persons with Disabilities Rules 2017",
+    "pdf": true,
+    "issue_date": "2017-06-15",
+    "domain": "disability"
+  },
+  {
+    "priority": "P1",
+    "publisher": "Government of India",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "legal_rights",
+      "accessibility"
+    ],
+    "schemes": [],
+    "id": "src_rpwd_access_bus",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311301582343149.pdf",
+    "title": "Accessibility Standards for buses",
+    "pdf": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P1",
+    "publisher": "Government of India",
+    "jurisdiction": "central",
+    "doc_type": "rules",
+    "language": "en",
+    "categories": [
+      "legal_rights",
+      "accessibility"
+    ],
+    "schemes": [],
+    "id": "src_rpwd_rules_2020",
+    "url": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_25_54_00002_201649_1517807328299&filename=rpwd_%28amendment%29_rules%2C_2020.pdf&type=rule:",
+    "title": "Rights of Persons with Disabilities Amendment Rules 2020",
+    "pdf": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "Ministry of Rural Development",
+    "jurisdiction": "central",
+    "doc_type": "press_release",
+    "language": "en",
+    "categories": [
+      "pension"
+    ],
+    "schemes": [
+      "pension"
+    ],
+    "id": "src_nsap_lok_sabha",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2026/05/20260526963824969.pdf",
+    "title": "Lok Sabha disability pension criteria and central pension amounts",
+    "issue_date": "2025-03-11",
+    "pdf": true,
+    "page_allowlist": [
+      92,
+      106,
+      160
+    ],
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "portal_page",
+    "language": "hi",
+    "categories": [
+      "certificate"
+    ],
+    "schemes": [
+      "udid"
+    ],
+    "id": "src_udid_scheme_hi",
+    "url": "https://depwd.gov.in/udid-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE/",
+    "title": "DEPwD UDID scheme in Hindi",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "portal_page",
+    "language": "hi",
+    "categories": [
+      "certificate"
+    ],
+    "schemes": [
+      "udid"
+    ],
+    "id": "src_udid_procedures_hi",
+    "url": "https://depwd.gov.in/%E0%A4%B8%E0%A4%BF%E0%A4%AA%E0%A4%A1%E0%A4%BE/%E0%A4%B5%E0%A4%BF%E0%A4%B6%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%9F-%E0%A4%A6%E0%A4%BF%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%82%E0%A4%97%E0%A4%A4%E0%A4%BE-%E0%A4%AA%E0%A4%B9%E0%A4%9A%E0%A4%BE%E0%A4%A8/",
+    "title": "DEPwD UDID procedures in Hindi",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "portal_page",
+    "language": "hi",
+    "categories": [
+      "devices"
+    ],
+    "schemes": [
+      "adip"
+    ],
+    "id": "src_adip_portal_hi",
+    "url": "https://adip.depwd.gov.in/hi/",
+    "title": "ARJUN application portal in Hindi",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "portal_page",
+    "language": "hi",
+    "categories": [
+      "devices"
+    ],
+    "schemes": [
+      "adip"
+    ],
+    "id": "src_adip_downloads_hi",
+    "url": "https://adip.depwd.gov.in/hi/downloads",
+    "title": "ARJUN applications, device lists and manuals in Hindi",
+    "discover": "\\.pdf",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "portal_page",
+    "language": "hi",
+    "categories": [
+      "education"
+    ],
+    "schemes": [
+      "pre_matric"
+    ],
+    "id": "src_pre_matric_hi",
+    "url": "https://depwd.gov.in/%E0%A4%A6%E0%A4%BF%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%82%E0%A4%97-%E0%A4%9B%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%8B%E0%A4%82-%E0%A4%95%E0%A5%87-%E0%A4%B2%E0%A4%BF%E0%A4%8F-%E0%A4%AA/",
+    "title": "Pre-matric scholarship in Hindi",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "portal_page",
+    "language": "hi",
+    "categories": [
+      "education"
+    ],
+    "schemes": [
+      "pre_matric",
+      "post_matric"
+    ],
+    "id": "src_scholarships_hi",
+    "url": "https://depwd.gov.in/%E0%A4%9B%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%B5%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BF-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE%E0%A4%8F%E0%A4%81/",
+    "title": "Disability scholarship programmes in Hindi",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "portal_page",
+    "language": "hi",
+    "categories": [
+      "education"
+    ],
+    "schemes": [
+      "pre_matric",
+      "post_matric"
+    ],
+    "id": "src_scholarship_list_hi",
+    "url": "https://depwd.gov.in/%E0%A4%9B%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%B5%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BF/",
+    "title": "Hindi disability scholarship official notices",
+    "discover": "संशोधन|दिशानिर्देश|छात्रवृत्ति",
+    "limit": 13,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "hi",
+    "categories": [
+      "education"
+    ],
+    "schemes": [
+      "pre_matric",
+      "post_matric"
+    ],
+    "id": "src_scholarship_guidelines_hi",
+    "url": "https://divyangjan.depwd.gov.in/upload/uploadfiles/files/Scheme%20guidelines%20-%20Hindi_compressed.pdf",
+    "title": "Disability scholarships Hindi legal guidelines",
+    "pdf": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P1",
+    "publisher": "Government of India",
+    "jurisdiction": "central",
+    "doc_type": "act",
+    "language": "en",
+    "categories": [
+      "legal_rights",
+      "accessibility"
+    ],
+    "schemes": [],
+    "id": "src_rpwd_act_cdn",
+    "url": "https://cdnbbsr.s3waas.gov.in/s357fbe8231f31f7d3a4a659e37521fb74/uploads/2025/03/20250326965690173.pdf",
+    "title": "Rights of Persons with Disabilities Act 2016 official Gazette and Schedule",
+    "pdf": true,
+    "issue_date": "2016-12-28",
+    "effective_date": "2017-04-19",
+    "domain": "disability"
+  },
+  {
+    "priority": "P1",
+    "publisher": "Government of India",
+    "jurisdiction": "central",
+    "doc_type": "rules",
+    "language": "en",
+    "categories": [
+      "legal_rights",
+      "accessibility"
+    ],
+    "schemes": [],
+    "id": "src_rpwd_rules_gazette",
+    "url": "https://cdnbbsr.s3waas.gov.in/s395192c98732387165bf8e396c0f2dad2/uploads/2023/04/2023040646.pdf",
+    "title": "Gazette Rights of Persons with Disabilities Rules 2017",
+    "pdf": true,
+    "issue_date": "2017-06-15",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "hi",
+    "categories": [
+      "devices"
+    ],
+    "schemes": [
+      "adip"
+    ],
+    "id": "src_adip_devices_hi",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/07/20240710251598775.pdf",
+    "title": "ADIP approved device schedule official Hindi notice",
+    "pdf": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "hi",
+    "categories": [
+      "devices"
+    ],
+    "schemes": [
+      "adip"
+    ],
+    "id": "src_adip_news_hi",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3466accbac9a66b805ba50e42ad715740/uploads/2026/10/20261001516058561.pdf",
+    "title": "Government Hindi scheme information and ADIP application route, August 2026",
+    "pdf": true,
+    "page_allowlist": [
+      27
+    ],
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "hi",
+    "categories": [
+      "devices"
+    ],
+    "schemes": [
+      "adip"
+    ],
+    "id": "src_adip_kit_hi",
+    "url": "https://cdnbbsr.s3waas.gov.in/s33baa271bc35fe054c86928f7016e8ae6/uploads/2025/02/202502111467114957.pdf",
+    "title": "Official disability aids camp information and document checklist in Hindi",
+    "pdf": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "hi",
+    "categories": [
+      "education"
+    ],
+    "schemes": [
+      "pre_matric",
+      "post_matric"
+    ],
+    "id": "src_scholarship_merged_hi",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/10/20231020717585940.pdf",
+    "title": "Disability scholarship pre-matric and post-matric umbrella guidelines Hindi",
+    "pdf": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "hi",
+    "categories": [
+      "education"
+    ],
+    "schemes": [
+      "pre_matric",
+      "post_matric"
+    ],
+    "id": "src_scholarship_umbrella_hi",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/10/202406271062600308.pdf",
+    "title": "Disability scholarship official Hindi umbrella guidelines and annexures",
+    "pdf": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "education"
+    ],
+    "schemes": [
+      "pre_matric",
+      "post_matric"
+    ],
+    "id": "src_scholarship_intro",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311281398311524.pdf",
+    "title": "DEPwD official disability scholarship programme handbook",
+    "pdf": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "education"
+    ],
+    "schemes": [
+      "pre_matric",
+      "post_matric"
+    ],
+    "id": "src_scholarship_years_summary",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/07/20240702579676785.pdf",
+    "title": "Government disability benefits programme summary and scholarship overview",
+    "pdf": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "PIB",
+    "jurisdiction": "central",
+    "doc_type": "press_release",
+    "language": "hi",
+    "categories": [
+      "pension"
+    ],
+    "schemes": [
+      "pension"
+    ],
+    "id": "src_nsap_pib_hindi",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2326687&lang=2&reg=48",
+    "title": "PIB Hindi note on disability pension transition",
+    "issue_date": "2026-10-22",
+    "policy_state": "approved_pending_implementation",
+    "procedural": false,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "PIB",
+    "jurisdiction": "central",
+    "doc_type": "press_release",
+    "language": "hi",
+    "categories": [
+      "pension"
+    ],
+    "schemes": [
+      "pension"
+    ],
+    "id": "src_nsap_hindi_cabinet",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323336&lang=1&reg=48",
+    "title": "Cabinet pension approval in Hindi",
+    "issue_date": "2026-10-14",
+    "policy_state": "approved_pending_implementation",
+    "procedural": false,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "PIB",
+    "jurisdiction": "central",
+    "doc_type": "press_release",
+    "language": "hi",
+    "categories": [
+      "pension"
+    ],
+    "schemes": [
+      "pension"
+    ],
+    "id": "src_nsap_hindi_background",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=155929&lang=2&reg=3",
+    "title": "Hindi official background on NSAP",
+    "policy_state": "dated_baseline",
+    "procedural": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "PIB",
+    "jurisdiction": "central",
+    "doc_type": "press_release",
+    "language": "en",
+    "categories": [
+      "pension"
+    ],
+    "schemes": [
+      "pension"
+    ],
+    "id": "src_nsap_eligibility_historical",
+    "url": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=90833",
+    "title": "PIB historical disability pension eligibility release",
+    "policy_state": "historical",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "Ministry of Rural Development",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "pension"
+    ],
+    "schemes": [
+      "pension"
+    ],
+    "id": "src_nsap_od_pdf",
+    "url": "https://ssepd.odisha.gov.in/sites/default/files/2026-03/GUIDELINES%20ON%20NATIONAL%20SOCIAL%20ASSISTANCE%20PROGRAMME%20(NSAP).pdf",
+    "title": "October 2014 NSAP Guidelines, officially hosted by Odisha",
+    "pdf": true,
+    "policy_state": "dated_baseline",
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Odisha SSEPD",
+    "jurisdiction": "odisha",
+    "doc_type": "rules",
+    "language": "en",
+    "categories": [
+      "pension"
+    ],
+    "schemes": [
+      "od_madhu_babu_pension"
+    ],
+    "id": "src_od_madhu_rules_2026",
+    "url": "https://ssepd.odisha.gov.in/sites/default/files/2026-11/Madhu%20Babu%20Pension%20Yojana%20%28MBPY%29%20Rules%2C%202026.pdf",
+    "title": "Madhu Babu Pension Yojana Rules 2026",
+    "pdf": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Odisha SSEPD",
+    "jurisdiction": "odisha",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "pension"
+    ],
+    "schemes": [
+      "od_madhu_babu_pension"
+    ],
+    "id": "src_od_madhu_resolution_set",
+    "url": "https://ssepd.odisha.gov.in/sites/default/files/2026-08/GUIDELINES%20ON%20MADHU%20BABU%20PENSION%20YOJANA%20%28MBPY%29.pdf",
+    "title": "Madhu Babu Pension complete guidelines and resolutions",
+    "pdf": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Odisha SSEPD",
+    "jurisdiction": "odisha",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "financial_aid"
+    ],
+    "schemes": [
+      "od_marriage_incentive"
+    ],
+    "id": "src_od_marriage_compilation",
+    "url": "https://ssepd.odisha.gov.in/sites/default/files/2026-08/Guideline%20on%20Marriage%20Incentive.pdf",
+    "title": "Odisha marriage incentive updated guideline compilation",
+    "pdf": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Odisha SSEPD",
+    "jurisdiction": "odisha",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "education"
+    ],
+    "schemes": [],
+    "id": "src_od_special_schools",
+    "url": "https://ssepd.odisha.gov.in/sites/default/files/2026-03/GUIDELINES%20ON%20SPECIAL%20SCHOOL.pdf",
+    "title": "Odisha accessible and special school guidelines",
+    "pdf": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Odisha SSEPD",
+    "jurisdiction": "odisha",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "education",
+      "devices"
+    ],
+    "schemes": [],
+    "id": "src_od_laptop",
+    "url": "https://ssepd.odisha.gov.in/sites/default/files/2026-03/GUIDELINES%20ON%20FREE%20LAPTOP_0.pdf",
+    "title": "Odisha free laptop guidelines for students with visual impairments",
+    "pdf": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Odisha SSEPD",
+    "jurisdiction": "odisha",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "education"
+    ],
+    "schemes": [
+      "od_banishree"
+    ],
+    "id": "src_od_banishree_guidelines_2026",
+    "url": "https://ssepd.odisha.gov.in/sites/default/files/2026-08/Banishree%20-%20A%20Scheme%20of%20Scholarship%20for%20Students%20with%20Special%20Needs._1.pdf",
+    "title": "Banishree scholarship for students with special needs",
+    "pdf": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Odisha SSEPD",
+    "jurisdiction": "odisha",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "devices",
+      "certificate"
+    ],
+    "schemes": [
+      "od_bhima_bhoi"
+    ],
+    "id": "src_od_bbsa_guidelines",
+    "url": "https://ssepd.odisha.gov.in/sites/default/files/2026-08/GUIDELINES%20ON%20BHIMA%20BHOI%20BHINNAKSHYAMA%20SAMARTHYA%20ABHIYAN%20%28BBSA%29.pdf",
+    "title": "Bhima Bhoi disability services guideline compilation",
+    "pdf": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Odisha SSEPD",
+    "jurisdiction": "odisha",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "employment"
+    ],
+    "schemes": [],
+    "id": "src_od_skill_training",
+    "url": "https://ssepd.odisha.gov.in/sites/default/files/2026-03/GUIDELINES%20ON%20IMPARTING%20SKILL%20DEVELOPMENT%20TRAINING%20FOR%20PwDS_0.pdf",
+    "title": "Odisha skill development training for persons with disabilities",
+    "pdf": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Odisha SSEPD",
+    "jurisdiction": "odisha",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "health",
+      "financial_aid"
+    ],
+    "schemes": [],
+    "id": "src_od_leprosy_support",
+    "url": "https://ssepd.odisha.gov.in/sites/default/files/2026-03/GUIDELINE%20ON%20CURED%20LEPROSY%20PERSONS_0.pdf",
+    "title": "Odisha guidelines on support for leprosy-cured persons",
+    "pdf": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Odisha SSEPD",
+    "jurisdiction": "odisha",
+    "doc_type": "portal_page",
+    "language": "en",
+    "categories": [
+      "pension",
+      "education"
+    ],
+    "schemes": [
+      "od_madhu_babu_pension",
+      "od_banishree"
+    ],
+    "id": "src_od_gajapati",
+    "url": "https://gajapati.odisha.gov.in/en/departments/district-social-security-office",
+    "title": "Gajapati District Social Security Office public schemes",
+    "district_office": "Gajapati",
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Odisha SSEPD",
+    "jurisdiction": "odisha",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "education"
+    ],
+    "schemes": [
+      "od_banishree"
+    ],
+    "id": "src_od_banishree_cdn",
+    "url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2024/07/202407262136457009.pdf",
+    "title": "Official Odisha accessibility and disability schemes report, including Banishree",
+    "pdf": true,
+    "policy_state": "historical",
+    "page_allowlist": [
+      172
+    ],
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Odisha SSEPD",
+    "jurisdiction": "odisha",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "legal_rights",
+      "devices"
+    ],
+    "schemes": [
+      "od_bhima_bhoi",
+      "od_marriage_incentive"
+    ],
+    "id": "src_od_bbsa_cdn",
+    "url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2024/07/20240702790647866.pdf",
+    "title": "Official Odisha implementation report of rights, Bhima Bhoi and marriage support",
+    "pdf": true,
+    "policy_state": "historical",
+    "page_allowlist": [
+      194,
+      195,
+      196,
+      197
+    ],
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Odisha SSEPD",
+    "jurisdiction": "odisha",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "pension"
+    ],
+    "schemes": [
+      "od_madhu_babu_pension"
+    ],
+    "id": "src_od_madhu_cdn",
+    "url": "https://cdnbbsr.s3waas.gov.in/s384ddfb34126fc3a48ee38d7044e87276/uploads/2023/08/202308181215716897.pdf",
+    "title": "Official Odisha pension payment instructions",
+    "pdf": true,
+    "policy_state": "dated_baseline",
+    "domain": "disability"
+  },
+  {
+    "priority": "P1",
+    "publisher": "Government of India",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "legal_rights",
+      "accessibility"
+    ],
+    "schemes": [],
+    "id": "src_rpwd_access_water",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/01/20240131517680300.pdf",
+    "title": "Accessible and inclusive rural drinking water guidance",
+    "pdf": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P1",
+    "publisher": "Government of India",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "legal_rights",
+      "accessibility"
+    ],
+    "schemes": [],
+    "id": "src_rpwd_access_sports",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/20231129537749278.pdf",
+    "title": "Accessibility guidelines for sports complexes and residential facilities",
+    "pdf": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P1",
+    "publisher": "Government of India",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "legal_rights",
+      "accessibility"
+    ],
+    "schemes": [],
+    "id": "src_rpwd_access_culture",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311291184530998.pdf",
+    "title": "Accessibility standards for cultural facilities",
+    "pdf": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P1",
+    "publisher": "Government of India",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "legal_rights",
+      "accessibility"
+    ],
+    "schemes": [],
+    "id": "src_rpwd_access_ict",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/11/202311291533057741.pdf",
+    "title": "Accessible information and communication technology standards",
+    "pdf": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P3",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "health"
+    ],
+    "schemes": [
+      "ddrs"
+    ],
+    "id": "src_ddrs_guidelines",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/09/202410081280011808.pdf",
+    "title": "DEPwD DDRS guidelines effective 1 October 2024",
+    "pdf": true,
+    "effective_date": "2024-10-01",
+    "domain": "disability"
+  },
+  {
+    "priority": "P3",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "accessibility"
+    ],
+    "schemes": [
+      "sipda"
+    ],
+    "id": "src_sipda_cdn",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2026/10/20261023906437871.pdf",
+    "title": "SIPDA awareness guidelines revised in October 2026",
+    "pdf": true,
+    "issue_date": "2026-10-12",
+    "domain": "disability"
+  },
+  {
+    "priority": "P3",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "catalog_page",
+    "language": "en",
+    "categories": [
+      "education",
+      "accessibility"
+    ],
+    "schemes": [
+      "dalm"
+    ],
+    "id": "src_dalm_cdn",
+    "url": "https://cdnbbsr.s3waas.gov.in/s36ee69d3769e832ec77c9584e0b7ba112/uploads/2026/08/20260831678048704.pdf",
+    "title": "DALM continuation notice and accessible learning materials",
+    "pdf": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P3",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "catalog_page",
+    "language": "en",
+    "categories": [
+      "health"
+    ],
+    "schemes": [
+      "ddrs"
+    ],
+    "id": "src_ddrc_guidelines",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2026/04/20260401316377355.pdf",
+    "title": "Current DEPwD rehabilitation programme guidance",
+    "pdf": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "CCPD",
+    "jurisdiction": "odisha",
+    "doc_type": "faq",
+    "language": "en",
+    "categories": [
+      "grievance"
+    ],
+    "schemes": [],
+    "id": "src_od_benchmark_rights",
+    "url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2024/07/202407021451874557.pdf",
+    "title": "State Commissioner report on Odisha disability rights and appeals",
+    "pdf": true,
+    "page_allowlist": [
+      1,
+      2
+    ],
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "gazette",
+    "language": "en",
+    "categories": [
+      "certificate"
+    ],
+    "schemes": [
+      "udid"
+    ],
+    "id": "src_udid_assessment_2026",
+    "url": "https://egazette.gov.in/WriteReadData/2026/278066.pdf",
+    "title": "Gazette revised disability assessment guidelines, November 2026",
+    "pdf": true,
+    "issue_date": "2026-11-19",
+    "skip_initial_ocr": true,
+    "hindi_through_page": 185,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "gazette",
+    "language": "en",
+    "categories": [
+      "certificate"
+    ],
+    "schemes": [
+      "udid"
+    ],
+    "id": "src_udid_assessment_2024_mirror",
+    "url": "https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2024/08/20240830222289752.pdf",
+    "title": "March 2024 Gazette disability assessment guidelines",
+    "pdf": true,
+    "issue_date": "2024-03-14",
+    "superseded_by": "src_udid_assessment_2026",
+    "policy_state": "historical",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "DEPwD",
+    "jurisdiction": "central",
+    "doc_type": "gazette",
+    "language": "en",
+    "categories": [
+      "certificate"
+    ],
+    "schemes": [
+      "udid"
+    ],
+    "id": "src_udid_assessment_2024_depwd",
+    "url": "https://divyangjan.depwd.gov.in/upload/uploadfiles/assessment_guidelines.pdf",
+    "title": "March 2024 Gazette disability assessment guidelines from DEPwD",
+    "pdf": true,
+    "issue_date": "2024-03-14",
+    "superseded_by": "src_udid_assessment_2026",
+    "policy_state": "historical",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "PIB",
+    "jurisdiction": "central",
+    "doc_type": "press_release",
+    "language": "en",
+    "categories": [
+      "pension"
+    ],
+    "schemes": [
+      "pension"
+    ],
+    "id": "src_nsap_eligibility_2025",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2210378&lang=1&reg=1",
+    "title": "Ministry of Rural Development pension criteria and amounts, December 2025",
+    "policy_state": "dated_baseline",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "PIB",
+    "jurisdiction": "central",
+    "doc_type": "press_release",
+    "language": "en",
+    "categories": [
+      "pension"
+    ],
+    "schemes": [
+      "pension"
+    ],
+    "id": "src_nsap_process",
+    "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=112396",
+    "title": "Ministry of Rural Development advisory on simplifying pension application processes",
+    "policy_state": "historical",
+    "procedural": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "Ministry of Rural Development",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "pension"
+    ],
+    "schemes": [
+      "pension"
+    ],
+    "id": "src_nsap_om_2011",
+    "url": "https://cdnbbsr.s3waas.gov.in/s357bafb2c2dfeefba931bb03a835b1fa9/uploads/2025/02/20250204129200061.pdf",
+    "title": "Central historical IGNDPS guidelines June 2011",
+    "pdf": true,
+    "issue_date": "2011-06-30",
+    "policy_state": "historical",
+    "domain": "disability"
+  },
+  {
+    "priority": "P0",
+    "publisher": "PIB",
+    "jurisdiction": "central",
+    "doc_type": "press_release",
+    "language": "en",
+    "categories": [
+      "pension"
+    ],
+    "schemes": [
+      "pension"
+    ],
+    "id": "src_nsap_cabinet_full",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323266&lang=1&reg=48",
+    "title": "Cabinet decision on NSAP continuation and the disability pension revision",
+    "issue_date": "2026-10-14",
+    "policy_state": "approved_pending_implementation",
+    "domain": "disability"
+  },
+  {
+    "priority": "P1",
+    "publisher": "Madhya Pradesh High Court",
+    "jurisdiction": "central",
+    "doc_type": "guideline",
+    "language": "en",
+    "categories": [
+      "legal_rights",
+      "accessibility"
+    ],
+    "schemes": [],
+    "id": "src_rpwd_handbook",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/09/20240930824409118.pdf",
+    "title": "Government handbook on disability rights and access to justice",
+    "pdf": true,
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Bhadrak District Administration",
+    "jurisdiction": "odisha",
+    "doc_type": "form",
+    "language": "or",
+    "categories": [
+      "financial_aid"
+    ],
+    "schemes": [
+      "od_marriage_incentive"
+    ],
+    "id": "src_od_marriage_bhadrak_form",
+    "url": "https://bhadrak.odisha.gov.in/sites/default/files/2023-06/2018032685.pdf",
+    "title": "Bhadrak official disability marriage incentive form",
+    "pdf": true,
+    "policy_state": "historical_form",
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Bhadrak District Administration",
+    "jurisdiction": "odisha",
+    "doc_type": "form",
+    "language": "or",
+    "categories": [
+      "pension"
+    ],
+    "schemes": [
+      "pension"
+    ],
+    "id": "src_od_igndps_or_form",
+    "url": "https://bhadrak.odisha.gov.in/sites/default/files/2023-06/2018032658.pdf",
+    "title": "Bhadrak official Odia disability pension application form",
+    "pdf": true,
+    "policy_state": "historical_form",
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Bhadrak District Administration",
+    "jurisdiction": "odisha",
+    "doc_type": "form",
+    "language": "or",
+    "categories": [
+      "pension"
+    ],
+    "schemes": [
+      "od_madhu_babu_pension"
+    ],
+    "id": "src_od_mbpy_or_form",
+    "url": "https://bhadrak.odisha.gov.in/sites/default/files/2023-06/2018032655.pdf",
+    "title": "Bhadrak official Odia Madhu Babu disability pension application form",
+    "pdf": true,
+    "policy_state": "historical_form",
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Bhadrak District Administration",
+    "jurisdiction": "odisha",
+    "doc_type": "form",
+    "language": "or",
+    "categories": [
+      "education"
+    ],
+    "schemes": [
+      "od_banishree"
+    ],
+    "id": "src_od_banishree_or_form",
+    "url": "https://bhadrak.odisha.gov.in/sites/default/files/2023-06/2018032610.pdf",
+    "title": "Bhadrak official Banishree scholarship application form",
+    "pdf": true,
+    "policy_state": "historical_form",
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Bhadrak District Administration",
+    "jurisdiction": "odisha",
+    "doc_type": "form",
+    "language": "or",
+    "categories": [
+      "education"
+    ],
+    "schemes": [
+      "od_banishree"
+    ],
+    "id": "src_od_disability_scholarship_or_form",
+    "url": "https://bhadrak.odisha.gov.in/sites/default/files/2023-06/2018032695.pdf",
+    "title": "Bhadrak official disability student scholarship application form",
+    "pdf": true,
+    "policy_state": "historical_form",
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Bhadrak District Administration",
+    "jurisdiction": "odisha",
+    "doc_type": "portal_page",
+    "language": "or",
+    "categories": [
+      "general"
+    ],
+    "schemes": [],
+    "id": "src_od_bhadrak_forms",
+    "url": "https://bhadrak.odisha.gov.in/or/more/form",
+    "title": "Bhadrak disability benefits forms index in Odia",
+    "domain": "disability"
+  },
+  {
+    "priority": "P2",
+    "publisher": "Angul District Administration",
+    "jurisdiction": "odisha",
+    "doc_type": "portal_page",
+    "language": "or",
+    "categories": [
+      "pension"
+    ],
+    "schemes": [
+      "od_madhu_babu_pension"
+    ],
+    "id": "src_od_angul_madhu",
+    "url": "https://angul.odisha.gov.in/or/more/servicesmadhau-baabau-paenasana-yaojanaa-emabaipai-waai",
+    "title": "Angul district Madhu Babu Pension in Odia",
+    "policy_state": "dated_baseline",
+    "domain": "disability"
+  }
+]

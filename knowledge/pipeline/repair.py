@@ -159,7 +159,7 @@ def corrected_text(page, target, record, body, ocr, tessdata, scripts, temp):
     return None
 
 
-def repair_pages(seed, meta, body, pages, fmt):
+def repair_pages(seed, meta, body, pages, fmt, *, cache=True):
     tessdata = os.environ.get("TESSDATA_PREFIX", str(RAW / "tooling" / "tessdata"))
     scripts = {"hi": "hin+eng", "or": "ori+eng"}
     if (Path(tessdata) / "script" / "Oriya.traineddata").is_file():
@@ -188,7 +188,7 @@ def repair_pages(seed, meta, body, pages, fmt):
     for record, lang in candidates:
         model_tag = "-oriya" if "script/Oriya" in scripts[lang] else ""
         key = cache_folder / f"{record['page']}-{lang}{model_tag}-r1.json"
-        cached = read_json(key)
+        cached = read_json(key) if cache else None
         if cached:
             record.update(cached)
         else:
@@ -213,6 +213,7 @@ def repair_pages(seed, meta, body, pages, fmt):
                 }
             else:
                 metadata = {"unusable_reason": "No source extraction passed the Indic quality gate"}
-            json_file(key, metadata)
+            if cache:
+                json_file(key, metadata)
             record.update(metadata)
     return pages

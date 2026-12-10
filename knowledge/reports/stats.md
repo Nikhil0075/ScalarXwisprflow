@@ -1,12 +1,12 @@
 # Corpus statistics
 
-- Official sources retained: **228**
+- Official sources retained: **336**
 - Raw source payload: **229.57 MB**
-- RAG chunks: **4,712** · **11.09 MB**
-- Page/section records: **3,797** · OCR: **728**
-- Glossary concepts: **906**
-- Schemes: **35** · Office entries: **59**
-- Useful links: **856** · Media references: **343** · Local visual files: **3**
+- RAG chunks: **5,728** · **13.48 MB**
+- Page/section records: **5,771** · OCR: **799**
+- Glossary concepts: **968**
+- Schemes: **68** · Office entries: **61**
+- Useful links: **1,581** · Media references: **386** · Local visual files: **3**
 - Open policy conflicts: **3**
 - Byte-identical source aliases: **1**
 
@@ -14,43 +14,74 @@
 
 | Value | Count |
 | --- | ---: |
-| en | 3,941 |
-| hi | 731 |
-| or | 40 |
+| en | 4,924 |
+| hi | 750 |
+| or | 54 |
 
 ## Level
 
 | Value | Count |
 | --- | ---: |
 | L0 | 11 |
-| L1 | 39 |
-| L2 | 795 |
-| L3 | 3,867 |
+| L1 | 67 |
+| L2 | 1,110 |
+| L3 | 4,540 |
 
 ## Scheme
 
 | Value | Count |
 | --- | ---: |
+| aay | 17 |
 | adip | 413 |
+| apy | 17 |
+| avyay | 5 |
+| bocw | 3 |
+| dbt | 8 |
 | enam | 25 |
+| eshram | 11 |
+| esic_abvky | 9 |
+| jssk | 24 |
+| jsy | 24 |
 | kcc | 74 |
 | mh_disabled_farm_support | 2 |
+| nfsa | 139 |
+| nikshay_poshan | 2 |
+| nsap_family | 147 |
+| nsap_old_age | 140 |
+| nsap_widow | 147 |
 | od_banishree | 8 |
 | od_bhima_bhoi | 11 |
 | od_cm_kisan | 16 |
 | od_kalia | 1 |
 | od_madhu_babu_pension | 20 |
 | od_marriage_incentive | 11 |
+| onorc | 126 |
+| or_construction_welfare | 3 |
+| or_sweekruti | 22 |
+| or_worker_death_funeral | 38 |
 | pdmc | 95 |
 | pension | 209 |
 | pkvy | 14 |
+| pm_ajay | 8 |
+| pm_janman_housing | 13 |
 | pm_kisan | 98 |
 | pm_kmy | 111 |
 | pm_kusum | 136 |
+| pm_sym | 9 |
+| pmay_g | 203 |
+| pmay_u | 303 |
 | pmfby | 648 |
+| pmgkay | 17 |
+| pmjay | 12 |
+| pmjay_vay_vandana | 6 |
+| pmjdy | 8 |
+| pmjjby | 14 |
 | pmmsy | 16 |
+| pmsby | 14 |
+| pmsma | 24 |
 | post_matric | 369 |
 | pre_matric | 356 |
+| rbsk | 4 |
 | rwbcis | 51 |
 | sdrf_crop_relief | 42 |
 | smam | 117 |
@@ -72,7 +103,7 @@
 | farmer_pension | 110 |
 | financial_aid | 4 |
 | fisheries | 16 |
-| general | 10 |
+| general | 1,026 |
 | grievance | 53 |
 | income_support | 114 |
 | inputs_subsidy | 14 |
@@ -87,9 +118,9 @@
 
 | Value | Count |
 | --- | ---: |
-| P0 | 141 |
-| P1 | 29 |
-| P2 | 44 |
+| P0 | 159 |
+| P1 | 91 |
+| P2 | 72 |
 | P3 | 14 |
 
 ## Fetched sources
@@ -322,3 +353,111 @@
 - [2026 Ministry reply on e-NAM access for farmers](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2225985&lang=1&reg=3) · src_ag_enam_functions_2026 · 242,276 bytes · 2026-11-28T11:00:58+00:00
 - [e-NAM 2.0 open course on produce sales and tracking](https://elearning.enam.gov.in/local/staticpage/view.php?page=guest) · src_ag_enam_elearning · 49,923 bytes · 2026-11-28T11:00:58+00:00
 - [MHA revised SDRF and NDRF assistance norms](https://mha.gov.in/files/policies_guidelines_document/DMGuideline_20082024.pdf) · src_ag_sdrf_rules · 17,175,219 bytes · 2026-11-28T10:12:14+00:00
+- [National Widow Pension](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323264&lang=1&reg=3) · src_nsap_widow · 122,769 bytes · 2026-12-10T12:40:14+00:00
+- [National Family Benefit Scheme](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160529&lang=1&reg=3) · src_nsap_family · 181,590 bytes · 2026-12-10T12:40:12+00:00
+- [Odisha Madhu Babu Pension Yojana](https://ssepd.odisha.gov.in/index.php/en/schemes-programmes/schemes/madhu-babu-pension-yojna-mbpy) · src_or_mbp_pension · 36,288 bytes · 2026-12-10T12:43:14+00:00
+- [Odisha Sweekruti](https://ssepd.odisha.gov.in/sites/default/files/2026-02/SWEEKRUTI%20GAZETTE%20NOTIFICATION_0.pdf) · src_or_sweekruti · 306,916 bytes · 2026-12-10T12:47:12+00:00
+- [Odisha ABADANA senior citizen support](https://ssepd.odisha.gov.in/index.php/or/node/180550) · src_or_abadana · 36,656 bytes · 2026-12-10T12:43:12+00:00
+- [Ministry operational NSAP guidelines, October 2014 official mirror](https://dsw.nagaland.gov.in/wp-content/uploads/2015/11/nsap_guidelines_oct2014.pdf) · src_nsap_welfare_manual · 449,045 bytes · 2026-12-10T12:40:11+00:00
+- [Odia Cabinet release on National Social Assistance Programme](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323552&lang=2&reg=48) · src_nsap_welfare_odia · 197,351 bytes · 2026-12-10T12:40:15+00:00
+- [Senior citizens integrated welfare measures](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2327498&lang=1&reg=3) · src_wave1_official_08 · 105,407 bytes · 2026-12-10T12:47:23+00:00
+- [Atal Vayo Abhyuday Yojana parliamentary summary](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2241901&lang=1&reg=3) · src_wave1_official_09 · 81,615 bytes · 2026-12-10T12:47:24+00:00
+- [Ministry PM-AJAY programme update](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2312584&lang=1&reg=3) · src_wave1_official_10 · 100,500 bytes · 2026-12-10T12:47:25+00:00
+- [Official PM-AJAY portal and mobile service](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2265530&lang=1&reg=3) · src_wave1_official_11 · 107,796 bytes · 2026-12-10T12:47:26+00:00
+- [Ministry evaluation of national and state social assistance](https://www.dord.gov.in/static/uploads/2026/05/2caa23517623f55bf4bc5521b2d3da5e.pdf) · src_wave1_official_18 · 1,567,677 bytes · 2026-12-10T12:47:22+00:00
+- [Official scheme directory lucknow](https://lucknow.nic.in/schemes/) · src_directory_lucknow · 118,876 bytes · 2026-12-10T12:47:13+00:00
+- [Official scheme directory bhopal](https://bhopal.nic.in/en/schemes/) · src_directory_bhopal · 124,256 bytes · 2026-12-10T12:47:14+00:00
+- [Official scheme directory papumpare](https://papumpare.nic.in/schemes/) · src_directory_papumpare · 123,566 bytes · 2026-12-10T12:47:17+00:00
+- [Official scheme directory chandigarh](https://chandigarh.gov.in/public/schemes) · src_directory_chandigarh · 48,337 bytes · 2026-12-10T12:40:17+00:00
+- [Official scheme directory dnh](https://dnh.gov.in/schemes/) · src_directory_dnh · 133,826 bytes · 2026-12-10T12:47:15+00:00
+- [Official scheme directory dmnewdelhi](https://dmnewdelhi.delhi.gov.in/schemes/) · src_directory_dmnewdelhi · 140,765 bytes · 2026-12-10T12:47:16+00:00
+- [Official scheme directory northgoa](https://northgoa.gov.in/schemes/) · src_directory_northgoa · 124,841 bytes · 2026-12-10T12:47:16+00:00
+- [Official scheme directory panchkula](https://panchkula.nic.in/schemes-services/) · src_directory_panchkula · 151,335 bytes · 2026-12-10T12:47:18+00:00
+- [Official scheme directory hpshimla](https://hpshimla.nic.in/schemes/) · src_directory_hpshimla · 127,445 bytes · 2026-12-10T12:47:16+00:00
+- [Official scheme directory srinagar](https://srinagar.nic.in/schemes/) · src_directory_srinagar · 130,291 bytes · 2026-12-10T12:47:16+00:00
+- [Official scheme directory bengaluruurban](https://bengaluruurban.nic.in/en/schemes/) · src_directory_bengaluruurban · 158,106 bytes · 2026-12-10T12:47:16+00:00
+- [Official scheme directory trivandrum](https://trivandrum.nic.in/en/schemes/) · src_directory_trivandrum · 146,158 bytes · 2026-12-10T12:47:17+00:00
+- [Official scheme directory leh](https://leh.nic.in/schemes/) · src_directory_leh · 127,821 bytes · 2026-12-10T12:47:18+00:00
+- [Official scheme directory eastkhasihills](https://eastkhasihills.gov.in/schemes/) · src_directory_eastkhasihills · 145,068 bytes · 2026-12-10T12:47:18+00:00
+- [Official scheme directory puducherry-dt](https://puducherry-dt.gov.in/schemes/) · src_directory_puducherry-dt · 141,134 bytes · 2026-12-10T12:47:19+00:00
+- [Official scheme directory ludhiana](https://ludhiana.nic.in/schemes/) · src_directory_ludhiana · 126,073 bytes · 2026-12-10T12:47:19+00:00
+- [Official scheme directory chennai](https://chennai.nic.in/schemes/) · src_directory_chennai · 124,687 bytes · 2026-12-10T12:47:21+00:00
+- [Official scheme directory hyderabad](https://hyderabad.telangana.gov.in/schemes/) · src_directory_hyderabad · 137,118 bytes · 2026-12-10T12:47:21+00:00
+- [Official scheme directory westtripura](https://westtripura.nic.in/schemes/) · src_directory_westtripura · 144,293 bytes · 2026-12-10T12:47:21+00:00
+- [Official scheme directory howrah](https://howrah.gov.in/schemes/) · src_directory_howrah · 152,914 bytes · 2026-12-10T12:47:20+00:00
+- [Official scheme directory prayagraj](https://prayagraj.nic.in/schemes/) · src_directory_prayagraj · 123,359 bytes · 2026-12-10T12:47:23+00:00
+- [Official scheme directory gaya](https://gaya.nic.in/schemes/) · src_directory_gaya · 129,813 bytes · 2026-12-10T12:47:22+00:00
+- [Official scheme directory bhagalpur](https://bhagalpur.nic.in/schemes/) · src_directory_bhagalpur · 137,924 bytes · 2026-12-10T12:47:22+00:00
+- [Official scheme directory indore](https://indore.nic.in/en/schemes/) · src_directory_indore · 135,032 bytes · 2026-12-10T12:47:23+00:00
+- [Official scheme directory dhanbad](https://dhanbad.nic.in/schemes/) · src_directory_dhanbad · 130,653 bytes · 2026-12-10T12:47:23+00:00
+- [Official scheme directory bilaspur](https://bilaspur.gov.in/en/schemes/) · src_directory_bilaspur · 133,982 bytes · 2026-12-10T12:47:23+00:00
+- [Chhattisgarh schemes and services directory](https://cmhelpline.cg.gov.in/SchemeCatalogue) · src_public_schemes_ct · 67,674 bytes · 2026-12-10T12:47:23+00:00
+- [Umaria official schemes directory](https://umaria.mp.gov.in/schemes/) · src_public_schemes_mp · 139,364 bytes · 2026-12-10T12:47:25+00:00
+- [Ayushman Bharat PM-JAY](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346163&lang=1&reg=48) · src_pmjay · 147,043 bytes · 2026-12-10T12:40:20+00:00
+- [Ni-kshay Poshan Yojana](https://tbcindia.mohfw.gov.in/ni-kshay-poshan-yojana/) · src_nikshay_poshan · 238,331 bytes · 2026-12-10T12:40:52+00:00
+- [Central TB Division historical nutrition benefit circular](https://tbcindia.mohfw.gov.in/wp-content/uploads/2023/05/6851513623Nutrition-support-DBT-Scheme-details.pdf) · src_tb_poshan_guideline · 245,831 bytes · 2026-12-10T12:47:26+00:00
+- [NHA Vay Vandana eligibility and enrolment](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2330009&lang=1&reg=3) · src_wave1_official_04 · 110,411 bytes · 2026-12-10T12:47:27+00:00
+- [National Health Mission launch of RBSK 2.0](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2257617&lang=1&reg=3) · src_wave1_official_05 · 97,679 bytes · 2026-12-10T12:47:28+00:00
+- [Parliamentary reply on Vay Vandana](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2203007&lang=1&reg=3) · src_wave1_official_06 · 81,116 bytes · 2026-12-10T12:47:29+00:00
+- [Maternal health programme summary](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc202666885701.pdf) · src_wave1_official_07 · 1,531,682 bytes · 2026-12-10T12:47:27+00:00
+- [National Food Security Act ration](https://nfsa.gov.in/acts-rules) · src_nfsa · 30,697 bytes · 2026-12-10T12:40:23+00:00
+- [Department food portability explainer](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10448_20261112_11530101.pdf) · src_wave1_official_16 · 1,146,379 bytes · 2026-12-10T12:47:30+00:00
+- [Public distribution and ration reforms overview](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/oct/doc20251015667601.pdf) · src_wave1_official_17 · 2,884,798 bytes · 2026-12-10T12:47:31+00:00
+- [NFSA state services for Odisha](https://nfsa.gov.in/State/OD) · src_nfsa_region_or · 549,300 bytes · 2026-12-10T12:47:43+00:00
+- [NFSA state services for Uttar Pradesh](https://nfsa.gov.in/State/UP) · src_nfsa_region_up · 586,081 bytes · 2026-12-10T12:47:57+00:00
+- [NFSA state services for Bihar](https://nfsa.gov.in/State/BR) · src_nfsa_region_br · 588,285 bytes · 2026-12-10T12:48:09+00:00
+- [NFSA state services for Madhya Pradesh](https://nfsa.gov.in/State/MP) · src_nfsa_region_mp · 591,584 bytes · 2026-12-10T12:48:19+00:00
+- [NFSA state services for Rajasthan](https://nfsa.gov.in/State/RJ) · src_nfsa_region_rj · 587,260 bytes · 2026-12-10T12:48:34+00:00
+- [NFSA state services for Jharkhand](https://nfsa.gov.in/State/JH) · src_nfsa_region_jh · 585,187 bytes · 2026-12-10T12:48:48+00:00
+- [NFSA state services for Chhattisgarh](https://nfsa.gov.in/State/CG) · src_nfsa_region_ct · 2,041,313 bytes · 2026-12-10T12:49:11+00:00
+- [NFSA state services for Andaman and Nicobar Islands](https://nfsa.gov.in/State/AN) · src_nfsa_region_an · 588,967 bytes · 2026-12-10T12:49:25+00:00
+- [NFSA state services for Andhra Pradesh](https://nfsa.gov.in/State/AP) · src_nfsa_region_ap · 629,654 bytes · 2026-12-10T12:49:39+00:00
+- [NFSA state services for Arunachal Pradesh](https://nfsa.gov.in/State/AR) · src_nfsa_region_ar · 590,072 bytes · 2026-12-10T12:49:52+00:00
+- [NFSA state services for Assam](https://nfsa.gov.in/State/AS) · src_nfsa_region_as · 603,999 bytes · 2026-12-10T12:50:07+00:00
+- [NFSA state services for Chandigarh](https://nfsa.gov.in/State/CH) · src_nfsa_region_ch · 588,204 bytes · 2026-12-10T12:50:21+00:00
+- [NFSA state services for Dadra and Nagar Haveli and Daman and Diu](https://nfsa.gov.in/State/DN) · src_nfsa_region_dh · 551,289 bytes · 2026-12-10T12:50:33+00:00
+- [NFSA state services for Delhi](https://nfsa.gov.in/State/DL) · src_nfsa_region_dl · 587,727 bytes · 2026-12-10T12:50:45+00:00
+- [NFSA state services for Goa](https://nfsa.gov.in/State/GA) · src_nfsa_region_ga · 631,492 bytes · 2026-12-10T12:51:00+00:00
+- [NFSA state services for Gujarat](https://nfsa.gov.in/State/GJ) · src_nfsa_region_gj · 998,814 bytes · 2026-12-10T12:51:22+00:00
+- [NFSA state services for Haryana](https://nfsa.gov.in/State/HR) · src_nfsa_region_hr · 1,376,338 bytes · 2026-12-10T12:51:34+00:00
+- [NFSA state services for Himachal Pradesh](https://nfsa.gov.in/State/HP) · src_nfsa_region_hp · 676,851 bytes · 2026-12-10T12:51:43+00:00
+- [NFSA state services for Jammu and Kashmir](https://nfsa.gov.in/State/JK) · src_nfsa_region_jk · 2,547,708 bytes · 2026-12-10T12:52:05+00:00
+- [NFSA state services for Karnataka](https://nfsa.gov.in/State/KA) · src_nfsa_region_ka · 591,343 bytes · 2026-12-10T12:52:16+00:00
+- [NFSA state services for Kerala](https://nfsa.gov.in/State/KL) · src_nfsa_region_kl · 591,415 bytes · 2026-12-10T12:52:30+00:00
+- [NFSA state services for Ladakh](https://nfsa.gov.in/State/LA) · src_nfsa_region_la · 711,558 bytes · 2026-12-10T12:52:47+00:00
+- [NFSA state services for Lakshadweep](https://nfsa.gov.in/State/LD) · src_nfsa_region_ld · 1,686,150 bytes · 2026-12-10T12:53:21+00:00
+- [NFSA state services for Maharashtra](https://nfsa.gov.in/State/MH) · src_nfsa_region_mh · 629,881 bytes · 2026-12-10T12:53:31+00:00
+- [NFSA state services for Manipur](https://nfsa.gov.in/State/MN) · src_nfsa_region_mn · 597,545 bytes · 2026-12-10T12:53:45+00:00
+- [NFSA state services for Meghalaya](https://nfsa.gov.in/State/ML) · src_nfsa_region_ml · 601,313 bytes · 2026-12-10T12:54:00+00:00
+- [NFSA state services for Mizoram](https://nfsa.gov.in/State/MZ) · src_nfsa_region_mz · 1,010,736 bytes · 2026-12-10T12:54:16+00:00
+- [NFSA state services for Nagaland](https://nfsa.gov.in/State/NL) · src_nfsa_region_nl · 670,124 bytes · 2026-12-10T12:54:32+00:00
+- [NFSA state services for Puducherry](https://nfsa.gov.in/State/PY) · src_nfsa_region_py · 621,230 bytes · 2026-12-10T12:54:47+00:00
+- [PMAY Gramin](https://pmayg.dord.gov.in/netiayHome/Uploaded/Guidelines-English_Book_Final.pdf) · src_pmay_g · 6,702,111 bytes · 2026-12-10T12:40:24+00:00
+- [PMAY Urban 2.0 operational guidelines](https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf) · src_pmay_urban_guidelines · 5,771,975 bytes · 2026-12-10T12:42:05+00:00
+- [Ministry PMAY Urban operational guideline index](https://pmay-urban.gov.in/index.php/guideline) · src_pmay_u_guidance · 111,236 bytes · 2026-12-10T12:42:13+00:00
+- [Cabinet approval for continuation of rural housing](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2043921&lang=1&reg=3) · src_pmay_g_continuation · 98,540 bytes · 2026-12-10T12:41:33+00:00
+- [Ministry statement on status of PM JANMAN](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291620&lang=1&reg=3) · src_wave1_official_12 · 595,608 bytes · 2026-12-10T12:53:32+00:00
+- [Progress under PM JANMAN](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298078&lang=1&reg=3) · src_wave1_official_13 · 882,416 bytes · 2026-12-10T12:53:33+00:00
+- [Parliamentary reply on housing for vulnerable tribal households](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2226301&lang=1&reg=3) · src_wave1_official_14 · 227,033 bytes · 2026-12-10T12:53:34+00:00
+- [Hindi official guide to rural housing](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=157973&lang=2&reg=3) · src_wave1_official_20 · 226,263 bytes · 2026-12-10T12:53:35+00:00
+- [Ministry Urban 2.0 implementation update](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2289996&lang=1&reg=3) · src_wave1_official_21 · 109,169 bytes · 2026-12-10T12:53:36+00:00
+- [2 Affordable Housing in Partnership - Standard Operating Procedure (April, 2026) Click Here](https://pmay-urban.gov.in/uploads/guidelines/AHP-SOP.pdf) · src_pmay_u_guidance_87cb32e2bb · 17,858,860 bytes · 2026-12-10T12:44:54+00:00
+- [3 PMAY-U 2.0 Scheme Guidelines - Hindi (September, 2024) Click Here](https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2-Hindi.pdf) · src_pmay_u_guidance_4688b36547 · 6,570,264 bytes · 2026-12-10T12:45:01+00:00
+- [e-Shram card](https://eshram.gov.in/faqs) · src_eshram · 298,445 bytes · 2026-12-10T12:42:02+00:00
+- [Pradhan Mantri Shram Yogi Maandhan](https://www.labour.gov.in/static/uploads/2025/07/cdc13db52c1398b561576094a81b7b7d.pdf) · src_pm_sym · 400,209 bytes · 2026-12-10T12:42:05+00:00
+- [Construction Workers Welfare Boards](https://apps.labour.gov.in/bocw/) · src_bocw · 34,390 bytes · 2026-12-10T12:42:07+00:00
+- [Atal Beemit Vyakti Kalyan Yojana](https://esic.gov.in/abvky) · src_esic_abvky · 69,363 bytes · 2026-12-10T12:43:34+00:00
+- [Odisha construction worker registration](https://nirmanshramik.odisha.gov.in/website/welcome) · src_or_construction_welfare · 59,377 bytes · 2026-12-10T12:43:21+00:00
+- [Odisha construction worker death and funeral assistance](https://labourdirectorate.odisha.gov.in/sites/default/files/2022-03/OB%26OCWWB-Death%20%26%20Funeral%20Benefits%20Schemes.pdf) · src_or_worker_death_funeral · 11,367,719 bytes · 2026-12-10T12:43:22+00:00
+- [Ministry update on e-Shram one-stop services](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2303053&lang=1&reg=48) · src_eshram_2026_oss · 187,184 bytes · 2026-12-10T12:43:20+00:00
+- [Bhadrak District Labour Office](https://bhadrak.odisha.gov.in/en/departments/district-labour-office) · src_or_bhadrak_labour_office · 154,202 bytes · 2026-12-10T12:43:22+00:00
+- [Koraput public labour and ESI office guide](https://koraput.odisha.gov.in/departments/sarama-o-karamacaarai-raajaya-baimaa) · src_or_koraput_labour_office · 110,800 bytes · 2026-12-10T12:43:28+00:00
+- [Labour ministry reply on insured worker unemployment support](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2289944&lang=1&reg=3) · src_wave1_official_15 · 96,766 bytes · 2026-12-10T12:53:37+00:00
+- [Pradhan Mantri Suraksha Bima Yojana](https://jansuraksha.gov.in/Forms-PMSBY.aspx?hl=en-IN) · src_pmsby · 16,152 bytes · 2026-12-10T12:44:08+00:00
+- [Direct Benefit Transfer](https://www.dbtbharat.gov.in/index.php/static-page-content/spagecont?id=1) · src_dbt · 226,026 bytes · 2026-12-10T12:43:47+00:00
+- [Jan Suraksha public rules and forms](https://jansuraksha.gov.in/Rules.aspx) · src_jansuraksha_rules · 16,087 bytes · 2026-12-10T12:44:23+00:00
+- [DBT Mission bank seeding process](https://dbtbharat.gov.in/data/aadhaar-uidai/Aadhaar-seeding-process.pdf) · src_dbt_adhar_seeding · 265,571 bytes · 2026-12-10T12:44:02+00:00
+- [Jan Dhan twelve-year programme update](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2303643&lang=1&reg=3) · src_wave1_official_01 · 130,454 bytes · 2026-12-10T12:53:39+00:00
+- [Jan Suraksha insurance and pension official summary](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259251&lang=1&reg=3) · src_wave1_official_02 · 219,969 bytes · 2026-12-10T12:53:41+00:00
+- [Financial services ministry inclusion update](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287200&lang=1&reg=3) · src_wave1_official_03 · 91,875 bytes · 2026-12-10T12:53:42+00:00
+- [Atal Pension Yojana features and access](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/may/doc202558551701.pdf) · src_wave1_official_19 · 301,562 bytes · 2026-12-10T12:53:41+00:00

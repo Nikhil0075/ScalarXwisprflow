@@ -1,0 +1,880 @@
+[
+  {
+    "id": "src_nfsa",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://nfsa.gov.in/acts-rules",
+    "title": "National Food Security Act ration",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "nfsa.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_pmgkay",
+    "domain": "food_security",
+    "schemes": [
+      "pmgkay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://dfpd.gov.in/pradhan-mantri-garib-kalyan-anna-yojana/en",
+    "title": "Pradhan Mantri Garib Kalyan Anna Yojana",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "dfpd.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_onorc",
+    "domain": "food_security",
+    "schemes": [
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://dfpd.gov.in/faqs/en",
+    "title": "One Nation One Ration Card",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "dfpd.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_aay",
+    "domain": "food_security",
+    "schemes": [
+      "aay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://dfpd.gov.in/food-subsidy/en",
+    "title": "Antyodaya Anna Yojana",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "dfpd.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_or_sfss",
+    "domain": "food_security",
+    "schemes": [
+      "or_sfss"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://foodcommission.odisha.gov.in/faq/",
+    "title": "Odisha State Food Security Scheme",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "state",
+    "state": "IN-OR",
+    "publisher": "foodcommission.odisha.gov.in",
+    "pdf": false
+  },
+  {
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "pmgkay",
+      "onorc",
+      "aay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "dfpd.gov.in",
+    "id": "src_food_nfsa_faq",
+    "url": "https://dfpd.gov.in/faqs/en",
+    "title": "Official food distribution FAQ covering NFSA entitlements and portability",
+    "pdf": false
+  },
+  {
+    "id": "src_wave1_official_16",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10448_20261112_11530101.pdf",
+    "title": "Department food portability explainer",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "onorc",
+      "pmgkay",
+      "aay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "static.pib.gov.in",
+    "pdf": true,
+    "doc_type": "guideline"
+  },
+  {
+    "id": "src_wave1_official_17",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/oct/doc20251015667601.pdf",
+    "title": "Public distribution and ration reforms overview",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "onorc",
+      "pmgkay",
+      "aay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "static.pib.gov.in",
+    "pdf": true,
+    "doc_type": "guideline"
+  },
+  {
+    "id": "src_nfsa_region_or",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-OR",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "NFSA state services for Odisha",
+    "url": "https://nfsa.gov.in/State/OD",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_nfsa_region_up",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-UP",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "NFSA state services for Uttar Pradesh",
+    "url": "https://nfsa.gov.in/State/UP",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_nfsa_region_br",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-BR",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "NFSA state services for Bihar",
+    "url": "https://nfsa.gov.in/State/BR",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_nfsa_region_mp",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-MP",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "NFSA state services for Madhya Pradesh",
+    "url": "https://nfsa.gov.in/State/MP",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_nfsa_region_rj",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-RJ",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "NFSA state services for Rajasthan",
+    "url": "https://nfsa.gov.in/State/RJ",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_nfsa_region_jh",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-JH",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "NFSA state services for Jharkhand",
+    "url": "https://nfsa.gov.in/State/JH",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_nfsa_region_ct",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-CT",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "NFSA state services for Chhattisgarh",
+    "url": "https://nfsa.gov.in/State/CG",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_nfsa_region_an",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-AN",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "NFSA state services for Andaman and Nicobar Islands",
+    "url": "https://nfsa.gov.in/State/AN",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_nfsa_region_ap",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-AP",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "NFSA state services for Andhra Pradesh",
+    "url": "https://nfsa.gov.in/State/AP",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_nfsa_region_ar",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-AR",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "NFSA state services for Arunachal Pradesh",
+    "url": "https://nfsa.gov.in/State/AR",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_nfsa_region_as",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-AS",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "NFSA state services for Assam",
+    "url": "https://nfsa.gov.in/State/AS",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_nfsa_region_ch",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-CH",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "NFSA state services for Chandigarh",
+    "url": "https://nfsa.gov.in/State/CH",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_nfsa_region_dh",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-DH",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "NFSA state services for Dadra and Nagar Haveli and Daman and Diu",
+    "url": "https://nfsa.gov.in/State/DN",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_nfsa_region_dl",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-DL",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "NFSA state services for Delhi",
+    "url": "https://nfsa.gov.in/State/DL",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_nfsa_region_ga",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-GA",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "NFSA state services for Goa",
+    "url": "https://nfsa.gov.in/State/GA",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_nfsa_region_gj",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-GJ",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "NFSA state services for Gujarat",
+    "url": "https://nfsa.gov.in/State/GJ",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_nfsa_region_hr",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-HR",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "NFSA state services for Haryana",
+    "url": "https://nfsa.gov.in/State/HR",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_nfsa_region_hp",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-HP",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "NFSA state services for Himachal Pradesh",
+    "url": "https://nfsa.gov.in/State/HP",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_nfsa_region_jk",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-JK",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "NFSA state services for Jammu and Kashmir",
+    "url": "https://nfsa.gov.in/State/JK",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_nfsa_region_ka",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-KA",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "NFSA state services for Karnataka",
+    "url": "https://nfsa.gov.in/State/KA",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_nfsa_region_kl",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-KL",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "NFSA state services for Kerala",
+    "url": "https://nfsa.gov.in/State/KL",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_nfsa_region_la",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-LA",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "NFSA state services for Ladakh",
+    "url": "https://nfsa.gov.in/State/LA",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_nfsa_region_ld",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-LD",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "NFSA state services for Lakshadweep",
+    "url": "https://nfsa.gov.in/State/LD",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_nfsa_region_mh",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-MH",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "NFSA state services for Maharashtra",
+    "url": "https://nfsa.gov.in/State/MH",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_nfsa_region_mn",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-MN",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "NFSA state services for Manipur",
+    "url": "https://nfsa.gov.in/State/MN",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_nfsa_region_ml",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-ML",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "NFSA state services for Meghalaya",
+    "url": "https://nfsa.gov.in/State/ML",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_nfsa_region_mz",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-MZ",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "NFSA state services for Mizoram",
+    "url": "https://nfsa.gov.in/State/MZ",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_nfsa_region_nl",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-NL",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "NFSA state services for Nagaland",
+    "url": "https://nfsa.gov.in/State/NL",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_nfsa_region_py",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-PY",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "NFSA state services for Puducherry",
+    "url": "https://nfsa.gov.in/State/PY",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_nfsa_region_pb",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-PB",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "NFSA state services for Punjab",
+    "url": "https://nfsa.gov.in/State/PB",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_nfsa_region_sk",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-SK",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "NFSA state services for Sikkim",
+    "url": "https://nfsa.gov.in/State/SK",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_nfsa_region_tn",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-TN",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "NFSA state services for Tamil Nadu",
+    "url": "https://nfsa.gov.in/State/TN",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_nfsa_region_tg",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-TG",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "NFSA state services for Telangana",
+    "url": "https://nfsa.gov.in/State/TG",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_nfsa_region_tr",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-TR",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "NFSA state services for Tripura",
+    "url": "https://nfsa.gov.in/State/TR",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_nfsa_region_uk",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-UK",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "NFSA state services for Uttarakhand",
+    "url": "https://nfsa.gov.in/State/UK",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_nfsa_region_wb",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-WB",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "NFSA state services for West Bengal",
+    "url": "https://nfsa.gov.in/State/WB",
+    "doc_type": "portal_page",
+    "pdf": false
+  }
+]

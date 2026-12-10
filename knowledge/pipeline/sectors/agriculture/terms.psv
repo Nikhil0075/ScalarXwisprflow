@@ -1,0 +1,496 @@
+# English evidence label | Hindi | Hinglish spoken phrase | Odia | optional record kind and aliases
+@income_support
+farmer family|किसान परिवार|kisan parivar|ଚାଷୀ ପରିବାର
+landholding farmer|भूमिधारक किसान|zameen wala kisan|ଜମିଧାରୀ ଚାଷୀ
+cultivable land|खेती योग्य जमीन|kheti layak zameen|ଚାଷଯୋଗ୍ୟ ଜମି
+landless farmer|भूमिहीन किसान|bina zameen ka kisan|ଭୂମିହୀନ ଚାଷୀ
+landless agricultural household|भूमिहीन कृषक परिवार|bina zameen ka kheti ghar|ଭୂମିହୀନ କୃଷି ପରିବାର
+small farmer|छोटा किसान|chhota kisan|କ୍ଷୁଦ୍ର ଚାଷୀ
+marginal farmer|सीमांत किसान|seemant kisan|ସୀମାନ୍ତ ଚାଷୀ
+tenant farmer|काश्तकार किसान|kiraye par kheti|ଭଡ଼ା ଜମି ଚାଷୀ
+sharecropper|बटाईदार|bataidar|ଭାଗଚାଷୀ
+agricultural labourer|खेत मज़दूर|khet mazdoor|କୃଷି ଶ୍ରମିକ
+loanee farmer|ऋणी किसान|karz wala kisan|ଋଣୀ ଚାଷୀ
+non-loanee farmer|बिना ऋण का किसान|loan na lene wala kisan|ଋଣ ନେଇନଥିବା ଚାଷୀ
+operational holding|खेती में इस्तेमाल की जोत|kheti ki jot|ଚାଷ ପାଇଁ ବ୍ୟବହୃତ ଜମି
+landholding size|जोत का आकार|zameen kitni hai|ଜମିର ପରିମାଣ
+institutional landholder|संस्थागत भूमिधारक|sanstha ki zameen|ପ୍ରତିଷ୍ଠାନ ଜମିଧାରୀ
+constitutional post|संवैधानिक पद|samvaidhanik pad|ସାମ୍ବିଧାନିକ ପଦ
+income tax|आयकर|income tax|ଆୟକର
+assessment year|कर निर्धारण वर्ष|tax assessment year|କର ନିର୍ଦ୍ଧାରଣ ବର୍ଷ
+professional body|पेशेवर संस्था|professional body|ବୃତ୍ତିଗତ ସଂସ୍ଥା
+government employee|सरकारी कर्मचारी|sarkari karmchari|ସରକାରୀ କର୍ମଚାରୀ
+pensioner|पेंशन पाने वाला|pension wala|ପେନସନଭୋଗୀ
+eligibility|पात्रता|kaun yogya hai|ଯୋଗ୍ୟତା
+eligibility criteria|पात्रता के नियम|patrata ke niyam|ଯୋଗ୍ୟତା ମାନଦଣ୍ଡ
+exclusion criteria|अपात्रता के नियम|kaun bahar hai|ବାଦ ମାନଦଣ୍ଡ
+self declaration|स्वघोषणा|khud ka ghoshna patra|ସ୍ୱଘୋଷଣା|document
+income support|आय सहायता|kamai ki madad|ଆୟ ସହାୟତା
+instalment|किस्त|kist paisa|କିସ୍ତି|concept|installment
+beneficiary|लाभार्थी|labharthi kisaan|ହିତାଧିକାରୀ
+direct benefit transfer|प्रत्यक्ष लाभ हस्तांतरण|DBT sidha paisa|ପ୍ରତ୍ୟକ୍ଷ ଲାଭ ହସ୍ତାନ୍ତର|concept|DBT
+bank transfer|बैंक से राशि भेजना|bank transfer|ବ୍ୟାଙ୍କ ହସ୍ତାନ୍ତର
+payment status|भुगतान की स्थिति|paisa aaya kya|ଦେୟ ସ୍ଥିତି
+payment failure|भुगतान असफल|payment fail|ଦେୟ ବିଫଳ
+pending payment|लंबित भुगतान|paisa nahi aaya|ବାକି ଦେୟ
+beneficiary status|लाभार्थी की स्थिति|beneficiary status|ହିତାଧିକାରୀ ସ୍ଥିତି
+know your status|अपनी स्थिति जानें|know your status|ନିଜ ସ୍ଥିତି ଜାଣନ୍ତୁ
+registration number|पंजीकरण संख्या|registration number|ପଞ୍ଜୀକରଣ ସଂଖ୍ୟା
+new registration|नया पंजीकरण|naya registration|ନୂଆ ପଞ୍ଜୀକରଣ
+farmer registration|किसान पंजीकरण|kisan registration|ଚାଷୀ ପଞ୍ଜୀକରଣ
+online registration|ऑनलाइन पंजीकरण|online registration|ଅନଲାଇନ୍ ପଞ୍ଜୀକରଣ
+aadhaar card|आधार कार्ड|aadhaar card|ଆଧାର କାର୍ଡ|document
+aadhaar number|आधार संख्या|aadhaar number|ଆଧାର ନମ୍ବର
+aadhaar authentication|आधार प्रमाणीकरण|aadhaar verification|ଆଧାର ପ୍ରମାଣୀକରଣ
+aadhaar seeding|आधार जोड़ना|aadhaar seeding|ଆଧାର ଯୋଡ଼ିବା
+aadhaar linked bank account|आधार से जुड़ा बैंक खाता|aadhaar linked account|ଆଧାର ଲିଙ୍କ ହୋଇଥିବା ବ୍ୟାଙ୍କ ଖାତା
+bank account details|बैंक खाते की जानकारी|bank account details|ବ୍ୟାଙ୍କ ଖାତା ତଥ୍ୟ|document
+bank account number|बैंक खाता संख्या|bank khata number|ବ୍ୟାଙ୍କ ଖାତା ନମ୍ବର
+bank passbook|बैंक पासबुक|bank ki passbook|ବ୍ୟାଙ୍କ ପାସବୁକ୍|document
+IFSC|आईएफएससी कोड|IFSC code|ଆଇଏଫ୍ଏସ୍‌ସି କୋଡ୍
+NPCI|एनपीसीआई|NPCI mapping|ଏନ୍‌ପିସିଆଇ
+eKYC|इलेक्ट्रॉनिक पहचान सत्यापन|e KYC|ଇ-କେୱାଇସି
+OTP|एक बार का कोड|OTP code|ଓଟିପି
+mobile number|मोबाइल नंबर|mobile number|ମୋବାଇଲ୍ ନମ୍ବର
+face authentication|चेहरे से पहचान सत्यापन|face se eKYC|ମୁହଁ ଦ୍ୱାରା ପରିଚୟ ଯାଞ୍ଚ
+biometric authentication|बायोमेट्रिक पहचान|biometric KYC|ବାୟୋମେଟ୍ରିକ୍ ପରିଚୟ
+land seeding|जमीन रिकॉर्ड जोड़ना|land seeding|ଜମି ରେକର୍ଡ ଯୋଡ଼ିବା
+land verification|जमीन सत्यापन|zameen ki verification|ଜମି ଯାଞ୍ଚ
+record correction|रिकॉर्ड में सुधार|record theek karna|ରେକର୍ଡ ସଂଶୋଧନ
+grievance|शिकायत|shikayat|ଅଭିଯୋଗ
+grievance redressal|शिकायत का निवारण|shikayat ka hal|ଅଭିଯୋଗ ସମାଧାନ
+helpdesk|सहायता केंद्र|helpdesk|ସହାୟତା ଡେସ୍କ
+common service centre|सामान्य सेवा केंद्र|CSC jan seva kendra|ସାଧାରଣ ସେବା କେନ୍ଦ୍ର|office
+district agriculture officer|ज़िला कृषि अधिकारी|zila krishi adhikari|ଜିଲ୍ଲା କୃଷି ଅଧିକାରୀ|office
+block agriculture officer|खंड कृषि अधिकारी|block krishi adhikari|ବ୍ଲକ୍ କୃଷି ଅଧିକାରୀ|office
+agriculture department|कृषि विभाग|krishi vibhag|କୃଷି ବିଭାଗ|office
+nodal officer|नोडल अधिकारी|nodal officer|ନୋଡାଲ୍ ଅଧିକାରୀ|office
+common application form|साझा आवेदन पत्र|common form|ସାଧାରଣ ଆବେଦନ ଫର୍ମ|document
+acknowledgement receipt|स्वीकृति रसीद|form ki raseed|ଆବେଦନ ରସିଦ|document
+cultivation assistance|खेती की सहायता|kheti ki madad|ଚାଷ ସହାୟତା
+livelihood assistance|आजीविका सहायता|jeevika ki madad|ଜୀବିକା ସହାୟତା
+urban farmer|शहरी किसान|shehar ka kisan|ସହରାଞ୍ଚଳ ଚାଷୀ
+rural household|ग्रामीण परिवार|gaon ka parivar|ଗ୍ରାମୀଣ ପରିବାର
+@crop_insurance
+crop insurance|फसल बीमा|fasal bima|ଫସଲ ବୀମା
+weather based crop insurance|मौसम आधारित फसल बीमा|mausam wala fasal bima|ପାଣିପାଗ ଭିତ୍ତିକ ଫସଲ ବୀମା
+insurance company|बीमा कंपनी|bima company|ବୀମା କମ୍ପାନୀ
+insured crop|बीमित फसल|bima wali fasal|ବୀମା ହୋଇଥିବା ଫସଲ
+insured farmer|बीमित किसान|bima wala kisan|ବୀମାଭୁକ୍ତ ଚାଷୀ
+notified crop|अधिसूचित फसल|notified fasal|ଅଧିସୂଚିତ ଫସଲ
+notified area|अधिसूचित क्षेत्र|scheme wala ilaka|ଅଧିସୂଚିତ ଅଞ୍ଚଳ
+notified insurance unit|अधिसूचित बीमा इकाई|notified insurance unit|ଅଧିସୂଚିତ ବୀମା ଏକକ
+standing crop|खड़ी फसल|khadi fasal|ଛିଡ଼ା ଫସଲ
+crop season|फसल का मौसम|fasal ka season|ଫସଲ ଋତୁ
+kharif|खरीफ|kharif mausam|ଖରିଫ
+rabi|रबी|rabi mausam|ରବି
+zaid|ज़ायद|zaid mausam|ଜାଇଦ ଋତୁ
+cut-off date|अंतिम तारीख|cut off date|ଶେଷ ତାରିଖ
+extension of cut-off date|अंतिम तारीख बढ़ाना|last date badhi|ଶେଷ ତାରିଖ ବୃଦ୍ଧି
+enrolment|नामांकन|naam likhana|ନାମଲେଖା
+premium|प्रीमियम|bima premium|ପ୍ରିମିୟମ
+farmer share|किसान का हिस्सा|kisan ka hissa|ଚାଷୀଙ୍କ ଅଂଶ
+premium subsidy|प्रीमियम में सब्सिडी|premium subsidy|ପ୍ରିମିୟମ ରିହାତି
+sum insured|बीमा राशि|bima ki rakam|ବୀମା ରାଶି
+indemnity level|क्षतिपूर्ति स्तर|indemnity level|କ୍ଷତିପୂରଣ ସ୍ତର
+insurance policy|बीमा पॉलिसी|bima policy|ବୀମା ପଲିସି
+claim settlement|दावे का निपटान|claim settlement|ଦାବି ସମାଧାନ
+claim status|दावे की स्थिति|claim status|ଦାବି ସ୍ଥିତି
+claim amount|दावे की राशि|claim ka paisa|ଦାବି ରାଶି
+crop loss|फसल का नुकसान|fasal kharab|ଫସଲ କ୍ଷତି
+crop damage|फसल क्षति|fasal damage|ଫସଲ ନଷ୍ଟ
+loss intimation|नुकसान की सूचना|nuksan ki khabar|କ୍ଷତି ସୂଚନା
+loss assessment|नुकसान का आकलन|nuksan ki janch|କ୍ଷତି ମୂଲ୍ୟାୟନ
+individual assessment|अलग-अलग आकलन|har khet ki janch|ବ୍ୟକ୍ତିଗତ ମୂଲ୍ୟାୟନ
+joint loss survey|संयुक्त नुकसान सर्वे|joint survey|ଯୁଗ୍ମ କ୍ଷତି ସର୍ଭେ
+prevented sowing|बुवाई न हो पाना|buwai nahi ho payi|ବୁଣା ହୋଇପାରିଲା ନାହିଁ
+planting failure|रोपाई असफल|ropai fail|ରୋପଣ ବିଫଳ
+germination failure|अंकुरण न होना|beej nahi uga|ଅଙ୍କୁରୋଦ୍ଗମ ବିଫଳ
+mid-season adversity|बीच मौसम की विपत्ति|beech season ka nuksan|ଋତୁ ମଝିର ଅସୁବିଧା
+post-harvest loss|कटाई के बाद नुकसान|katai ke baad nuksan|ଅମଳ ପରେ କ୍ଷତି
+localized calamity|स्थानीय आपदा|local aapda|ସ୍ଥାନୀୟ ବିପର୍ଯ୍ୟୟ
+hailstorm|ओलावृष्टि|ole pade|କୁଆପଥର ବର୍ଷା
+landslide|भूस्खलन|zameen khiski|ଭୂସ୍ଖଳନ
+inundation|जलभराव|khet mein pani|ଜଳମଗ୍ନ
+drought|सूखा|sookha|ମରୁଡ଼ି
+flood|बाढ़|baadh|ବନ୍ୟା
+cyclone|चक्रवात|toofan|ବାତ୍ୟା
+unseasonal rain|बेमौसम बारिश|bin mausam barish|ଅଦିନିଆ ବର୍ଷା
+pest attack|कीट हमला|keede lage|କୀଟ ଆକ୍ରମଣ
+disease outbreak|रोग का फैलाव|fasal ki bimari|ରୋଗ ପ୍ରକୋପ
+crop cutting experiment|फसल कटाई प्रयोग|crop cutting experiment|ଫସଲ କଟା ପରୀକ୍ଷଣ
+actual yield|वास्तविक उपज|asli paidavar|ପ୍ରକୃତ ଅମଳ
+threshold yield|सीमा उपज|threshold yield|ନିର୍ଦ୍ଧାରିତ ଅମଳ ସୀମା
+harvest date|कटाई की तारीख|katai ki date|ଅମଳ ତାରିଖ
+seasonal notification|मौसमी अधिसूचना|season ki notice|ଋତୁକାଳୀନ ଅଧିସୂଚନା
+national crop insurance portal|राष्ट्रीय फसल बीमा पोर्टल|NCIP fasal bima portal|ଜାତୀୟ ଫସଲ ବୀମା ପୋର୍ଟାଲ୍
+crop insurance app|फसल बीमा ऐप|crop insurance app|ଫସଲ ବୀମା ଆପ୍
+krishi rakshak|कृषि रक्षक|krishi rakshak helpline|କୃଷି ରକ୍ଷକ
+helpline|सहायता नंबर|helpline number|ସହାୟତା ନମ୍ବର
+point of contact|संपर्क का माध्यम|kisko contact karein|ଯୋଗାଯୋଗ ମାଧ୍ୟମ
+digital photograph|डिजिटल फोटो|phone ka photo|ଡିଜିଟାଲ୍ ଫଟୋ
+geotagging|स्थान टैग करना|location tag|ସ୍ଥାନ ଟ୍ୟାଗ୍
+insurable interest|बीमा योग्य हित|insurable interest|ବୀମାଯୋଗ୍ୟ ସ୍ୱାର୍ଥ
+sowing certificate|बुवाई प्रमाणपत्र|buwai ka certificate|ବୁଣା ପ୍ରମାଣପତ୍ର|document
+@credit
+credit limit|ऋण सीमा|loan limit|ଋଣ ସୀମା
+bank branch|बैंक शाखा|bank ki branch|ବ୍ୟାଙ୍କ ଶାଖା|office
+cooperative bank|सहकारी बैंक|sahkari bank|ସମବାୟ ବ୍ୟାଙ୍କ|office
+cooperative society|सहकारी समिति|sahkari samiti|ସମବାୟ ସମିତି|office
+primary agricultural credit society|प्राथमिक कृषि ऋण समिति|PACS samiti|ପ୍ରାଥମିକ କୃଷି ଋଣ ସମିତି|office
+regional rural bank|क्षेत्रीय ग्रामीण बैंक|gaon ka RRB|ଆଞ୍ଚଳିକ ଗ୍ରାମ୍ୟ ବ୍ୟାଙ୍କ|office
+commercial bank|वाणिज्यिक बैंक|commercial bank|ବାଣିଜ୍ୟିକ ବ୍ୟାଙ୍କ|office
+joint liability group|संयुक्त देयता समूह|JLG group|ଯୁଗ୍ମ ଦାୟିତ୍ୱ ଗୋଷ୍ଠୀ
+self help group|स्वयं सहायता समूह|SHG group|ସ୍ୱୟଂ ସହାୟକ ଗୋଷ୍ଠୀ
+interest rate|ब्याज दर|byaj dar|ସୁଧ ହାର
+interest subvention|ब्याज अनुदान|byaj ki chhoot|ସୁଧ ରିହାତି
+prompt repayment|समय पर ऋण चुकाना|time pe karz chukana|ସମୟରେ ଋଣ ପରିଶୋଧ
+repayment incentive|ऋण चुकाने पर प्रोत्साहन|repayment ka fayda|ଋଣ ପରିଶୋଧ ପ୍ରୋତ୍ସାହନ
+scale of finance|ऋण निर्धारण मानक|scale of finance|ଋଣ ନିର୍ଦ୍ଧାରଣ ମାନକ
+working capital|कार्यशील पूँजी|roz ke kaam ka paisa|କାର୍ଯ୍ୟକାରୀ ପୁଞ୍ଜି
+short term loan|अल्पकालीन ऋण|short term loan|ସ୍ୱଳ୍ପକାଳୀନ ଋଣ
+term loan|मियादी ऋण|term loan|ମିଆଦି ଋଣ
+crop loan|फसल ऋण|fasal karza|ଫସଲ ଋଣ
+investment credit|निवेश ऋण|nivesh ka loan|ବିନିଯୋଗ ଋଣ
+loan application|ऋण आवेदन|loan form|ଋଣ ଆବେଦନ
+loan sanction|ऋण मंज़ूरी|loan manzoori|ଋଣ ମଞ୍ଜୁରି
+loan account|ऋण खाता|loan account|ଋଣ ଖାତା
+loan disbursement|ऋण का वितरण|loan ka paisa milna|ଋଣ ବଣ୍ଟନ
+repayment schedule|ऋण चुकाने की समय-सारणी|karz chukane ka time|ଋଣ ପରିଶୋଧ ସମୟସୂଚୀ
+collateral|जमानत|jaminat|ଜାମିନ
+security deposit|सुरक्षा जमा|security jama|ସୁରକ୍ଷା ଜମା
+cash credit|नकद ऋण सुविधा|cash credit|ନଗଦ ଋଣ
+renewal|नवीकरण|renew karna|ନବୀକରଣ
+owner cultivator|भूमिधारी काश्तकार|zameen ka malik kisan|ଜମି ମାଲିକ ଚାଷୀ
+oral lessee|मौखिक पट्टेदार|zabani patta wala|ମୌଖିକ ପଟ୍ଟାଧାରୀ
+lease agreement|पट्टा समझौता|lease ka kagaz|ଲିଜ୍ ଚୁକ୍ତିନାମା|document
+animal husbandry|पशुपालन|pashu palan|ପଶୁପାଳନ
+dairy farmer|दुग्ध किसान|doodh wala kisan|ଦୁଗ୍ଧ ଚାଷୀ
+dairy cooperative|दूध सहकारी समिति|doodh sahkari|ଦୁଗ୍ଧ ସମବାୟ ସମିତି
+poultry farmer|मुर्गी पालक|murgi palak|କୁକୁଡ଼ା ଚାଷୀ
+fish farmer|मछली पालक|machhli palak|ମାଛ ଚାଷୀ
+fisherfolk|मछुआरे|machhuaare|ମତ୍ସ୍ୟଜୀବୀ
+allied activities|खेती से जुड़े काम|kheti se jude kaam|ସହଯୋଗୀ କୃଷି କାର୍ଯ୍ୟ
+@farmer_pension
+old age pension|वृद्धावस्था पेंशन|budhape ki pension|ବାର୍ଦ୍ଧକ୍ୟ ପେନସନ
+social security|सामाजिक सुरक्षा|samajik suraksha|ସାମାଜିକ ସୁରକ୍ଷା
+pension contribution|पेंशन अंशदान|pension mein jama|ପେନସନ ଅଂଶଦାନ
+monthly contribution|मासिक अंशदान|mahine ka anshdaan|ମାସିକ ଅଂଶଦାନ
+matching contribution|बराबर अंशदान|sarkar ka utna hi hissa|ସମାନ ଅଂଶଦାନ
+entry age|शामिल होने की उम्र|join karne ki umar|ଯୋଗଦାନ ବୟସ
+retirement age|सेवानिवृत्ति आयु|retirement ki umar|ଅବସର ବୟସ
+nominee|नामित व्यक्ति|nominee ka naam|ମନୋନୀତ ବ୍ୟକ୍ତି
+spouse|जीवनसाथी|pati ya patni|ଜୀବନସାଥୀ
+family pension|पारिवारिक पेंशन|parivar pension|ପାରିବାରିକ ପେନସନ
+pension fund|पेंशन कोष|pension fund|ପେନସନ ପାଣ୍ଠି
+pension account|पेंशन खाता|pension account|ପେନସନ ଖାତା
+pension card|पेंशन कार्ड|pension card|ପେନସନ କାର୍ଡ|document
+auto debit|अपने आप खाते से कटौती|bank se apne aap katna|ଖାତାରୁ ସ୍ୱୟଂଚାଳିତ କଟୋଟି
+voluntary exit|अपनी इच्छा से योजना छोड़ना|khud scheme chhodna|ସ୍ୱେଚ୍ଛାରେ ଯୋଜନା ଛାଡ଼ିବା
+permanent disability|स्थायी दिव्यांगता|sthaayi divyangta|ସ୍ଥାୟୀ ଦିବ୍ୟାଙ୍ଗତା
+subscriber|सदस्य|pension ka member|ସଦସ୍ୟ
+life insurance corporation|भारतीय जीवन बीमा निगम|LIC|ଭାରତୀୟ ଜୀବନ ବୀମା ନିଗମ|office
+@land_records
+land record|भूमि अभिलेख|zameen ka record|ଜମି ରେକର୍ଡ|document
+record of rights|अधिकार अभिलेख|ROR khata|ସ୍ୱତ୍ତ୍ୱଲିପି|document|RoR, patta
+land title|भूमि स्वामित्व प्रमाण|zameen ki milkiyat|ଜମି ସ୍ୱତ୍ତ୍ୱ
+plot number|प्लॉट संख्या|plot number|ପ୍ଲଟ୍ ନମ୍ବର
+survey number|सर्वे नंबर|survey number|ସର୍ଭେ ନମ୍ବର
+khasra|खसरा|khasra number|ଖସରା
+khatauni|खतौनी|khatauni|ଖତୌନି
+jamabandi|जमाबंदी|jamabandi|ଜମାବନ୍ଦି
+patta|पट्टा|patta|ପଟ୍ଟା
+khatiyan|खतियान|khatiyan|ଖତିୟାନ
+tenant|किराएदार|kirayedar|ଭଡ଼ାଟିଆ
+lessor|पट्टा देने वाला|lease dene wala|ଲିଜ୍ ପ୍ରଦାନକାରୀ
+lessee|पट्टा लेने वाला|lease lene wala|ଲିଜ୍ ଗ୍ରହୀତା
+occupancy|कब्जे की स्थिति|kabza ki sthiti|ଦଖଲ ସ୍ଥିତି
+mutation|नामांतरण|zameen ka naam badalna|ନାମଜାରି
+inheritance|उत्तराधिकार|virasat ki zameen|ଉତ୍ତରାଧିକାର
+partition|बँटवारा|zameen ka bantwara|ଭାଗବଣ୍ଟା
+revenue village|राजस्व गाँव|rajaswa gaon|ରାଜସ୍ୱ ଗ୍ରାମ
+tahasil|तहसील|tehsil office|ତହସିଲ
+tahsildar|तहसीलदार|tehsildar|ତହସିଲଦାର|office
+revenue inspector|राजस्व निरीक्षक|RI office|ରାଜସ୍ୱ ନିରୀକ୍ଷକ|office
+demarcation|सीमांकन|zameen ki had napna|ସୀମା ନିର୍ଦ୍ଧାରଣ
+measurement|माप|zameen ki naap|ମାପ
+land survey|भूमि सर्वेक्षण|zameen ka survey|ଜମି ସର୍ଭେ
+cadastral map|भूखंड नक्शा|zameen ka naksha|ଜମି ନକ୍ସା|document
+land classification|भूमि का वर्गीकरण|zameen ki shreni|ଜମି ବର୍ଗୀକରଣ
+hectare|हेक्टेयर|hectare|ହେକ୍ଟର
+acre|एकड़|acre|ଏକର
+bigha|बीघा|bigha|ବିଘା
+biswa|बिस्वा|biswa|ବିସ୍ୱା
+katha|कट्ठा|kattha|କଠା
+guntha|गुंठा|guntha|ଗୁଣ୍ଠା
+decimal|डिसमिल|dismil|ଡିସିମିଲ୍
+kanal|कनाल|kanal|କନାଲ୍
+marla|मरला|marla|ମର୍ଲା
+cent|सेंट|cent|ସେଣ୍ଟ
+@general
+@general
+paddy|धान|dhaan|ଧାନ
+rice|चावल|chawal|ଚାଉଳ
+wheat|गेहूँ|gehun|ଗହମ
+maize|मक्का|makka|ମକା
+millet|मोटा अनाज|mota anaj|ମାଣ୍ଡିଆ ଜାତୀୟ ଶସ୍ୟ
+finger millet|रागी|ragi mandia|ମାଣ୍ଡିଆ
+pearl millet|बाजरा|bajra|ବାଜରା
+foxtail millet|कंगनी|kangni|କାଙ୍ଗୁ
+sorghum|ज्वार|jowar|ଜୁଆର
+barley|जौ|jau|ଯବ
+pulses|दलहन|dalhan|ଡାଲି ଜାତୀୟ ଫସଲ
+green gram|मूँग|moong|ମୁଗ
+black gram|उड़द|urad|ବିରି
+red gram|अरहर|arhar|ହରଡ଼
+pigeon pea|अरहर दाल|arhar dal|ହରଡ଼ ଡାଲି
+lentil|मसूर|masoor|ମସୁର
+chickpea|चना|chana|ବୁଟ
+horse gram|कुलथी|kulthi|କୋଳଥ
+cowpea|लोबिया|lobia|ବରଗୁଡ଼ି
+field pea|मटर|matar|ମଟର
+soybean|सोयाबीन|soyabean|ସୋୟାବିନ୍
+groundnut|मूँगफली|moongphali|ଚିନାବାଦାମ
+mustard|सरसों|sarson|ସୋରିଷ
+sesame|तिल|til|ରାଶି
+sunflower|सूरजमुखी|surajmukhi|ସୂର୍ଯ୍ୟମୁଖୀ
+linseed|अलसी|alsi|ଅଳସୀ
+castor|अरंडी|arandi|ଜଡ଼ା
+niger|रामतिल|ramtil|ଗୁରୁଜି
+safflower|कुसुम|kusum|କୁସୁମ
+oilseed|तिलहन|tilhan|ତୈଳବୀଜ
+sugarcane|गन्ना|ganna|ଆଖୁ
+cotton|कपास|kapas|କପା
+jute|जूट|jute|ଝୋଟ
+tobacco|तंबाकू|tambaku|ତମାଖୁ
+potato|आलू|aloo|ଆଳୁ
+sweet potato|शकरकंद|shakarkand|କନ୍ଦମୂଳ
+onion|प्याज़|pyaaz|ପିଆଜ
+garlic|लहसुन|lahsun|ରସୁଣ
+ginger|अदरक|adrak|ଅଦା
+turmeric|हल्दी|haldi|ହଳଦୀ
+chilli|मिर्च|mirch|ଲଙ୍କା
+tomato|टमाटर|tamatar|ବିଲାତି ବାଇଗଣ
+brinjal|बैंगन|baingan|ବାଇଗଣ
+okra|भिंडी|bhindi|ଭେଣ୍ଡି
+cabbage|पत्तागोभी|patta gobhi|ବନ୍ଧାକୋବି
+cauliflower|फूलगोभी|phool gobhi|ଫୁଲକୋବି
+cucumber|खीरा|kheera|କାକୁଡ଼ି
+pumpkin|कद्दू|kaddu|କଖାରୁ
+bitter gourd|करेला|karela|କଲରା
+bottle gourd|लौकी|lauki|ଲାଉ
+ridge gourd|तुरई|turai|ଜହ୍ନି
+watermelon|तरबूज़|tarbooz|ତରଭୁଜ
+mango|आम|aam|ଆମ୍ବ
+banana|केला|kela|କଦଳୀ
+guava|अमरूद|amrood|ପିଜୁଳି
+papaya|पपीता|papita|ଅମୃତଭଣ୍ଡା
+pineapple|अनानास|ananas|ସପୁରି
+cashew|काजू|kaju|କାଜୁ
+coconut|नारियल|nariyal|ନଡ଼ିଆ
+arecanut|सुपारी|supari|ଗୁଆ
+citrus|नींबू वर्ग के फल|nimbu wale phal|ଲେମ୍ବୁ ଜାତୀୟ ଫଳ
+vegetable|सब्ज़ी|sabzi|ପନିପରିବା
+horticulture|बागवानी|bagwani|ଉଦ୍ୟାନ କୃଷି
+orchard|फलों का बाग|phal ka baag|ଫଳ ବଗିଚା
+nursery|पौधशाला|paudhon ki nursery|ଚାରା କେନ୍ଦ୍ର
+seedling|छोटा पौधा|chhota paudha|ଚାରା
+plantation|पौधारोपण|paudha lagana|ଚାରା ରୋପଣ
+intercropping|मिश्रित कतारों में खेती|beech ki fasal|ଅନ୍ତଃଫସଲ ଚାଷ
+crop rotation|फसल चक्र|fasal badal kar kheti|ଫସଲ ପର୍ଯ୍ୟାୟ
+cropping pattern|फसल लगाने का क्रम|fasal ka pattern|ଫସଲ ବିନ୍ୟାସ
+net sown area|शुद्ध बोया गया क्षेत्र|kul bowa hua ilaka|ନିଟ୍ ବୁଣା ଜମି
+gross cropped area|कुल फसली क्षेत्र|kul fasli ilaka|ମୋଟ ଫସଲ କ୍ଷେତ୍ର
+cropping intensity|फसल सघनता|kitni baar kheti|ଫସଲ ସଘନତା
+cropped area|फसली क्षेत्र|fasal wala ilaka|ଫସଲ କ୍ଷେତ୍ର
+rainfed agriculture|बारानी खेती|barish par kheti|ବର୍ଷା ନିର୍ଭର ଚାଷ
+rainfed area|वर्षा पर निर्भर क्षेत्र|barish wala ilaka|ବର୍ଷା ନିର୍ଭର ଅଞ୍ଚଳ
+irrigated area|सिंचित क्षेत्र|pani wala khet|ଜଳସେଚିତ ଅଞ୍ଚଳ
+irrigation potential|सिंचाई क्षमता|sinchai ki kshamta|ଜଳସେଚନ କ୍ଷମତା
+fallow land|परती जमीन|parti zameen|ପଡ଼ିଆ ଜମି
+cultivable waste|खेती योग्य बंजर भूमि|kheti layak banjar|ଚାଷଯୋଗ୍ୟ ଅନାବାଦି ଜମି
+sowing|बुवाई|buwai|ବୁଣା
+transplanting|रोपाई|ropai|ରୋପଣ
+harvesting|कटाई|katai|ଅମଳ
+threshing|मड़ाई|madai|ମଡ଼ାଇ
+winnowing|फटकाई|fatkai|କୁଲାରେ ଝାଡ଼ିବା
+drying|सुखाना|sukhana|ଶୁଖାଇବା
+grading|श्रेणी तय करना|maal ki grading|ଶ୍ରେଣୀକରଣ
+storage|भंडारण|maal rakhna|ଭଣ୍ଡାରଣ
+yield|उपज|paidavar|ଅମଳ ପରିମାଣ
+productivity|उत्पादकता|paidavar ki kshamta|ଉତ୍ପାଦକତା
+production|उत्पादन|utpadan|ଉତ୍ପାଦନ
+quintal|क्विंटल|quintal|କ୍ୱିଣ୍ଟାଲ୍
+tonne|टन|ton|ଟନ୍
+farm gate|खेत से सीधे बिक्री स्थल|khet se seedhi bikri|ଚାଷଜମିରୁ ସିଧା ବିକ୍ରି ସ୍ଥଳ
+extension service|कृषि प्रसार सेवा|krishi extension|କୃଷି ସମ୍ପ୍ରସାରଣ ସେବା
+krishi vigyan kendra|कृषि विज्ञान केंद्र|KVK kendra|କୃଷି ବିଜ୍ଞାନ କେନ୍ଦ୍ର|office
+@soil_health
+soil sample|मिट्टी का नमूना|mitti ka sample|ମାଟି ନମୁନା
+soil testing|मिट्टी की जाँच|mitti test|ମାଟି ପରୀକ୍ଷା
+soil testing laboratory|मिट्टी परीक्षण प्रयोगशाला|mitti test lab|ମାଟି ପରୀକ୍ଷା ପରୀକ୍ଷାଗାର|office
+soil test report|मिट्टी परीक्षण रिपोर्ट|mitti test report|ମାଟି ପରୀକ୍ଷା ରିପୋର୍ଟ|document
+soil fertility|मिट्टी की उर्वरता|mitti ki upjau shakti|ମାଟି ଉର୍ବରତା
+soil texture|मिट्टी की बनावट|mitti ki banawat|ମାଟି ଗଠନ
+soil moisture|मिट्टी की नमी|mitti ki nami|ମାଟି ଆର୍ଦ୍ରତା
+soil erosion|मिट्टी का कटाव|mitti ka kataav|ମୃତ୍ତିକା କ୍ଷୟ
+soil salinity|मिट्टी का खारापन|mitti ka kharapan|ମାଟି ଲବଣତା
+soil acidity|मिट्टी की अम्लता|mitti ki acidity|ମାଟି ଅମ୍ଳତା
+organic carbon|जैविक कार्बन|organic carbon|ଜୈବିକ କାର୍ବନ
+organic matter|जैविक पदार्थ|jaivik padarth|ଜୈବ ପଦାର୍ଥ
+organic manure|जैविक खाद|jaivik khaad|ଜୈବ ସାର
+compost|कम्पोस्ट खाद|compost khaad|କମ୍ପୋଷ୍ଟ ସାର
+vermicompost|केंचुआ खाद|kechua khaad|କେଞ୍ଚୁଆ ସାର
+green manure|हरी खाद|hari khaad|ସବୁଜ ସାର
+farmyard manure|गोबर की खाद|gobar ki khaad|ଗୋବର ଖତ
+nitrogen|नाइट्रोजन|nitrogen|ଯବକ୍ଷାରଜାନ
+phosphorus|फॉस्फोरस|phosphorus|ଫସଫରସ୍
+potassium|पोटैशियम|potash|ପଟାସିୟମ୍
+sulphur|गंधक|sulphur|ଗନ୍ଧକ
+zinc|जस्ता|zinc|ଜିଙ୍କ୍
+iron|लौह|iron|ଲୌହ
+manganese|मैंगनीज़|manganese|ମାଙ୍ଗାନିଜ୍
+copper|ताँबा|copper|ତମ୍ବା
+boron|बोरॉन|boron|ବୋରନ୍
+magnesium|मैग्नीशियम|magnesium|ମ୍ୟାଗ୍ନେସିୟମ୍
+calcium|कैल्शियम|calcium|କ୍ୟାଲସିୟମ୍
+micronutrient|सूक्ष्म पोषक तत्व|micro nutrient|ସୂକ୍ଷ୍ମ ପୋଷକ ତତ୍ତ୍ୱ
+macronutrient|मुख्य पोषक तत्व|macro nutrient|ମୁଖ୍ୟ ପୋଷକ ତତ୍ତ୍ୱ
+nutrient deficiency|पोषक तत्व की कमी|poshak tatva ki kami|ପୋଷକ ତତ୍ତ୍ୱ ଅଭାବ
+balanced fertilization|संतुलित खाद डालना|santulit khaad|ସନ୍ତୁଳିତ ସାର ପ୍ରୟୋଗ
+fertilizer dose|खाद की मात्रा|khaad ki matra|ସାର ପରିମାଣ
+electrical conductivity|विद्युत चालकता|soil EC|ବିଦ୍ୟୁତ୍ ପରିବାହିତା
+soil pH|मिट्टी का पीएच|mitti pH|ମାଟିର ପିଏଚ୍
+sandy soil|बलुई मिट्टी|ret wali mitti|ବାଲିଆ ମାଟି
+clay soil|चिकनी मिट्टी|chikni mitti|ଚିକିଟା ମାଟି
+loam|दोमट मिट्टी|domat mitti|ଦୋରସା ମାଟି
+topsoil|ऊपरी उपजाऊ मिट्टी|upar ki upjau mitti|ଉପର ମାଟି
+@irrigation
+micro irrigation|सूक्ष्म सिंचाई|micro sinchai|ସୂକ୍ଷ୍ମ ଜଳସେଚନ
+drip irrigation|टपक सिंचाई|drip sinchai|ବୁନ୍ଦା ଜଳସେଚନ
+sprinkler irrigation|फव्वारा सिंचाई|sprinkler sinchai|ଛିଞ୍ଚନ ଜଳସେଚନ
+water use efficiency|पानी उपयोग की दक्षता|pani bachakar sinchai|ଜଳ ବ୍ୟବହାର ଦକ୍ଷତା
+water conservation|जल संरक्षण|pani bachana|ଜଳ ସଂରକ୍ଷଣ
+farm pond|खेत तालाब|khet ka talab|ଚାଷ ପୋଖରୀ
+water harvesting|जल संचयन|pani jama karna|ଜଳ ସଞ୍ଚୟ
+rainwater harvesting|वर्षाजल संचयन|barish ka pani jama karna|ବର୍ଷାଜଳ ସଞ୍ଚୟ
+solar pump|सौर पंप|solar pump|ସୌର ପମ୍ପ
+solar water pump|सौर जल पंप|suraj wala pani pump|ସୌର ଜଳ ପମ୍ପ
+pump set|पंप सेट|pump set|ପମ୍ପ ସେଟ୍
+groundwater|भूजल|zameen ke neeche ka pani|ଭୂଜଳ
+surface water|सतही पानी|upar ka pani|ଭୂପୃଷ୍ଠ ଜଳ
+tube well|नलकूप|tubewell|ନଳକୂପ
+canal|नहर|nahar|କେନାଲ୍
+water source|जल स्रोत|pani ka source|ଜଳ ଉତ୍ସ
+irrigation system|सिंचाई प्रणाली|sinchai system|ଜଳସେଚନ ପ୍ରଣାଳୀ
+water distribution|जल वितरण|pani baantna|ଜଳ ବଣ୍ଟନ
+emitter|बूंद छोड़ने वाला उपकरण|drip emitter|ବୁନ୍ଦା ଛାଡ଼ୁଥିବା ଯନ୍ତ୍ର
+lateral|पार्श्व पाइप|lateral pipe|ପାର୍ଶ୍ୱ ପାଇପ୍
+mainline|मुख्य पाइप|main pipe|ମୁଖ୍ୟ ପାଇପ୍
+filter|छन्नी|pani ka filter|ଜଳ ଛାଣନି
+pressure regulator|दबाव नियंत्रक|pressure regulator|ଚାପ ନିୟନ୍ତ୍ରକ
+fertigation|सिंचाई से खाद देना|sinchai ke saath khaad|ସେଚନ ସହ ସାର ପ୍ରୟୋଗ
+crop spacing|पौधों की दूरी|paudhon ki doori|ଗଛ ମଧ୍ୟର ଦୂରତା
+water table|भूजल स्तर|pani ka level|ଭୂଜଳ ସ୍ତର
+irrigation scheduling|सिंचाई की समय-सारणी|sinchai ka samay|ଜଳସେଚନ ସମୟସୂଚୀ
+@equipment_subsidy
+farm machinery|कृषि मशीनरी|kheti ki machine|କୃଷି ଯନ୍ତ୍ରପାତି
+custom hiring centre|किराये पर कृषि मशीन केंद्र|kiraye ki machine kendra|ଭଡ଼ା କୃଷି ଯନ୍ତ୍ର କେନ୍ଦ୍ର|office
+tractor|ट्रैक्टर|tractor|ଟ୍ରାକ୍ଟର
+power tiller|पावर टिलर|power tiller|ପାୱାର ଟିଲର୍
+combine harvester|कंबाइन हार्वेस्टर|combine harvester|କମ୍ବାଇନ୍ ହାର୍ଭେଷ୍ଟର୍
+rotavator|रोटावेटर|rotavator|ରୋଟାଭେଟର୍
+seed drill|बीज बोने का यंत्र|seed drill|ବିହନ ବୁଣା ଯନ୍ତ୍ର
+zero till drill|बिना जुताई बीज यंत्र|zero till drill|ବିନା ଚାଷରେ ବିହନ ବୁଣା ଯନ୍ତ୍ର
+plough|हल|hal|ଲଙ୍ଗଳ
+disc harrow|चकती हैरो|disc harrow|ଡିସ୍କ ହାରୋ
+cultivator|कृषि कल्टीवेटर|cultivator|କଲ୍ଟିଭେଟର୍
+land leveller|खेत समतल करने का यंत्र|land leveller|ଜମି ସମତଳ ଯନ୍ତ୍ର
+laser land leveller|लेज़र खेत समतल यंत्र|laser leveller|ଲେଜର୍ ଜମି ସମତଳ ଯନ୍ତ୍ର
+paddy transplanter|धान रोपने का यंत्र|dhan ropai machine|ଧାନ ରୋଇବା ଯନ୍ତ୍ର
+sprayer|छिड़काव यंत्र|chhidkav machine|ଛିଞ୍ଚନ ଯନ୍ତ୍ର
+power weeder|मोटर खरपतवार यंत्र|power weeder|ପାୱାର ୱିଡର୍
+reaper|फसल काटने का यंत्र|reaper machine|ଫସଲ କାଟିବା ଯନ୍ତ୍ର
+thresher|मड़ाई यंत्र|thresher|ମଡ଼ାଇ ଯନ୍ତ୍ର
+straw baler|पराली की गठरी बनाने का यंत्र|baler|ନଡ଼ା ବାନ୍ଧିବା ଯନ୍ତ୍ର
+crop residue|फसल अवशेष|fasal ka bacha hissa|ଫସଲ ଅବଶିଷ୍ଟ
+equipment subsidy|कृषि उपकरण अनुदान|machine subsidy|ଉପକରଣ ରିହାତି
+farm mechanisation|कृषि मशीनीकरण|kheti mein machine|କୃଷି ଯାନ୍ତ୍ରିକୀକରଣ
+@inputs_subsidy
+organic farming|जैविक खेती|organic kheti|ଜୈବିକ ଚାଷ
+natural farming|प्राकृतिक खेती|prakritik kheti|ପ୍ରାକୃତିକ ଚାଷ
+organic certification|जैविक प्रमाणीकरण|organic certificate|ଜୈବିକ ପ୍ରମାଣୀକରଣ
+participatory guarantee system|सहभागी गारंटी प्रणाली|PGS system|ଅଂଶଗ୍ରହଣମୂଳକ ଗ୍ୟାରେଣ୍ଟି ପ୍ରଣାଳୀ
+cluster approach|समूह आधारित तरीका|cluster wala tarika|ଗୁଚ୍ଛ ଭିତ୍ତିକ ପଦ୍ଧତି
+farmer group|किसान समूह|kisan group|ଚାଷୀ ଗୋଷ୍ଠୀ
+biofertilizer|जैव उर्वरक|bio khaad|ଜୈବ ସାର
+biopesticide|जैव कीटनाशक|bio dawa|ଜୈବ କୀଟନାଶକ
+seed treatment|बीज उपचार|beej ka upchar|ବିହନ ଉପଚାର
+seed distribution|बीज वितरण|beej baantna|ବିହନ ବଣ୍ଟନ
+certified seed|प्रमाणित बीज|certified beej|ପ୍ରମାଣିତ ବିହନ
+demonstration plot|प्रदर्शन खेत|demo plot|ପ୍ରଦର୍ଶନୀ ଚାଷଜମି
+farmer training|किसान प्रशिक्षण|kisan training|କୃଷକ ପ୍ରଶିକ୍ଷଣ
+input subsidy|कृषि सामग्री अनुदान|input subsidy|କୃଷି ସାମଗ୍ରୀ ରିହାତି
+@market
+agricultural market|कृषि बाज़ार|krishi bazaar|କୃଷି ବଜାର
+mandi|मंडी|mandi|ମଣ୍ଡି
+market yard|मंडी परिसर|mandi yard|ମଣ୍ଡି ପରିସର
+regulated market|विनियमित बाज़ार|regulated mandi|ନିୟନ୍ତ୍ରିତ ବଜାର
+market committee|बाज़ार समिति|mandi samiti|ବଜାର କମିଟି|office
+trader|व्यापारी|vyapari|ବ୍ୟବସାୟୀ
+commission agent|कमीशन अभिकर्ता|arhtiya|କମିଶନ୍ ଏଜେଣ୍ଟ
+buyer|खरीदार|kharidar|କ୍ରେତା
+seller|विक्रेता|bechne wala|ବିକ୍ରେତା
+produce|कृषि उपज|kheti ki paidavar|କୃଷି ଉତ୍ପାଦ
+commodity|जिंस|jins|କୃଷି ଦ୍ରବ୍ୟ
+quality assaying|गुणवत्ता जाँच|maal quality test|ଗୁଣବତ୍ତା ପରୀକ୍ଷା
+assaying lab|गुणवत्ता जाँच प्रयोगशाला|assay lab|ଗୁଣବତ୍ତା ପରୀକ୍ଷାଗାର|office
+weighing|तौल|taulna|ଓଜନ କରିବା
+auction|नीलामी|nilami|ନିଲାମ
+bidding|बोली लगाना|boli lagana|ଡାକ ଦେବା
+online trading|ऑनलाइन कारोबार|online bikri|ଅନଲାଇନ୍ ବାଣିଜ୍ୟ
+sale agreement|बिक्री समझौता|bikri ka kagaz|ବିକ୍ରୟ ଚୁକ୍ତି|document
+sale receipt|बिक्री रसीद|bikri ki raseed|ବିକ୍ରୟ ରସିଦ|document
+warehouse|गोदाम|godam|ଗୋଦାମ
+warehouse receipt|गोदाम रसीद|godam ki raseed|ଗୋଦାମ ରସିଦ|document
+farmer producer organisation|किसान उत्पादक संगठन|FPO group|କୃଷକ ଉତ୍ପାଦକ ସଂଗଠନ
+market price|बाज़ार भाव|mandi bhav|ବଜାର ଦର
+minimum support price|न्यूनतम समर्थन मूल्य|MSP bhav|ସର୍ବନିମ୍ନ ସହାୟକ ମୂଲ୍ୟ
+procurement|सरकारी खरीद|sarkari kharid|ସରକାରୀ କ୍ରୟ
+payment settlement|भुगतान निपटान|payment settlement|ଦେୟ ସମାଧାନ
+@fisheries
+aquaculture|जलीय जीव पालन|aquaculture|ଜଳଜୀବ ଚାଷ
+fish pond|मछली तालाब|machhli ka talab|ମାଛ ପୋଖରୀ
+fish seed|मछली बीज|machhli beej|ମାଛ ଯାଆଁଳ
+hatchery|मत्स्य बीज उत्पादन केंद्र|fish hatchery|ମାଛ ଯାଆଁଳ ଉତ୍ପାଦନ କେନ୍ଦ୍ର
+fingerling|मछली का बच्चा|chhoti machhli|ମାଛ ଯାଆଁଳ
+fish feed|मछली का चारा|machhli ka chara|ମାଛ ଖାଦ୍ୟ
+inland fisheries|अंतर्देशीय मत्स्य पालन|andaruni machhli palan|ଆଭ୍ୟନ୍ତରୀଣ ମତ୍ସ୍ୟ ଚାଷ
+marine fisheries|समुद्री मत्स्य पालन|samudri machhli palan|ସାମୁଦ୍ରିକ ମତ୍ସ୍ୟ ଚାଷ
+brackish water|कम खारा पानी|halka khara pani|ଲୁଣିଆ ମିଶ୍ରିତ ଜଳ
+freshwater|मीठा पानी|meetha pani|ମିଠା ଜଳ
+fishing vessel|मछली पकड़ने का जहाज़|fishing naav|ମାଛଧରା ଜାହାଜ
+fishing net|मछली पकड़ने का जाल|machhli ka jaal|ମାଛଧରା ଜାଲ
+fish landing centre|मछली उतारने का केंद्र|fish landing centre|ମାଛ ଅବତରଣ କେନ୍ଦ୍ର
+ice plant|बर्फ उत्पादन इकाई|baraf plant|ବରଫ ଉତ୍ପାଦନ କେନ୍ଦ୍ର
+cold chain|शीत श्रृंखला|cold chain|ଶୀତଳ ଶୃଙ୍ଖଳା
+refrigerated vehicle|शीतित वाहन|thandi gaadi|ଶୀତଳୀକୃତ ଯାନ
+fish processing|मछली प्रसंस्करण|fish processing|ମାଛ ପ୍ରକ୍ରିୟାକରଣ
+fish market|मछली बाज़ार|machhli bazaar|ମାଛ ବଜାର
+biofloc|बायोफ्लॉक|biofloc|ବାୟୋଫ୍ଲକ୍
+cage culture|पिंजरे में मछली पालन|cage fish farming|ଖୋଲାରେ ମାଛ ଚାଷ
+pond renovation|तालाब का सुधार|talab ka sudhar|ପୋଖରୀ ନବୀକରଣ
+@disaster_relief
+state disaster response fund|राज्य आपदा प्रतिक्रिया कोष|SDRF rahat fund|ରାଜ୍ୟ ବିପର୍ଯ୍ୟୟ ପ୍ରତିକ୍ରିୟା ପାଣ୍ଠି
+national disaster response fund|राष्ट्रीय आपदा प्रतिक्रिया कोष|NDRF rahat fund|ଜାତୀୟ ବିପର୍ଯ୍ୟୟ ପ୍ରତିକ୍ରିୟା ପାଣ୍ଠି
+crop loss assessment|फसल नुकसान का आकलन|fasal loss survey|ଫସଲ କ୍ଷତି ଆକଳନ
+agricultural input subsidy|कृषि सामग्री क्षति अनुदान|fasal rahat subsidy|କୃଷି ଉପକରଣ ସହାୟତା
+crop relief|फसल राहत|fasal rahat|ଫସଲ ରିଲିଫ
+damage report|क्षति रिपोर्ट|nuksan report|କ୍ଷତି ରିପୋର୍ଟ
+district collector|ज़िला कलेक्टर|zila collector|ଜିଲ୍ଲାପାଳ|office
+relief assistance|राहत सहायता|rahat sahayata|ରିଲିଫ ସହାୟତା
+drought declaration|सूखा की घोषणा|sookha ghoshna|ମରୁଡ଼ି ଘୋଷଣା
+flood damage|बाढ़ से क्षति|baadh ka nuksan|ବନ୍ୟା କ୍ଷତି
+loss threshold|नुकसान की सीमा|nuksan ki seema|କ୍ଷତି ସୀମା
+perennial crop|बहुवर्षीय फसल|kai saal wali fasal|ବହୁବର୍ଷୀୟ ଫସଲ
+annual crop|एकवर्षीय फसल|ek saal wali fasal|ଏକବର୍ଷୀୟ ଫସଲ

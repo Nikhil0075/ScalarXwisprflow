@@ -1,0 +1,87 @@
+[
+  {
+    "scheme": "pmay_g",
+    "sources": [
+      "src_pmay_g"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Housing support for eligible rural households.",
+      "पात्र ग्रामीण परिवारों के लिए घर बनाने की सहायता।",
+      "ଯୋଗ୍ୟ ଗ୍ରାମୀଣ ପରିବାରଙ୍କୁ ଘର ପାଇଁ ସହାୟତା।"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "pmay_u",
+    "sources": [
+      "src_pmay_u"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Assistance to construct, purchase or rent affordable urban housing under eligible components.",
+      "पात्र घटकों में शहर में किफायती घर बनाने, खरीदने या किराये पर लेने में मदद।",
+      "ଯୋଗ୍ୟ ଅଂଶରେ ସହରରେ ସୁଲଭ ଘର ତିଆରି, କିଣିବା ବା ଭଡ଼ା ନେବାକୁ ସହାୟତା।"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "pm_janman_housing",
+    "sources": [
+      "src_pm_janman_housing"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "PM JANMAN housing",
+      "पीएम जनमन आवास",
+      "ପିଏମ ଜନମନ ଆବାସ"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "or_antyodaya_gruha",
+    "sources": [
+      "src_or_antyodaya_gruha"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Odisha Antyodaya Gruha Yojana",
+      "ओडिशा अंत्योदय गृह योजना",
+      "ଓଡ଼ିଶା ଅନ୍ତ୍ୟୋଦୟ ଗୃହ ଯୋଜନା"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "or_nirman_pucca",
+    "sources": [
+      "src_or_nirman_pucca"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Odisha Nirman Shramik Pucca Ghar",
+      "ओडिशा निर्माण श्रमिक पक्का घर",
+      "ଓଡ଼ିଶା ନିର୍ମାଣ ଶ୍ରମିକ ପକ୍କା ଘର"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  }
+]

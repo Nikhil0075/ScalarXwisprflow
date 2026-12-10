@@ -3,6 +3,7 @@ import math
 import re
 
 from .common import BUILD, write
+from .sector import LEGACY
 
 TOKEN = re.compile(r"[^\W_]|[\u0900-\u097f\u0b00-\u0b7f]")
 WORDS = re.compile(r"[\w\u0900-\u097f\u0b00-\u0b7f]+")
@@ -23,11 +24,14 @@ def terms_in_query(terms, query, lang):
     return found
 
 
-def report_retrieval(chunks, terms, questions):
+def report_retrieval(chunks, terms, questions, schemes=()):
     index = defaultdict(list)
     lengths = []
     domain_counts, domain_lengths = Counter(), Counter()
     terms_by_domain = defaultdict(list)
+    names = defaultdict(list)
+    for scheme in schemes:
+        names[scheme["domain"]].append((scheme["scheme_id"], scheme["name"], scheme.get("aliases", [])))
     for term in terms:
         terms_by_domain[term.get("domain", "disability")].append(term)
     for i, chunk in enumerate(chunks):
@@ -39,6 +43,7 @@ def report_retrieval(chunks, terms, questions):
         for token, frequency in Counter(words).items():
             index[(domain, token)].append((i, frequency))
     totals, hits = Counter(), Counter()
+    in_scope = Counter((q["domain"], q["lang"]) for q in questions if q["scope"] == "in_scope")
     failures = []
     for q in questions:
         if not q["answerable"]:
@@ -46,6 +51,18 @@ def report_retrieval(chunks, terms, questions):
         lang = q["lang"]
         domain = q.get("domain", "disability")
         group = (domain, lang)
+        routed = None
+        if domain not in LEGACY:
+            lane = "en" if lang == "hinglish" else lang
+            normalized = " ".join(tokens(q["q"]))
+            matches = []
+            for key, labels, aliases in names[domain]:
+                for label in (labels.get(lane), *aliases):
+                    phrase = " ".join(tokens(label or ""))
+                    if len(phrase) > 4 and f" {phrase} " in f" {normalized} ":
+                        matches.append((len(phrase), key))
+            if matches:
+                routed = max(matches)[1]
         totals[group] += 1
         length_mean = domain_lengths[domain] / max(1, domain_counts[domain])
         weights = {w: 1 for w in tokens(q["q"])}
@@ -57,7 +74,22 @@ def report_retrieval(chunks, terms, questions):
             for i, tf in entries:
                 norm = 1.2 * (0.25 + 0.75 * lengths[i] / max(1, length_mean))
                 scores[i] += weight * idf * (2.2 * tf / (tf + norm))
-        top = sorted(scores, key=lambda i: (-scores[i], i))[:5]
+        if routed:
+            for i in tuple(scores):
+                if routed in chunks[i]["scheme_ids"]:
+                    scores[i] += max(10, 3 * scores[i])
+        ranked = sorted(scores, key=lambda i: (-scores[i], i))
+        if domain in LEGACY:
+            top = ranked[:5]
+        else:
+            top, seen = [], set()
+            for i in ranked:
+                source = chunks[i]["source_id"]
+                if source not in seen:
+                    top.append(i)
+                    seen.add(source)
+                    if len(top) == 5:
+                        break
         expected = set(q["expected_source_ids"])
         if any(chunks[i]["source_id"] in expected for i in top):
             hits[group] += 1
@@ -78,4 +110,7 @@ def report_retrieval(chunks, terms, questions):
         previous = before.get(lang, "—") if domain == "disability" else "—"
         lines.append(f"| {domain} | {lang} | {previous} | {hits[(domain, lang)]}/{n} |")
     lines += ["", "## Answerable queries to improve", ""] + [f'- {q["lang"]} · {q["q"]}' for q in failures]
+    lines.extend(["", "## Unanswerable in-scope queries", ""])
+    lines.extend(f'- {q["domain"]} · {q["lang"]} · {q["q"]}' for q in questions if q["scope"] == "in_scope" and not q["answerable"])
     write("reports/retrieval.md", "\n".join(lines) + "\n")
+    return {group: (hits[group], count) for group, count in in_scope.items()}

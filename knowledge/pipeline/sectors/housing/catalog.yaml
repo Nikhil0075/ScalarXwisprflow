@@ -1,0 +1,133 @@
+{
+  "schemes": {
+    "pmay_g": {
+      "name": [
+        "PMAY Gramin",
+        "प्रधानमंत्री आवास योजना ग्रामीण",
+        "ପ୍ରଧାନମନ୍ତ୍ରୀ ଆବାସ ଯୋଜନା ଗ୍ରାମୀଣ"
+      ],
+      "sources": [
+        "src_pmay_g",
+        "src_pmay_g_continuation",
+        "src_wave1_official_20"
+      ],
+      "portal": "https://pmayg.dord.gov.in/netiayHome/Uploaded/Guidelines-English_Book_Final.pdf",
+      "status": "active",
+      "audience": [
+        "bpl"
+      ],
+      "life_events": [
+        "housing_need"
+      ],
+      "summary": [
+        "Housing support for eligible rural households.",
+        "पात्र ग्रामीण परिवारों के लिए घर बनाने की सहायता।",
+        "ଯୋଗ୍ୟ ଗ୍ରାମୀଣ ପରିବାରଙ୍କୁ ଘର ପାଇଁ ସହାୟତା।"
+      ]
+    },
+    "pmay_u": {
+      "name": [
+        "PMAY Urban 2.0",
+        "प्रधानमंत्री आवास योजना शहरी 2.0",
+        "ପ୍ରଧାନମନ୍ତ୍ରୀ ଆବାସ ଯୋଜନା ସହରୀ ୨.୦"
+      ],
+      "sources": [
+        "src_pmay_u",
+        "src_pmay_urban_guidelines",
+        "src_pmay_u_guidance",
+        "src_wave1_official_21"
+      ],
+      "portal": "https://www.pmaymis.gov.in/PMAYMIS2_2024/faq.html",
+      "status": "active",
+      "audience": [
+        "bpl"
+      ],
+      "life_events": [
+        "housing_need"
+      ],
+      "summary": [
+        "Assistance to construct, purchase or rent affordable urban housing under eligible components.",
+        "पात्र घटकों में शहर में किफायती घर बनाने, खरीदने या किराये पर लेने में मदद।",
+        "ଯୋଗ୍ୟ ଅଂଶରେ ସହରରେ ସୁଲଭ ଘର ତିଆରି, କିଣିବା ବା ଭଡ଼ା ନେବାକୁ ସହାୟତା।"
+      ],
+      "where": [
+        "The municipal office, Common Service Centre or PMAY-U portal.",
+        "नगर निकाय, जन सेवा केंद्र या पीएमएवाई-यू पोर्टल।",
+        "ପୌର କାର୍ଯ୍ୟାଳୟ, ସାଧାରଣ ସେବା କେନ୍ଦ୍ର ବା ପିଏମଏୱାଇ ପୋର୍ଟାଲ୍।"
+      ]
+    },
+    "pm_janman_housing": {
+      "name": [
+        "PM JANMAN housing",
+        "पीएम जनमन आवास",
+        "ପିଏମ ଜନମନ ଆବାସ"
+      ],
+      "sources": [
+        "src_pm_janman_housing",
+        "src_janman_rules",
+        "src_wave1_official_12",
+        "src_wave1_official_13",
+        "src_wave1_official_14"
+      ],
+      "portal": "https://tribal.gov.in/about/divisions/pm-janman",
+      "status": "unverified",
+      "audience": [
+        "st"
+      ],
+      "life_events": [
+        "housing_need"
+      ]
+    },
+    "or_antyodaya_gruha": {
+      "name": [
+        "Odisha Antyodaya Gruha Yojana",
+        "ओडिशा अंत्योदय गृह योजना",
+        "ଓଡ଼ିଶା ଅନ୍ତ୍ୟୋଦୟ ଗୃହ ଯୋଜନା"
+      ],
+      "sources": [
+        "src_or_antyodaya_gruha"
+      ],
+      "portal": "https://rh.odisha.gov.in/guidelines/Antyodaya_Gruha_Jojana_Guideline.pdf",
+      "status": "active",
+      "audience": [
+        "bpl"
+      ],
+      "life_events": [
+        "housing_need"
+      ]
+    },
+    "or_nirman_pucca": {
+      "name": [
+        "Odisha Nirman Shramik Pucca Ghar",
+        "ओडिशा निर्माण श्रमिक पक्का घर",
+        "ଓଡ଼ିଶା ନିର୍ମାଣ ଶ୍ରମିକ ପକ୍କା ଘର"
+      ],
+      "sources": [
+        "src_or_nirman_pucca"
+      ],
+      "portal": "https://rh.odisha.gov.in/aboutus.php",
+      "status": "unverified",
+      "audience": [
+        "worker"
+      ],
+      "life_events": [
+        "housing_need"
+      ]
+    }
+  },
+  "rules": [
+    [
+      "pmay_u",
+      "owns_pucca_house",
+      "eq",
+      false,
+      [
+        "src_pmay_u",
+        "src_pmay_urban_guidelines"
+      ],
+      "having no pucca house either in his / her name or in the name of any member of his / her family anywhere in the country",
+      "operational"
+    ]
+  ],
+  "conflicts": []
+}

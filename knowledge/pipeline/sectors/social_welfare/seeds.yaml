@@ -1,0 +1,1465 @@
+[
+  {
+    "id": "src_nsap_old_age",
+    "domain": "social_welfare",
+    "schemes": [
+      "nsap_old_age"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://nsap.nic.in/circular.do?method=showguidlines",
+    "title": "National Old Age Pension",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "nsap.nic.in",
+    "pdf": false
+  },
+  {
+    "id": "src_nsap_widow",
+    "domain": "social_welfare",
+    "schemes": [
+      "nsap_widow"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323264&lang=1&reg=3",
+    "title": "National Widow Pension",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "www.pib.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_nsap_family",
+    "domain": "social_welfare",
+    "schemes": [
+      "nsap_family"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160529&lang=1&reg=3",
+    "title": "National Family Benefit Scheme",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "www.pib.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_avyay",
+    "domain": "social_welfare",
+    "schemes": [
+      "avyay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://scw.dosje.gov.in/public/uploads/documents/AVYAY%20Scheme%20document%20FY%202021-26%20%28including%20IPSrC%20scheme%29.pdf",
+    "title": "Atal Vayo Abhyuday Yojana",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "scw.dosje.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_smile",
+    "domain": "social_welfare",
+    "schemes": [
+      "smile"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://socialjustice.gov.in/schemes/99",
+    "title": "SMILE social inclusion scheme",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "socialjustice.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_pm_ajay",
+    "domain": "social_welfare",
+    "schemes": [
+      "pm_ajay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://pmajay.dosje.gov.in/",
+    "title": "PM Anusuchit Jaati Abhyuday Yojana",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "pmajay.dosje.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_or_mbp_pension",
+    "domain": "social_welfare",
+    "schemes": [
+      "or_mbp_pension"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://ssepd.odisha.gov.in/index.php/en/schemes-programmes/schemes/madhu-babu-pension-yojna-mbpy",
+    "title": "Odisha Madhu Babu Pension Yojana",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "state",
+    "state": "IN-OR",
+    "publisher": "ssepd.odisha.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_or_sweekruti",
+    "domain": "social_welfare",
+    "schemes": [
+      "or_sweekruti"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://ssepd.odisha.gov.in/sites/default/files/2026-02/SWEEKRUTI%20GAZETTE%20NOTIFICATION_0.pdf",
+    "title": "Odisha Sweekruti",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "state",
+    "state": "IN-OR",
+    "publisher": "ssepd.odisha.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_or_abadana",
+    "domain": "social_welfare",
+    "schemes": [
+      "or_abadana"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://ssepd.odisha.gov.in/index.php/or/node/180550",
+    "title": "Odisha ABADANA senior citizen support",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "state",
+    "state": "IN-OR",
+    "publisher": "ssepd.odisha.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_br_old_age_pension",
+    "domain": "social_welfare",
+    "schemes": [
+      "br_old_age_pension"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.sspmis.bihar.gov.in/BNP/Home/aboutUs",
+    "title": "Bihar Mukhyamantri Vridhjan Pension",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "state",
+    "state": "IN-BR",
+    "publisher": "www.sspmis.bihar.gov.in",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [
+      "nsap_old_age",
+      "nsap_widow",
+      "nsap_family"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "publisher": "dsw.nagaland.gov.in",
+    "id": "src_nsap_welfare_manual",
+    "url": "https://dsw.nagaland.gov.in/wp-content/uploads/2015/11/nsap_guidelines_oct2014.pdf",
+    "title": "Ministry operational NSAP guidelines, October 2014 official mirror",
+    "page_allowlist": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "pdf": true
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [
+      "nsap_old_age",
+      "nsap_widow",
+      "nsap_family"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "www.pib.gov.in",
+    "id": "src_nsap_welfare_odia",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323552&lang=2&reg=48",
+    "alternate_of": "src_nsap_widow",
+    "title": "Odia Cabinet release on National Social Assistance Programme",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "khordha.odisha.gov.in",
+    "id": "src_directory_khordha",
+    "url": "https://khordha.odisha.gov.in/schemes/",
+    "state": "IN-OR",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory khordha",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "lucknow.nic.in",
+    "id": "src_directory_lucknow",
+    "url": "https://lucknow.nic.in/schemes/",
+    "state": "IN-UP",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory lucknow",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "patna.nic.in",
+    "id": "src_directory_patna",
+    "url": "https://patna.nic.in/schemes/",
+    "state": "IN-BR",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory patna",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "bhopal.nic.in",
+    "id": "src_directory_bhopal",
+    "url": "https://bhopal.nic.in/schemes/",
+    "state": "IN-MP",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory bhopal",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "jaipur.rajasthan.gov.in",
+    "id": "src_directory_jaipur",
+    "url": "https://jaipur.rajasthan.gov.in/schemes/",
+    "state": "IN-RJ",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory jaipur",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "ranchi.nic.in",
+    "id": "src_directory_ranchi",
+    "url": "https://ranchi.nic.in/schemes/",
+    "state": "IN-JH",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory ranchi",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "raipur.gov.in",
+    "id": "src_directory_raipur",
+    "url": "https://raipur.gov.in/schemes/",
+    "state": "IN-CT",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory raipur",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "andamannicobar.gov.in",
+    "id": "src_directory_andamannicobar",
+    "url": "https://andamannicobar.gov.in/schemes/",
+    "state": "IN-AN",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory andamannicobar",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "guntur.ap.gov.in",
+    "id": "src_directory_guntur",
+    "url": "https://guntur.ap.gov.in/schemes/",
+    "state": "IN-AP",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory guntur",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "papumpare.nic.in",
+    "id": "src_directory_papumpare",
+    "url": "https://papumpare.nic.in/schemes/",
+    "state": "IN-AR",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory papumpare",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "kamrupmetro.assam.gov.in",
+    "id": "src_directory_kamrupmetro",
+    "url": "https://kamrupmetro.assam.gov.in/schemes/",
+    "state": "IN-AS",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory kamrupmetro",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "chandigarh.gov.in",
+    "id": "src_directory_chandigarh",
+    "url": "https://chandigarh.gov.in/schemes/",
+    "state": "IN-CH",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory chandigarh",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "dnh.gov.in",
+    "id": "src_directory_dnh",
+    "url": "https://dnh.gov.in/schemes/",
+    "state": "IN-DH",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory dnh",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "dmnewdelhi.delhi.gov.in",
+    "id": "src_directory_dmnewdelhi",
+    "url": "https://dmnewdelhi.delhi.gov.in/schemes/",
+    "state": "IN-DL",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory dmnewdelhi",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "northgoa.gov.in",
+    "id": "src_directory_northgoa",
+    "url": "https://northgoa.gov.in/schemes/",
+    "state": "IN-GA",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory northgoa",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "ahmedabad.nic.in",
+    "id": "src_directory_ahmedabad",
+    "url": "https://ahmedabad.nic.in/schemes/",
+    "state": "IN-GJ",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory ahmedabad",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "panchkula.nic.in",
+    "id": "src_directory_panchkula",
+    "url": "https://panchkula.nic.in/schemes/",
+    "state": "IN-HR",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory panchkula",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "hpshimla.nic.in",
+    "id": "src_directory_hpshimla",
+    "url": "https://hpshimla.nic.in/schemes/",
+    "state": "IN-HP",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory hpshimla",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "srinagar.nic.in",
+    "id": "src_directory_srinagar",
+    "url": "https://srinagar.nic.in/schemes/",
+    "state": "IN-JK",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory srinagar",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "bengaluruurban.nic.in",
+    "id": "src_directory_bengaluruurban",
+    "url": "https://bengaluruurban.nic.in/schemes/",
+    "state": "IN-KA",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory bengaluruurban",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "trivandrum.nic.in",
+    "id": "src_directory_trivandrum",
+    "url": "https://trivandrum.nic.in/schemes/",
+    "state": "IN-KL",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory trivandrum",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "leh.nic.in",
+    "id": "src_directory_leh",
+    "url": "https://leh.nic.in/schemes/",
+    "state": "IN-LA",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory leh",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "lakshadweep.gov.in",
+    "id": "src_directory_lakshadweep",
+    "url": "https://lakshadweep.gov.in/schemes/",
+    "state": "IN-LD",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory lakshadweep",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "mumbai.nic.in",
+    "id": "src_directory_mumbai",
+    "url": "https://mumbai.nic.in/schemes/",
+    "state": "IN-MH",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory mumbai",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "imphalwest.nic.in",
+    "id": "src_directory_imphalwest",
+    "url": "https://imphalwest.nic.in/schemes/",
+    "state": "IN-MN",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory imphalwest",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "eastkhasihills.gov.in",
+    "id": "src_directory_eastkhasihills",
+    "url": "https://eastkhasihills.gov.in/schemes/",
+    "state": "IN-ML",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory eastkhasihills",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "aizawl.nic.in",
+    "id": "src_directory_aizawl",
+    "url": "https://aizawl.nic.in/schemes/",
+    "state": "IN-MZ",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory aizawl",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "kohima.nic.in",
+    "id": "src_directory_kohima",
+    "url": "https://kohima.nic.in/schemes/",
+    "state": "IN-NL",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory kohima",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "puducherry-dt.gov.in",
+    "id": "src_directory_puducherry-dt",
+    "url": "https://puducherry-dt.gov.in/schemes/",
+    "state": "IN-PY",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory puducherry-dt",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "ludhiana.nic.in",
+    "id": "src_directory_ludhiana",
+    "url": "https://ludhiana.nic.in/schemes/",
+    "state": "IN-PB",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory ludhiana",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "gangtokdistrict.nic.in",
+    "id": "src_directory_gangtokdistrict",
+    "url": "https://gangtokdistrict.nic.in/schemes/",
+    "state": "IN-SK",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory gangtokdistrict",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "chennai.nic.in",
+    "id": "src_directory_chennai",
+    "url": "https://chennai.nic.in/schemes/",
+    "state": "IN-TN",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory chennai",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "hyderabad.telangana.gov.in",
+    "id": "src_directory_hyderabad",
+    "url": "https://hyderabad.telangana.gov.in/schemes/",
+    "state": "IN-TG",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory hyderabad",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "westtripura.nic.in",
+    "id": "src_directory_westtripura",
+    "url": "https://westtripura.nic.in/schemes/",
+    "state": "IN-TR",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory westtripura",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "dehradun.nic.in",
+    "id": "src_directory_dehradun",
+    "url": "https://dehradun.nic.in/schemes/",
+    "state": "IN-UK",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory dehradun",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "howrah.gov.in",
+    "id": "src_directory_howrah",
+    "url": "https://howrah.gov.in/schemes/",
+    "state": "IN-WB",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory howrah",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "cuttack.odisha.gov.in",
+    "id": "src_directory_cuttack",
+    "url": "https://cuttack.odisha.gov.in/schemes/",
+    "state": "IN-OR",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory cuttack",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "sundargarh.odisha.gov.in",
+    "id": "src_directory_sundargarh",
+    "url": "https://sundargarh.odisha.gov.in/schemes/",
+    "state": "IN-OR",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory sundargarh",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "varanasi.nic.in",
+    "id": "src_directory_varanasi",
+    "url": "https://varanasi.nic.in/schemes/",
+    "state": "IN-UP",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory varanasi",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "prayagraj.nic.in",
+    "id": "src_directory_prayagraj",
+    "url": "https://prayagraj.nic.in/schemes/",
+    "state": "IN-UP",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory prayagraj",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "gaya.nic.in",
+    "id": "src_directory_gaya",
+    "url": "https://gaya.nic.in/schemes/",
+    "state": "IN-BR",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory gaya",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "bhagalpur.nic.in",
+    "id": "src_directory_bhagalpur",
+    "url": "https://bhagalpur.nic.in/schemes/",
+    "state": "IN-BR",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory bhagalpur",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "indore.nic.in",
+    "id": "src_directory_indore",
+    "url": "https://indore.nic.in/schemes/",
+    "state": "IN-MP",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory indore",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "ajmer.rajasthan.gov.in",
+    "id": "src_directory_ajmer",
+    "url": "https://ajmer.rajasthan.gov.in/schemes/",
+    "state": "IN-RJ",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory ajmer",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "dhanbad.nic.in",
+    "id": "src_directory_dhanbad",
+    "url": "https://dhanbad.nic.in/schemes/",
+    "state": "IN-JH",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory dhanbad",
+    "pdf": false
+  },
+  {
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "publisher": "bilaspur.gov.in",
+    "id": "src_directory_bilaspur",
+    "url": "https://bilaspur.gov.in/schemes/",
+    "state": "IN-CT",
+    "scheme_directory": true,
+    "index_only": true,
+    "discover": "/scheme/|/schemes/|/service/",
+    "limit": 45,
+    "title": "Official scheme directory bilaspur",
+    "pdf": false
+  },
+  {
+    "id": "src_wave1_official_08",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2327498&lang=1&reg=3",
+    "title": "Senior citizens integrated welfare measures",
+    "domain": "social_welfare",
+    "schemes": [
+      "avyay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "www.pib.gov.in",
+    "pdf": false,
+    "doc_type": "portal_page"
+  },
+  {
+    "id": "src_wave1_official_09",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2241901&lang=1&reg=3",
+    "title": "Atal Vayo Abhyuday Yojana parliamentary summary",
+    "domain": "social_welfare",
+    "schemes": [
+      "avyay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "www.pib.gov.in",
+    "pdf": false,
+    "doc_type": "portal_page"
+  },
+  {
+    "id": "src_wave1_official_10",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2312584&lang=1&reg=3",
+    "title": "Ministry PM-AJAY programme update",
+    "domain": "social_welfare",
+    "schemes": [
+      "pm_ajay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "www.pib.gov.in",
+    "pdf": false,
+    "doc_type": "portal_page"
+  },
+  {
+    "id": "src_wave1_official_11",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2265530&lang=1&reg=3",
+    "title": "Official PM-AJAY portal and mobile service",
+    "domain": "social_welfare",
+    "schemes": [
+      "pm_ajay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "www.pib.gov.in",
+    "pdf": false,
+    "doc_type": "portal_page"
+  },
+  {
+    "id": "src_wave1_official_18",
+    "url": "https://www.dord.gov.in/static/uploads/2026/05/2caa23517623f55bf4bc5521b2d3da5e.pdf",
+    "title": "Ministry evaluation of national and state social assistance",
+    "domain": "social_welfare",
+    "schemes": [
+      "nsap_old_age",
+      "nsap_widow",
+      "nsap_family"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "www.dord.gov.in",
+    "pdf": true,
+    "doc_type": "guideline",
+    "page_allowlist": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75
+    ],
+    "policy_state": "dated_source"
+  },
+  {
+    "id": "src_public_schemes_ct",
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "state": "IN-CT",
+    "publisher": "cmhelpline.cg.gov.in",
+    "title": "Chhattisgarh schemes and services directory",
+    "url": "https://cmhelpline.cg.gov.in/SchemeCatalogue",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "discover": "/scheme/|/scheme[?]|/service/|/schemes/",
+    "scheme_directory": true,
+    "index_only": true,
+    "limit": 120
+  },
+  {
+    "id": "src_public_schemes_rj",
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "state": "IN-RJ",
+    "publisher": "jansoochna.rajasthan.gov.in",
+    "title": "Rajasthan Jan Soochna scheme directory",
+    "url": "https://jansoochna.rajasthan.gov.in/Scheme/Index",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "discover": "/scheme/|/scheme[?]|/service/|/schemes/",
+    "scheme_directory": true,
+    "index_only": true,
+    "limit": 120
+  },
+  {
+    "id": "src_public_schemes_mp",
+    "domain": "social_welfare",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "priority": "P2",
+    "jurisdiction": "state",
+    "state": "IN-MP",
+    "publisher": "umaria.mp.gov.in",
+    "title": "Umaria official schemes directory",
+    "url": "https://umaria.mp.gov.in/schemes/",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "discover": "/scheme/|/scheme[?]|/service/|/schemes/",
+    "scheme_directory": true,
+    "index_only": true,
+    "limit": 120
+  }
+]

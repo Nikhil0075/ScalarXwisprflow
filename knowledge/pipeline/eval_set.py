@@ -1,11 +1,11 @@
-from .common import INPUT
+from .sector import input_path
 
 LANGUAGES = ("en", "hi", "hinglish", "or")
 
 
 def questions(schemes, sources, domain="disability"):
     result = []
-    for line in (INPUT / ("agriculture_questions.psv" if domain == "agriculture" else "questions.psv")).read_text(encoding="utf-8").splitlines():
+    for line in input_path(domain, "questions.psv").read_text(encoding="utf-8").splitlines():
         if not line or line.startswith("#"):
             continue
         raw_ids, source_ids, *translations = [item.strip() for item in line.split("|")]

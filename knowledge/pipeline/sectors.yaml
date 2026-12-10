@@ -9,7 +9,46 @@ sectors:
     name: Disability
     description: Rights, certificates, assistive devices, pensions and scholarships for persons with disabilities.
     schedule: daily
+    seeds: sectors/disability/seeds.yaml
   - id: agriculture
     name: Farmers and agriculture
     description: Income support, crop insurance, credit, soil health and market schemes for farmers.
     schedule: daily
+    seeds: sectors/agriculture/seeds.yaml
+  - id: social_welfare
+    name: Social Welfare & Empowerment
+    description: Pensions, welfare and inclusion.
+    schedule: weekly
+    seeds: sectors/social_welfare/seeds.yaml
+    discovery_pattern: 'widow|social security|older|old age|elderly|old-age|vridh|vriddh|transgender|social welfare|scheduled caste'
+  - id: health
+    name: Health & Wellness
+    description: Hospital coverage, preventive health and patient support.
+    schedule: weekly
+    seeds: sectors/health/seeds.yaml
+    discovery_pattern: 'health|arogya|ayushman|hospital|tuberculosis|chiranjeevi|treatment|janani|medical'
+  - id: food_security
+    name: Food Security
+    description: Rations and household food entitlements.
+    schedule: weekly
+    seeds: sectors/food_security/seeds.yaml
+    discovery_pattern: 'ration|food security|anna yojana|foodgrain|annapurna|public distribution'
+  - id: housing
+    name: Housing & Shelter
+    description: Rural and urban housing assistance.
+    schedule: weekly
+    seeds: sectors/housing/seeds.yaml
+    discovery_pattern: 'housing|shelter|awaas|awas|gruha|pucca|house site'
+  - id: labour
+    name: Labour Welfare
+    description: Welfare for unorganised and other workers.
+    schedule: weekly
+    seeds: sectors/labour/seeds.yaml
+    discovery_pattern: 'construction work|bocw|labour welfare|shramik|worker welfare|bonded labour'
+  - id: banking_insurance
+    name: Banking, Financial Services and Insurance
+    description: Financial inclusion, insurance and transfers.
+    schedule: weekly
+    seeds: sectors/banking_insurance/seeds.yaml
+    discovery_pattern: 'jan.dhan|life insurance|social insurance|bima|bank account'
+

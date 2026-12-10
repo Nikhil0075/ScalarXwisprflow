@@ -1,0 +1,87 @@
+[
+  {
+    "scheme": "nfsa",
+    "sources": [
+      "src_nfsa"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "National Food Security Act ration",
+      "राष्ट्रीय खाद्य सुरक्षा राशन",
+      "ଜାତୀୟ ଖାଦ୍ୟ ସୁରକ୍ଷା ରାସନ"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "pmgkay",
+    "sources": [
+      "src_pmgkay"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Free foodgrains for covered NFSA ration households.",
+      "एनएफएसए में शामिल परिवारों को मुफ्त अनाज।",
+      "ଏନଏଫଏସଏ ରାସନ ପରିବାରଙ୍କୁ ମାଗଣା ଶସ୍ୟ।"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "onorc",
+    "sources": [
+      "src_onorc"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Use an eligible existing ration card at a participating ration shop away from home.",
+      "घर से दूर भाग लेने वाली राशन दुकान में अपना पात्र राशन कार्ड इस्तेमाल करें।",
+      "ଘରଠୁ ଦୂରେ ଅଂଶଗ୍ରହଣକାରୀ ରାସନ ଦୋକାନରେ ନିଜ ଯୋଗ୍ୟ ରାସନ କାର୍ଡ ବ୍ୟବହାର କରନ୍ତୁ।"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "aay",
+    "sources": [
+      "src_aay"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Antyodaya Anna Yojana",
+      "अंत्योदय अन्न योजना",
+      "ଅନ୍ତ୍ୟୋଦୟ ଅନ୍ନ ଯୋଜନା"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "or_sfss",
+    "sources": [
+      "src_or_sfss"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Odisha State Food Security Scheme",
+      "ओडिशा राज्य खाद्य सुरक्षा योजना",
+      "ଓଡ଼ିଶା ରାଜ୍ୟ ଖାଦ୍ୟ ସୁରକ୍ଷା ଯୋଜନା"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  }
+]

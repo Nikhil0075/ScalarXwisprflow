@@ -1,0 +1,957 @@
+{
+  "counts": [
+    {
+      "domain": "agriculture",
+      "state": "IN",
+      "jurisdiction": "central",
+      "count": 14
+    },
+    {
+      "domain": "agriculture",
+      "state": "IN-OR",
+      "jurisdiction": "state",
+      "count": 2
+    },
+    {
+      "domain": "banking_insurance",
+      "state": "IN",
+      "jurisdiction": "central",
+      "count": 5
+    },
+    {
+      "domain": "disability",
+      "state": "IN",
+      "jurisdiction": "central",
+      "count": 15
+    },
+    {
+      "domain": "disability",
+      "state": "IN-OR",
+      "jurisdiction": "state",
+      "count": 4
+    },
+    {
+      "domain": "food_security",
+      "state": "IN",
+      "jurisdiction": "central",
+      "count": 4
+    },
+    {
+      "domain": "health",
+      "state": "IN",
+      "jurisdiction": "central",
+      "count": 7
+    },
+    {
+      "domain": "housing",
+      "state": "IN",
+      "jurisdiction": "central",
+      "count": 3
+    },
+    {
+      "domain": "labour",
+      "state": "IN",
+      "jurisdiction": "central",
+      "count": 4
+    },
+    {
+      "domain": "labour",
+      "state": "IN-OR",
+      "jurisdiction": "state",
+      "count": 2
+    },
+    {
+      "domain": "social_welfare",
+      "state": "IN",
+      "jurisdiction": "central",
+      "count": 5
+    },
+    {
+      "domain": "social_welfare",
+      "state": "IN-OR",
+      "jurisdiction": "state",
+      "count": 3
+    }
+  ],
+  "schemes": {
+    "udid": {
+      "domain": "disability",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "pwd"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "adip": {
+      "domain": "disability",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "pwd"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "pension": {
+      "domain": "disability",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "pwd"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN-OR"
+      ]
+    },
+    "pre_matric": {
+      "domain": "disability",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "pwd"
+      ],
+      "minor_likely": true,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "post_matric": {
+      "domain": "disability",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "pwd"
+      ],
+      "minor_likely": true,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "od_madhu_babu_pension": {
+      "domain": "disability",
+      "state": "IN-OR",
+      "jurisdiction": "state",
+      "audience": [
+        "pwd"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN-OR"
+      ]
+    },
+    "od_banishree": {
+      "domain": "disability",
+      "state": "IN-OR",
+      "jurisdiction": "state",
+      "audience": [
+        "pwd"
+      ],
+      "minor_likely": true,
+      "states_applicable": [
+        "IN-OR"
+      ]
+    },
+    "od_bhima_bhoi": {
+      "domain": "disability",
+      "state": "IN-OR",
+      "jurisdiction": "state",
+      "audience": [
+        "pwd"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN-OR"
+      ]
+    },
+    "od_marriage_incentive": {
+      "domain": "disability",
+      "state": "IN-OR",
+      "jurisdiction": "state",
+      "audience": [
+        "pwd"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN-OR"
+      ]
+    },
+    "ddrs": {
+      "domain": "disability",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "pwd"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "sipda": {
+      "domain": "disability",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "pwd"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "top_class": {
+      "domain": "disability",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "pwd"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "national_fellowship": {
+      "domain": "disability",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "pwd"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "ndfdc_loans": {
+      "domain": "disability",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "pwd"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "railway_concession": {
+      "domain": "disability",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "pwd"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "niramaya": {
+      "domain": "disability",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "pwd"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "adip_camps": {
+      "domain": "disability",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "pwd"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "dalm": {
+      "domain": "disability",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "pwd"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "national_disability_fund": {
+      "domain": "disability",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "pwd"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "pm_kisan": {
+      "domain": "agriculture",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "farmer"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "pmfby": {
+      "domain": "agriculture",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "farmer"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "rwbcis": {
+      "domain": "agriculture",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "farmer"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "kcc": {
+      "domain": "agriculture",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "farmer"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "pm_kmy": {
+      "domain": "agriculture",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "farmer"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "od_cm_kisan": {
+      "domain": "agriculture",
+      "state": "IN-OR",
+      "jurisdiction": "state",
+      "audience": [
+        "farmer"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN-OR"
+      ]
+    },
+    "od_kalia": {
+      "domain": "agriculture",
+      "state": "IN-OR",
+      "jurisdiction": "state",
+      "audience": [
+        "farmer"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN-OR"
+      ]
+    },
+    "soil_health_card": {
+      "domain": "agriculture",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "farmer"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "pm_kusum": {
+      "domain": "agriculture",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "farmer"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "smam": {
+      "domain": "agriculture",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "farmer"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "pdmc": {
+      "domain": "agriculture",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "farmer"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN-MH",
+        "IN-PY"
+      ]
+    },
+    "pkvy": {
+      "domain": "agriculture",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "farmer"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN-SK"
+      ]
+    },
+    "pmmsy": {
+      "domain": "agriculture",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "farmer"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "enam": {
+      "domain": "agriculture",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "farmer"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "mh_disabled_farm_support": {
+      "domain": "agriculture",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "farmer"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "sdrf_crop_relief": {
+      "domain": "agriculture",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "farmer"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "nsap_old_age": {
+      "domain": "social_welfare",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "senior",
+        "bpl"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "nsap_widow": {
+      "domain": "social_welfare",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "widow",
+        "bpl"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "nsap_family": {
+      "domain": "social_welfare",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "bpl"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "avyay": {
+      "domain": "social_welfare",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "senior"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "pm_ajay": {
+      "domain": "social_welfare",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "sc"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "or_mbp_pension": {
+      "domain": "social_welfare",
+      "state": "IN-OR",
+      "jurisdiction": "state",
+      "audience": [
+        "senior",
+        "widow",
+        "pwd"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN-OR"
+      ]
+    },
+    "or_sweekruti": {
+      "domain": "social_welfare",
+      "state": "IN-OR",
+      "jurisdiction": "state",
+      "audience": [
+        "transgender"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN-OR"
+      ]
+    },
+    "or_abadana": {
+      "domain": "social_welfare",
+      "state": "IN-OR",
+      "jurisdiction": "state",
+      "audience": [
+        "senior"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN-OR"
+      ]
+    },
+    "pmjay": {
+      "domain": "health",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "bpl"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "pmjay_vay_vandana": {
+      "domain": "health",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "senior"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "jsy": {
+      "domain": "health",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "woman"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "jssk": {
+      "domain": "health",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "woman",
+        "child"
+      ],
+      "minor_likely": true,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "pmsma": {
+      "domain": "health",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "woman"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "nikshay_poshan": {
+      "domain": "health",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "any"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "rbsk": {
+      "domain": "health",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "child"
+      ],
+      "minor_likely": true,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "nfsa": {
+      "domain": "food_security",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "bpl"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN-AN",
+        "IN-AP",
+        "IN-AR",
+        "IN-AS",
+        "IN-BR",
+        "IN-CH",
+        "IN-CT",
+        "IN-DH",
+        "IN-DL",
+        "IN-GA",
+        "IN-GJ",
+        "IN-HP",
+        "IN-HR",
+        "IN-JH",
+        "IN-JK",
+        "IN-KA",
+        "IN-KL",
+        "IN-LA",
+        "IN-LD",
+        "IN-MH",
+        "IN-ML",
+        "IN-MN",
+        "IN-MP",
+        "IN-MZ",
+        "IN-NL",
+        "IN-OR",
+        "IN-PY",
+        "IN-RJ",
+        "IN-UP"
+      ]
+    },
+    "pmgkay": {
+      "domain": "food_security",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "bpl"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "onorc": {
+      "domain": "food_security",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "worker",
+        "bpl"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN-AN",
+        "IN-AP",
+        "IN-AR",
+        "IN-AS",
+        "IN-BR",
+        "IN-CH",
+        "IN-CT",
+        "IN-DH",
+        "IN-DL",
+        "IN-GA",
+        "IN-GJ",
+        "IN-HP",
+        "IN-HR",
+        "IN-JH",
+        "IN-JK",
+        "IN-KA",
+        "IN-KL",
+        "IN-LA",
+        "IN-LD",
+        "IN-MH",
+        "IN-ML",
+        "IN-MN",
+        "IN-MP",
+        "IN-MZ",
+        "IN-NL",
+        "IN-OR",
+        "IN-PY",
+        "IN-RJ",
+        "IN-UP"
+      ]
+    },
+    "aay": {
+      "domain": "food_security",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "bpl"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "pmay_g": {
+      "domain": "housing",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "bpl"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "pmay_u": {
+      "domain": "housing",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "bpl"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "pm_janman_housing": {
+      "domain": "housing",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "st"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "eshram": {
+      "domain": "labour",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "worker"
+      ],
+      "minor_likely": true,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "pm_sym": {
+      "domain": "labour",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "worker"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "bocw": {
+      "domain": "labour",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "worker"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "esic_abvky": {
+      "domain": "labour",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "worker"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "or_construction_welfare": {
+      "domain": "labour",
+      "state": "IN-OR",
+      "jurisdiction": "state",
+      "audience": [
+        "worker"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN-OR"
+      ]
+    },
+    "or_worker_death_funeral": {
+      "domain": "labour",
+      "state": "IN-OR",
+      "jurisdiction": "state",
+      "audience": [
+        "worker"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN-OR"
+      ]
+    },
+    "pmjdy": {
+      "domain": "banking_insurance",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "any"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "pmjjby": {
+      "domain": "banking_insurance",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "any"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "pmsby": {
+      "domain": "banking_insurance",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "any"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "apy": {
+      "domain": "banking_insurance",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "any"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "dbt": {
+      "domain": "banking_insurance",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "any"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    }
+  }
+}

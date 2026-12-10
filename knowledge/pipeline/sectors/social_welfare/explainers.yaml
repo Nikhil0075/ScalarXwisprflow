@@ -1,0 +1,172 @@
+[
+  {
+    "scheme": "nsap_old_age",
+    "sources": [
+      "src_nsap_old_age"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Social assistance for eligible older people.",
+      "पात्र बुज़ुर्गों के लिए सामाजिक सहायता।",
+      "ଯୋଗ୍ୟ ବୃଦ୍ଧଙ୍କ ପାଇଁ ସାମାଜିକ ସହାୟତା।"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "nsap_widow",
+    "sources": [
+      "src_nsap_widow"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Social assistance for eligible widows.",
+      "पात्र विधवाओं के लिए सहायता।",
+      "ଯୋଗ୍ୟ ବିଧବାଙ୍କ ପାଇଁ ସହାୟତା।"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "nsap_family",
+    "sources": [
+      "src_nsap_family"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Assistance after the death of an eligible household’s main earner.",
+      "पात्र परिवार के मुख्य कमाने वाले की मृत्यु के बाद सहायता।",
+      "ଯୋଗ୍ୟ ପରିବାରର ମୁଖ୍ୟ ରୋଜଗାରିଆଙ୍କ ମୃତ୍ୟୁ ପରେ ସହାୟତା।"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "avyay",
+    "sources": [
+      "src_avyay"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Atal Vayo Abhyuday Yojana",
+      "अटल वयो अभ्युदय योजना",
+      "ଅଟଳ ବୟୋ ଅଭ୍ୟୁଦୟ ଯୋଜନା"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "smile",
+    "sources": [
+      "src_smile"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "SMILE social inclusion scheme",
+      "स्माइल सामाजिक समावेशन योजना",
+      "ସ୍ମାଇଲ୍ ସାମାଜିକ ଅନ୍ତର୍ଭୁକ୍ତି ଯୋଜନା"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "pm_ajay",
+    "sources": [
+      "src_pm_ajay"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "PM Anusuchit Jaati Abhyuday Yojana",
+      "प्रधानमंत्री अनुसूचित जाति अभ्युदय योजना",
+      "ପ୍ରଧାନମନ୍ତ୍ରୀ ଅନୁସୂଚିତ ଜାତି ଅଭ୍ୟୁଦୟ ଯୋଜନା"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "or_mbp_pension",
+    "sources": [
+      "src_or_mbp_pension"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Odisha Madhu Babu Pension Yojana",
+      "ओडिशा मधु बाबू पेंशन योजना",
+      "ଓଡ଼ିଶା ମଧୁ ବାବୁ ପେନସନ ଯୋଜନା"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "or_sweekruti",
+    "sources": [
+      "src_or_sweekruti"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Odisha Sweekruti",
+      "ओडिशा स्वीकृति योजना",
+      "ଓଡ଼ିଶା ସ୍ୱୀକୃତି ଯୋଜନା"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "or_abadana",
+    "sources": [
+      "src_or_abadana"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Odisha ABADANA senior citizen support",
+      "ओडिशा अबदाना वरिष्ठ नागरिक सहायता",
+      "ଓଡ଼ିଶା ଅବଦାନ ବରିଷ୍ଠ ନାଗରିକ ସହାୟତା"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "br_old_age_pension",
+    "sources": [
+      "src_br_old_age_pension"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Bihar Mukhyamantri Vridhjan Pension",
+      "बिहार मुख्यमंत्री वृद्धजन पेंशन",
+      "ବିହାର ମୁଖ୍ୟମନ୍ତ୍ରୀ ବୃଦ୍ଧଜନ ଭତ୍ତା"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  }
+]
