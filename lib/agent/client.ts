@@ -23,6 +23,16 @@ export function detectAgent(): Promise<boolean> {
   return available;
 }
 
+let lastWarm = 0;
+/** Wake the agent's server ahead of the turn (app open, mic press). At most once every 3 minutes. */
+export function warmAgent(): void {
+  if (Date.now() - lastWarm < 180_000) return;
+  lastWarm = Date.now();
+  fetch("/api/agent", { method: "GET", cache: "no-store" }).catch(() => {
+    lastWarm = 0;
+  });
+}
+
 /** Personal spoken summary of finished results; null → use the template. */
 export async function askSummary(session: Session, said: string[] = []): Promise<string | null> {
   try {

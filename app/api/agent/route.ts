@@ -1,4 +1,4 @@
-import { agentKey, agentSkips, runAgentTurn, summarizeForSpeech } from "@/lib/agent/agent.server";
+import { agentKey, agentSkips, runAgentTurn, summarizeForSpeech, warmAgent } from "@/lib/agent/agent.server";
 import { applyInput, nextStep } from "@/lib/core/session";
 import type { Session } from "@/lib/core/session";
 
@@ -12,6 +12,12 @@ function validSession(s: unknown): s is Session {
   if (!s || typeof s !== "object") return false;
   const x = s as Record<string, unknown>;
   return LANGS.has(String(x.lang)) && Array.isArray(x.needs) && Array.isArray(x.asked) && typeof x.facts === "object" && x.facts !== null;
+}
+
+/** Warm-up ping (no input, nothing returned but timing). */
+export async function GET() {
+  if (!agentKey()) return Response.json({ warm: false }, { status: 503 });
+  return Response.json({ warm: true, ...(await warmAgent()) }, { headers: { "Cache-Control": "no-store" } });
 }
 
 /**

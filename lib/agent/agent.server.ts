@@ -10,6 +10,7 @@
  */
 import "server-only";
 import { FunctionTool, Gemini, InMemoryRunner, LlmAgent, isFinalResponse } from "@google/adk";
+import { ThinkingLevel } from "@google/genai";
 import { z } from "zod";
 import { headline, OUTCOME_STYLE, summarize as summarizeTemplate } from "../core/explain";
 import { loc } from "../core/i18n";
@@ -22,12 +23,23 @@ import { parseLand } from "../core/farm";
 import { sectorOf } from "../core/sectors";
 import { checkClaims, isClean, UNSURE } from "../safety/claims";
 import { relationForPrompt } from "../core/relation";
-import { ensureCredentials, gcpProject, geminiVertexLocation, vertexGeminiEnabled } from "../gcp.server";
+import { accessToken, ensureCredentials, gcpProject, geminiVertexLocation, vertexGeminiEnabled } from "../gcp.server";
 import { searchVertexRag, vertexRagEnabled } from "../knowledge/vertex-rag.server";
 
 const apiKey = () => process.env.GEMINI_API_KEY?.trim() || process.env.GOOGLE_GENAI_API_KEY?.trim() || process.env.GOOGLE_API_KEY?.trim() || null;
 /** Truthy when the agent can run: Gemini on Vertex AI (GCP project) or a Gemini API key. */
 export const agentKey = () => (vertexGeminiEnabled() ? "vertex" : apiKey());
+/**
+ * Voice turns need speed more than deep reasoning: the facts, rules and wording checks are done in code.
+ * AGENT_THINKING = low (default) | minimal | medium | high | off (model default).
+ * Measured on gemini-3.5-flash-lite (Vertex, Mumbai): model default ≈ 4.3 s per turn, low ≈ 1.8 s, same answers.
+ */
+export function thinkingConfig(): { thinkingConfig?: { thinkingLevel: ThinkingLevel } } {
+  const level = (process.env.AGENT_THINKING?.trim().toLowerCase() || "low") as string;
+  const map: Record<string, ThinkingLevel> = { minimal: ThinkingLevel.MINIMAL, low: ThinkingLevel.LOW, medium: ThinkingLevel.MEDIUM, high: ThinkingLevel.HIGH };
+  return map[level] ? { thinkingConfig: { thinkingLevel: map[level] } } : {};
+}
+
 export const agentModel = () => process.env.GEMINI_MODEL?.trim() || "gemini-3.5-flash-lite";
 
 /** Gemini through Vertex AI when a GCP project is set (paid from the project's credits), else the API key. */
@@ -316,7 +328,7 @@ export async function runAgentTurn(input: { session: Session; text: string; hist
     model: agentLlm(model),
     instruction: INSTRUCTION,
     tools: makeTools(state, askedConfirm),
-    generateContentConfig: { temperature: 0.3, maxOutputTokens: 400 },
+    generateContentConfig: { temperature: 0.3, maxOutputTokens: 400, ...thinkingConfig() },
   });
   const runner = new InMemoryRunner({ agent, appName: "sahayak_setu" });
 
@@ -437,7 +449,7 @@ export async function summarizeForSpeech(session: Session, conversation: string[
     results: sum.results.map((r) => ({ scheme: loc(r.scheme, "name", L), outcome: OUTCOME_STYLE[r.outcome][L === "or" ? "or" : L === "hi" ? "hi" : "en"], detail: headline(r, L).full })),
     papers: sum.documents.map((d) => (L === "hi" ? d.info.hi : L === "or" ? d.info.or ?? d.info.en : d.info.en)),
   };
-  const agent = new LlmAgent({ name: "sahayak_summary", model: agentLlm(), instruction: SUMMARY_INSTRUCTION, generateContentConfig: { temperature: 0.4, maxOutputTokens: 300 } });
+  const agent = new LlmAgent({ name: "sahayak_summary", model: agentLlm(), instruction: SUMMARY_INSTRUCTION, generateContentConfig: { temperature: 0.4, maxOutputTokens: 300, ...thinkingConfig() } });
   const runner = new InMemoryRunner({ agent, appName: "sahayak_setu_summary" });
   let text = "";
   const run = async () => {
@@ -457,4 +469,15 @@ export async function summarizeForSpeech(session: Session, conversation: string[
   const allowed = new Set(numbersIn(source));
   if (numbersIn(out).some((n) => !allowed.has(n))) return undefined;
   return out;
+}
+
+/**
+ * Warm-up, called when the app opens and when the mic is pressed: by the time the person finishes
+ * speaking, this server instance has loaded the knowledge index and holds a Google access token.
+ */
+export async function warmAgent(): Promise<{ ms: number }> {
+  const t = Date.now();
+  ensureCorpus();
+  if (vertexGeminiEnabled() || vertexRagEnabled()) await accessToken().catch(() => undefined);
+  return { ms: Date.now() - t };
 }

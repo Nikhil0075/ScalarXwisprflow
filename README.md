@@ -438,6 +438,16 @@ flowchart LR
 - **Glossary:** a multilingual glossary (English, Hindi, Hinglish, Odia) lives in Google Knowledge Catalog.
 - **Status page:** `/data` shows freshness, runs, gates and the glossary.
 
+### Response time
+
+| Step | Time | How |
+|---|---|---|
+| Agent reply (Gemini on Vertex, Mumbai) | ~1.8 s median | Low thinking level (default model setting took ~4.3 s); the official-source search starts the moment the person's words arrive |
+| First audio of the reply | ~0.3 s | Sarvam speech streamed and played as it arrives |
+| While waiting | 0 s of silence | A pre-recorded "one moment…" plays right away |
+
+The app wakes the server when it opens and when the mic is pressed, so a cold start doesn't add to the first turn. The full reply is checked for made-up numbers and time periods *before* it is spoken, so the reply isn't spoken while it's still being written.
+
 ---
 
 ## Optional AI layers

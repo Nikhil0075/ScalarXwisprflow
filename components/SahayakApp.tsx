@@ -9,7 +9,7 @@ import { sectorOf, type Sector } from "@/lib/core/sectors";
 import { udidBand } from "@/lib/ui/doc-visuals";
 import { applyInput, applyScan, newSession, nextStep, promptFor, type Input, type ScanFacts, type Session } from "@/lib/core/session";
 import type { Lang, Need } from "@/lib/core/types";
-import { askAgent, askSummary, detectAgent, LOCAL_ONLY_NEEDS, looksLikeQuestion, type HistoryItem } from "@/lib/agent/client";
+import { askAgent, askSummary, detectAgent, LOCAL_ONLY_NEEDS, looksLikeQuestion, warmAgent, type HistoryItem } from "@/lib/agent/client";
 import { cue } from "@/lib/feedback";
 import { ACKS, ackFor } from "@/lib/conversation/acks";
 import { isSimpleAnswer, voiceCommand, type VoiceCommand } from "@/lib/conversation/fast-path";
@@ -128,6 +128,7 @@ export default function SahayakApp() {
     detectAgent().then((on) => {
       agent.current = on;
       setAgentOn(on);
+      if (on) warmAgent(); // wake the agent's server while the person reads the screen
     });
     if (new URLSearchParams(window.location.search).has("demo")) setShowDemo(true);
     return () => {
@@ -484,6 +485,7 @@ export default function SahayakApp() {
 
   /** Finger down. Start listening at once (no lost words) when we can; otherwise decide on release. */
   function onPressStart() {
+    if (agent.current) warmAgent(); // the turn starts in a few seconds: make sure the server is awake
     if (status === "listening") {
       holdListening(true); // holding while already listening: don't end on a pause; release sends
       press.current = { startedListening: false };
