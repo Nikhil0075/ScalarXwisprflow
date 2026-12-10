@@ -965,5 +965,106 @@
     "publisher": "shreeannapurnarasoi.rajasthan.gov.in",
     "doc_type": "portal_page",
     "pdf": false
+  },
+  {
+    "id": "src_r2_nfsa_apply",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "aay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://nfsa.gov.in/portal/appl/",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "NFSA application channels by state",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2_odisha_nfsa_form",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://pdsodisha.gov.in/NFSA/CitizenshipEnrollmentNew/CitizenshipEnrollmentNew",
+    "publisher": "Odisha Food Supplies and Consumer Welfare Department",
+    "title": "Odisha public blank application for NFSA ration card",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true
+  },
+  {
+    "id": "src_r2_odisha_sfss",
+    "domain": "food_security",
+    "schemes": [
+      "or_sfss"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://blogodishaone.odisha.gov.in/simplifying-ration-card-issuance-process-a-guide-to-sfss-on-odisha-one-portal/",
+    "publisher": "Odisha One Unified Citizen Portal",
+    "title": "Odisha State Food Security Scheme application and documents",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true
+  },
+  {
+    "id": "src_r2_onorc_factsheet",
+    "domain": "food_security",
+    "schemes": [
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/FactsheetDetails.aspx?ModuleId=16&NoteId=151177&id=151177&lang=1&reg=5",
+    "publisher": "Press Information Bureau",
+    "title": "One Nation One Ration Card public guidance",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2_mera_ration_faq",
+    "domain": "food_security",
+    "schemes": [
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://nfsa.gov.in/doc/FAQ_for_Mera_Ration_2.pdf",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "Mera Ration 2.0 official portability FAQ",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
   }
 ]

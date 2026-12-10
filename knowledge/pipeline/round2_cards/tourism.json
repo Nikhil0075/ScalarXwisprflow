@@ -1,0 +1,52 @@
+{
+  "or_senior_pilgrimage": {
+    "eligibility": [
+      {
+        "text_en": "The guidelines specify an age above 60 and up to 75, with a joint-application exception for one spouse below 60.",
+        "evidence": [
+          "src_or_bntyy_revised",
+          3,
+          "The applicant must be over 60 years of age & within 75 years of age (Expect is cases of joint application of a married couple where one of the spouses can be less than 60 years of age)"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "doc_id": "aadhaar",
+        "evidence": [
+          "src_or_bntyy_revised",
+          14,
+          "Applicants shall submit their Identity Card, Aadhara Card, Proof of age, Proof of EWS category, Passport Photo (2 nos.) along with application"
+        ]
+      },
+      {
+        "doc_id": "age_proof",
+        "evidence": [
+          "src_or_bntyy_revised",
+          14,
+          "Applicants shall submit their Identity Card, Aadhara Card, Proof of age, Proof of EWS category, Passport Photo (2 nos.) along with application"
+        ]
+      },
+      {
+        "doc_id": "photo",
+        "evidence": [
+          "src_or_bntyy_revised",
+          14,
+          "Applicants shall submit their Identity Card, Aadhara Card, Proof of age, Proof of EWS category, Passport Photo (2 nos.) along with application"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Submit the form to your District Collector or Tourist Officer, or to the office designated by your Collector.",
+        "अपना फ़ॉर्म ज़िला कलेक्टर, पर्यटन अधिकारी या कलेक्टर द्वारा तय कार्यालय में जमा करें।",
+        "ଫର୍ମଟି ଜିଲ୍ଲାପାଳ, ପର୍ଯ୍ୟଟନ ଅଧିକାରୀ କିମ୍ବା ଜିଲ୍ଲାପାଳ ନିର୍ଦ୍ଦିଷ୍ଟ କରିଥିବା କାର୍ଯ୍ୟାଳୟରେ ଦିଅନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_or_bntyy_revised",
+        4,
+        "submit the same at O/O the Dist. Collector/ Tourist Officer of his/her respective district or any other authority designated by the Collector"
+      ]
+    }
+  }
+}

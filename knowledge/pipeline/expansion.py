@@ -5,6 +5,7 @@ from math import ceil
 
 from .common import BUILD, RAW, read_json, read_jsonl, sectors, json_file, jsonl, write
 from .sector import LEGACY, STATES, input_path
+from .scheme_cards import FIELDS as CARD_FIELDS, card_counts
 
 LANGS = ("en", "hi", "hinglish", "or")
 
@@ -138,11 +139,34 @@ def report(sources, seeds, chunks, schemes, terms, questions, missing, retrieval
               "- Draft Hindi and Odia explainers require review against the cited page. Odia glossary and trigger entries require native-speaker review.",
               "- An unverified catalog status indicates that current availability has yet to be confirmed. Null summaries, offices, documents and eligibility rules identify where publishable evidence or localization is incomplete.",
               "- District directories and publisher indexes establish scope for discovery. District publications can describe central schemes or local implementation details. Check the original jurisdiction and date before treating them as state eligibility rules.",
+              "", "## Scheme card fields", "",
+              "| Sector | Schemes | " + " | ".join(CARD_FIELDS) + " |",
+              "| --- | ---: | " + " | ".join(["---:"] * len(CARD_FIELDS)) + " |"]
+    for domain, (total, counts) in card_counts(schemes).items():
+        lines.append(f"| {domain} | {total} | " + " | ".join(f"{counts[field] / total:.0%}" for field in CARD_FIELDS) + " |")
+    reasons = {
+        "eligibility": "An applicable eligibility clause still needs a pinned source quote.",
+        "documents": "An official applicant checklist still needs a pinned quote.",
+        "where_to_apply": "The public application channel still needs a pinned quote.",
+        "portal": "A scheme home or application URL still needs verification.",
+        "helpline": "A number explicitly published for this scheme still needs verification.",
+        "department": "The responsible department still needs a source citation.",
+        "benefit_summary": "A short multilingual summary still needs a source citation.",
+    }
+    for scheme in schemes:
+        if scheme["domain"] in LEGACY:
+            continue
+        missing_fields = [field for field in CARD_FIELDS if not scheme[field]]
+        if missing_fields:
+            lines.append("")
+            lines.append(f"- `{scheme['scheme_id']}` · " + " ".join(reasons[field] for field in missing_fields))
+    lines += [
               "", "## Needs app/platform change", "",
               "- Wire domain, state, district and scheme filters into retrieval using the local catalog index and shards.",
               "- Import audience, minor_likely, life events, applicable states and language availability into the serving schemas. Route child and scholarship journeys as required by the application safeguards.",
               "- Extend the existing typed cloud import schemas for state routing and draft review flags. Confirm the platform can preserve excerpt receipts and activate stores for registered sectors.",
               "- The existing Node gate excludes non-English OCR and the application owns domain routing. Review repaired passages before enabling them in serving.",
+              "- Expanded scheme cards can carry document objects and prose-only eligibility evidence. Legacy document IDs and structured rule records remain available with their current types.",
               "- Cloud publication is a separate handoff."]
     write("reports/expansion.md", "\n".join(lines) + "\n")
     write("reports/size.md", "\n".join(sizes) + "\n")

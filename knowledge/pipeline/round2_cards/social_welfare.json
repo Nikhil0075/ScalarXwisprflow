@@ -1,0 +1,340 @@
+{
+  "mp_unmarried_pension": {
+    "eligibility": [
+      {
+        "text_en": "An unmarried woman must be a Madhya Pradesh domicile, at least 50, and not an income taxpayer.",
+        "evidence": [
+          "src_mp_unmarried_pension",
+          2,
+          "अविवाहित महिला मध्यप्रदेश की मूल निवासी हो, 2. न्यूनतम आयु 50 वर्ष या अधिक हो, 3. आयकरदाता न हो"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "doc_id": "domicile_certificate",
+        "evidence": [
+          "src_mp_unmarried_pension",
+          2,
+          "मूल निवासी प्रमाण पत्र। 2. अविवाहित महिला की 9 अंको की समग्र आईडी। 3. आयु प्रमाण पत्र। 4. बैंक पासबुक की छायाप्रति"
+        ]
+      },
+      {
+        "doc_id": "ag_bank_passbook",
+        "evidence": [
+          "src_mp_unmarried_pension",
+          2,
+          "मूल निवासी प्रमाण पत्र। 2. अविवाहित महिला की 9 अंको की समग्र आईडी। 3. आयु प्रमाण पत्र। 4. बैंक पासबुक की छायाप्रति"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Apply at the authorised office, gram panchayat or ward office.",
+        "प्राधिकृत कार्यालय, ग्राम पंचायत या वार्ड कार्यालय में आवेदन दें।",
+        "ଅଧିକୃତ କାର୍ଯ୍ୟାଳୟ, ଗ୍ରାମ ପଞ୍ଚାୟତ ବା ୱାର୍ଡ କାର୍ଯ୍ୟାଳୟରେ ଆବେଦନ ଦିଅନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_mp_unmarried_pension",
+        2,
+        "प्राधिकृत अधिकारी के कार्यालय/ ग्राम पंचायत /वार्ड कार्यालय में जमा किया जा सकता है"
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "A monthly pension for eligible unmarried women in Madhya Pradesh.",
+        "मध्य प्रदेश में पात्र अविवाहित महिलाओं के लिए मासिक पेंशन।",
+        "ମଧ୍ୟପ୍ରଦେଶର ଯୋଗ୍ୟ ଅବିବାହିତ ମହିଳାଙ୍କୁ ମାସିକ ପେନସନ।"
+      ],
+      "evidence": [
+        "src_mp_unmarried_pension",
+        2,
+        "अविवाहित महिलाओं को सामाजिक सुरक्षा प्रदान करने व जीवन निर्वाह हेतु प्रतिमाह आर्थिक सहायता"
+      ]
+    },
+    "department": {
+      "value": "Madhya Pradesh Department of Social Justice and Empowerment of Persons with Disabilities",
+      "evidence": [
+        "src_mp_unmarried_pension",
+        2,
+        "सामाजिक न्याय एवं दिव्यांगजन सशक्तिकरण विभाग"
+      ]
+    }
+  },
+  "mp_social_security_pension": {
+    "eligibility": [
+      {
+        "text_en": "The listed groups include destitute people over 60 and widows over 18 who do not pay income tax.",
+        "evidence": [
+          "src_mp_samagra_pension",
+          2,
+          "60 वर्ष से अधिक आयु के निराश्रित वृद्ध 2. 18 वर्ष से अधिक आयु की विधवा (कल्याणी), जो आयकरदाता न हो"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "doc_id": "photo",
+        "evidence": [
+          "src_mp_samagra_pension",
+          2,
+          "आवेदक के पासपोर्ट साईज के फोटोग्राफ"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Apply at the designated office, gram panchayat or Lok Seva Kendra.",
+        "पदाभिहित कार्यालय, ग्राम पंचायत या लोक सेवा केंद्र में आवेदन दें।",
+        "ନିର୍ଦ୍ଦିଷ୍ଟ କାର୍ଯ୍ୟାଳୟ, ଗ୍ରାମ ପଞ୍ଚାୟତ ବା ଲୋକ ସେବା କେନ୍ଦ୍ରରେ ଆବେଦନ ଦିଅନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_mp_samagra_pension",
+        2,
+        "पदाभिहित अधिकारी के कार्यालय अथवा ग्राम पंचायत अथवा लोक सेवा केन्द्र में जमा"
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "State pension support for eligible older adults, widows and other eligible groups.",
+        "पात्र बुज़ुर्गों, विधवाओं और दूसरे पात्र समूहों के लिए राज्य पेंशन।",
+        "ଯୋଗ୍ୟ ବୟସ୍କ, ବିଧବା ଓ ଅନ୍ୟ ଯୋଗ୍ୟ ଗୋଷ୍ଠୀଙ୍କୁ ରାଜ୍ୟ ପେନସନ।"
+      ],
+      "evidence": [
+        "src_mp_samagra_pension",
+        2,
+        "इस सेवा का उद्देश्य निराश्रित वृद्ध, विधवा, परित्यक्ता, निःशक्त और गरीब लोगों को सामाजिक सुरक्षा प्रदान करना है"
+      ]
+    },
+    "department": {
+      "value": "Madhya Pradesh Department of Social Justice and Empowerment of Persons with Disabilities",
+      "evidence": [
+        "src_mp_samagra_pension",
+        2,
+        "सामाजिक न्याय एवं दिव्यांगजन सशक्तिकरण विभाग"
+      ]
+    }
+  },
+  "mp_sc_relief": {
+    "eligibility": [
+      {
+        "text_en": "The department describes relief for Scheduled Caste people in severe hardship, including destitute older people and people with disabilities.",
+        "evidence": [
+          "src_mp_sc_relief",
+          2,
+          "अनुसूचित जाति वर्ग की साधन विहीन, अपाहिज निराश्रित वृद्ध अंधे तथा अति संकटापन्न व्यक्तियों"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "doc_id": "caste_certificate",
+        "evidence": [
+          "src_mp_sc_relief",
+          2,
+          "जाति प्रमाण पत्र"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Contact the collector, assistant commissioner or district coordinator’s office.",
+        "कलेक्टर, सहायक आयुक्त या जिला संयोजक के कार्यालय में संपर्क करें।",
+        "ଜିଲ୍ଲାପାଳ, ସହାୟକ ଆୟୁକ୍ତ ବା ଜିଲ୍ଲା ସଂଯୋଜକଙ୍କ କାର୍ଯ୍ୟାଳୟରେ ଯୋଗାଯୋଗ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_mp_sc_relief",
+        2,
+        "कलेक्टर/सहायक आयुक्त/जिला संयोजक कार्याल्य"
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "Relief for eligible Scheduled Caste people in severe hardship.",
+        "गंभीर संकट में पड़े पात्र अनुसूचित जाति के लोगों के लिए राहत।",
+        "ଗୁରୁତର ସଙ୍କଟରେ ଥିବା ଯୋଗ୍ୟ ଅନୁସୂଚିତ ଜାତିର ଲୋକଙ୍କୁ ସହାୟତା।"
+      ],
+      "evidence": [
+        "src_mp_sc_relief",
+        2,
+        "अति संकटापन्न व्यक्तियों के प्रकरणों में तुरंत राहत पहुचाने"
+      ]
+    },
+    "department": {
+      "value": "Madhya Pradesh Scheduled Caste Welfare Department",
+      "evidence": [
+        "src_mp_sc_relief",
+        2,
+        "विभाग | अनुसूचित जाति कल्याण विभाग"
+      ]
+    }
+  },
+  "nsap_old_age": {
+    "status": {
+      "value": "revised",
+      "evidence": [
+        "src_nsap_family",
+        3,
+        "The old age pension, the widow pension and the family benefit scheme continue in their existing form"
+      ]
+    },
+    "department": {
+      "value": "Ministry of Rural Development, Department of Rural Development",
+      "evidence": [
+        "src_nsap_family",
+        3,
+        "proposal of the Department of Rural Development"
+      ]
+    },
+    "where_to_apply": {
+      "value": [
+        "Ask your state or union territory’s social welfare department about applications.",
+        "आवेदन के लिए अपने राज्य या केंद्र शासित प्रदेश के समाज कल्याण विभाग से पूछें।",
+        "ଆବେଦନ ପାଇଁ ନିଜ ରାଜ୍ୟ ବା କେନ୍ଦ୍ରଶାସିତ ଅଞ୍ଚଳର ସମାଜ କଲ୍ୟାଣ ବିଭାଗରେ ପଚାରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_nsap_family",
+        3,
+        "States and Union Territories implement the schemes mainly through their social welfare departments"
+      ]
+    },
+    "portal": {
+      "value": "https://nsap.nic.in/",
+      "evidence": [
+        "src_nsap_welfare_manual",
+        12,
+        "The NSAP at present includes five sub-schemes"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "The applicant household must be in the below-poverty-line category.",
+        "evidence": [
+          "src_nsap_welfare_manual",
+          12,
+          "The assistance under the sub-schemes of NSAP are applicable for persons belonging to Below Poverty Line (BPL) category"
+        ]
+      },
+      {
+        "text_en": "The old-age pension starts at age 60 for eligible applicants.",
+        "evidence": [
+          "src_nsap_welfare_manual",
+          12,
+          "The eligible age for IGNOAPS is 60 years"
+        ]
+      }
+    ]
+  },
+  "nsap_widow": {
+    "status": {
+      "value": "revised",
+      "evidence": [
+        "src_nsap_family",
+        3,
+        "The old age pension, the widow pension and the family benefit scheme continue in their existing form"
+      ]
+    },
+    "department": {
+      "value": "Ministry of Rural Development, Department of Rural Development",
+      "evidence": [
+        "src_nsap_family",
+        3,
+        "proposal of the Department of Rural Development"
+      ]
+    },
+    "where_to_apply": {
+      "value": [
+        "Ask your state or union territory’s social welfare department about applications.",
+        "आवेदन के लिए अपने राज्य या केंद्र शासित प्रदेश के समाज कल्याण विभाग से पूछें।",
+        "ଆବେଦନ ପାଇଁ ନିଜ ରାଜ୍ୟ ବା କେନ୍ଦ୍ରଶାସିତ ଅଞ୍ଚଳର ସମାଜ କଲ୍ୟାଣ ବିଭାଗରେ ପଚାରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_nsap_family",
+        3,
+        "States and Union Territories implement the schemes mainly through their social welfare departments"
+      ]
+    },
+    "portal": {
+      "value": "https://nsap.nic.in/",
+      "evidence": [
+        "src_nsap_welfare_manual",
+        12,
+        "The NSAP at present includes five sub-schemes"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "The applicant household must be in the below-poverty-line category.",
+        "evidence": [
+          "src_nsap_welfare_manual",
+          12,
+          "The assistance under the sub-schemes of NSAP are applicable for persons belonging to Below Poverty Line (BPL) category"
+        ]
+      },
+      {
+        "text_en": "The widow pension provision begins at age 40.",
+        "evidence": [
+          "src_nsap_welfare_manual",
+          12,
+          "Indira Gandhi National Widow Pension Scheme (IGNWPS): The eligible age is 40 years"
+        ]
+      }
+    ]
+  },
+  "nsap_family": {
+    "status": {
+      "value": "revised",
+      "evidence": [
+        "src_nsap_family",
+        3,
+        "The old age pension, the widow pension and the family benefit scheme continue in their existing form"
+      ]
+    },
+    "department": {
+      "value": "Ministry of Rural Development, Department of Rural Development",
+      "evidence": [
+        "src_nsap_family",
+        3,
+        "proposal of the Department of Rural Development"
+      ]
+    },
+    "where_to_apply": {
+      "value": [
+        "Ask your state or union territory’s social welfare department about applications.",
+        "आवेदन के लिए अपने राज्य या केंद्र शासित प्रदेश के समाज कल्याण विभाग से पूछें।",
+        "ଆବେଦନ ପାଇଁ ନିଜ ରାଜ୍ୟ ବା କେନ୍ଦ୍ରଶାସିତ ଅଞ୍ଚଳର ସମାଜ କଲ୍ୟାଣ ବିଭାଗରେ ପଚାରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_nsap_family",
+        3,
+        "States and Union Territories implement the schemes mainly through their social welfare departments"
+      ]
+    },
+    "portal": {
+      "value": "https://nsap.nic.in/",
+      "evidence": [
+        "src_nsap_welfare_manual",
+        12,
+        "The NSAP at present includes five sub-schemes"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "The applicant household must be in the below-poverty-line category.",
+        "evidence": [
+          "src_nsap_welfare_manual",
+          12,
+          "The assistance under the sub-schemes of NSAP are applicable for persons belonging to Below Poverty Line (BPL) category"
+        ]
+      },
+      {
+        "text_en": "The deceased breadwinner must have been older than 18 and younger than 60.",
+        "evidence": [
+          "src_nsap_welfare_manual",
+          13,
+          "The death of such a breadwinner should have occurred whilst he/she is more than 18 years of age and less than 60 years of age"
+        ]
+      }
+    ]
+  }
+}

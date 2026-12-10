@@ -414,5 +414,99 @@
     "publisher": "seraikela.nic.in",
     "doc_type": "portal_page",
     "pdf": false
+  },
+  {
+    "id": "src_r2_pmayg_awaa_sop",
+    "domain": "housing",
+    "schemes": [
+      "pmay_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://pmayg.dord.gov.in/netiay/writereaddata/Circulars/SOP_AwaasPlus2024.pdf",
+    "publisher": "Department of Rural Development",
+    "title": "PMAY-G Awaas Plus survey procedure",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "page_allowlist": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "id": "src_r2_pmayu_faq",
+    "domain": "housing",
+    "schemes": [
+      "pmay_u"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://pmaymis.gov.in/pmaymis2_2024/faq.html",
+    "publisher": "Ministry of Housing and Urban Affairs",
+    "title": "PMAY-U 2.0 eligibility and application FAQ",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2_antyodaya_rules",
+    "domain": "housing",
+    "schemes": [
+      "or_antyodaya_gruha"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://rh.odisha.gov.in/guidelines/Antyodaya_Gruha_Jojana_Guideline.pdf",
+    "publisher": "Odisha Panchayati Raj and Drinking Water Department",
+    "title": "Antyodaya Gruha Jojana guidelines",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "page_allowlist": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "id": "src_r2_pmayg_mp",
+    "domain": "housing",
+    "schemes": [
+      "pmay_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.cmhelpline.mp.gov.in/KnowYourEntitleDetail.aspx?Schemeid=556&pointvalue=1&status=BySchemeFor",
+    "publisher": "Madhya Pradesh Department of Public Service Management",
+    "title": "PMAY-G Madhya Pradesh applicant information",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-MP",
+    "jurisdiction": "state",
+    "native_only": true
   }
 ]

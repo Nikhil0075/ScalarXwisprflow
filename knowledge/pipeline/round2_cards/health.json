@@ -1,0 +1,159 @@
+{
+  "pmjay": {
+    "eligibility": [
+      {
+        "text_en": "The source describes coverage for low-income and vulnerable rural households identified by deprivation criteria.",
+        "evidence": [
+          "src_pmjay",
+          2,
+          "cover poor and vulnerable families identified through the deprivation criteria for rural households"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Use the official beneficiary portal to check eligibility or create a card.",
+        "पात्रता जाँचने या कार्ड बनाने के लिए आधिकारिक लाभार्थी पोर्टल पर जाएँ।",
+        "ଯୋଗ୍ୟତା ଯାଞ୍ଚ ବା କାର୍ଡ ତିଆରି ପାଇଁ ସରକାରୀ ହିତାଧିକାରୀ ପୋର୍ଟାଲ୍‌କୁ ଯାଆନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_pmjay",
+        2,
+        "Beneficiaries can visit the official beneficiary portal at beneficiary.nha.gov.in"
+      ]
+    },
+    "portal": {
+      "value": "https://beneficiary.nha.gov.in/",
+      "evidence": [
+        "src_pmjay",
+        2,
+        "official beneficiary portal at beneficiary.nha.gov.in"
+      ]
+    },
+    "department": {
+      "value": "Ministry of Health and Family Welfare, National Health Authority",
+      "evidence": [
+        "src_pmjay",
+        2,
+        "National Health Authority (NHA) under the Ministry of Health and Family Welfare"
+      ]
+    },
+    "helpline": {
+      "value": {
+        "number": "14555",
+        "label": "PM-JAY national helpline"
+      },
+      "evidence": [
+        "src_pmjay",
+        2,
+        "toll-free national helpline 14555"
+      ]
+    }
+  },
+  "pmjay_vay_vandana": {
+    "eligibility": [
+      {
+        "text_en": "Anyone aged 70 or older qualifies for the senior citizen health cover.",
+        "evidence": [
+          "src_wave1_official_04",
+          2,
+          "all senior citizens aged 70 years and above are eligible for health coverage"
+        ]
+      }
+    ],
+    "portal": {
+      "value": "https://beneficiary.nha.gov.in/",
+      "evidence": [
+        "src_wave1_official_04",
+        2,
+        "Ayushman Vay Vandana"
+      ]
+    }
+  },
+  "pmsma": {
+    "benefit_summary": {
+      "value": [
+        "Free pregnancy check-ups at government health facilities.",
+        "सरकारी स्वास्थ्य केंद्रों में गर्भावस्था की मुफ़्त जाँच।",
+        "ସରକାରୀ ସ୍ୱାସ୍ଥ୍ୟ କେନ୍ଦ୍ରରେ ଗର୍ଭାବସ୍ଥାର ମାଗଣା ଯାଞ୍ଚ।"
+      ],
+      "evidence": [
+        "src_wave1_official_07",
+        8,
+        "this scheme provides free and quality antenatal check-ups at government health facilities"
+      ]
+    },
+    "where_to_apply": {
+      "value": [
+        "Ask at a government health facility that offers the pregnancy check-ups.",
+        "गर्भावस्था की जाँच करने वाले सरकारी स्वास्थ्य केंद्र में पूछें।",
+        "ଗର୍ଭାବସ୍ଥା ଯାଞ୍ଚ କରୁଥିବା ସରକାରୀ ସ୍ୱାସ୍ଥ୍ୟକେନ୍ଦ୍ରରେ ପଚାରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_wave1_official_07",
+        8,
+        "antenatal check-ups at government health facilities"
+      ]
+    }
+  },
+  "nikshay_poshan": {
+    "eligibility": [
+      {
+        "text_en": "Tuberculosis patients treated in the public or private sector need to be recorded in Nikshay.",
+        "evidence": [
+          "src_tb_poshan_guideline",
+          2,
+          "Each TB patient whether public or private sector notified must be notified on the Nikshay, platform"
+        ]
+      }
+    ]
+  },
+  "ct_slum_health": {
+    "benefit_summary": {
+      "value": [
+        "Free health services for people in need in Chhattisgarh’s slum areas.",
+        "छत्तीसगढ़ की बस्तियों में ज़रूरतमंद लोगों के लिए मुफ़्त स्वास्थ्य सेवाएँ।",
+        "ଛତିଶଗଡ଼ର ବସ୍ତିରେ ଆବଶ୍ୟକତା ଥିବା ଲୋକଙ୍କୁ ମାଗଣା ସ୍ୱାସ୍ଥ୍ୟ ସେବା।"
+      ],
+      "evidence": [
+        "src_ct_slum_health",
+        1,
+        "To provide better free health facilities to all the poor and needy citizens of the slum area of the state"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "The district describes the service for poor people living in slum areas of Chhattisgarh.",
+        "evidence": [
+          "src_ct_slum_health",
+          1,
+          "poor and needy citizens of the slum area of the state"
+        ]
+      }
+    ]
+  },
+  "jssk": {
+    "eligibility": [
+      {
+        "text_en": "All pregnant women receiving care at a public facility are eligible for government-funded free delivery.",
+        "evidence": [
+          "src_wave1_official_07",
+          8,
+          "This scheme entitles every pregnant woman at a public facility to government-funded free delivery"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Ask at a public health facility.",
+        "सरकारी स्वास्थ्य केंद्र में पूछें।",
+        "ସରକାରୀ ସ୍ୱାସ୍ଥ୍ୟ କେନ୍ଦ୍ରରେ ପଚାରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_wave1_official_07",
+        8,
+        "every pregnant woman at a public facility"
+      ]
+    }
+  }
+}

@@ -151,5 +151,45 @@
     "publisher": "www.cmhelpline.mp.gov.in",
     "doc_type": "portal_page",
     "pdf": false
+  },
+  {
+    "id": "src_r2_pmuy_apply",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "pmuy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pmuy.gov.in/ujjwala2.html",
+    "publisher": "Ministry of Petroleum and Natural Gas",
+    "title": "Ujjwala new LPG connection eligibility and documents",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2_solar_eligibility",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "pm_surya_ghar"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290402&lang=1&reg=3",
+    "publisher": "Press Information Bureau",
+    "title": "PM Surya Ghar residential eligibility and portal",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
   }
 ]

@@ -343,5 +343,45 @@
     "publisher": "vishwakarmapension.rajasthan.gov.in",
     "doc_type": "portal_page",
     "pdf": false
+  },
+  {
+    "id": "src_r2_eshram_faq",
+    "domain": "labour",
+    "schemes": [
+      "eshram"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://beta.eshram.gov.in/faqs",
+    "publisher": "Ministry of Labour and Employment",
+    "title": "e-Shram eligibility, registration and helpdesk FAQ",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2_pm_sym_enrolment",
+    "domain": "labour",
+    "schemes": [
+      "pm_sym"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2108082&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "PM-SYM official eligibility and enrolment documents",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
   }
 ]

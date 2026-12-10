@@ -1,0 +1,106 @@
+{
+  "nmms": {
+    "eligibility": [
+      {
+        "text_en": "Eligible students enter in class 9 after passing the selection exam run by their state or union territory.",
+        "evidence": [
+          "src_nmmss_pib_extension",
+          1,
+          "eligible Class IX students who qualify in the selection examination conducted by the respective State/UT Governments"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Apply on the National Scholarship Portal when applications are open.",
+        "आवेदन खुले हों तो राष्ट्रीय छात्रवृत्ति पोर्टल पर आवेदन करें।",
+        "ଆବେଦନ ଖୋଲା ଥିଲେ ଜାତୀୟ ଛାତ୍ରବୃତ୍ତି ପୋର୍ଟାଲ୍‌ରେ ଆବେଦନ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_nmmss_pib_extension",
+        1,
+        "National Scholarship Portal (NSP)"
+      ]
+    },
+    "portal": {
+      "value": "https://scholarships.gov.in/",
+      "evidence": [
+        "src_nmmss_pib_extension",
+        1,
+        "National Scholarship Portal (NSP)"
+      ]
+    },
+    "department": {
+      "value": "Ministry of Education, Department of School Education and Literacy",
+      "evidence": [
+        "src_nmmss_pib_extension",
+        1,
+        "Ministry of Education"
+      ]
+    },
+    "status": {
+      "value": "active",
+      "evidence": [
+        "src_nmmss_pib_extension",
+        1,
+        "academic year 2026-27"
+      ]
+    }
+  },
+  "sc_pre_matric": {
+    "eligibility": [
+      {
+        "text_en": "This component covers Scheduled Caste students in classes 9 and 10 whose annual family income is at most ₹2.50 lakh.",
+        "evidence": [
+          "src_sc_school_scholarships_pib",
+          2,
+          "Scheduled Caste students studying in Classes IX and X, whose annual family income does not exceed ₹2.50 lakh, are eligible"
+        ]
+      }
+    ],
+    "department": {
+      "value": "Department of Social Justice and Empowerment, Ministry of Social Justice and Empowerment",
+      "evidence": [
+        "src_sc_school_scholarships_pib",
+        2,
+        "Implemented by the Department of Social Justice and Empowerment"
+      ]
+    },
+    "status": {
+      "value": "active",
+      "evidence": [
+        "src_sc_school_scholarships_pib",
+        2,
+        "the Union Ministry of Social Justice and Empowerment implements a comprehensive range of scholarship schemes"
+      ]
+    }
+  },
+  "sc_post_matric": {
+    "eligibility": [
+      {
+        "text_en": "The scheme supports students from financially weaker Scheduled Caste families with studies after class 10.",
+        "evidence": [
+          "src_sc_school_scholarships_pib",
+          2,
+          "students from economically weaker Scheduled Caste families to pursue education beyond Class X"
+        ]
+      }
+    ],
+    "department": {
+      "value": "Department of Social Justice and Empowerment, Ministry of Social Justice and Empowerment",
+      "evidence": [
+        "src_sc_school_scholarships_pib",
+        2,
+        "Implemented by the Department of Social Justice and Empowerment"
+      ]
+    },
+    "status": {
+      "value": "active",
+      "evidence": [
+        "src_sc_school_scholarships_pib",
+        2,
+        "the Union Ministry of Social Justice and Empowerment implements a comprehensive range of scholarship schemes"
+      ]
+    }
+  }
+}

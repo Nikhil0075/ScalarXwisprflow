@@ -1,0 +1,122 @@
+{
+  "pmay_u": {
+    "eligibility": [
+      {
+        "text_en": "Urban EWS, LIG and MIG applicants must not own a pucca house.",
+        "evidence": [
+          "src_r2_pmayu_faq",
+          5,
+          "Families belonging to EWS/LIG/MIG segments, living in urban areas, should not own a pucca house"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "doc_id": "aadhaar",
+        "evidence": [
+          "src_r2_pmayu_faq",
+          5,
+          "submit copy of their Adhar Card, bank account details, undertaking for meeting eligibility criteria as per prescribed format, land ownership documents in case of BLC"
+        ]
+      },
+      {
+        "doc_id": "ag_bank_account_details",
+        "evidence": [
+          "src_r2_pmayu_faq",
+          5,
+          "submit copy of their Adhar Card, bank account details, undertaking for meeting eligibility criteria as per prescribed format, land ownership documents in case of BLC"
+        ]
+      },
+      {
+        "doc_id": "land_ownership_document",
+        "evidence": [
+          "src_r2_pmayu_faq",
+          5,
+          "submit copy of their Adhar Card, bank account details, undertaking for meeting eligibility criteria as per prescribed format, land ownership documents in case of BLC"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Online through the PMAY-U portal.",
+        "पीएमएवाई शहरी पोर्टल पर ऑनलाइन।",
+        "ପିଏମଏୱାଇ ସହରୀ ପୋର୍ଟାଲ୍‌ରେ ଅନଲାଇନ୍।"
+      ],
+      "evidence": [
+        "src_r2_pmayu_faq",
+        5,
+        "has the facility for the beneficiaries to apply online and track their application status"
+      ]
+    },
+    "portal": {
+      "value": "https://pmaymis.gov.in/PMAYMIS2_2024/",
+      "evidence": [
+        "src_r2_pmayu_faq",
+        5,
+        "apply online and track their application status"
+      ]
+    },
+    "department": {
+      "value": "Ministry of Housing and Urban Affairs",
+      "evidence": [
+        "src_r2_pmayu_faq",
+        5,
+        "Ministry of Housing and Urban Affairs"
+      ]
+    }
+  },
+  "pmay_g": {
+    "documents": [
+      {
+        "doc_id": "aadhaar",
+        "evidence": [
+          "src_r2_pmayg_awaa_sop",
+          6,
+          "Any citizen with a valid Aadhaar number can login into AwaasPlus"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "In Madhya Pradesh, contact your Gram Panchayat or Janpad Panchayat.",
+        "मध्य प्रदेश में ग्राम पंचायत या जनपद पंचायत से संपर्क करें।",
+        "ମଧ୍ୟପ୍ରଦେଶରେ ଗ୍ରାମ ପଞ୍ଚାୟତ କିମ୍ବା ଜନପଦ ପଞ୍ଚାୟତ ସହ ଯୋଗାଯୋଗ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r2_pmayg_mp",
+        1,
+        "आवेदन/संपर्क/पंजीयन/प्रशिक्षण कहाँ करें | ग्राम पंचायत/जनपद पंचायत"
+      ]
+    },
+    "portal": {
+      "value": "https://pmayg.nic.in/",
+      "evidence": [
+        "src_r2_pmayg_mp",
+        1,
+        "ऑनलाइन आवेदन हेतु लिंक | https://pmayg.nic.in"
+      ]
+    },
+    "department": {
+      "value": "Ministry of Rural Development, Department of Rural Development",
+      "evidence": [
+        "src_pmay_g",
+        23,
+        "Department of Rural Development"
+      ]
+    }
+  },
+  "jh_abua_awas": {
+    "where_to_apply": {
+      "value": [
+        "Contact your panchayat mukhiya or block office.",
+        "अपनी पंचायत के मुखिया या प्रखंड कार्यालय से संपर्क करें।",
+        "ନିଜ ପଞ୍ଚାୟତ ମୁଖିଆ ବା ବ୍ଲକ କାର୍ଯ୍ୟାଳୟରେ ଯୋଗାଯୋଗ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_jh_abua_awas",
+        4,
+        "contact the Mukhiya of the Panchayat or the block office"
+      ]
+    }
+  }
+}

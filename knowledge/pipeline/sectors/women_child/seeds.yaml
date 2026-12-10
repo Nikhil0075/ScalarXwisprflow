@@ -365,5 +365,25 @@
     "publisher": "wcd.odisha.gov.in",
     "doc_type": "portal_page",
     "pdf": false
+  },
+  {
+    "id": "src_r2_pmmvy_docs",
+    "domain": "women_child",
+    "schemes": [
+      "pmmvy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.wcd.gov.in/women/pradhan-mantri-matru-vandana-yojna",
+    "publisher": "Ministry of Women and Child Development",
+    "title": "PMMVY benefits, eligibility and registration documents",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
   }
 ]

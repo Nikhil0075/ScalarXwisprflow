@@ -1125,6 +1125,7 @@ Review the generated language before using it for benefit guidance.
 - t_women_child_or_mamata_pmmvy · hi, or · [src_or_mamata_pmmvy](https://wcd.odisha.gov.in/sites/default/files/2025-06/FAQs%20-English.pdf)
 - t_women_child_ct_kanya_marriage · hi, or · [src_ct_kanya_marriage](https://mohla-manpur-ambagarhchowki.cg.gov.in/en/scheme/chief-minister-kanya-marriage-scheme/)
 - t_education_scholarship · hi, or · [src_nsp](https://scholarships.gov.in/Students)
+- t_education_school_meal · hi, or · [src_r2_pm_usp_details](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=157680&id=157680&lang=1&reg=35)
 - t_education_student · hi, or · [src_nsp](https://scholarships.gov.in/Students)
 - t_education_renewal · hi, or · [src_nsp](https://scholarships.gov.in/Students)
 - t_education_hostel · hi, or · [src_pm_usp_pib](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294003&lang=2&reg=48#Titleh2)

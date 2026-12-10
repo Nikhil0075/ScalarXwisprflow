@@ -1,0 +1,34 @@
+{
+  "rail_concession_pwd": {
+    "where_to_apply": {
+      "value": [
+        "Apply online on the Indian Railways Divyangjan ID Card portal.",
+        "भारतीय रेल के दिव्यांगजन आईडी कार्ड पोर्टल पर ऑनलाइन आवेदन करें।",
+        "ଭାରତୀୟ ରେଳର ଦିବ୍ୟାଙ୍ଗଜନ ଆଇଡି କାର୍ଡ ପୋର୍ଟାଲରେ ଅନଲାଇନ୍ ଆବେଦନ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_rail_concession_pwd",
+        1,
+        "Apply Online for Divyangjan ID Card Submit your application, upload documents and track status"
+      ]
+    },
+    "portal": {
+      "value": "https://divyangjanid.indianrail.gov.in/",
+      "evidence": [
+        "src_rail_concession_pwd",
+        1,
+        "Apply online at divyangjanid.indianrail.gov.in"
+      ]
+    },
+    "documents": [
+      {
+        "doc_id": "udid_or_railway_certificate",
+        "evidence": [
+          "src_rail_concession_pwd",
+          1,
+          "UDID also accepted in place of Railway certificate"
+        ]
+      }
+    ]
+  }
+}

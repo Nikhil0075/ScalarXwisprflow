@@ -1,0 +1,371 @@
+{
+  "eshram": {
+    "documents": [
+      {
+        "doc_id": "aadhaar",
+        "evidence": [
+          "src_eshram_2026_oss",
+          2,
+          "Registration requires their Aadhaar number (for Aadhar eKYC) and a mobile number"
+        ]
+      }
+    ],
+    "department": {
+      "value": "Ministry of Labour and Employment",
+      "evidence": [
+        "src_eshram_2026_oss",
+        2,
+        "Ministry of Labour & Employment"
+      ]
+    },
+    "helpline": {
+      "value": {
+        "number": "14434",
+        "label": "e-Shram registration helpdesk"
+      },
+      "evidence": [
+        "src_eshram",
+        7,
+        "e-Shram portal helpdesk at 14434"
+      ]
+    },
+    "portal": {
+      "value": "https://register.eshram.gov.in/#/user/self",
+      "evidence": [
+        "src_eshram_2026_oss",
+        2,
+        "Workers can register by visiting the e-Shram Portal (https://register.eshram.gov.in/#/user/self)"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "A worker must not pay income tax or belong to EPFO or ESIC.",
+        "evidence": [
+          "src_eshram_2026_oss",
+          2,
+          "A worker must not be an income tax-payer or a member of the Employees' Provident Fund Organisation (EPFO) or the Employees' State Insurance Corporation (ESIC)"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Register on the e-Shram portal, at your nearest Common Service Centre, or at a State Seva Kendra.",
+        "ई-श्रम पोर्टल, नज़दीकी कॉमन सर्विस सेंटर या राज्य सेवा केंद्र पर पंजीकरण करें।",
+        "ଇ-ଶ୍ରମ ପୋର୍ଟାଲ, ନିକଟସ୍ଥ ସାଧାରଣ ସେବା କେନ୍ଦ୍ର କିମ୍ବା ରାଜ୍ୟ ସେବା କେନ୍ଦ୍ରରେ ପଞ୍ଜୀକରଣ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_eshram_2026_oss",
+        2,
+        "Workers can register by visiting the e-Shram Portal (https://register.eshram.gov.in/#/user/self). They can also register through the nearest Common Service Centre (CSC) or State Seva Kendra"
+      ]
+    }
+  },
+  "pm_sym": {
+    "documents": [
+      {
+        "doc_id": "aadhaar",
+        "evidence": [
+          "src_pm_sym",
+          3,
+          "Documents Required: Aadhaar CardSavings bank account or Jan Dhan account details"
+        ]
+      },
+      {
+        "doc_id": "ag_bank_account_details",
+        "evidence": [
+          "src_pm_sym",
+          3,
+          "Documents Required: Aadhaar CardSavings bank account or Jan Dhan account details"
+        ]
+      },
+      {
+        "doc_id": "aadhaar",
+        "evidence": [
+          "src_r2_pm_sym_enrolment",
+          1,
+          "Documents Required: Aadhaar Card"
+        ]
+      },
+      {
+        "doc_id": "ag_bank_account_details",
+        "evidence": [
+          "src_r2_pm_sym_enrolment",
+          1,
+          "Savings bank account or Jan Dhan account details with IFSC"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Register at a Common Service Centre or on the Maandhan portal.",
+        "कॉमन सर्विस सेंटर या मानधन पोर्टल पर पंजीकरण करें।",
+        "ସାଧାରଣ ସେବା କେନ୍ଦ୍ର କିମ୍ବା ମାନଧନ ପୋର୍ଟାଲରେ ପଞ୍ଜୀକରଣ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r2_pm_sym_enrolment",
+        1,
+        "Eligible workers can register at Common Service Centres (CSCs) or through the Maandhan portal"
+      ]
+    },
+    "portal": {
+      "value": "https://maandhan.in/",
+      "evidence": [
+        "src_r2_pm_sym_enrolment",
+        1,
+        "Maandhan portal (https://maandhan.in/)"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "Applicants must be 18 to 40 and have a monthly income of ₹15,000 or less.",
+        "evidence": [
+          "src_pm_sym",
+          3,
+          "Age Requirement: 18 to 40 years. 1. Income Limit: Monthly income should be ₹15,000 or less"
+        ]
+      }
+    ],
+    "status": {
+      "value": "active",
+      "evidence": [
+        "src_pm_sym",
+        2,
+        "Easy Enrolment: Eligible workers can register at Common Service Centres"
+      ]
+    }
+  },
+  "mp_worker_tools": {
+    "eligibility": [
+      {
+        "text_en": "The construction worker must have a valid registration card issued by the board.",
+        "evidence": [
+          "src_mp_worker_tools",
+          2,
+          "मंडल का पंजीकृत वैध परिचय पत्रधारी निर्माण श्रमिक होना आवश्‍यक"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "doc_id": "application_form",
+        "evidence": [
+          "src_mp_worker_tools",
+          2,
+          "निर्धारित आवेदन पत्र, उपकरण क्रय का बिल, पंजीयन कार्ड की प्रति"
+        ]
+      },
+      {
+        "doc_id": "purchase_receipt",
+        "evidence": [
+          "src_mp_worker_tools",
+          2,
+          "निर्धारित आवेदन पत्र, उपकरण क्रय का बिल, पंजीयन कार्ड की प्रति"
+        ]
+      },
+      {
+        "doc_id": "worker_registration",
+        "evidence": [
+          "src_mp_worker_tools",
+          2,
+          "निर्धारित आवेदन पत्र, उपकरण क्रय का बिल, पंजीयन कार्ड की प्रति"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Apply at the office of the designated officer.",
+        "पदाभिहित अधिकारी के कार्यालय में आवेदन दें।",
+        "ନିର୍ଦ୍ଦିଷ୍ଟ ଅଧିକାରୀଙ୍କ କାର୍ଯ୍ୟାଳୟରେ ଆବେଦନ ଦିଅନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_mp_worker_tools",
+        2,
+        "पदाभिहीत अधिकारी के कार्यालय पर निर्धारित प्रारूप तथा समयसीमा मे आवेदन प्रस्‍तुत करना आवश्‍यक"
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "A grant helps registered construction workers buy tools for their work.",
+        "पंजीकृत निर्माण कामगारों को काम के औज़ार खरीदने में मदद।",
+        "ପଞ୍ଜୀକୃତ ନିର୍ମାଣ ଶ୍ରମିକଙ୍କୁ କାମ ଉପକରଣ କିଣିବାରେ ସହାୟତା।"
+      ],
+      "evidence": [
+        "src_mp_worker_tools",
+        2,
+        "औजार/उपकरण क्रय हेतु वित्‍तीय सहायता प्रदान करना"
+      ]
+    },
+    "department": {
+      "value": "Madhya Pradesh Labour Department",
+      "evidence": [
+        "src_mp_worker_tools",
+        2,
+        "विभाग | श्रम विभाग"
+      ]
+    }
+  },
+  "mp_worker_death": {
+    "eligibility": [
+      {
+        "text_en": "The deceased worker must have been a registered construction worker with a valid board ID.",
+        "evidence": [
+          "src_mp_worker_death",
+          2,
+          "मंडल का पंजीकृत वैध परिचय पत्रधारी निर्माण श्रमिक होना आवश्‍यक"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "doc_id": "worker_registration",
+        "evidence": [
+          "src_mp_worker_death",
+          2,
+          "वैध पंजीयन कार्ड की प्रति, निर्धारित आवेदन पत्र, मृत्‍यु संबंधी प्रमाण"
+        ]
+      },
+      {
+        "doc_id": "application_form",
+        "evidence": [
+          "src_mp_worker_death",
+          2,
+          "वैध पंजीयन कार्ड की प्रति, निर्धारित आवेदन पत्र, मृत्‍यु संबंधी प्रमाण"
+        ]
+      },
+      {
+        "doc_id": "death_certificate",
+        "evidence": [
+          "src_mp_worker_death",
+          2,
+          "वैध पंजीयन कार्ड की प्रति, निर्धारित आवेदन पत्र, मृत्‍यु संबंधी प्रमाण"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Apply at the designated officer’s office or a Lok Seva Kendra.",
+        "पदाभिहित अधिकारी या लोक सेवा केंद्र में आवेदन दें।",
+        "ନିର୍ଦ୍ଦିଷ୍ଟ ଅଧିକାରୀ ବା ଲୋକ ସେବା କେନ୍ଦ୍ରରେ ଆବେଦନ ଦିଅନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_mp_worker_death",
+        2,
+        "पदाभिहीत अधिकारी के कार्यालय अथवा लोक सेवा केन्‍द्र पर निर्धारित प्रारूप"
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "Funeral and financial assistance for heirs of a registered construction worker.",
+        "पंजीकृत निर्माण कामगार के वारिसों को अंत्येष्टि और आर्थिक सहायता।",
+        "ପଞ୍ଜୀକୃତ ନିର୍ମାଣ ଶ୍ରମିକଙ୍କ ଉତ୍ତରାଧିକାରୀଙ୍କୁ ଅନ୍ତ୍ୟେଷ୍ଟି ଓ ଆର୍ଥିକ ସହାୟତା।"
+      ],
+      "evidence": [
+        "src_mp_worker_death",
+        2,
+        "पंजीकृत निर्माण श्रमिक की मृत्‍यु पर उनके उत्‍तराधिकारी अंत्‍येष्टि एवं अनुग्रह सहायता"
+      ]
+    },
+    "department": {
+      "value": "Madhya Pradesh Labour Department",
+      "evidence": [
+        "src_mp_worker_death",
+        2,
+        "विभाग | श्रम विभाग"
+      ]
+    }
+  },
+  "mp_worker_cycle": {
+    "eligibility": [
+      {
+        "text_en": "The worker must have worked as a registered construction worker for at least three continuous years.",
+        "evidence": [
+          "src_mp_worker_cycle",
+          2,
+          "मंडल के पंजीकृत निर्माण श्रमिक जो लगातार 03 वर्षो से पंजीकृत निर्माण श्रमिक के रूप में कार्यरत रहे है"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "doc_id": "application_form",
+        "evidence": [
+          "src_mp_worker_cycle",
+          2,
+          "निर्धारित आवेदन पत्र, अंकसूची एवं पंजीयन की प्रति"
+        ]
+      },
+      {
+        "doc_id": "worker_registration",
+        "evidence": [
+          "src_mp_worker_cycle",
+          2,
+          "निर्धारित आवेदन पत्र, अंकसूची एवं पंजीयन की प्रति"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Apply at the office of the designated officer.",
+        "पदाभिहित अधिकारी के कार्यालय में आवेदन दें।",
+        "ନିର୍ଦ୍ଦିଷ୍ଟ ଅଧିକାରୀଙ୍କ କାର୍ଯ୍ୟାଳୟରେ ଆବେଦନ ଦିଅନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_mp_worker_cycle",
+        2,
+        "पदाभिहीत अधिकारी के कार्यालय पर निर्धारित प्रारूप तथा समयसीमा मे आवेदन प्रस्‍तुत करना आवश्‍यक"
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "Assistance to help eligible registered construction workers travel to work by bicycle.",
+        "पात्र पंजीकृत निर्माण कामगारों को काम पर आने-जाने के लिए साइकिल की मदद।",
+        "ଯୋଗ୍ୟ ପଞ୍ଜୀକୃତ ନିର୍ମାଣ ଶ୍ରମିକଙ୍କ କାମକୁ ଯିବା ପାଇଁ ସାଇକେଲ୍ ସହାୟତା।"
+      ],
+      "evidence": [
+        "src_mp_worker_cycle",
+        2,
+        "पंजीकृत निर्माण श्रमिक को कार्यस्‍थल तक आने जाने की सुविधा उपलब्‍ध कराना"
+      ]
+    },
+    "department": {
+      "value": "Madhya Pradesh Labour Department",
+      "evidence": [
+        "src_mp_worker_cycle",
+        2,
+        "विभाग | श्रम विभाग"
+      ]
+    }
+  },
+  "mp_labour_exgratia": {
+    "eligibility": [
+      {
+        "text_en": "The state describes urgent financial need among workers of Madhya Pradesh factories or establishments covered by its labour welfare fund.",
+        "evidence": [
+          "src_mp_labour_exgratia",
+          2,
+          "म.प्र. में स्थापित कारखानों/स्थापनाओं में कार्यरत श्रमिकों के ऐसे प्रकरणों में जिनमें आर्थिक सहायता अत्यन्त आवश्यक है"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Apply to the regional labour welfare office.",
+        "अपने क्षेत्र के श्रम कल्याण कार्यालय में आवेदन दें।",
+        "ନିଜ ଅଞ୍ଚଳର ଶ୍ରମ କଲ୍ୟାଣ କାର୍ଯ୍ୟାଳୟରେ ଆବେଦନ ଦିଅନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_mp_labour_exgratia",
+        2,
+        "क्षेत्रीय अधिकारी (जनसम्पर्क अधिकारी, अभिदाय वसूली अधिकारी, कल्याण अधिकारी, कल्याण पर्यवेक्षक, कल्याण निरीक्षक)"
+      ]
+    },
+    "department": {
+      "value": "Madhya Pradesh Labour Department",
+      "evidence": [
+        "src_mp_labour_exgratia",
+        2,
+        "विभाग | श्रम विभाग"
+      ]
+    }
+  }
+}

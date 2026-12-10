@@ -1,0 +1,125 @@
+{
+  "pmmvy": {
+    "documents": [
+      {
+        "doc_id": "aadhaar",
+        "evidence": [
+          "src_pmmvy",
+          47,
+          "Beneficiaries only need their Aadhar number, MCP/RCHI card"
+        ]
+      },
+      {
+        "doc_id": "maternal_health_card",
+        "evidence": [
+          "src_pmmvy",
+          47,
+          "Beneficiaries only need their Aadhar number, MCP/RCHI card"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Ask an Anganwadi or ASHA worker to help you apply online.",
+        "ऑनलाइन आवेदन के लिए आंगनवाड़ी या आशा कार्यकर्ता से मदद लें।",
+        "ଅନଲାଇନ୍ ଆବେଦନ ପାଇଁ ଅଙ୍ଗନବାଡ଼ି ବା ଆଶା କର୍ମୀଙ୍କ ସହାୟତା ନିଅନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_pmmvy",
+        19,
+        "The nearest Anganwadi worker/ASHA worker can fill the form online for an eligible woman"
+      ]
+    },
+    "portal": {
+      "value": "https://pmmvy.wcd.gov.in/",
+      "evidence": [
+        "src_pmmvy",
+        19,
+        "The URL is https://pmmvy.wcd.gov.in"
+      ]
+    },
+    "helpline": {
+      "value": {
+        "number": "1515",
+        "label": "PMMVY multilingual helpline"
+      },
+      "evidence": [
+        "src_pmmvy",
+        25,
+        "PMMVY toll-free multilingual helpline (1515) is available"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "A woman with an MGNREGA job card is in one of the listed qualifying groups.",
+        "evidence": [
+          "src_pmmvy",
+          47,
+          "Women holding MGNREGA Job Card"
+        ]
+      },
+      {
+        "text_en": "A woman with a BPL ration card is in one of the listed qualifying groups.",
+        "evidence": [
+          "src_pmmvy",
+          47,
+          "Women holding BPL ration card"
+        ]
+      }
+    ]
+  },
+  "or_subhadra": {
+    "eligibility": [
+      {
+        "text_en": "The scheme is aimed at eligible adult women in the age band stated on the department page. Check the detailed rules for cutoff dates.",
+        "evidence": [
+          "src_subhadra_department",
+          1,
+          "eligible women in the age group of 21 to 60 years"
+        ]
+      }
+    ],
+    "benefit_summary": {
+      "value": [
+        "Direct financial support for eligible women in Odisha.",
+        "ओडिशा की पात्र महिलाओं को सीधे आर्थिक मदद।",
+        "ଓଡ଼ିଶାର ଯୋଗ୍ୟ ମହିଳାଙ୍କୁ ସିଧା ଆର୍ଥିକ ସହାୟତା।"
+      ],
+      "evidence": [
+        "src_subhadra_department",
+        1,
+        "designed to empower women through direct financial support"
+      ]
+    },
+    "portal": {
+      "value": "https://subhadra.odisha.gov.in/",
+      "evidence": [
+        "src_subhadra_department",
+        1,
+        "SUBHADRA is the flagship scheme"
+      ]
+    }
+  },
+  "sukanya_samriddhi": {
+    "documents": [
+      {
+        "doc_id": "birth_certificate",
+        "evidence": [
+          "src_sukanya_samriddhi",
+          1,
+          "accompanied by birth certificate of the girl child"
+        ]
+      }
+    ],
+    "eligibility": [
+      {
+        "text_en": "A guardian can open an account in the name of a girl who is under ten.",
+        "evidence": [
+          "src_sukanya_samriddhi",
+          1,
+          "opened by one of the guardian in the name of a girl child, who has not attained the age of ten years"
+        ]
+      }
+    ]
+  }
+}

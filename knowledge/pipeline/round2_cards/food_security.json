@@ -1,0 +1,112 @@
+{
+  "nfsa": {
+    "where_to_apply": {
+      "value": [
+        "Use the ration-card application channel for your state or union territory.",
+        "अपने राज्य या केंद्र शासित प्रदेश के राशन कार्ड आवेदन केंद्र पर जाएँ।",
+        "ନିଜ ରାଜ୍ୟ ବା କେନ୍ଦ୍ରଶାସିତ ଅଞ୍ଚଳର ରାସନ କାର୍ଡ ଆବେଦନ ମାର୍ଗ ବ୍ୟବହାର କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r2_nfsa_apply",
+        2,
+        "issuance of Antodaya Anna Yojana (AAY) and Priority Household (PHH) ration cards is dealt by the respective State Government / UT Administration"
+      ]
+    },
+    "portal": {
+      "value": "https://nfsa.gov.in/portal/appl/",
+      "evidence": [
+        "src_r2_nfsa_apply",
+        2,
+        "Apply for new ration card under NFSA"
+      ]
+    }
+  },
+  "aay": {
+    "where_to_apply": {
+      "value": [
+        "Use the ration-card application channel for your state or union territory.",
+        "अपने राज्य या केंद्र शासित प्रदेश के राशन कार्ड आवेदन केंद्र पर जाएँ।",
+        "ନିଜ ରାଜ୍ୟ ବା କେନ୍ଦ୍ରଶାସିତ ଅଞ୍ଚଳର ରାସନ କାର୍ଡ ଆବେଦନ ମାର୍ଗ ବ୍ୟବହାର କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r2_nfsa_apply",
+        2,
+        "issuance of Antodaya Anna Yojana (AAY) and Priority Household (PHH) ration cards is dealt by the respective State Government / UT Administration"
+      ]
+    },
+    "portal": {
+      "value": "https://nfsa.gov.in/portal/appl/",
+      "evidence": [
+        "src_r2_nfsa_apply",
+        2,
+        "Apply for new ration card under NFSA"
+      ]
+    }
+  },
+  "onorc": {
+    "documents": [
+      {
+        "doc_id": "ration_card",
+        "evidence": [
+          "src_r2_onorc_factsheet",
+          2,
+          "from any Fair Price Shop across the country without needing a new ration card"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Take your existing ration card to an enabled Fair Price Shop.",
+        "अपना मौजूदा राशन कार्ड लेकर सुविधा वाली राशन दुकान जाएँ।",
+        "ନିଜ ରାସନ କାର୍ଡ ନେଇ ସୁବିଧା ଥିବା ରାସନ ଦୋକାନକୁ ଯାଆନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r2_onorc_factsheet",
+        2,
+        "from any Fair Price Shop across the country without needing a new ration card"
+      ]
+    },
+    "status": {
+      "value": "active",
+      "evidence": [
+        "src_r2_onorc_factsheet",
+        2,
+        "ONORC uses technology to enable beneficiaries to access their entitled foodgrains anywhere in the country"
+      ]
+    }
+  },
+  "or_sfss": {
+    "where_to_apply": {
+      "value": [
+        "Register on the Odisha One portal to use the SFSS service.",
+        "एसएफएसएस सेवा के लिए ओडिशा वन पोर्टल पर पंजीकरण करें।",
+        "ଏସ୍ଏଫ୍ଏସ୍ଏସ୍ ସେବା ପାଇଁ ଓଡ଼ିଶା ୱାନ୍ ପୋର୍ଟାଲ୍‌ରେ ପଞ୍ଜୀକରଣ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r2_odisha_sfss",
+        6,
+        "individuals must first register on the Odisha One Portal"
+      ]
+    },
+    "portal": {
+      "value": "https://www.odishaone.gov.in/",
+      "evidence": [
+        "src_r2_odisha_sfss",
+        6,
+        "register on the Odisha One Portal"
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "Odisha's state food security service provides a way to apply for a ration card.",
+        "ओडिशा की राज्य खाद्य सुरक्षा सेवा से राशन कार्ड के लिए आवेदन कर सकते हैं।",
+        "ଓଡ଼ିଶାର ରାଜ୍ୟ ଖାଦ୍ୟ ସୁରକ୍ଷା ସେବାରେ ରାସନ କାର୍ଡ ପାଇଁ ଆବେଦନ କରିପାରିବେ।"
+      ],
+      "evidence": [
+        "src_r2_odisha_sfss",
+        3,
+        "streamline the process of applying for various services, including the vital ration card issuance"
+      ]
+    }
+  }
+}

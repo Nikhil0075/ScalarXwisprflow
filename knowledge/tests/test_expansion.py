@@ -3,6 +3,7 @@ from pipeline.chunk import DuplicateCheck
 from pipeline.common import official
 from pipeline.expansion_intake import NAME_LIST, clear_pages, redact, route_candidate, safe_link
 from pipeline.fetch import Fetcher
+from pipeline.scheme_cards import CardEvidence, is_portal
 from pipeline.sector import STATE_CODES, metadata, routing
 
 
@@ -62,3 +63,23 @@ def test_duplicates_record_the_canonical_chunk_id():
     assert check.accept("Common application instructions", {"chunk_id": "first"})
     assert not check.accept("Common application instructions", {"chunk_id": "second"})
     assert check.removed == [{"chunk_id": "second", "duplicate_of": "first"}]
+
+
+def test_card_evidence_requires_a_cited_page_and_verbatim_public_quote():
+    quote = "Applicants must submit proof of age."
+    page = {"source_id": "src_example", "page": 4, "page_id": "page_4",
+            "url": "https://example.gov.in/guidelines.pdf#page=4", "ocr": False,
+            "evidence": f"{quote} Contact [contact omitted] for help."}
+    source = {"source_id": "src_example", "url": page["url"], "title": "Scheme guidelines",
+              "publisher": "Example Department", "fetched_at": "2026-12-11", "sha256": "hash"}
+    cards = CardEvidence({"src_example": source}, [page])
+    assert cards.proof(["src_example", 4, quote], {"src_example"})["url_fragment"] == "#page=4"
+    assert cards.proof(["src_example", 5, quote], {"src_example"}) is None
+    assert cards.proof(["src_example", 4, quote], {"src_other"}) is None
+    assert cards.proof(["src_example", 4, "submit proof [contact omitted]"], {"src_example"}) is None
+
+
+def test_card_portals_exclude_downloads_and_press_releases():
+    assert is_portal("https://example.gov.in/apply")
+    assert not is_portal("https://example.gov.in/guide.pdf#page=4")
+    assert not is_portal("https://www.pib.gov.in/PressReleasePage.aspx?PRID=123")

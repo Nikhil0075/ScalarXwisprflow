@@ -3,6 +3,7 @@ import re
 
 from .clean import clean_text, remove_contacts
 from .common import cite, official
+from .scheme_cards import CardEvidence
 from .sector import configurations, metadata
 
 LANGS = ("en", "hi", "or")
@@ -115,6 +116,8 @@ def build_catalog(sources, pages, chunks, glossary_terms, discovered=None):
 
     schemes = []
     exists = {doc["document_id"] for doc in docs}
+    labels = {d["document_id"]: d["name"] for d in docs}
+    card_evidence = CardEvidence(sources, pages)
     refs_by_scheme = defaultdict(list)
     for src in sources.values():
         for key in src["scheme_ids"]:
@@ -148,5 +151,15 @@ def build_catalog(sources, pages, chunks, glossary_terms, discovered=None):
                if primary["domain"] not in {"disability", "agriculture"} else {}),
             **metadata(primary["domain"], key, entry),
         })
+        card_evidence.apply(schemes[-1], labels, warnings)
+    for scheme in schemes:
+        for doc in scheme["documents"]:
+            if not isinstance(doc, dict) or doc["doc_id"] in exists:
+                continue
+            exists.add(doc["doc_id"])
+            citation = {k: doc[k] for k in ("source_id", "url", "fetched_at", "sha256")}
+            docs.append({"document_id": doc["doc_id"], "name": doc["label"], **citation,
+                         "citations": [citation], "machine_translated": {"hi": True, "or": True},
+                         "reviewed": False})
     by_id = {office["office_id"]: office for office in offices}
     return schemes, docs, list(by_id.values()), conflicts, warnings

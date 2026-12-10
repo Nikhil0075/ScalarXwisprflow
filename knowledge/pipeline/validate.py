@@ -9,6 +9,7 @@ from .chunk import DuplicateCheck
 from .clean import AADHAAR, PHONE, language
 from .common import AG_CATEGORIES, AG_FIELDS, AG_P0, AG_STAGES, CATEGORIES, FIELDS, MB, P0, ROOT, STAGES, official, sector_ids, sha, write
 from .quality import usable
+from .scheme_cards import card_counts
 from .sector import AUDIENCE, LEGACY, STATE_CODES
 
 
@@ -75,11 +76,24 @@ def validate(sources, pages, chunks, terms, schemes, documents, offices, disabil
     add("Verbatim chunk, eligibility and conflict quotes", all(
         fact["field"] in FIELDS | AG_FIELDS | {"owns_pucca_house"} and check_quote(fact, ch["page_id"]) for ch in chunks for fact in ch["facts"]
     ) and all(
-        rule["field"] in (AG_FIELDS if scheme["domain"] == "agriculture" else FIELDS | {"owns_pucca_house"}) and check_citation(rule) and check_quote(rule, rule["page_id"])
+        (rule["field"] in (AG_FIELDS if scheme["domain"] == "agriculture" else FIELDS | {"owns_pucca_house"})
+         or scheme["domain"] not in LEGACY and rule["field"] == "eligibility_note"
+         and bool(rule.get("rule_id") and rule.get("text_en") and rule.get("url_fragment") and rule.get("lang")))
+        and check_citation(rule) and check_quote(rule, rule["page_id"])
         for scheme in schemes for key in ("eligibility", "eligibility_evidence") for rule in scheme[key]
     ) and all(
         check_quote(side, side["page_id"]) for conflict in conflicts for side in conflict["evidence"]
     ))
+    expanded = [s for s in schemes if s["domain"] not in LEGACY]
+    add("Verbatim scheme card field and document quotes", all(
+        check_citation(row) and check_quote(row, row["page_id"])
+        for item in expanded for row in [*item["documents"], *(c for c in item["citations"] if "quote" in c)]
+    ))
+    counts = card_counts(expanded)
+    for sector, (total, filled) in counts.items():
+        label = "scheme card completeness" if sector == "All expanded sectors" else f"scheme card completeness · {sector}"
+        detail = ", ".join(f"{field} {n}/{total} ({n / total:.0%})" for field, n in filled.items())
+        add(label, all(filled[key] / total >= 0.9 for key in ("eligibility", "documents", "where_to_apply")), detail)
     chunk_ids = {ch["chunk_id"]: ch for ch in chunks}
     add("Plain-language parent and translation flags", all(
         ch.get("level") != "L1" or (

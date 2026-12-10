@@ -1,0 +1,200 @@
+{
+  "mp_lpg_refill": {
+    "eligibility": [
+      {
+        "text_en": "The state page lists a PM Ujjwala connection or registration as a woman under Ladli Behna.",
+        "evidence": [
+          "src_mp_lpg_refill",
+          2,
+          "प्रधानमंत्री उज्‍जवला योजना अंतर्गत गैस कनेक्‍शन होना या 2. लाडली बहना योजनांंतर्गत पंजीकृत महिला"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Contact the local body or your gas agency.",
+        "स्थानीय निकाय या अपनी गैस एजेंसी से पूछें।",
+        "ସ୍ଥାନୀୟ ସଂସ୍ଥା ବା ନିଜ ଗ୍ୟାସ୍ ଏଜେନ୍ସିରେ ପଚାରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_mp_lpg_refill",
+        2,
+        "स्‍थानीय निकाय अथवा संबंधित गैस ऐजेसी"
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "State support for cooking-gas refills for eligible households.",
+        "पात्र परिवारों को रसोई गैस सिलेंडर फिर भरवाने में राज्य की मदद।",
+        "ଯୋଗ୍ୟ ପରିବାରକୁ ରୋଷେଇ ଗ୍ୟାସ୍ ସିଲିଣ୍ଡର ଭରିବା ପାଇଁ ରାଜ୍ୟ ସହାୟତା।"
+      ],
+      "evidence": [
+        "src_mp_lpg_refill",
+        2,
+        "गैस सिलेण्‍डर रिफिल करना"
+      ]
+    },
+    "department": {
+      "value": "Madhya Pradesh Food, Civil Supplies and Consumer Protection Department",
+      "evidence": [
+        "src_mp_lpg_refill",
+        2,
+        "खाद्य नागरिक आपूर्ति एवं उपभोक्ता संरक्षण विभाग"
+      ]
+    }
+  },
+  "pmuy": {
+    "eligibility": [
+      {
+        "text_en": "No member listed on the family composition document can already have an LPG connection.",
+        "evidence": [
+          "src_pmuy",
+          2,
+          "the household must not have an existing LPG connection registered in the name of any family member listed in the family composition document"
+        ]
+      },
+      {
+        "text_en": "This scheme is for adult women under the conditions on the application page.",
+        "evidence": [
+          "src_r2_pmuy_apply",
+          2,
+          "applicant must be a woman who has attained 18 years of age."
+        ]
+      },
+      {
+        "text_en": "The applicant must be a woman aged 18 or older.",
+        "evidence": [
+          "src_r2_pmuy_apply",
+          2,
+          "The applicant must be a woman who has attained 18 years of age"
+        ]
+      },
+      {
+        "text_en": "The household must not already have an LPG connection with an oil marketing company.",
+        "evidence": [
+          "src_r2_pmuy_apply",
+          2,
+          "There should be no other LPG connection from any Oil Marketing Company (OMC) within the same household"
+        ]
+      },
+      {
+        "text_en": "The applicant must belong to a poor household and submit the prescribed deprivation declaration.",
+        "evidence": [
+          "src_r2_pmuy_apply",
+          2,
+          "The adult woman must belong to a poor household based on submission of a deprivation declaration (as per prescribed format)"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "doc_id": "aadhaar",
+        "evidence": [
+          "src_pmuy",
+          38,
+          "Aadhaar will be taken as Proof of Identity and Proof of Address if the connection is required in the same address"
+        ]
+      },
+      {
+        "doc_id": "address",
+        "evidence": [
+          "src_pmuy",
+          38,
+          "Aadhaar will be taken as Proof of Identity and Proof of Address if the connection is required in the same address"
+        ]
+      },
+      {
+        "doc_id": "application_form",
+        "evidence": [
+          "src_r2_pmuy_apply",
+          3,
+          "Know Your Customer (KYC) application form"
+        ]
+      },
+      {
+        "doc_id": "aadhaar",
+        "evidence": [
+          "src_r2_pmuy_apply",
+          3,
+          "Aadhaar copy of Applicant and adult family members appearing in document at Sl. 4"
+        ]
+      },
+      {
+        "doc_id": "address",
+        "evidence": [
+          "src_r2_pmuy_apply",
+          3,
+          "Proof of Address (only in case Address in Aadhaar is different from currently residing address)"
+        ]
+      },
+      {
+        "doc_id": "ag_bank_account_details",
+        "evidence": [
+          "src_r2_pmuy_apply",
+          3,
+          "Bank Account details (Passbook copy/Cancelled cheque)"
+        ]
+      },
+      {
+        "doc_id": "ag_self_declaration",
+        "evidence": [
+          "src_r2_pmuy_apply",
+          2,
+          "submission of a deprivation declaration (as per prescribed format)"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Apply at an LPG distributor of your choice or on the online portal.",
+        "अपनी पसंद के एलपीजी वितरक के पास या ऑनलाइन पोर्टल पर आवेदन करें।",
+        "ପସନ୍ଦର LPG ବିତରକଙ୍କ ପାଖରେ କିମ୍ବା ଅନଲାଇନ୍ ପୋର୍ଟାଲରେ ଆବେଦନ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r2_pmuy_apply",
+        3,
+        "Applicants may apply to any distributor of her choice either by submitting application at the distributor or by submitting a request through Online Portal"
+      ]
+    },
+    "portal": {
+      "value": "https://www.pmuy.gov.in/",
+      "evidence": [
+        "src_r2_pmuy_apply",
+        3,
+        "by submitting a request through Online Portal"
+      ]
+    }
+  },
+  "pm_surya_ghar": {
+    "where_to_apply": {
+      "value": [
+        "Apply on the PM Surya Ghar national portal.",
+        "पीएम सूर्य घर के राष्ट्रीय पोर्टल पर आवेदन करें।",
+        "ପିଏମ୍ ସୂର୍ଯ୍ୟ ଘର ଜାତୀୟ ପୋର୍ଟାଲରେ ଆବେଦନ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r2_solar_eligibility",
+        1,
+        "by applying on the National Portal (www.pmsuryaghar.gov.in) of the scheme"
+      ]
+    },
+    "portal": {
+      "value": "https://www.pmsuryaghar.gov.in/",
+      "evidence": [
+        "src_r2_solar_eligibility",
+        1,
+        "National Portal (www.pmsuryaghar.gov.in)"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "Residential consumers, including rural households, can apply if they have a grid-connected supply from their local electricity distributor.",
+        "evidence": [
+          "src_r2_solar_eligibility",
+          1,
+          "all residential consumers in the country including the rural households, having a grid-connected electricity connection with the local DISCOM, can avail the benefits of the scheme"
+        ]
+      }
+    ]
+  }
+}

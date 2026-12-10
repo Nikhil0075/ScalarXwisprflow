@@ -379,5 +379,108 @@
     "doc_type": "portal_page",
     "pdf": false,
     "policy_state": "dated_source"
+  },
+  {
+    "id": "src_r2_nsp_eligibility",
+    "domain": "education",
+    "schemes": [
+      "nsp"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://scholarships.gov.in/scholarshipEligibility/",
+    "publisher": "National Informatics Centre",
+    "title": "National Scholarship Portal public eligibility checker",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2_nsp_current",
+    "domain": "education",
+    "schemes": [
+      "pm_yasasvi",
+      "pm_usp_csss",
+      "nmms",
+      "nsp"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://scholarships.gov.in/ViewMoreAnnouncement",
+    "publisher": "National Scholarship Portal",
+    "title": "National Scholarship Portal official intake announcements",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2_nmms_eligibility",
+    "domain": "education",
+    "schemes": [
+      "nmms"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2305633&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "National Means-cum-Merit Scholarship eligibility",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2_pm_usp_details",
+    "domain": "education",
+    "schemes": [
+      "pm_usp_csss"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=157680&id=157680&lang=1&reg=35",
+    "publisher": "Press Information Bureau",
+    "title": "Education Ministry college and university scholarship conditions",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2_pm_usp_welfare_faq",
+    "domain": "education",
+    "schemes": [
+      "pm_usp_csss"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.education.gov.in/sites/upload_files/mhrd/files/upload_document/FAQs_PM_USP2526.pdf",
+    "publisher": "Ministry of Education",
+    "title": "PM-USP official eligibility FAQ",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
   }
 ]
