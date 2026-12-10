@@ -103,4 +103,5 @@ def apply_routing(sources, pages, schemes, chunks, offices):
         audience = sorted({tag for entry in entries for tag in entry["audience"]} - {"any"})
         fallback = metadata(source["domain"], "", {})
         chunk["audience"] = audience or fallback["audience"]
-        chunk["minor_likely"] = any(s["minor_likely"] for s in entries) or fallback["minor_likely"]
+        chunk["minor_likely"] = (any(s["minor_likely"] for s in entries) or fallback["minor_likely"]
+            or bool(re.search(r"_(?:child|children|minor|schoolchild)(?:_|$)", source["source_id"])))

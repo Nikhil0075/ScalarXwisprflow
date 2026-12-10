@@ -1,0 +1,135 @@
+[
+  {
+    "id": "src_pmuy",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "pmuy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://pmuy.gov.in/faq.html",
+    "title": "Pradhan Mantri Ujjwala Yojana",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "pmuy.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_pm_surya_ghar",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "pm_surya_ghar"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/mar/doc2025313520001.pdf",
+    "title": "PM Surya Ghar Muft Bijli Yojana",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "static.pib.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_sbm_g",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "sbm_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc202611750301.pdf",
+    "title": "Swachh Bharat Mission Gramin",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "static.pib.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_jal_jeevan_mission",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "jal_jeevan_mission"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://jaljeevanmission.gov.in/node/1445",
+    "title": "Jal Jeevan Mission 2.0",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "jaljeevanmission.gov.in",
+    "pdf": false
+  },
+  {
+    "domain": "utility_sanitation",
+    "schemes": [
+      "pmuy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "www.pib.gov.in",
+    "id": "src_ujjwala_2026_pib",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294378&lang=1&reg=3",
+    "title": "Official LPG access programme parliamentary reply",
+    "pdf": false
+  },
+  {
+    "domain": "utility_sanitation",
+    "schemes": [
+      "jal_jeevan_mission"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "jaljeevanmission.gov.in",
+    "id": "src_jjm_hindi_rules",
+    "url": "https://jaljeevanmission.gov.in/node/1448",
+    "title": "Hindi Jal Jeevan Mission 2.0 guidelines",
+    "pdf": false,
+    "alternate_of": "src_jal_jeevan_mission",
+    "discover": "operational|guideline",
+    "limit": 4
+  },
+  {
+    "domain": "utility_sanitation",
+    "schemes": [
+      "pm_surya_ghar"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "guideline",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "static.pib.gov.in",
+    "id": "src_solar_2026_factsheet",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10462_20261113_13064301.pdf",
+    "title": "November 2026 official rooftop solar factsheet",
+    "pdf": true
+  }
+]

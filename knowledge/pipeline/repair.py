@@ -159,7 +159,7 @@ def corrected_text(page, target, record, body, ocr, tessdata, scripts, temp):
     return None
 
 
-def repair_pages(seed, meta, body, pages, fmt, *, cache=True):
+def repair_pages(seed, meta, body, pages, fmt, *, cache=True, allow_repair=True):
     tessdata = os.environ.get("TESSDATA_PREFIX", str(RAW / "tooling" / "tessdata"))
     scripts = {"hi": "hin+eng", "or": "ori+eng"}
     if (Path(tessdata) / "script" / "Oriya.traineddata").is_file():
@@ -176,7 +176,7 @@ def repair_pages(seed, meta, body, pages, fmt, *, cache=True):
         record.setdefault("extraction_method", original_method)
         score, failed = measure_page(base, lang, record["ocr"], record["extraction_method"])
         record.update(garble_before=score, garble_score=score, extraction_lang=lang)
-        if fmt.startswith("pdf") and lang in {"hi", "or"} and failed != ("too_short",) and score:
+        if allow_repair and fmt.startswith("pdf") and lang in {"hi", "or"} and failed != ("too_short",) and score:
             candidates.append((record, lang))
         elif score:
             record["unusable_reason"] = ", ".join(failed)

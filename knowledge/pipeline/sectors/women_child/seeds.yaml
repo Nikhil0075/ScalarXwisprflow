@@ -1,0 +1,259 @@
+[
+  {
+    "id": "src_pmmvy",
+    "domain": "women_child",
+    "schemes": [
+      "pmmvy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://wcd.gov.in/offerings/pradhan-mantri-matru-vandana-yojana",
+    "title": "Pradhan Mantri Matru Vandana Yojana",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "wcd.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_mission_shakti",
+    "domain": "women_child",
+    "schemes": [
+      "mission_shakti"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://missionshakti.wcd.gov.in/",
+    "title": "Mission Shakti women's support",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "missionshakti.wcd.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_one_stop_centre",
+    "domain": "women_child",
+    "schemes": [
+      "one_stop_centre"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.wcd.gov.in/women/one-stop-centre-header",
+    "title": "One Stop Centre for women",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "www.wcd.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_mission_vatsalya",
+    "domain": "women_child",
+    "schemes": [
+      "mission_vatsalya"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296046&lang=1&reg=3",
+    "title": "Mission Vatsalya child protection",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "www.pib.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_poshan_2",
+    "domain": "women_child",
+    "schemes": [
+      "poshan_2"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.spniwcd.wcd.gov.in/uploads/pdf/Revision_in_Mission_Saksham_Anganwadi_Poshan2.0_Guidelines.pdf",
+    "title": "Saksham Anganwadi and Poshan 2.0",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "www.spniwcd.wcd.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_sukanya_samriddhi",
+    "domain": "women_child",
+    "schemes": [
+      "sukanya_samriddhi"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.nsiindia.gov.in/writereaddata/SchemeRules/SukanyaSamriddhiAccountSchemeRule.pdf",
+    "title": "Sukanya Samriddhi Account",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "www.nsiindia.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_or_subhadra",
+    "domain": "women_child",
+    "schemes": [
+      "or_subhadra"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://wcd.odisha.gov.in/sites/default/files/2025-06/148.%20Lt.%20No.%2019188Dt.%2029.08.2024%20Circulation%20of%20Subhadra%20guideline%20English.pdf",
+    "title": "Odisha Subhadra Yojana",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "state",
+    "state": "IN-OR",
+    "publisher": "wcd.odisha.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_or_mamata_pmmvy",
+    "domain": "women_child",
+    "schemes": [
+      "or_mamata_pmmvy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://wcd.odisha.gov.in/sites/default/files/2025-06/FAQs%20-English.pdf",
+    "title": "Odisha Mamata PMMVY",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "state",
+    "state": "IN-OR",
+    "publisher": "wcd.odisha.gov.in",
+    "pdf": true
+  },
+  {
+    "domain": "women_child",
+    "schemes": [
+      "or_subhadra"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "guideline",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "publisher": "wcd.odisha.gov.in",
+    "id": "src_or_subhadra_sop",
+    "url": "https://wcd.odisha.gov.in/sites/default/files/2025-07/26139%20Dt.%2011.11.2024%20SOP%20Subhadra%20English.pdf",
+    "title": "Odisha Subhadra standard operating procedure",
+    "pdf": true,
+    "state": "IN-OR"
+  },
+  {
+    "domain": "women_child",
+    "schemes": [
+      "or_mamata_pmmvy",
+      "pmmvy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "guideline",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "publisher": "wcd.odisha.gov.in",
+    "id": "src_mamata_nutrition_help",
+    "url": "https://wcd.odisha.gov.in/sites/default/files/2025-06/Guidelines%20for%20AWW%20%28English%29%20%281%29.pdf",
+    "title": "Mamata PMMVY guidance for Anganwadi workers",
+    "pdf": true,
+    "state": "IN-OR"
+  },
+  {
+    "domain": "women_child",
+    "schemes": [
+      "or_mamata_pmmvy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "publisher": "wcd.odisha.gov.in",
+    "id": "src_mamata_odia",
+    "url": "https://wcd.odisha.gov.in/or/ICDS/mamataa",
+    "title": "Odia official Mamata overview",
+    "pdf": false,
+    "state": "IN-OR",
+    "alternate_of": "src_or_mamata_pmmvy"
+  },
+  {
+    "domain": "women_child",
+    "schemes": [
+      "pmmvy",
+      "mission_vatsalya",
+      "poshan_2",
+      "one_stop_centre",
+      "mission_shakti"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "www.pib.gov.in",
+    "id": "src_women_child_pib_overview",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=157054&id=157054&lang=1&reg=3",
+    "title": "Women and Child Development Ministry welfare portfolio",
+    "pdf": false
+  },
+  {
+    "domain": "women_child",
+    "schemes": [
+      "sukanya_samriddhi"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "guideline",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "www.indiapost.gov.in",
+    "id": "src_post_savings_ebook",
+    "url": "https://www.indiapost.gov.in/VAS/Pages/News/IP_24102024_Ebook_SB_English.pdf",
+    "title": "India Post small-savings guide to Sukanya Samriddhi",
+    "pdf": true,
+    "page_allowlist": [
+      21,
+      22,
+      23,
+      24
+    ]
+  }
+]

@@ -30,6 +30,7 @@ def report_retrieval(chunks, terms, questions, schemes=()):
     domain_counts, domain_lengths = Counter(), Counter()
     terms_by_domain = defaultdict(list)
     names = defaultdict(list)
+    scheme_chunks = defaultdict(list)
     for scheme in schemes:
         names[scheme["domain"]].append((scheme["scheme_id"], scheme["name"], scheme.get("aliases", [])))
     for term in terms:
@@ -40,6 +41,9 @@ def report_retrieval(chunks, terms, questions, schemes=()):
         lengths.append(len(words))
         domain_counts[domain] += 1
         domain_lengths[domain] += len(words)
+        if domain not in LEGACY:
+            for scheme_id in chunk["scheme_ids"]:
+                scheme_chunks[(domain, scheme_id)].append(i)
         for token, frequency in Counter(words).items():
             index[(domain, token)].append((i, frequency))
     totals, hits = Counter(), Counter()
@@ -75,9 +79,8 @@ def report_retrieval(chunks, terms, questions, schemes=()):
                 norm = 1.2 * (0.25 + 0.75 * lengths[i] / max(1, length_mean))
                 scores[i] += weight * idf * (2.2 * tf / (tf + norm))
         if routed:
-            for i in tuple(scores):
-                if routed in chunks[i]["scheme_ids"]:
-                    scores[i] += max(10, 3 * scores[i])
+            for i in scheme_chunks[(domain, routed)]:
+                scores[i] += max(10, 3 * scores[i])
         ranked = sorted(scores, key=lambda i: (-scores[i], i))
         if domain in LEGACY:
             top = ranked[:5]

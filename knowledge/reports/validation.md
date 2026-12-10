@@ -9,7 +9,7 @@
 | PASS | Record citations resolve to source and hash |  |
 | PASS | Glossary, catalog, and disability cross-references |  |
 | PASS | Closed taxonomies, scheme and page IDs |  |
-| PASS | Chunk word limits and documented short clauses | 2,195 short page/section exceptions |
+| PASS | Chunk word limits and documented short clauses | 2,461 short page/section exceptions |
 | PASS | Duplicate and near-duplicate chunks | 0 duplicates |
 | PASS | Chunk script agrees with language | 0 mismatches |
 | PASS | Verbatim chunk, eligibility and conflict quotes |  |
@@ -49,6 +49,16 @@
 | PASS | Top-five source coverage · banking_insurance · hi | 11/11 |
 | PASS | Top-five source coverage · banking_insurance · hinglish | 11/11 |
 | PASS | Top-five source coverage · banking_insurance · or | 11/11 |
+| PASS | Welfare evaluation fixtures · business | 56 questions |
+| GAP | Top-five source coverage · business · en | 8/12 |
+| GAP | Top-five source coverage · business · hi | 8/12 |
+| GAP | Top-five source coverage · business · hinglish | 8/12 |
+| GAP | Top-five source coverage · business · or | 8/12 |
+| PASS | Welfare evaluation fixtures · education | 80 questions |
+| GAP | Top-five source coverage · education · en | 6/18 |
+| GAP | Top-five source coverage · education · hi | 6/18 |
+| GAP | Top-five source coverage · education · hinglish | 6/18 |
+| GAP | Top-five source coverage · education · or | 5/18 |
 | PASS | Welfare evaluation fixtures · food_security | 52 questions |
 | GAP | Top-five source coverage · food_security · en | 9/11 |
 | GAP | Top-five source coverage · food_security · hi | 9/11 |
@@ -69,13 +79,28 @@
 | PASS | Top-five source coverage · labour · hi | 12/14 |
 | PASS | Top-five source coverage · labour · hinglish | 12/14 |
 | PASS | Top-five source coverage · labour · or | 12/14 |
+| PASS | Welfare evaluation fixtures · skills_employment | 56 questions |
+| GAP | Top-five source coverage · skills_employment · en | 10/12 |
+| GAP | Top-five source coverage · skills_employment · hi | 10/12 |
+| GAP | Top-five source coverage · skills_employment · hinglish | 10/12 |
+| GAP | Top-five source coverage · skills_employment · or | 10/12 |
 | PASS | Welfare evaluation fixtures · social_welfare | 88 questions |
 | GAP | Top-five source coverage · social_welfare · en | 12/20 |
 | GAP | Top-five source coverage · social_welfare · hi | 12/20 |
 | GAP | Top-five source coverage · social_welfare · hinglish | 12/20 |
 | GAP | Top-five source coverage · social_welfare · or | 12/20 |
+| PASS | Welfare evaluation fixtures · utility_sanitation | 52 questions |
+| GAP | Top-five source coverage · utility_sanitation · en | 9/11 |
+| GAP | Top-five source coverage · utility_sanitation · hi | 9/11 |
+| GAP | Top-five source coverage · utility_sanitation · hinglish | 9/11 |
+| GAP | Top-five source coverage · utility_sanitation · or | 9/11 |
+| PASS | Welfare evaluation fixtures · women_child | 72 questions |
+| GAP | Top-five source coverage · women_child · en | 10/16 |
+| GAP | Top-five source coverage · women_child · hi | 10/16 |
+| GAP | Top-five source coverage · women_child · hinglish | 10/16 |
+| GAP | Top-five source coverage · women_child · or | 10/16 |
 | PASS | 21 Schedule disability types | 21 verified labels |
 | PASS | 300 glossary concepts with all four language labels | 544 glossary concepts |
 | PASS | 120 questions, 30 per language, around 15 out of scope | 124 questions, 16 designed out of scope, 20 unanswerable in this build |
 | PASS | Answerable question references resolve |  |
-| PASS | Unpacked package size recorded | 304.47 MB |
+| PASS | Unpacked package size recorded | 316.64 MB |

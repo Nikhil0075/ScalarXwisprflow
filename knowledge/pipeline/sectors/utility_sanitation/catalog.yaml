@@ -1,0 +1,101 @@
+{
+  "schemes": {
+    "pmuy": {
+      "name": [
+        "Pradhan Mantri Ujjwala Yojana",
+        "प्रधानमंत्री उज्ज्वला योजना",
+        "ପ୍ରଧାନମନ୍ତ୍ରୀ ଉଜ୍ଜ୍ୱଳା ଯୋଜନା"
+      ],
+      "sources": [
+        "src_pmuy",
+        "src_ujjwala_2026_pib"
+      ],
+      "portal": "https://pmuy.gov.in/faq.html",
+      "status": "active",
+      "audience": [
+        "woman",
+        "bpl"
+      ],
+      "life_events": [],
+      "summary": [
+        "LPG cooking gas connection support under eligibility rules.",
+        "पात्रता नियमों के तहत रसोई गैस कनेक्शन की सहायता।",
+        "ଯୋଗ୍ୟତା ନିୟମ ଅନୁଯାୟୀ ରୋଷେଇ ଗ୍ୟାସ ସଂଯୋଗ ସହାୟତା।"
+      ]
+    },
+    "pm_surya_ghar": {
+      "name": [
+        "PM Surya Ghar Muft Bijli Yojana",
+        "पीएम सूर्य घर मुफ्त बिजली योजना",
+        "ପିଏମ ସୂର୍ଯ୍ୟ ଘର ମୁକ୍ତ ବିଜୁଳି ଯୋଜନା"
+      ],
+      "sources": [
+        "src_pm_surya_ghar",
+        "src_solar_2026_factsheet"
+      ],
+      "portal": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/mar/doc2025313520001.pdf",
+      "status": "active",
+      "audience": [
+        "any"
+      ],
+      "life_events": [],
+      "summary": [
+        "Support for eligible households to install rooftop solar.",
+        "पात्र परिवारों को छत पर सौर पैनल लगाने में सहायता।",
+        "ଯୋଗ୍ୟ ପରିବାରଙ୍କୁ ଛାତରେ ସୌର ପ୍ୟାନେଲ୍ ଲଗାଇବାକୁ ସହାୟତା।"
+      ]
+    },
+    "sbm_g": {
+      "name": [
+        "Swachh Bharat Mission Gramin",
+        "स्वच्छ भारत मिशन ग्रामीण",
+        "ସ୍ୱଚ୍ଛ ଭାରତ ମିଶନ ଗ୍ରାମୀଣ"
+      ],
+      "sources": [
+        "src_sbm_g"
+      ],
+      "portal": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc202611750301.pdf",
+      "status": "active",
+      "audience": [
+        "any"
+      ],
+      "life_events": []
+    },
+    "jal_jeevan_mission": {
+      "name": [
+        "Jal Jeevan Mission 2.0",
+        "जल जीवन मिशन 2.0",
+        "ଜଳ ଜୀବନ ମିଶନ ୨.୦"
+      ],
+      "sources": [
+        "src_jal_jeevan_mission",
+        "src_jjm_hindi_rules"
+      ],
+      "portal": "https://jaljeevanmission.gov.in/node/1445",
+      "status": "active",
+      "audience": [
+        "any"
+      ],
+      "life_events": [],
+      "summary": [
+        "Rural household tap water services under the mission.",
+        "मिशन के तहत ग्रामीण घरों तक नल का पानी।",
+        "ମିଶନ ଅଧୀନରେ ଗ୍ରାମୀଣ ଘରକୁ ନଳ ପାଣି ସେବା।"
+      ]
+    }
+  },
+  "rules": [
+    [
+      "pmuy",
+      "age",
+      ">=",
+      18,
+      [
+        "src_pmuy"
+      ],
+      "must be 18 years of age or above",
+      "operational"
+    ]
+  ],
+  "conflicts": []
+}

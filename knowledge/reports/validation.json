@@ -27,7 +27,7 @@
  {
   "check": "Chunk word limits and documented short clauses",
   "passed": true,
-  "detail": "2,195 short page/section exceptions"
+  "detail": "2,461 short page/section exceptions"
  },
  {
   "check": "Duplicate and near-duplicate chunks",
@@ -225,6 +225,56 @@
   "detail": "11/11"
  },
  {
+  "check": "Welfare evaluation fixtures · business",
+  "passed": true,
+  "detail": "56 questions"
+ },
+ {
+  "check": "Top-five source coverage · business · en",
+  "passed": false,
+  "detail": "8/12"
+ },
+ {
+  "check": "Top-five source coverage · business · hi",
+  "passed": false,
+  "detail": "8/12"
+ },
+ {
+  "check": "Top-five source coverage · business · hinglish",
+  "passed": false,
+  "detail": "8/12"
+ },
+ {
+  "check": "Top-five source coverage · business · or",
+  "passed": false,
+  "detail": "8/12"
+ },
+ {
+  "check": "Welfare evaluation fixtures · education",
+  "passed": true,
+  "detail": "80 questions"
+ },
+ {
+  "check": "Top-five source coverage · education · en",
+  "passed": false,
+  "detail": "6/18"
+ },
+ {
+  "check": "Top-five source coverage · education · hi",
+  "passed": false,
+  "detail": "6/18"
+ },
+ {
+  "check": "Top-five source coverage · education · hinglish",
+  "passed": false,
+  "detail": "6/18"
+ },
+ {
+  "check": "Top-five source coverage · education · or",
+  "passed": false,
+  "detail": "5/18"
+ },
+ {
   "check": "Welfare evaluation fixtures · food_security",
   "passed": true,
   "detail": "52 questions"
@@ -325,6 +375,31 @@
   "detail": "12/14"
  },
  {
+  "check": "Welfare evaluation fixtures · skills_employment",
+  "passed": true,
+  "detail": "56 questions"
+ },
+ {
+  "check": "Top-five source coverage · skills_employment · en",
+  "passed": false,
+  "detail": "10/12"
+ },
+ {
+  "check": "Top-five source coverage · skills_employment · hi",
+  "passed": false,
+  "detail": "10/12"
+ },
+ {
+  "check": "Top-five source coverage · skills_employment · hinglish",
+  "passed": false,
+  "detail": "10/12"
+ },
+ {
+  "check": "Top-five source coverage · skills_employment · or",
+  "passed": false,
+  "detail": "10/12"
+ },
+ {
   "check": "Welfare evaluation fixtures · social_welfare",
   "passed": true,
   "detail": "88 questions"
@@ -350,6 +425,56 @@
   "detail": "12/20"
  },
  {
+  "check": "Welfare evaluation fixtures · utility_sanitation",
+  "passed": true,
+  "detail": "52 questions"
+ },
+ {
+  "check": "Top-five source coverage · utility_sanitation · en",
+  "passed": false,
+  "detail": "9/11"
+ },
+ {
+  "check": "Top-five source coverage · utility_sanitation · hi",
+  "passed": false,
+  "detail": "9/11"
+ },
+ {
+  "check": "Top-five source coverage · utility_sanitation · hinglish",
+  "passed": false,
+  "detail": "9/11"
+ },
+ {
+  "check": "Top-five source coverage · utility_sanitation · or",
+  "passed": false,
+  "detail": "9/11"
+ },
+ {
+  "check": "Welfare evaluation fixtures · women_child",
+  "passed": true,
+  "detail": "72 questions"
+ },
+ {
+  "check": "Top-five source coverage · women_child · en",
+  "passed": false,
+  "detail": "10/16"
+ },
+ {
+  "check": "Top-five source coverage · women_child · hi",
+  "passed": false,
+  "detail": "10/16"
+ },
+ {
+  "check": "Top-five source coverage · women_child · hinglish",
+  "passed": false,
+  "detail": "10/16"
+ },
+ {
+  "check": "Top-five source coverage · women_child · or",
+  "passed": false,
+  "detail": "10/16"
+ },
+ {
   "check": "21 Schedule disability types",
   "passed": true,
   "detail": "21 verified labels"
@@ -372,6 +497,6 @@
  {
   "check": "Unpacked package size recorded",
   "passed": true,
-  "detail": "304.47 MB"
+  "detail": "316.64 MB"
  }
 ]

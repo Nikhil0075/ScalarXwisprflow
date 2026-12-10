@@ -1,0 +1,70 @@
+[
+  {
+    "scheme": "pmuy",
+    "sources": [
+      "src_pmuy"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "LPG cooking gas connection support under eligibility rules.",
+      "पात्रता नियमों के तहत रसोई गैस कनेक्शन की सहायता।",
+      "ଯୋଗ୍ୟତା ନିୟମ ଅନୁଯାୟୀ ରୋଷେଇ ଗ୍ୟାସ ସଂଯୋଗ ସହାୟତା।"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "pm_surya_ghar",
+    "sources": [
+      "src_pm_surya_ghar"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Support for eligible households to install rooftop solar.",
+      "पात्र परिवारों को छत पर सौर पैनल लगाने में सहायता।",
+      "ଯୋଗ୍ୟ ପରିବାରଙ୍କୁ ଛାତରେ ସୌର ପ୍ୟାନେଲ୍ ଲଗାଇବାକୁ ସହାୟତା।"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "sbm_g",
+    "sources": [
+      "src_sbm_g"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Swachh Bharat Mission Gramin",
+      "स्वच्छ भारत मिशन ग्रामीण",
+      "ସ୍ୱଚ୍ଛ ଭାରତ ମିଶନ ଗ୍ରାମୀଣ"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "jal_jeevan_mission",
+    "sources": [
+      "src_jal_jeevan_mission"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Rural household tap water services under the mission.",
+      "मिशन के तहत ग्रामीण घरों तक नल का पानी।",
+      "ମିଶନ ଅଧୀନରେ ଗ୍ରାମୀଣ ଘରକୁ ନଳ ପାଣି ସେବା।"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  }
+]

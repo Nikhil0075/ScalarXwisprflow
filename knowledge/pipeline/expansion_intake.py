@@ -15,7 +15,9 @@ NAME_LIST = re.compile(
     r"|(?:merit|selection|shortlist(?:ed)?|waiting|attendance|seniority)[\s_-]+list"
     r"|(?:list|names|details|directory)\s+of\s+(?:selected|shortlisted|beneficiaries|students|applicants|candidates|awardees|officers|employees)"
     r"|(?:name of (?:the )?(?:applicant|beneficiary|student|candidate|member)|(?:beneficiary|student|applicant|candidate) name)"
-    r".{0,180}(?:bank account|account no|aadhaar|date of birth|mobile|phone|father.s name)",
+    r".{0,180}(?:bank account|account no|aadhaar|date of birth|mobile|phone|father.s name|roll number)"
+    r"|(?:लाभार्थी|आवेदक|विद्यार्थी|उम्मीदवार|चयनित)\s*(?:की|के)?\s*(?:नामों की|नामावली|सूची)"
+    r"|(?:ହିତାଧିକାରୀ|ଆବେଦନକାରୀ|ପ୍ରାର୍ଥୀ)ଙ୍କ\s*(?:ନାମ|ତାଲିକା)",
     re.I | re.S,
 )
 BANK = re.compile(r"\b((?:bank\s+)?(?:account|a/c)\s*(?:number|no\.?|#)?|ifsc(?:\s+code)?)\s*[:=–-]?\s*(?:\d[ \t-]?){7,}(?!\d)|\b[A-Z]{4}0[A-Z0-9]{6}\b", re.I)
@@ -43,7 +45,8 @@ def clear_pages(data, seed, url, pdf):
 
     if NAME_LIST.search(seed["title"]) or not safe_link(url):
         raise ExtractionError("privacy-sensitive source title or address")
-    settings = {**seed, "skip_initial_ocr": seed.get("skip_initial_ocr", seed["language"] == "en")}
+    native_only = seed.get("native_only", False)
+    settings = {**seed, "skip_initial_ocr": native_only or seed.get("skip_initial_ocr", seed["language"] == "en")}
     pages, _ = (pdf_content if pdf else html_content)(data, settings, url)
     safe = []
     excluded = []
@@ -54,7 +57,8 @@ def clear_pages(data, seed, url, pdf):
             continue
         if text.strip() or pdf:
             safe.append(page)
-    repaired = repair_pages(seed, {"sha256": sha(data)}, data, safe, "pdf" if pdf else "html", cache=False)
+    repaired = repair_pages(seed, {"sha256": sha(data)}, data, safe, "pdf" if pdf else "html",
+                            cache=False, allow_repair=not native_only)
     output = []
     for page in repaired:
         text = "\n".join(block["text"] for block in page["blocks"])
@@ -73,6 +77,11 @@ def clear_pages(data, seed, url, pdf):
         output.append(page)
     if not output:
         raise ExtractionError("no public scheme text passed the privacy screen")
+    if seed.get("content_pattern") and not any(
+        re.search(seed["content_pattern"], "\n".join(block["text"] for block in page["blocks"]), re.I)
+        for page in output
+    ):
+        raise ExtractionError("named scheme not found in the cleared official text")
     return output, sorted(set(excluded))
 
 
@@ -90,7 +99,7 @@ def directory_links(data, seed, url):
         if seed.get("scheme_directory") and not (re.search(r"/(?:scheme|schemes|service|services)/[^/]+/?$", parts.path, re.I)
                 or parts.path.lower().rstrip("/").endswith("/scheme") and parts.query.lower().startswith("services=")):
             continue
-        yield link
+        yield {**link, "title": redact(label)}
 
 
 def route_candidate(link, seed, registry):

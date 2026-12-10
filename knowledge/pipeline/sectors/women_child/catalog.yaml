@@ -1,0 +1,176 @@
+{
+  "schemes": {
+    "pmmvy": {
+      "name": [
+        "Pradhan Mantri Matru Vandana Yojana",
+        "प्रधानमंत्री मातृ वंदना योजना",
+        "ପ୍ରଧାନମନ୍ତ୍ରୀ ମାତୃ ବନ୍ଦନା ଯୋଜନା"
+      ],
+      "sources": [
+        "src_pmmvy",
+        "src_women_child_pib_overview"
+      ],
+      "portal": "https://wcd.gov.in/offerings/pradhan-mantri-matru-vandana-yojana",
+      "status": "active",
+      "audience": [
+        "woman",
+        "child"
+      ],
+      "life_events": [
+        "pregnancy",
+        "birth"
+      ],
+      "summary": [
+        "Maternity benefit for eligible women.",
+        "पात्र महिलाओं के लिए मातृत्व सहायता।",
+        "ଯୋଗ୍ୟ ମହିଳାଙ୍କ ପାଇଁ ମାତୃତ୍ୱ ସହାୟତା।"
+      ],
+      "minor_likely": true
+    },
+    "mission_shakti": {
+      "name": [
+        "Mission Shakti women's support",
+        "मिशन शक्ति महिला सहायता",
+        "ମିଶନ ଶକ୍ତି ମହିଳା ସହାୟତା"
+      ],
+      "sources": [
+        "src_mission_shakti"
+      ],
+      "portal": "https://missionshakti.wcd.gov.in/",
+      "status": "unverified",
+      "audience": [
+        "woman"
+      ],
+      "life_events": []
+    },
+    "one_stop_centre": {
+      "name": [
+        "One Stop Centre for women",
+        "महिलाओं का वन स्टॉप सेंटर",
+        "ମହିଳାଙ୍କ ୱାନ୍ ଷ୍ଟପ୍ ସେଣ୍ଟର"
+      ],
+      "sources": [
+        "src_one_stop_centre"
+      ],
+      "portal": "https://www.wcd.gov.in/women/one-stop-centre-header",
+      "status": "active",
+      "audience": [
+        "woman"
+      ],
+      "life_events": [
+        "violence"
+      ],
+      "summary": [
+        "A service for women affected by violence to seek coordinated support.",
+        "हिंसा से प्रभावित महिलाओं के लिए एक जगह सहायता।",
+        "ହିଂସା ପ୍ରଭାବିତ ମହିଳାଙ୍କ ପାଇଁ ଏକ ସ୍ଥାନରେ ସହାୟତା।"
+      ]
+    },
+    "mission_vatsalya": {
+      "name": [
+        "Mission Vatsalya child protection",
+        "मिशन वात्सल्य बाल संरक्षण",
+        "ମିଶନ ବାତ୍ସଲ୍ୟ ଶିଶୁ ସୁରକ୍ଷା"
+      ],
+      "sources": [
+        "src_mission_vatsalya"
+      ],
+      "portal": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296046&lang=1&reg=3",
+      "status": "active",
+      "audience": [
+        "child"
+      ],
+      "life_events": [
+        "child_protection"
+      ],
+      "minor_likely": true
+    },
+    "poshan_2": {
+      "name": [
+        "Saksham Anganwadi and Poshan 2.0",
+        "सक्षम आंगनवाड़ी और पोषण 2.0",
+        "ସକ୍ଷମ ଅଙ୍ଗନବାଡ଼ି ଓ ପୋଷଣ ୨.୦"
+      ],
+      "sources": [
+        "src_poshan_2"
+      ],
+      "portal": "https://www.spniwcd.wcd.gov.in/uploads/pdf/Revision_in_Mission_Saksham_Anganwadi_Poshan2.0_Guidelines.pdf",
+      "status": "active",
+      "audience": [
+        "woman",
+        "child"
+      ],
+      "life_events": [
+        "pregnancy",
+        "birth"
+      ],
+      "minor_likely": true
+    },
+    "sukanya_samriddhi": {
+      "name": [
+        "Sukanya Samriddhi Account",
+        "सुकन्या समृद्धि खाता",
+        "ସୁକନ୍ୟା ସମୃଦ୍ଧି ଖାତା"
+      ],
+      "sources": [
+        "src_sukanya_samriddhi",
+        "src_post_savings_ebook"
+      ],
+      "portal": "https://www.nsiindia.gov.in/writereaddata/SchemeRules/SukanyaSamriddhiAccountSchemeRule.pdf",
+      "status": "active",
+      "audience": [
+        "child"
+      ],
+      "life_events": [],
+      "summary": [
+        "A small-savings account for a girl child under the scheme rules.",
+        "योजना के नियमों के तहत बालिका का छोटी बचत खाता।",
+        "ଯୋଜନା ନିୟମରେ ଝିଅଙ୍କ ପାଇଁ ଛୋଟ ସଞ୍ଚୟ ଖାତା।"
+      ],
+      "minor_likely": true
+    },
+    "or_subhadra": {
+      "name": [
+        "Odisha Subhadra Yojana",
+        "ओडिशा सुभद्रा योजना",
+        "ଓଡ଼ିଶା ସୁଭଦ୍ରା ଯୋଜନା"
+      ],
+      "sources": [
+        "src_or_subhadra",
+        "src_or_subhadra_sop"
+      ],
+      "portal": "https://wcd.odisha.gov.in/sites/default/files/2025-06/148.%20Lt.%20No.%2019188Dt.%2029.08.2024%20Circulation%20of%20Subhadra%20guideline%20English.pdf",
+      "status": "active",
+      "audience": [
+        "woman"
+      ],
+      "life_events": [],
+      "spoken": "Odisha Subhadra yojana"
+    },
+    "or_mamata_pmmvy": {
+      "name": [
+        "Odisha Mamata PMMVY",
+        "ओडिशा ममता पीएमएमवीवाई",
+        "ଓଡ଼ିଶା ମମତା ପିଏମଏମଭିୱାଇ"
+      ],
+      "sources": [
+        "src_or_mamata_pmmvy",
+        "src_mamata_nutrition_help",
+        "src_mamata_odia"
+      ],
+      "portal": "https://wcd.odisha.gov.in/sites/default/files/2025-06/FAQs%20-English.pdf",
+      "status": "active",
+      "audience": [
+        "woman",
+        "child"
+      ],
+      "life_events": [
+        "pregnancy",
+        "birth"
+      ],
+      "minor_likely": true
+    }
+  },
+  "rules": [],
+  "conflicts": []
+}

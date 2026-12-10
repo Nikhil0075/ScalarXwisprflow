@@ -19,6 +19,12 @@
       "count": 5
     },
     {
+      "domain": "business",
+      "state": "IN",
+      "jurisdiction": "central",
+      "count": 4
+    },
+    {
       "domain": "disability",
       "state": "IN",
       "jurisdiction": "central",
@@ -29,6 +35,18 @@
       "state": "IN-OR",
       "jurisdiction": "state",
       "count": 4
+    },
+    {
+      "domain": "education",
+      "state": "IN",
+      "jurisdiction": "central",
+      "count": 2
+    },
+    {
+      "domain": "education",
+      "state": "IN-OR",
+      "jurisdiction": "state",
+      "count": 1
     },
     {
       "domain": "food_security",
@@ -61,6 +79,12 @@
       "count": 2
     },
     {
+      "domain": "skills_employment",
+      "state": "IN",
+      "jurisdiction": "central",
+      "count": 5
+    },
+    {
       "domain": "social_welfare",
       "state": "IN",
       "jurisdiction": "central",
@@ -71,6 +95,24 @@
       "state": "IN-OR",
       "jurisdiction": "state",
       "count": 3
+    },
+    {
+      "domain": "utility_sanitation",
+      "state": "IN",
+      "jurisdiction": "central",
+      "count": 4
+    },
+    {
+      "domain": "women_child",
+      "state": "IN",
+      "jurisdiction": "central",
+      "count": 6
+    },
+    {
+      "domain": "women_child",
+      "state": "IN-OR",
+      "jurisdiction": "state",
+      "count": 1
     }
   ],
   "schemes": {
@@ -715,9 +757,16 @@
         "IN-MZ",
         "IN-NL",
         "IN-OR",
+        "IN-PB",
         "IN-PY",
         "IN-RJ",
-        "IN-UP"
+        "IN-SK",
+        "IN-TG",
+        "IN-TN",
+        "IN-TR",
+        "IN-UK",
+        "IN-UP",
+        "IN-WB"
       ]
     },
     "pmgkay": {
@@ -768,9 +817,16 @@
         "IN-MZ",
         "IN-NL",
         "IN-OR",
+        "IN-PB",
         "IN-PY",
         "IN-RJ",
-        "IN-UP"
+        "IN-SK",
+        "IN-TG",
+        "IN-TN",
+        "IN-TR",
+        "IN-UK",
+        "IN-UP",
+        "IN-WB"
       ]
     },
     "aay": {
@@ -943,6 +999,293 @@
     },
     "dbt": {
       "domain": "banking_insurance",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "any"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "pmmvy": {
+      "domain": "women_child",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "woman",
+        "child"
+      ],
+      "minor_likely": true,
+      "states_applicable": [
+        "IN-OR"
+      ]
+    },
+    "mission_shakti": {
+      "domain": "women_child",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "woman"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "one_stop_centre": {
+      "domain": "women_child",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "woman"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "mission_vatsalya": {
+      "domain": "women_child",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "child"
+      ],
+      "minor_likely": true,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "poshan_2": {
+      "domain": "women_child",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "woman",
+        "child"
+      ],
+      "minor_likely": true,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "sukanya_samriddhi": {
+      "domain": "women_child",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "child"
+      ],
+      "minor_likely": true,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "or_mamata_pmmvy": {
+      "domain": "women_child",
+      "state": "IN-OR",
+      "jurisdiction": "state",
+      "audience": [
+        "woman",
+        "child"
+      ],
+      "minor_likely": true,
+      "states_applicable": [
+        "IN-OR"
+      ]
+    },
+    "nsp": {
+      "domain": "education",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "student",
+        "child"
+      ],
+      "minor_likely": true,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "pm_poshan": {
+      "domain": "education",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "student",
+        "child"
+      ],
+      "minor_likely": true,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "or_state_scholarships": {
+      "domain": "education",
+      "state": "IN-OR",
+      "jurisdiction": "state",
+      "audience": [
+        "student",
+        "child"
+      ],
+      "minor_likely": true,
+      "states_applicable": [
+        "IN-OR"
+      ]
+    },
+    "vb_g_ram_g": {
+      "domain": "skills_employment",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "worker"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "mgnrega": {
+      "domain": "skills_employment",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "worker"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "pmkvy": {
+      "domain": "skills_employment",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "student",
+        "worker"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "ddu_gky": {
+      "domain": "skills_employment",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "worker",
+        "bpl"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "ncs": {
+      "domain": "skills_employment",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "worker"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "pm_svanidhi": {
+      "domain": "business",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "street_vendor"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "mudra": {
+      "domain": "business",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "worker"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "stand_up_india": {
+      "domain": "business",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "woman",
+        "sc",
+        "st"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "pm_vishwakarma": {
+      "domain": "business",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "artisan"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "pmuy": {
+      "domain": "utility_sanitation",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "woman",
+        "bpl"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "pm_surya_ghar": {
+      "domain": "utility_sanitation",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "any"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "sbm_g": {
+      "domain": "utility_sanitation",
+      "state": "IN",
+      "jurisdiction": "central",
+      "audience": [
+        "any"
+      ],
+      "minor_likely": false,
+      "states_applicable": [
+        "IN"
+      ]
+    },
+    "jal_jeevan_mission": {
+      "domain": "utility_sanitation",
       "state": "IN",
       "jurisdiction": "central",
       "audience": [

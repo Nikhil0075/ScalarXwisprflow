@@ -1,0 +1,179 @@
+[
+  {
+    "id": "src_vb_g_ram_g",
+    "domain": "skills_employment",
+    "schemes": [
+      "vb_g_ram_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/FaqDetails.aspx?ModuleId=4&NoteId=158511&lang=1&reg=48",
+    "title": "VB-G RAM G rural employment guarantee",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "www.pib.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_mgnrega",
+    "domain": "skills_employment",
+    "schemes": [
+      "mgnrega"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259703&lang=1&reg=1",
+    "title": "MGNREGA job card and transition",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "www.pib.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_pmkvy",
+    "domain": "skills_employment",
+    "schemes": [
+      "pmkvy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.msde.gov.in/static/uploads/2025/09/20d9aac4ce972a765e83f28682536ee0.pdf",
+    "title": "Pradhan Mantri Kaushal Vikas Yojana 4.0",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "www.msde.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_ddu_gky",
+    "domain": "skills_employment",
+    "schemes": [
+      "ddu_gky"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2314665&lang=1&reg=48",
+    "title": "Deen Dayal Upadhyaya Grameen Kaushalya Yojana",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "www.pib.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ncs",
+    "domain": "skills_employment",
+    "schemes": [
+      "ncs"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://ncs.gov.in/",
+    "title": "National Career Service",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "ncs.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_naps",
+    "domain": "skills_employment",
+    "schemes": [
+      "naps"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.msde.gov.in/offerings/schemes-and-services/apprenticeship",
+    "title": "National Apprenticeship Promotion Scheme",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "www.msde.gov.in",
+    "pdf": false
+  },
+  {
+    "domain": "skills_employment",
+    "schemes": [
+      "vb_g_ram_g",
+      "mgnrega"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "guideline",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "static.pib.gov.in",
+    "id": "src_rural_employment_transition",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/may/doc2026511867701.pdf",
+    "title": "Official guidance on the rural employment transition",
+    "pdf": true
+  },
+  {
+    "domain": "skills_employment",
+    "schemes": [
+      "vb_g_ram_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "www.pib.gov.in",
+    "id": "src_vb_rural_implementation",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290638&lang=1&reg=3",
+    "title": "Rural employment implementation update",
+    "pdf": false
+  },
+  {
+    "domain": "skills_employment",
+    "schemes": [
+      "ddu_gky"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "guideline",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "static.pib.gov.in",
+    "id": "src_ddugky_guide",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10385_20261104_16125701.pdf",
+    "title": "Rural livelihood skills training official overview",
+    "pdf": true,
+    "page_allowlist": [
+      148,
+      149,
+      150,
+      151,
+      152,
+      153
+    ]
+  }
+]

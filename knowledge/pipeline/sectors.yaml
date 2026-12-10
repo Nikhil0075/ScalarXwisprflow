@@ -52,3 +52,34 @@ sectors:
     seeds: sectors/banking_insurance/seeds.yaml
     discovery_pattern: 'jan.dhan|life insurance|social insurance|bima|bank account'
 
+  - id: women_child
+    name: Women and Child
+    description: Maternal benefits, child protection and support for women.
+    schedule: weekly
+    seeds: sectors/women_child/seeds.yaml
+    discovery_pattern: 'woman|women|girl child|child welfare|mother|anganwadi|poshan|child protection|matru|vatsalya|महिला|महतारी|ବାଳିକା'
+  - id: education
+    name: Education & Learning
+    description: Scholarships, school services and student benefits.
+    schedule: weekly
+    seeds: sectors/education/seeds.yaml
+    discovery_pattern: 'school|scholarship|student|education|laptop|hostel|छात्र|शिक्षा|ଛାତ୍ର'
+  - id: skills_employment
+    name: Skills & Employment
+    description: Rural work, skills training and career services.
+    schedule: weekly
+    seeds: sectors/skills_employment/seeds.yaml
+    discovery_pattern: 'employment|job card|skill|training|apprentice|unemployment|rojgar|रोजगार|कौशल|ନିଯୁକ୍ତି'
+  - id: business
+    name: Business & Entrepreneurship
+    description: Enterprise credit and livelihoods for vendors and artisans.
+    schedule: weekly
+    seeds: sectors/business/seeds.yaml
+    discovery_pattern: 'business|loan|enterprise|mudra|artisan|vishwakarma|vendor|self.employment|उद्यम|ଲୋନ'
+  - id: utility_sanitation
+    name: Utility & Sanitation
+    description: Cooking fuel, electricity, drinking water and toilets.
+    schedule: weekly
+    seeds: sectors/utility_sanitation/seeds.yaml
+    discovery_pattern: 'lpg|ujjwala|solar|electricity|swachh|toilet|water|tap|sanitation|बिजली|ପାଣି'
+

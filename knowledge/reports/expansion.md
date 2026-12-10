@@ -21,17 +21,22 @@ Jurisdiction values are normalized to central or state. The state code preserves
 | agriculture | 131 | 83 | 48 | 16 | 1534 | en 1,321, hi 193, or 20 | 0 localized explainers |
 | social_welfare | 66 | 40 | 26 | 8 | 189 | en 180, hi 3, or 6 | 6 localized explainers |
 | health | 16 | 7 | 9 | 7 | 48 | en 46, hi 1, or 1 | 2 localized explainers |
-| food_security | 44 | 32 | 12 | 4 | 139 | en 132, hi 6, or 1 | 2 localized explainers |
+| food_security | 44 | 39 | 5 | 4 | 163 | en 156, hi 6, or 1 | 2 localized explainers |
 | housing | 16 | 11 | 5 | 3 | 519 | en 513, hi 5, or 1 | 2 localized explainers |
 | labour | 12 | 10 | 2 | 6 | 90 | en 83, hi 3, or 4 | 4 localized explainers |
 | banking_insurance | 11 | 8 | 3 | 5 | 31 | en 29, hi 1, or 1 | 2 localized explainers |
+| women_child | 13 | 8 | 5 | 7 | 104 | en 96, hi 4, or 4 | 8 localized explainers |
+| education | 25 | 11 | 14 | 3 | 43 | en 41, hi 1, or 1 | 2 localized explainers |
+| skills_employment | 9 | 7 | 2 | 5 | 132 | en 122, hi 5, or 5 | 10 localized explainers |
+| business | 8 | 5 | 3 | 4 | 83 | en 75, hi 4, or 4 | 8 localized explainers |
+| utility_sanitation | 8 | 8 | 0 | 4 | 385 | en 120, hi 262, or 3 | 6 localized explainers |
 
 ## State and union territory coverage
 
 | Region | Official sources | Schemes | Wave 1 schemes | Passages |
 | --- | ---: | ---: | ---: | ---: |
-| Central (IN) | 244 | 57 | 28 | 5452 |
-| Odisha (IN-OR) | 31 | 11 | 5 | 152 |
+| Central (IN) | 278 | 78 | 28 | 6170 |
+| Odisha (IN-OR) | 36 | 13 | 5 | 181 |
 | Uttar Pradesh (IN-UP) | 3 | 0 | 0 | 11 |
 | Bihar (IN-BR) | 3 | 0 | 0 | 3 |
 | Madhya Pradesh (IN-MP) | 4 | 0 | 0 | 3 |
@@ -60,13 +65,13 @@ Jurisdiction values are normalized to central or state. The state code preserves
 | Mizoram (IN-MZ) | 1 | 0 | 0 | 5 |
 | Nagaland (IN-NL) | 1 | 0 | 0 | 6 |
 | Puducherry (IN-PY) | 3 | 0 | 0 | 13 |
-| Punjab (IN-PB) | 1 | 0 | 0 | 0 |
-| Sikkim (IN-SK) | 1 | 0 | 0 | 2 |
-| Tamil Nadu (IN-TN) | 1 | 0 | 0 | 0 |
-| Telangana (IN-TG) | 1 | 0 | 0 | 0 |
-| Tripura (IN-TR) | 1 | 0 | 0 | 0 |
-| Uttarakhand (IN-UK) | 1 | 0 | 0 | 0 |
-| West Bengal (IN-WB) | 1 | 0 | 0 | 0 |
+| Punjab (IN-PB) | 2 | 0 | 0 | 5 |
+| Sikkim (IN-SK) | 2 | 0 | 0 | 8 |
+| Tamil Nadu (IN-TN) | 2 | 0 | 0 | 2 |
+| Telangana (IN-TG) | 2 | 0 | 0 | 0 |
+| Tripura (IN-TR) | 2 | 0 | 0 | 6 |
+| Uttarakhand (IN-UK) | 2 | 0 | 0 | 4 |
+| West Bengal (IN-WB) | 2 | 0 | 0 | 1 |
 
 Wave 1 targets are 25 central schemes and 10 per launch and priority state. The table counts jurisdiction-specific schemes with retained evidence. A state with a directory alone can have zero scheme passages.
 
@@ -84,6 +89,11 @@ Counts include all questions declared in scope. A missing expected source counts
 | housing | 7/11 | 7/11 | 7/11 | 7/11 |
 | labour | 12/14 | 12/14 | 12/14 | 12/14 |
 | banking_insurance | 11/11 | 11/11 | 11/11 | 11/11 |
+| women_child | 10/16 | 10/16 | 10/16 | 10/16 |
+| education | 6/18 | 6/18 | 6/18 | 5/18 |
+| skills_employment | 10/12 | 10/12 | 10/12 | 10/12 |
+| business | 8/12 | 8/12 | 8/12 | 8/12 |
+| utility_sanitation | 9/11 | 9/11 | 9/11 | 9/11 |
 
 ## Gaps and review
 

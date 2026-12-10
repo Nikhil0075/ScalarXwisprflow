@@ -1,12 +1,12 @@
 # Corpus statistics
 
-- Official sources retained: **336**
+- Official sources retained: **382**
 - Raw source payload: **229.57 MB**
-- RAG chunks: **5,728** · **13.48 MB**
-- Page/section records: **5,771** · OCR: **799**
-- Glossary concepts: **968**
-- Schemes: **68** · Office entries: **61**
-- Useful links: **1,581** · Media references: **386** · Local visual files: **3**
+- RAG chunks: **6,499** · **15.74 MB**
+- Page/section records: **6,689** · OCR: **832**
+- Glossary concepts: **1,012**
+- Schemes: **91** · Office entries: **61**
+- Useful links: **1,966** · Media references: **394** · Local visual files: **3**
 - Open policy conflicts: **3**
 - Byte-identical source aliases: **1**
 
@@ -14,18 +14,18 @@
 
 | Value | Count |
 | --- | ---: |
-| en | 4,924 |
-| hi | 750 |
-| or | 54 |
+| en | 5,402 |
+| hi | 1,026 |
+| or | 71 |
 
 ## Level
 
 | Value | Count |
 | --- | ---: |
 | L0 | 11 |
-| L1 | 67 |
-| L2 | 1,110 |
-| L3 | 4,540 |
+| L1 | 118 |
+| L2 | 1,313 |
+| L3 | 5,057 |
 
 ## Scheme
 
@@ -37,26 +37,35 @@
 | avyay | 5 |
 | bocw | 3 |
 | dbt | 8 |
+| ddu_gky | 5 |
 | enam | 25 |
 | eshram | 11 |
 | esic_abvky | 9 |
+| jal_jeevan_mission | 262 |
 | jssk | 24 |
 | jsy | 24 |
 | kcc | 74 |
+| mgnrega | 20 |
 | mh_disabled_farm_support | 2 |
-| nfsa | 139 |
+| mission_vatsalya | 7 |
+| mudra | 6 |
+| ncs | 11 |
+| nfsa | 163 |
 | nikshay_poshan | 2 |
 | nsap_family | 147 |
 | nsap_old_age | 140 |
 | nsap_widow | 147 |
+| nsp | 32 |
 | od_banishree | 8 |
 | od_bhima_bhoi | 11 |
 | od_cm_kisan | 16 |
 | od_kalia | 1 |
 | od_madhu_babu_pension | 20 |
 | od_marriage_incentive | 11 |
-| onorc | 126 |
+| onorc | 150 |
 | or_construction_welfare | 3 |
+| or_mamata_pmmvy | 20 |
+| or_state_scholarships | 9 |
 | or_sweekruti | 22 |
 | or_worker_death_funeral | 38 |
 | pdmc | 95 |
@@ -67,7 +76,11 @@
 | pm_kisan | 98 |
 | pm_kmy | 111 |
 | pm_kusum | 136 |
+| pm_poshan | 2 |
+| pm_surya_ghar | 15 |
+| pm_svanidhi | 5 |
 | pm_sym | 9 |
+| pm_vishwakarma | 66 |
 | pmay_g | 203 |
 | pmay_u | 303 |
 | pmfby | 648 |
@@ -76,17 +89,25 @@
 | pmjay_vay_vandana | 6 |
 | pmjdy | 8 |
 | pmjjby | 14 |
+| pmkvy | 87 |
 | pmmsy | 16 |
+| pmmvy | 69 |
 | pmsby | 14 |
 | pmsma | 24 |
+| pmuy | 47 |
+| poshan_2 | 3 |
 | post_matric | 369 |
 | pre_matric | 356 |
 | rbsk | 4 |
 | rwbcis | 51 |
+| sbm_g | 61 |
 | sdrf_crop_relief | 42 |
 | smam | 117 |
 | soil_health_card | 51 |
+| stand_up_india | 6 |
+| sukanya_samriddhi | 10 |
 | udid | 566 |
+| vb_g_ram_g | 20 |
 
 ## Category
 
@@ -103,7 +124,7 @@
 | farmer_pension | 110 |
 | financial_aid | 4 |
 | fisheries | 16 |
-| general | 1,026 |
+| general | 1,797 |
 | grievance | 53 |
 | income_support | 114 |
 | inputs_subsidy | 14 |
@@ -118,8 +139,8 @@
 
 | Value | Count |
 | --- | ---: |
-| P0 | 159 |
-| P1 | 91 |
+| P0 | 178 |
+| P1 | 118 |
 | P2 | 72 |
 | P3 | 14 |
 
@@ -432,6 +453,13 @@
 - [NFSA state services for Mizoram](https://nfsa.gov.in/State/MZ) · src_nfsa_region_mz · 1,010,736 bytes · 2026-12-10T12:54:16+00:00
 - [NFSA state services for Nagaland](https://nfsa.gov.in/State/NL) · src_nfsa_region_nl · 670,124 bytes · 2026-12-10T12:54:32+00:00
 - [NFSA state services for Puducherry](https://nfsa.gov.in/State/PY) · src_nfsa_region_py · 621,230 bytes · 2026-12-10T12:54:47+00:00
+- [NFSA state services for Punjab](https://nfsa.gov.in/State/PB) · src_nfsa_region_pb · 594,739 bytes · 2026-12-10T12:55:01+00:00
+- [NFSA state services for Sikkim](https://nfsa.gov.in/State/SK) · src_nfsa_region_sk · 607,110 bytes · 2026-12-10T12:55:15+00:00
+- [NFSA state services for Tamil Nadu](https://nfsa.gov.in/State/TN) · src_nfsa_region_tn · 585,780 bytes · 2026-12-10T12:55:23+00:00
+- [NFSA state services for Telangana](https://nfsa.gov.in/State/TG) · src_nfsa_region_tg · 549,300 bytes · 2026-12-10T12:55:32+00:00
+- [NFSA state services for Tripura](https://nfsa.gov.in/State/TR) · src_nfsa_region_tr · 2,265,857 bytes · 2026-12-10T12:56:17+00:00
+- [NFSA state services for Uttarakhand](https://nfsa.gov.in/State/UK) · src_nfsa_region_uk · 2,249,201 bytes · 2026-12-10T12:56:56+00:00
+- [NFSA state services for West Bengal](https://nfsa.gov.in/State/WB) · src_nfsa_region_wb · 587,414 bytes · 2026-12-10T12:57:11+00:00
 - [PMAY Gramin](https://pmayg.dord.gov.in/netiayHome/Uploaded/Guidelines-English_Book_Final.pdf) · src_pmay_g · 6,702,111 bytes · 2026-12-10T12:40:24+00:00
 - [PMAY Urban 2.0 operational guidelines](https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf) · src_pmay_urban_guidelines · 5,771,975 bytes · 2026-12-10T12:42:05+00:00
 - [Ministry PMAY Urban operational guideline index](https://pmay-urban.gov.in/index.php/guideline) · src_pmay_u_guidance · 111,236 bytes · 2026-12-10T12:42:13+00:00
@@ -461,3 +489,42 @@
 - [Jan Suraksha insurance and pension official summary](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259251&lang=1&reg=3) · src_wave1_official_02 · 219,969 bytes · 2026-12-10T12:53:41+00:00
 - [Financial services ministry inclusion update](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287200&lang=1&reg=3) · src_wave1_official_03 · 91,875 bytes · 2026-12-10T12:53:42+00:00
 - [Atal Pension Yojana features and access](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/may/doc202558551701.pdf) · src_wave1_official_19 · 301,562 bytes · 2026-12-10T12:53:41+00:00
+- [Pradhan Mantri Matru Vandana Yojana](https://wcd.gov.in/offerings/pradhan-mantri-matru-vandana-yojana) · src_pmmvy · 517,503 bytes · 2026-12-10T12:57:21+00:00
+- [Mission Vatsalya child protection](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296046&lang=1&reg=3) · src_mission_vatsalya · 93,516 bytes · 2026-12-10T12:57:18+00:00
+- [Saksham Anganwadi and Poshan 2.0](https://www.spniwcd.wcd.gov.in/uploads/pdf/Revision_in_Mission_Saksham_Anganwadi_Poshan2.0_Guidelines.pdf) · src_poshan_2 · 832,907 bytes · 2026-12-10T12:57:19+00:00
+- [Sukanya Samriddhi Account](https://www.nsiindia.gov.in/writereaddata/SchemeRules/SukanyaSamriddhiAccountSchemeRule.pdf) · src_sukanya_samriddhi · 338,192 bytes · 2026-12-10T12:57:25+00:00
+- [Odisha Mamata PMMVY](https://wcd.odisha.gov.in/sites/default/files/2025-06/FAQs%20-English.pdf) · src_or_mamata_pmmvy · 656,415 bytes · 2026-12-10T12:57:22+00:00
+- [Mamata PMMVY guidance for Anganwadi workers](https://wcd.odisha.gov.in/sites/default/files/2025-06/Guidelines%20for%20AWW%20%28English%29%20%281%29.pdf) · src_mamata_nutrition_help · 344,914 bytes · 2026-12-10T12:57:28+00:00
+- [Odia official Mamata overview](https://wcd.odisha.gov.in/or/ICDS/mamataa) · src_mamata_odia · 51,466 bytes · 2026-12-10T12:57:30+00:00
+- [Women and Child Development Ministry welfare portfolio](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=157054&id=157054&lang=1&reg=3) · src_women_child_pib_overview · 249,512 bytes · 2026-12-10T12:57:21+00:00
+- [National Scholarship Portal](https://scholarships.gov.in/Students) · src_nsp · 106,979 bytes · 2026-12-10T12:57:20+00:00
+- [Official National Scholarship Portal scheme index](https://scholarships.gov.in/All-Scholarships) · src_nsp_scholarships_current · 205,156 bytes · 2026-12-10T12:57:27+00:00
+- [Parliamentary reply on school feeding programme](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287626&lang=1&reg=3) · src_poshan_school_reply · 83,417 bytes · 2026-12-10T12:57:27+00:00
+- [Odisha Higher Education scholarship guidelines](https://dhe.odisha.gov.in/en/dhe-schemes-scholarship/guidelines) · src_or_higher_ed_guidelines · 42,731 bytes · 2026-12-10T12:57:33+00:00
+- [Specifications](https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_3039_G.pdf) · src_nsp_scholarships_current_26465be093 · 272,068 bytes · 2026-12-10T13:01:12+00:00
+- [Specifications](https://scholarships.gov.in/public/schemeGuidelines/AICTE/PM_USPY(SSSJKL)SchemeSpecifications.pdf) · src_nsp_scholarships_current_d93d7bd84d · 847,214 bytes · 2026-12-10T13:02:18+00:00
+- [Specifications](https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2010_G.pdf) · src_nsp_scholarships_current_2d29dd0cbc · 569,125 bytes · 2026-12-10T13:02:14+00:00
+- [Specifications](https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2011_G.pdf) · src_nsp_scholarships_current_135e2ee9f4 · 548,152 bytes · 2026-12-10T13:02:15+00:00
+- [Specifications](https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2013_G.pdf) · src_nsp_scholarships_current_fdadcc27d6 · 510,488 bytes · 2026-12-10T13:02:16+00:00
+- [Specifications](https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2012_G.pdf) · src_nsp_scholarships_current_7ec0140557 · 510,568 bytes · 2026-12-10T13:02:17+00:00
+- [7 Gopabandhu Sikhya Sahayata Yojana Guideline-2020-21, 21-22,22-23](https://dhe.odisha.gov.in/sites/default/files/2024-10/Gopabandhu%20Sikhya%20Sahayata%20Yojana%20Guideline-2020-21%2C%2021-22%2C22-23.pdf) · src_or_higher_ed_guidelines_a423266488 · 1,204,384 bytes · 2026-12-10T13:01:18+00:00
+- [VB-G RAM G rural employment guarantee](https://www.pib.gov.in/FaqDetails.aspx?ModuleId=4&NoteId=158511&lang=1&reg=48) · src_vb_g_ram_g · 199,127 bytes · 2026-12-10T12:57:44+00:00
+- [MGNREGA job card and transition](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259703&lang=1&reg=1) · src_mgnrega · 123,751 bytes · 2026-12-10T12:59:21+00:00
+- [Pradhan Mantri Kaushal Vikas Yojana 4.0](https://www.msde.gov.in/static/uploads/2025/09/20d9aac4ce972a765e83f28682536ee0.pdf) · src_pmkvy · 1,281,595 bytes · 2026-12-10T12:59:21+00:00
+- [Deen Dayal Upadhyaya Grameen Kaushalya Yojana](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2314665&lang=1&reg=48) · src_ddu_gky · 82,496 bytes · 2026-12-10T12:59:22+00:00
+- [National Career Service](https://ncs.gov.in/) · src_ncs · 300,762 bytes · 2026-12-10T12:59:22+00:00
+- [Official guidance on the rural employment transition](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/may/doc2026511867701.pdf) · src_rural_employment_transition · 1,171,862 bytes · 2026-12-10T12:59:22+00:00
+- [Rural employment implementation update](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290638&lang=1&reg=3) · src_vb_rural_implementation · 81,955 bytes · 2026-12-10T12:59:23+00:00
+- [PM SVANidhi street vendor credit](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2338250&lang=1&reg=3) · src_pm_svanidhi · 95,641 bytes · 2026-12-10T12:59:23+00:00
+- [Pradhan Mantri Mudra Yojana](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=4&NoteId=158727&lang=1&reg=3) · src_mudra · 164,827 bytes · 2026-12-10T13:00:12+00:00
+- [Stand-Up India enterprise loans](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/apr/doc202544534501.pdf) · src_stand_up_india · 667,195 bytes · 2026-12-10T13:00:13+00:00
+- [PM Vishwakarma artisan support](https://www.dcmsme.gov.in/PMV-Ebook/PMV.pdf) · src_pm_vishwakarma · 21,449,357 bytes · 2026-12-10T13:00:18+00:00
+- [PIB PM Vishwakarma guidelines and scope](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1959098&lang=2&reg=48) · src_vishwakarma_features · 19,761 bytes · 2026-12-10T13:00:14+00:00
+- [Pradhan Mantri Ujjwala Yojana](https://pmuy.gov.in/faq.html) · src_pmuy · 71,987 bytes · 2026-12-10T13:00:12+00:00
+- [PM Surya Ghar Muft Bijli Yojana](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/mar/doc2025313520001.pdf) · src_pm_surya_ghar · 471,133 bytes · 2026-12-10T13:00:14+00:00
+- [Swachh Bharat Mission Gramin](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc202611750301.pdf) · src_sbm_g · 2,885,923 bytes · 2026-12-10T13:00:15+00:00
+- [Jal Jeevan Mission 2.0](https://jaljeevanmission.gov.in/node/1445) · src_jal_jeevan_mission · 56,501 bytes · 2026-12-10T13:00:16+00:00
+- [Official LPG access programme parliamentary reply](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294378&lang=1&reg=3) · src_ujjwala_2026_pib · 1,489,893 bytes · 2026-12-10T13:00:16+00:00
+- [Hindi Jal Jeevan Mission 2.0 guidelines](https://jaljeevanmission.gov.in/node/1448) · src_jjm_hindi_rules · 56,516 bytes · 2026-12-10T13:00:19+00:00
+- [November 2026 official rooftop solar factsheet](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10462_20261113_13064301.pdf) · src_solar_2026_factsheet · 414,965 bytes · 2026-12-10T13:00:16+00:00
+- [JJM-Guideline-Hindi.pdf](https://jaljeevanmission.gov.in/sites/default/files/guideline/JJM-Guideline-Hindi.pdf) · src_jjm_hindi_rules_9ddb614a2c · 30,585,182 bytes · 2026-12-10T13:01:09+00:00

@@ -225,7 +225,8 @@ def package_files(sources, media_records):
 
 
 def archive(paths, complete):
-    target = ROOT / "out" / ("sahayak-setu-multisector.zip" if complete else "sahayak-setu-multisector-preview.zip")
+    package_name = "sahayak-setu-welfare-expansion" if len(sector_ids()) > 2 else "sahayak-setu-multisector"
+    target = ROOT / "out" / (package_name + (".zip" if complete else "-preview.zip"))
     target.parent.mkdir(parents=True, exist_ok=True)
     tmp = target.with_suffix(".tmp")
     with ZipFile(tmp, "w", compression=ZIP_DEFLATED, compresslevel=5) as bundle:

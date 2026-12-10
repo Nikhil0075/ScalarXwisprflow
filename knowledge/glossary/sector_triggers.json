@@ -4945,5 +4945,265 @@
     "review": {
       "or": "native_speaker_needed"
     }
+  },
+  "women_child": {
+    "en": [
+      "maternity benefit",
+      "anganwadi",
+      "child protection",
+      "girl child",
+      "Pradhan Mantri Matru Vandana Yojana",
+      "Mission Vatsalya child protection",
+      "Saksham Anganwadi and Poshan 2.0",
+      "Sukanya Samriddhi Account",
+      "Odisha Mamata PMMVY"
+    ],
+    "hi": [
+      "मातृत्व लाभ",
+      "आंगनवाड़ी",
+      "बाल संरक्षण",
+      "बालिका",
+      "प्रधानमंत्री मातृ वंदना योजना",
+      "मिशन वात्सल्य बाल संरक्षण",
+      "सक्षम आंगनवाड़ी और पोषण 2.0",
+      "सुकन्या समृद्धि खाता",
+      "ओडिशा ममता पीएमएमवीवाई"
+    ],
+    "hinglish": [
+      "maa ke liye madad",
+      "maternity benefit",
+      "anganwadi",
+      "bachchon ki suraksha",
+      "child protection",
+      "beti",
+      "girl child",
+      "Pradhan Mantri Matru Vandana Yojana",
+      "Mission Vatsalya child protection",
+      "Saksham Anganwadi and Poshan 2.0",
+      "Sukanya Samriddhi Account",
+      "Odisha Mamata PMMVY"
+    ],
+    "or": [
+      "ମାତୃତ୍ୱ ସହାୟତା",
+      "ଅଙ୍ଗନବାଡ଼ି",
+      "ଶିଶୁ ସୁରକ୍ଷା",
+      "ଝିଅ",
+      "ପ୍ରଧାନମନ୍ତ୍ରୀ ମାତୃ ବନ୍ଦନା ଯୋଜନା",
+      "ମିଶନ ବାତ୍ସଲ୍ୟ ଶିଶୁ ସୁରକ୍ଷା",
+      "ସକ୍ଷମ ଅଙ୍ଗନବାଡ଼ି ଓ ପୋଷଣ ୨.୦",
+      "ସୁକନ୍ୟା ସମୃଦ୍ଧି ଖାତା",
+      "ଓଡ଼ିଶା ମମତା ପିଏମଏମଭିୱାଇ"
+    ],
+    "review": {
+      "or": "native_speaker_needed"
+    }
+  },
+  "education": {
+    "en": [
+      "scholarship",
+      "student",
+      "renewal",
+      "hostel",
+      "National Scholarship Portal",
+      "PM POSHAN school meals",
+      "Odisha State Scholarship Portal"
+    ],
+    "hi": [
+      "छात्रवृत्ति",
+      "विद्यार्थी",
+      "नवीकरण",
+      "छात्रावास",
+      "राष्ट्रीय छात्रवृत्ति पोर्टल",
+      "पीएम पोषण स्कूल भोजन",
+      "ओडिशा राज्य छात्रवृत्ति पोर्टल"
+    ],
+    "hinglish": [
+      "scholarship",
+      "student",
+      "renew",
+      "renewal",
+      "hostel",
+      "National Scholarship Portal",
+      "PM POSHAN school meals",
+      "Odisha State Scholarship Portal"
+    ],
+    "or": [
+      "ଛାତ୍ରବୃତ୍ତି",
+      "ଛାତ୍ରଛାତ୍ରୀ",
+      "ନବୀକରଣ",
+      "ଛାତ୍ରାବାସ",
+      "ଜାତୀୟ ଛାତ୍ରବୃତ୍ତି ପୋର୍ଟାଲ୍",
+      "ପିଏମ ପୋଷଣ ସ୍କୁଲ ଭୋଜନ",
+      "ଓଡ଼ିଶା ରାଜ୍ୟ ଛାତ୍ରବୃତ୍ତି ପୋର୍ଟାଲ୍"
+    ],
+    "review": {
+      "or": "native_speaker_needed"
+    }
+  },
+  "skills_employment": {
+    "en": [
+      "job card",
+      "training",
+      "apprenticeship",
+      "employment",
+      "job seeker",
+      "VB-G RAM G rural employment guarantee",
+      "MGNREGA job card and transition",
+      "Pradhan Mantri Kaushal Vikas Yojana 4.0",
+      "Deen Dayal Upadhyaya Grameen Kaushalya Yojana",
+      "National Career Service"
+    ],
+    "hi": [
+      "जॉब कार्ड",
+      "प्रशिक्षण",
+      "प्रशिक्षुता",
+      "रोजगार",
+      "नौकरी खोजने वाला",
+      "वीबी जी राम जी ग्रामीण रोज़गार गारंटी",
+      "मनरेगा जॉब कार्ड और बदलाव",
+      "प्रधानमंत्री कौशल विकास योजना 4.0",
+      "दीन दयाल उपाध्याय ग्रामीण कौशल्य योजना",
+      "राष्ट्रीय करियर सेवा"
+    ],
+    "hinglish": [
+      "job card",
+      "training",
+      "apprentice",
+      "apprenticeship",
+      "rojgar",
+      "employment",
+      "naukri dhoondh raha",
+      "job seeker",
+      "VB-G RAM G rural employment guarantee",
+      "manrega job card",
+      "MGNREGA job card and transition",
+      "Pradhan Mantri Kaushal Vikas Yojana 4.0",
+      "Deen Dayal Upadhyaya Grameen Kaushalya Yojana",
+      "National Career Service"
+    ],
+    "or": [
+      "ଜବ୍ କାର୍ଡ",
+      "ତାଲିମ",
+      "ଶିକ୍ଷାନବିଶ",
+      "ରୋଜଗାର",
+      "ଚାକିରି ଖୋଜୁଥିବା",
+      "ଭିବି ଜି ରାମ ଜି ଗ୍ରାମୀଣ ରୋଜଗାର ଗ୍ୟାରେଣ୍ଟି",
+      "ମନରେଗା ଜବ୍ କାର୍ଡ ଓ ପରିବର୍ତ୍ତନ",
+      "ପ୍ରଧାନମନ୍ତ୍ରୀ କୌଶଳ ବିକାଶ ଯୋଜନା ୪.୦",
+      "ଦୀନ ଦୟାଲ ଉପାଧ୍ୟାୟ ଗ୍ରାମୀଣ କୌଶଳ ଯୋଜନା",
+      "ଜାତୀୟ କ୍ୟାରିଅର ସେବା"
+    ],
+    "review": {
+      "or": "native_speaker_needed"
+    }
+  },
+  "business": {
+    "en": [
+      "street vendor",
+      "enterprise",
+      "loan",
+      "artisan",
+      "working capital",
+      "PM SVANidhi street vendor credit",
+      "Pradhan Mantri Mudra Yojana",
+      "Stand-Up India enterprise loans",
+      "PM Vishwakarma artisan support"
+    ],
+    "hi": [
+      "रेहड़ी पटरी वाला",
+      "उद्यम",
+      "ऋण",
+      "कारीगर",
+      "कार्यशील पूंजी",
+      "पीएम स्वनिधि रेहड़ी पटरी ऋण",
+      "प्रधानमंत्री मुद्रा योजना",
+      "स्टैंड अप इंडिया उद्यम ऋण",
+      "पीएम विश्वकर्मा कारीगर सहायता"
+    ],
+    "hinglish": [
+      "rehri wala",
+      "street vendor",
+      "vyapar",
+      "enterprise",
+      "karz",
+      "loan",
+      "karigar",
+      "artisan",
+      "kaam ki punji",
+      "working capital",
+      "PM SVANidhi street vendor credit",
+      "Pradhan Mantri Mudra Yojana",
+      "Stand-Up India enterprise loans",
+      "Vishwakarma karigar yojana",
+      "PM Vishwakarma artisan support"
+    ],
+    "or": [
+      "ଉଠା ଦୋକାନୀ",
+      "ଉଦ୍ୟୋଗ",
+      "ଋଣ",
+      "କାରିଗର",
+      "କାର୍ଯ୍ୟକାରୀ ପୁଞ୍ଜି",
+      "ପିଏମ ସ୍ୱନିଧି ଉଠା ଦୋକାନୀ ଋଣ",
+      "ପ୍ରଧାନମନ୍ତ୍ରୀ ମୁଦ୍ରା ଯୋଜନା",
+      "ଷ୍ଟାଣ୍ଡ ଅପ୍ ଇଣ୍ଡିଆ ଉଦ୍ୟୋଗ ଋଣ",
+      "ପିଏମ ବିଶ୍ୱକର୍ମା କାରିଗର ସହାୟତା"
+    ],
+    "review": {
+      "or": "native_speaker_needed"
+    }
+  },
+  "utility_sanitation": {
+    "en": [
+      "LPG",
+      "toilet",
+      "tap water",
+      "electricity",
+      "rooftop solar",
+      "Pradhan Mantri Ujjwala Yojana",
+      "PM Surya Ghar Muft Bijli Yojana",
+      "Swachh Bharat Mission Gramin",
+      "Jal Jeevan Mission 2.0"
+    ],
+    "hi": [
+      "रसोई गैस",
+      "शौचालय",
+      "नल का पानी",
+      "बिजली",
+      "छत पर सौर ऊर्जा",
+      "प्रधानमंत्री उज्ज्वला योजना",
+      "पीएम सूर्य घर मुफ्त बिजली योजना",
+      "स्वच्छ भारत मिशन ग्रामीण",
+      "जल जीवन मिशन 2.0"
+    ],
+    "hinglish": [
+      "gas cylinder",
+      "LPG",
+      "shauchalay",
+      "toilet",
+      "nal ka pani",
+      "tap water",
+      "bijli",
+      "electricity",
+      "chhat par solar",
+      "rooftop solar",
+      "Pradhan Mantri Ujjwala Yojana",
+      "PM Surya Ghar Muft Bijli Yojana",
+      "Swachh Bharat Mission Gramin",
+      "Jal Jeevan Mission 2.0"
+    ],
+    "or": [
+      "ରୋଷେଇ ଗ୍ୟାସ",
+      "ଶୌଚାଳୟ",
+      "ନଳ ପାଣି",
+      "ବିଦ୍ୟୁତ",
+      "ଛାତ ସୌର ଶକ୍ତି",
+      "ପ୍ରଧାନମନ୍ତ୍ରୀ ଉଜ୍ଜ୍ୱଳା ଯୋଜନା",
+      "ପିଏମ ସୂର୍ଯ୍ୟ ଘର ମୁକ୍ତ ବିଜୁଳି ଯୋଜନା",
+      "ସ୍ୱଚ୍ଛ ଭାରତ ମିଶନ ଗ୍ରାମୀଣ",
+      "ଜଳ ଜୀବନ ମିଶନ ୨.୦"
+    ],
+    "review": {
+      "or": "native_speaker_needed"
+    }
   }
 }

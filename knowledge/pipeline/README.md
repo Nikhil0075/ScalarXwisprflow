@@ -56,6 +56,8 @@ Refer to the extraction quality and repairs reports for page methods and old-to-
 
 ## Adding a sector
 
+Automatically discovered documents are checked for usable native text first. Promote a scanned or poorly encoded source to an explicit seed with its language and, where appropriate, a page allowlist. For an official index whose linked documents have been reviewed, set `ocr_discovery: true` to enable the Indic repair path during linked intake.
+
 Register the sector's stable ID, display category, description, recheck schedule and seed path in `sectors.yaml`. Put the following inputs in `sectors/<sector>/`.
 
 | Input | Content |

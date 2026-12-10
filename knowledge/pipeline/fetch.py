@@ -354,8 +354,13 @@ def fetch_one(fetcher, seed):
 def fetch_expansion(fetcher, seed, path):
     from .extract import ExtractionError
 
+    signature = {k: seed.get(k) for k in ("url", "language", "page_allowlist", "discover", "scheme_directory")}
+    if seed.get("content_pattern"):
+        signature["content_pattern"] = seed["content_pattern"]
+    if seed.get("ocr_discovery"):
+        signature["ocr_discovery"] = True
     cached = read_json(path, {})
-    if cached.get("request") != {k: seed.get(k) for k in ("url", "language", "page_allowlist", "discover", "scheme_directory")}:
+    if cached.get("request") != signature:
         cached = {}
     try:
         meta, data = fetcher.cached(seed["url"], refresh=fetcher.refreshes(seed), snapshot=cached.get("fetch"), persist=False)
@@ -368,12 +373,15 @@ def fetch_expansion(fetcher, seed, path):
             if not pdf and not re.search(rb"<(?:html|!doctype html|body|main)\b", data[:8192], re.I):
                 raise FetchError("response is neither a PDF nor an HTML document")
             # MuPDF contexts must not run concurrently in Python threads.
-            with SCAN_LOCK:
+            if pdf:
+                with SCAN_LOCK:
+                    pages, excluded = clear_pages(data, seed, meta["url"], pdf)
+            else:
                 pages, excluded = clear_pages(data, seed, meta["url"], pdf)
             links = list(directory_links(data, seed, meta["url"])) if seed.get("discover") and not pdf else []
             cached = {"fetch": meta, "pages": pages, "format": "pdf_excerpt" if pdf else "html_excerpt",
                       "page_allowlist": seed.get("page_allowlist"), "excluded_pages": excluded, "discovery": links,
-                      "request": {k: seed.get(k) for k in ("url", "language", "page_allowlist", "discover", "scheme_directory")}}
+                      "request": signature}
             json_file(path, cached)
     except ExtractionError as exc:
         raise FetchError(str(exc)) from exc
@@ -425,6 +433,7 @@ def collect(fetcher, expand, only=None):
                 **{k: v for k, v in seed.items() if k not in {"discover", "limit", "issue_date", "effective_date", "superseded_by", "scheme_directory", "page_allowlist", "index_only", "content_pattern", "office_type", "district_office"}},
                 **new, "id": seed["id"] + "_" + sha(new["url"].encode())[:10],
                 **({"categories": ["general"], "priority": "P1"} if new.get("discovered_scheme") else {}),
+                **({"native_only": True} if is_expansion(seed) and not seed.get("ocr_discovery") else {}),
                 "doc_type": "guideline" if ".pdf" in new["url"].lower() else "portal_page",
             })
     results = first + batch(fetcher, extra)

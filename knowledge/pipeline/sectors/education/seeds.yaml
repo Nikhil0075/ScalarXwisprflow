@@ -1,0 +1,232 @@
+[
+  {
+    "id": "src_nsp",
+    "domain": "education",
+    "schemes": [
+      "nsp"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://scholarships.gov.in/Students",
+    "title": "National Scholarship Portal",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "scholarships.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_pm_yasasvi",
+    "domain": "education",
+    "schemes": [
+      "pm_yasasvi"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://scstwelfare.delhi.gov.in/sites/default/files/scstwelfare/circulars-orders/guidelines_scholarship_2024-25.pdf",
+    "title": "PM YASASVI scholarships",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "scstwelfare.delhi.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_sc_pre_matric",
+    "domain": "education",
+    "schemes": [
+      "sc_pre_matric"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://socialjustice.gov.in/schemes/25",
+    "title": "SC Pre-Matric Scholarship",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "socialjustice.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_sc_post_matric",
+    "domain": "education",
+    "schemes": [
+      "sc_post_matric"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://socialjustice.gov.in/schemes/27",
+    "title": "SC Post-Matric Scholarship",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "socialjustice.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_pm_poshan",
+    "domain": "education",
+    "schemes": [
+      "pm_poshan"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://pmposhan.education.gov.in/PAB_PM_POSHAN.html",
+    "title": "PM POSHAN school meals",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "pmposhan.education.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_pm_usp_csss",
+    "domain": "education",
+    "schemes": [
+      "pm_usp_csss"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.education.gov.in/sites/upload_files/mhrd/files/upload_document/FAQs_PM_USP2526.pdf",
+    "title": "PM-USP College Scholarship",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "www.education.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_nmms",
+    "domain": "education",
+    "schemes": [
+      "nmms"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://dsel.education.gov.in/scheme/nmmss",
+    "title": "National Means-cum-Merit Scholarship",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "dsel.education.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_or_state_scholarships",
+    "domain": "education",
+    "schemes": [
+      "or_state_scholarships"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://scholarship.odisha.gov.in/",
+    "title": "Odisha State Scholarship Portal",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "state",
+    "state": "IN-OR",
+    "publisher": "scholarship.odisha.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_or_laptop_dbt",
+    "domain": "education",
+    "schemes": [
+      "or_laptop_dbt"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://dhe.odisha.gov.in/sites/default/files/2026-01/Laptop%20Guideline_0.pdf",
+    "title": "Odisha laptop assistance for students",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "state",
+    "state": "IN-OR",
+    "publisher": "dhe.odisha.gov.in",
+    "pdf": true
+  },
+  {
+    "domain": "education",
+    "schemes": [
+      "nsp"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "scholarships.gov.in",
+    "id": "src_nsp_scholarships_current",
+    "url": "https://scholarships.gov.in/All-Scholarships",
+    "title": "Official National Scholarship Portal scheme index",
+    "pdf": false,
+    "discover": "scholarship.*guideline|nsp.*faq|scheme closing",
+    "limit": 12
+  },
+  {
+    "domain": "education",
+    "schemes": [
+      "pm_poshan"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "www.pib.gov.in",
+    "id": "src_poshan_school_reply",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287626&lang=1&reg=3",
+    "title": "Parliamentary reply on school feeding programme",
+    "pdf": false
+  },
+  {
+    "domain": "education",
+    "schemes": [
+      "or_state_scholarships"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "publisher": "dhe.odisha.gov.in",
+    "id": "src_or_higher_ed_guidelines",
+    "url": "https://dhe.odisha.gov.in/en/dhe-schemes-scholarship/guidelines",
+    "title": "Odisha Higher Education scholarship guidelines",
+    "pdf": false,
+    "state": "IN-OR",
+    "discover": "guideline|modalities|financial assistance|eligibility",
+    "limit": 12
+  }
+]

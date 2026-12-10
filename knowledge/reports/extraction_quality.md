@@ -13,9 +13,9 @@ Repaired OCR figures remain visible in the page transcription and are omitted fr
 
 | Method | Pages |
 | --- | ---: |
-| ocr_300_psm6 | 542 |
-| mupdf_ligatures | 23 |
-| pdfminer | 16 |
+| ocr_300_psm6 | 563 |
+| mupdf_ligatures | 179 |
+| pdfminer | 17 |
 
 ## Core disability scheme language coverage
 
@@ -338,6 +338,13 @@ Repaired OCR figures remain visible in the page transcription and are omitted fr
 | [src_nfsa_region_mz](https://nfsa.gov.in/State/MZ) | en | 42 | 38% → 38% | official_html (42) |
 | [src_nfsa_region_nl](https://nfsa.gov.in/State/NL) | en | 41 | 44% → 44% | official_html (41) |
 | [src_nfsa_region_py](https://nfsa.gov.in/State/PY) | en | 37 | 32% → 32% | official_html (37) |
+| [src_nfsa_region_pb](https://nfsa.gov.in/State/PB) | en | 45 | 36% → 36% | official_html (45) |
+| [src_nfsa_region_sk](https://nfsa.gov.in/State/SK) | en | 43 | 42% → 42% | official_html (43) |
+| [src_nfsa_region_tn](https://nfsa.gov.in/State/TN) | en | 39 | 31% → 31% | official_html (39) |
+| [src_nfsa_region_tg](https://nfsa.gov.in/State/TG) | en | 4 | 75% → 75% | official_html (4) |
+| [src_nfsa_region_tr](https://nfsa.gov.in/State/TR) | en | 51 | 39% → 39% | official_html (51) |
+| [src_nfsa_region_uk](https://nfsa.gov.in/State/UK) | en | 49 | 33% → 33% | official_html (49) |
+| [src_nfsa_region_wb](https://nfsa.gov.in/State/WB) | en | 44 | 27% → 27% | official_html (44) |
 | [src_pmay_g](https://pmayg.dord.gov.in/netiayHome/Uploaded/Guidelines-English_Book_Final.pdf) | en | 152 | 97% → 97% | pdf_text (152) |
 | [src_pmay_urban_guidelines](https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf) | en | 53 | 100% → 100% | pdf_text (53) |
 | [src_pmay_u_guidance](https://pmay-urban.gov.in/index.php/guideline) | en | 2 | 100% → 100% | official_html (2) |
@@ -367,6 +374,45 @@ Repaired OCR figures remain visible in the page transcription and are omitted fr
 | [src_wave1_official_02](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259251&lang=1&reg=3) | en | 2 | 100% → 100% | official_html (2) |
 | [src_wave1_official_03](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287200&lang=1&reg=3) | en | 2 | 100% → 100% | official_html (2) |
 | [src_wave1_official_19](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/may/doc202558551701.pdf) | en | 4 | 75% → 75% | pdf_text (4) |
+| [src_pmmvy](https://wcd.gov.in/offerings/pradhan-mantri-matru-vandana-yojana) | en | 64 | 95% → 95% | official_html (64) |
+| [src_mission_vatsalya](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296046&lang=1&reg=3) | en | 2 | 100% → 100% | official_html (2) |
+| [src_poshan_2](https://www.spniwcd.wcd.gov.in/uploads/pdf/Revision_in_Mission_Saksham_Anganwadi_Poshan2.0_Guidelines.pdf) | en | 3 | 100% → 100% | pdf_text (3) |
+| [src_sukanya_samriddhi](https://www.nsiindia.gov.in/writereaddata/SchemeRules/SukanyaSamriddhiAccountSchemeRule.pdf) | en | 4 | 100% → 100% | pdf_text (4) |
+| [src_or_mamata_pmmvy](https://wcd.odisha.gov.in/sites/default/files/2025-06/FAQs%20-English.pdf) | en | 8 | 100% → 100% | pdf_text (8) |
+| [src_mamata_nutrition_help](https://wcd.odisha.gov.in/sites/default/files/2025-06/Guidelines%20for%20AWW%20%28English%29%20%281%29.pdf) | en | 4 | 100% → 100% | pdf_text (4) |
+| [src_mamata_odia](https://wcd.odisha.gov.in/or/ICDS/mamataa) | en | 2 | 100% → 100% | official_html (2) |
+| [src_women_child_pib_overview](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=157054&id=157054&lang=1&reg=3) | en | 2 | 0% → 0% | official_html (2) |
+| [src_nsp](https://scholarships.gov.in/Students) | en | 10 | 60% → 60% | official_html (10) |
+| [src_nsp_scholarships_current](https://scholarships.gov.in/All-Scholarships) | en | 32 | 56% → 56% | official_html (32) |
+| [src_poshan_school_reply](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287626&lang=1&reg=3) | en | 2 | 100% → 100% | official_html (2) |
+| [src_or_higher_ed_guidelines](https://dhe.odisha.gov.in/en/dhe-schemes-scholarship/guidelines) | en | 1 | 100% → 100% | official_html (1) |
+| [src_nsp_scholarships_current_26465be093](https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_3039_G.pdf) | en | 6 | 100% → 100% | pdf_text (6) |
+| [src_nsp_scholarships_current_d93d7bd84d](https://scholarships.gov.in/public/schemeGuidelines/AICTE/PM_USPY(SSSJKL)SchemeSpecifications.pdf) | en | 5 | 100% → 100% | pdf_text (5) |
+| [src_nsp_scholarships_current_2d29dd0cbc](https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2010_G.pdf) | en | 3 | 100% → 100% | pdf_text (3) |
+| [src_nsp_scholarships_current_135e2ee9f4](https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2011_G.pdf) | en | 3 | 100% → 100% | pdf_text (3) |
+| [src_nsp_scholarships_current_fdadcc27d6](https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2013_G.pdf) | en | 2 | 100% → 100% | pdf_text (2) |
+| [src_nsp_scholarships_current_7ec0140557](https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2012_G.pdf) | en | 2 | 100% → 100% | pdf_text (2) |
+| [src_or_higher_ed_guidelines_a423266488](https://dhe.odisha.gov.in/sites/default/files/2024-10/Gopabandhu%20Sikhya%20Sahayata%20Yojana%20Guideline-2020-21%2C%2021-22%2C22-23.pdf) | en | 7 | 100% → 100% | pdf_text (7) |
+| [src_vb_g_ram_g](https://www.pib.gov.in/FaqDetails.aspx?ModuleId=4&NoteId=158511&lang=1&reg=48) | en | 2 | 50% → 50% | official_html (2) |
+| [src_mgnrega](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259703&lang=1&reg=1) | en | 2 | 100% → 100% | official_html (2) |
+| [src_pmkvy](https://www.msde.gov.in/static/uploads/2025/09/20d9aac4ce972a765e83f28682536ee0.pdf) | en | 68 | 76% → 76% | pdf_text (68) |
+| [src_ddu_gky](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2314665&lang=1&reg=48) | en | 2 | 100% → 100% | official_html (2) |
+| [src_ncs](https://ncs.gov.in/) | en | 19 | 53% → 53% | official_html (19) |
+| [src_rural_employment_transition](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/may/doc2026511867701.pdf) | en | 6 | 100% → 100% | pdf_text (6) |
+| [src_vb_rural_implementation](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290638&lang=1&reg=3) | en | 1 | 100% → 100% | official_html (1) |
+| [src_pm_svanidhi](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2338250&lang=1&reg=3) | en | 1 | 100% → 100% | official_html (1) |
+| [src_mudra](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=4&NoteId=158727&lang=1&reg=3) | en | 3 | 33% → 33% | official_html (3) |
+| [src_stand_up_india](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/apr/doc202544534501.pdf) | en | 3 | 100% → 100% | pdf_text (3) |
+| [src_pm_vishwakarma](https://www.dcmsme.gov.in/PMV-Ebook/PMV.pdf) | en | 52 | 96% → 96% | pdf_text (52) |
+| [src_vishwakarma_features](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1959098&lang=2&reg=48) | en | 1 | 100% → 100% | official_html (1) |
+| [src_pmuy](https://pmuy.gov.in/faq.html) | en | 52 | 81% → 81% | official_html (52) |
+| [src_pm_surya_ghar](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/mar/doc2025313520001.pdf) | en | 7 | 86% → 86% | pdf_text (7) |
+| [src_sbm_g](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc202611750301.pdf) | en | 58 | 97% → 97% | pdf_text (58) |
+| [src_jal_jeevan_mission](https://jaljeevanmission.gov.in/node/1445) | en | 1 | 0% → 0% | official_html (1) |
+| [src_ujjwala_2026_pib](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294378&lang=1&reg=3) | en | 1 | 0% → 0% | official_html (1) |
+| [src_jjm_hindi_rules](https://jaljeevanmission.gov.in/node/1448) | en | 1 | 0% → 0% | official_html (1) |
+| [src_solar_2026_factsheet](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10462_20261113_13064301.pdf) | en | 7 | 71% → 71% | pdf_text (7) |
+| [src_jjm_hindi_rules_9ddb614a2c](https://jaljeevanmission.gov.in/sites/default/files/guideline/JJM-Guideline-Hindi.pdf) | hi | 194 | 0% → 92% | pdf_text (16), pdfminer (1), mupdf_ligatures (156), ocr_300_psm6 (21) |
 
 ## Unusable page text
 
@@ -1643,6 +1689,184 @@ Repaired OCR figures remain visible in the page transcription and are omitted fr
 - [src_nfsa_region_py_p0024](https://nfsa.gov.in/State/PY) · too_short
 - [src_nfsa_region_py_p0026](https://nfsa.gov.in/State/PY) · too_short
 - [src_nfsa_region_py_p0031](https://nfsa.gov.in/State/PY) · too_many_long_tokens
+- [src_nfsa_region_pb_p0001](https://nfsa.gov.in/State/PB) · too_short
+- [src_nfsa_region_pb_p0002](https://nfsa.gov.in/State/PB) · too_short
+- [src_nfsa_region_pb_p0003](https://nfsa.gov.in/State/PB) · too_short
+- [src_nfsa_region_pb_p0004](https://nfsa.gov.in/State/PB) · too_short, too_many_long_tokens
+- [src_nfsa_region_pb_p0005](https://nfsa.gov.in/State/PB) · too_short
+- [src_nfsa_region_pb_p0006](https://nfsa.gov.in/State/PB) · too_short, too_many_long_tokens
+- [src_nfsa_region_pb_p0007](https://nfsa.gov.in/State/PB) · too_short
+- [src_nfsa_region_pb_p0008](https://nfsa.gov.in/State/PB) · too_short, too_many_long_tokens
+- [src_nfsa_region_pb_p0009](https://nfsa.gov.in/State/PB) · too_short
+- [src_nfsa_region_pb_p0011](https://nfsa.gov.in/State/PB) · too_short
+- [src_nfsa_region_pb_p0012](https://nfsa.gov.in/State/PB) · too_short, low_letter_density, low_script_token_share
+- [src_nfsa_region_pb_p0013](https://nfsa.gov.in/State/PB) · too_short
+- [src_nfsa_region_pb_p0014](https://nfsa.gov.in/State/PB) · too_short
+- [src_nfsa_region_pb_p0015](https://nfsa.gov.in/State/PB) · too_short
+- [src_nfsa_region_pb_p0016](https://nfsa.gov.in/State/PB) · too_short
+- [src_nfsa_region_pb_p0017](https://nfsa.gov.in/State/PB) · too_short, low_letter_density, low_script_token_share
+- [src_nfsa_region_pb_p0018](https://nfsa.gov.in/State/PB) · too_short
+- [src_nfsa_region_pb_p0019](https://nfsa.gov.in/State/PB) · too_short, low_letter_density, low_script_token_share
+- [src_nfsa_region_pb_p0020](https://nfsa.gov.in/State/PB) · too_short
+- [src_nfsa_region_pb_p0021](https://nfsa.gov.in/State/PB) · too_short, low_letter_density, low_script_token_share
+- [src_nfsa_region_pb_p0022](https://nfsa.gov.in/State/PB) · too_short
+- [src_nfsa_region_pb_p0023](https://nfsa.gov.in/State/PB) · too_short, low_letter_density, low_script_token_share
+- [src_nfsa_region_pb_p0024](https://nfsa.gov.in/State/PB) · too_short
+- [src_nfsa_region_pb_p0025](https://nfsa.gov.in/State/PB) · too_short, low_letter_density, low_script_token_share
+- [src_nfsa_region_pb_p0026](https://nfsa.gov.in/State/PB) · too_short
+- [src_nfsa_region_pb_p0027](https://nfsa.gov.in/State/PB) · too_short
+- [src_nfsa_region_pb_p0029](https://nfsa.gov.in/State/PB) · too_short
+- [src_nfsa_region_pb_p0033](https://nfsa.gov.in/State/PB) · too_short
+- [src_nfsa_region_pb_p0038](https://nfsa.gov.in/State/PB) · too_many_long_tokens
+- [src_nfsa_region_sk_p0001](https://nfsa.gov.in/State/SK) · too_short
+- [src_nfsa_region_sk_p0002](https://nfsa.gov.in/State/SK) · too_short
+- [src_nfsa_region_sk_p0003](https://nfsa.gov.in/State/SK) · too_short
+- [src_nfsa_region_sk_p0005](https://nfsa.gov.in/State/SK) · too_short
+- [src_nfsa_region_sk_p0006](https://nfsa.gov.in/State/SK) · too_short, too_many_long_tokens
+- [src_nfsa_region_sk_p0007](https://nfsa.gov.in/State/SK) · too_short
+- [src_nfsa_region_sk_p0008](https://nfsa.gov.in/State/SK) · too_short
+- [src_nfsa_region_sk_p0009](https://nfsa.gov.in/State/SK) · too_short
+- [src_nfsa_region_sk_p0011](https://nfsa.gov.in/State/SK) · too_short
+- [src_nfsa_region_sk_p0012](https://nfsa.gov.in/State/SK) · too_short, low_letter_density, low_script_token_share
+- [src_nfsa_region_sk_p0013](https://nfsa.gov.in/State/SK) · too_short
+- [src_nfsa_region_sk_p0014](https://nfsa.gov.in/State/SK) · too_short
+- [src_nfsa_region_sk_p0015](https://nfsa.gov.in/State/SK) · too_short
+- [src_nfsa_region_sk_p0016](https://nfsa.gov.in/State/SK) · too_short
+- [src_nfsa_region_sk_p0017](https://nfsa.gov.in/State/SK) · too_short
+- [src_nfsa_region_sk_p0018](https://nfsa.gov.in/State/SK) · too_short
+- [src_nfsa_region_sk_p0019](https://nfsa.gov.in/State/SK) · too_short, low_letter_density, low_script_token_share
+- [src_nfsa_region_sk_p0020](https://nfsa.gov.in/State/SK) · too_short
+- [src_nfsa_region_sk_p0021](https://nfsa.gov.in/State/SK) · too_short, low_letter_density, low_script_token_share
+- [src_nfsa_region_sk_p0022](https://nfsa.gov.in/State/SK) · too_short
+- [src_nfsa_region_sk_p0023](https://nfsa.gov.in/State/SK) · too_short, low_letter_density, low_script_token_share
+- [src_nfsa_region_sk_p0024](https://nfsa.gov.in/State/SK) · too_short
+- [src_nfsa_region_sk_p0025](https://nfsa.gov.in/State/SK) · too_short
+- [src_nfsa_region_sk_p0028](https://nfsa.gov.in/State/SK) · too_short
+- [src_nfsa_region_sk_p0036](https://nfsa.gov.in/State/SK) · too_many_long_tokens
+- [src_nfsa_region_tn_p0001](https://nfsa.gov.in/State/TN) · too_short
+- [src_nfsa_region_tn_p0002](https://nfsa.gov.in/State/TN) · too_short
+- [src_nfsa_region_tn_p0003](https://nfsa.gov.in/State/TN) · too_short
+- [src_nfsa_region_tn_p0004](https://nfsa.gov.in/State/TN) · too_short, too_many_long_tokens
+- [src_nfsa_region_tn_p0005](https://nfsa.gov.in/State/TN) · too_short
+- [src_nfsa_region_tn_p0006](https://nfsa.gov.in/State/TN) · too_short, low_script_token_share, too_many_long_tokens
+- [src_nfsa_region_tn_p0007](https://nfsa.gov.in/State/TN) · too_short
+- [src_nfsa_region_tn_p0008](https://nfsa.gov.in/State/TN) · too_short, too_many_long_tokens
+- [src_nfsa_region_tn_p0009](https://nfsa.gov.in/State/TN) · too_short
+- [src_nfsa_region_tn_p0011](https://nfsa.gov.in/State/TN) · too_short
+- [src_nfsa_region_tn_p0012](https://nfsa.gov.in/State/TN) · too_short, low_letter_density, low_script_token_share
+- [src_nfsa_region_tn_p0013](https://nfsa.gov.in/State/TN) · too_short
+- [src_nfsa_region_tn_p0014](https://nfsa.gov.in/State/TN) · too_short, low_letter_density, low_script_token_share
+- [src_nfsa_region_tn_p0015](https://nfsa.gov.in/State/TN) · too_short
+- [src_nfsa_region_tn_p0016](https://nfsa.gov.in/State/TN) · too_short
+- [src_nfsa_region_tn_p0017](https://nfsa.gov.in/State/TN) · too_short
+- [src_nfsa_region_tn_p0018](https://nfsa.gov.in/State/TN) · too_short
+- [src_nfsa_region_tn_p0019](https://nfsa.gov.in/State/TN) · too_short
+- [src_nfsa_region_tn_p0020](https://nfsa.gov.in/State/TN) · too_short, low_letter_density, low_script_token_share
+- [src_nfsa_region_tn_p0021](https://nfsa.gov.in/State/TN) · too_short
+- [src_nfsa_region_tn_p0022](https://nfsa.gov.in/State/TN) · too_short, low_letter_density, low_script_token_share
+- [src_nfsa_region_tn_p0023](https://nfsa.gov.in/State/TN) · too_short
+- [src_nfsa_region_tn_p0024](https://nfsa.gov.in/State/TN) · too_short, low_letter_density, low_script_token_share
+- [src_nfsa_region_tn_p0025](https://nfsa.gov.in/State/TN) · too_short
+- [src_nfsa_region_tn_p0026](https://nfsa.gov.in/State/TN) · too_short
+- [src_nfsa_region_tn_p0028](https://nfsa.gov.in/State/TN) · too_short
+- [src_nfsa_region_tn_p0033](https://nfsa.gov.in/State/TN) · too_many_long_tokens
+- [src_nfsa_region_tg_p0001](https://nfsa.gov.in/State/TG) · too_short
+- [src_nfsa_region_tr_p0001](https://nfsa.gov.in/State/TR) · too_short
+- [src_nfsa_region_tr_p0002](https://nfsa.gov.in/State/TR) · too_short
+- [src_nfsa_region_tr_p0003](https://nfsa.gov.in/State/TR) · too_short
+- [src_nfsa_region_tr_p0005](https://nfsa.gov.in/State/TR) · too_short
+- [src_nfsa_region_tr_p0006](https://nfsa.gov.in/State/TR) · too_short, low_script_token_share, too_many_long_tokens
+- [src_nfsa_region_tr_p0007](https://nfsa.gov.in/State/TR) · too_short
+- [src_nfsa_region_tr_p0008](https://nfsa.gov.in/State/TR) · too_short, too_many_long_tokens
+- [src_nfsa_region_tr_p0009](https://nfsa.gov.in/State/TR) · too_short
+- [src_nfsa_region_tr_p0010](https://nfsa.gov.in/State/TR) · too_short, low_script_token_share, too_many_long_tokens
+- [src_nfsa_region_tr_p0011](https://nfsa.gov.in/State/TR) · too_short
+- [src_nfsa_region_tr_p0012](https://nfsa.gov.in/State/TR) · too_short
+- [src_nfsa_region_tr_p0013](https://nfsa.gov.in/State/TR) · too_short
+- [src_nfsa_region_tr_p0015](https://nfsa.gov.in/State/TR) · too_short
+- [src_nfsa_region_tr_p0016](https://nfsa.gov.in/State/TR) · too_short, low_letter_density, low_script_token_share
+- [src_nfsa_region_tr_p0017](https://nfsa.gov.in/State/TR) · too_short
+- [src_nfsa_region_tr_p0018](https://nfsa.gov.in/State/TR) · too_short
+- [src_nfsa_region_tr_p0019](https://nfsa.gov.in/State/TR) · too_short
+- [src_nfsa_region_tr_p0020](https://nfsa.gov.in/State/TR) · too_short
+- [src_nfsa_region_tr_p0021](https://nfsa.gov.in/State/TR) · too_short, low_letter_density, low_script_token_share
+- [src_nfsa_region_tr_p0022](https://nfsa.gov.in/State/TR) · too_short
+- [src_nfsa_region_tr_p0023](https://nfsa.gov.in/State/TR) · too_short
+- [src_nfsa_region_tr_p0024](https://nfsa.gov.in/State/TR) · too_short, low_letter_density, low_script_token_share
+- [src_nfsa_region_tr_p0025](https://nfsa.gov.in/State/TR) · too_short
+- [src_nfsa_region_tr_p0026](https://nfsa.gov.in/State/TR) · too_short, low_letter_density, low_script_token_share
+- [src_nfsa_region_tr_p0027](https://nfsa.gov.in/State/TR) · too_short
+- [src_nfsa_region_tr_p0028](https://nfsa.gov.in/State/TR) · too_short, low_letter_density, low_script_token_share
+- [src_nfsa_region_tr_p0029](https://nfsa.gov.in/State/TR) · too_short
+- [src_nfsa_region_tr_p0030](https://nfsa.gov.in/State/TR) · too_short
+- [src_nfsa_region_tr_p0033](https://nfsa.gov.in/State/TR) · too_short
+- [src_nfsa_region_tr_p0038](https://nfsa.gov.in/State/TR) · too_short
+- [src_nfsa_region_tr_p0043](https://nfsa.gov.in/State/TR) · too_many_long_tokens
+- [src_nfsa_region_uk_p0001](https://nfsa.gov.in/State/UK) · too_short
+- [src_nfsa_region_uk_p0002](https://nfsa.gov.in/State/UK) · too_short
+- [src_nfsa_region_uk_p0003](https://nfsa.gov.in/State/UK) · too_short
+- [src_nfsa_region_uk_p0004](https://nfsa.gov.in/State/UK) · too_short, low_script_token_share, too_many_long_tokens
+- [src_nfsa_region_uk_p0005](https://nfsa.gov.in/State/UK) · too_short
+- [src_nfsa_region_uk_p0006](https://nfsa.gov.in/State/UK) · too_short
+- [src_nfsa_region_uk_p0007](https://nfsa.gov.in/State/UK) · too_short
+- [src_nfsa_region_uk_p0008](https://nfsa.gov.in/State/UK) · too_short
+- [src_nfsa_region_uk_p0009](https://nfsa.gov.in/State/UK) · too_short
+- [src_nfsa_region_uk_p0010](https://nfsa.gov.in/State/UK) · too_short, low_script_token_share, too_many_long_tokens
+- [src_nfsa_region_uk_p0011](https://nfsa.gov.in/State/UK) · too_short
+- [src_nfsa_region_uk_p0012](https://nfsa.gov.in/State/UK) · too_short, low_script_token_share, too_many_long_tokens
+- [src_nfsa_region_uk_p0013](https://nfsa.gov.in/State/UK) · too_short
+- [src_nfsa_region_uk_p0015](https://nfsa.gov.in/State/UK) · too_short
+- [src_nfsa_region_uk_p0016](https://nfsa.gov.in/State/UK) · too_short, low_letter_density, low_script_token_share
+- [src_nfsa_region_uk_p0017](https://nfsa.gov.in/State/UK) · too_short
+- [src_nfsa_region_uk_p0018](https://nfsa.gov.in/State/UK) · too_short
+- [src_nfsa_region_uk_p0019](https://nfsa.gov.in/State/UK) · too_short
+- [src_nfsa_region_uk_p0020](https://nfsa.gov.in/State/UK) · too_short, low_letter_density, low_script_token_share
+- [src_nfsa_region_uk_p0021](https://nfsa.gov.in/State/UK) · too_short
+- [src_nfsa_region_uk_p0022](https://nfsa.gov.in/State/UK) · too_short
+- [src_nfsa_region_uk_p0023](https://nfsa.gov.in/State/UK) · too_short, low_letter_density, low_script_token_share
+- [src_nfsa_region_uk_p0024](https://nfsa.gov.in/State/UK) · too_short
+- [src_nfsa_region_uk_p0025](https://nfsa.gov.in/State/UK) · too_short, low_letter_density, low_script_token_share
+- [src_nfsa_region_uk_p0026](https://nfsa.gov.in/State/UK) · too_short
+- [src_nfsa_region_uk_p0027](https://nfsa.gov.in/State/UK) · too_short, low_letter_density, low_script_token_share
+- [src_nfsa_region_uk_p0028](https://nfsa.gov.in/State/UK) · too_short
+- [src_nfsa_region_uk_p0029](https://nfsa.gov.in/State/UK) · too_short, low_letter_density, low_script_token_share
+- [src_nfsa_region_uk_p0030](https://nfsa.gov.in/State/UK) · too_short
+- [src_nfsa_region_uk_p0031](https://nfsa.gov.in/State/UK) · too_short
+- [src_nfsa_region_uk_p0034](https://nfsa.gov.in/State/UK) · too_short
+- [src_nfsa_region_uk_p0037](https://nfsa.gov.in/State/UK) · too_short
+- [src_nfsa_region_uk_p0042](https://nfsa.gov.in/State/UK) · too_many_long_tokens
+- [src_nfsa_region_wb_p0001](https://nfsa.gov.in/State/WB) · too_short
+- [src_nfsa_region_wb_p0002](https://nfsa.gov.in/State/WB) · too_short
+- [src_nfsa_region_wb_p0003](https://nfsa.gov.in/State/WB) · too_short
+- [src_nfsa_region_wb_p0004](https://nfsa.gov.in/State/WB) · too_short
+- [src_nfsa_region_wb_p0005](https://nfsa.gov.in/State/WB) · too_short
+- [src_nfsa_region_wb_p0006](https://nfsa.gov.in/State/WB) · too_short, low_script_token_share, too_many_long_tokens
+- [src_nfsa_region_wb_p0007](https://nfsa.gov.in/State/WB) · too_short
+- [src_nfsa_region_wb_p0008](https://nfsa.gov.in/State/WB) · too_short, low_script_token_share, too_many_long_tokens
+- [src_nfsa_region_wb_p0009](https://nfsa.gov.in/State/WB) · too_short
+- [src_nfsa_region_wb_p0010](https://nfsa.gov.in/State/WB) · too_short, too_many_long_tokens
+- [src_nfsa_region_wb_p0011](https://nfsa.gov.in/State/WB) · too_short
+- [src_nfsa_region_wb_p0012](https://nfsa.gov.in/State/WB) · too_short, too_many_long_tokens
+- [src_nfsa_region_wb_p0013](https://nfsa.gov.in/State/WB) · too_short
+- [src_nfsa_region_wb_p0015](https://nfsa.gov.in/State/WB) · too_short
+- [src_nfsa_region_wb_p0016](https://nfsa.gov.in/State/WB) · too_short, low_letter_density, low_script_token_share
+- [src_nfsa_region_wb_p0017](https://nfsa.gov.in/State/WB) · too_short
+- [src_nfsa_region_wb_p0018](https://nfsa.gov.in/State/WB) · too_short
+- [src_nfsa_region_wb_p0019](https://nfsa.gov.in/State/WB) · too_short
+- [src_nfsa_region_wb_p0020](https://nfsa.gov.in/State/WB) · too_short
+- [src_nfsa_region_wb_p0021](https://nfsa.gov.in/State/WB) · too_short, low_letter_density, low_script_token_share
+- [src_nfsa_region_wb_p0022](https://nfsa.gov.in/State/WB) · too_short
+- [src_nfsa_region_wb_p0023](https://nfsa.gov.in/State/WB) · too_short, low_letter_density, low_script_token_share
+- [src_nfsa_region_wb_p0024](https://nfsa.gov.in/State/WB) · too_short
+- [src_nfsa_region_wb_p0025](https://nfsa.gov.in/State/WB) · too_short, low_letter_density, low_script_token_share
+- [src_nfsa_region_wb_p0026](https://nfsa.gov.in/State/WB) · too_short
+- [src_nfsa_region_wb_p0027](https://nfsa.gov.in/State/WB) · too_short, low_letter_density, low_script_token_share
+- [src_nfsa_region_wb_p0028](https://nfsa.gov.in/State/WB) · too_short
+- [src_nfsa_region_wb_p0029](https://nfsa.gov.in/State/WB) · too_short, low_letter_density, low_script_token_share
+- [src_nfsa_region_wb_p0030](https://nfsa.gov.in/State/WB) · too_short
+- [src_nfsa_region_wb_p0031](https://nfsa.gov.in/State/WB) · too_short
+- [src_nfsa_region_wb_p0033](https://nfsa.gov.in/State/WB) · too_short
+- [src_nfsa_region_wb_p0038](https://nfsa.gov.in/State/WB) · too_many_long_tokens
 - [src_pmay_g_p0001](https://pmayg.dord.gov.in/netiayHome/Uploaded/Guidelines-English_Book_Final.pdf#page=1) · too_short
 - [src_pmay_g_p0140](https://pmayg.dord.gov.in/netiayHome/Uploaded/Guidelines-English_Book_Final.pdf#page=140) · too_short
 - [src_pmay_g_p0141](https://pmayg.dord.gov.in/netiayHome/Uploaded/Guidelines-English_Book_Final.pdf#page=141) · low_script_token_share
@@ -1696,6 +1920,93 @@ Repaired OCR figures remain visible in the page transcription and are omitted fr
 - [src_or_koraput_labour_office_p0004](https://koraput.odisha.gov.in/departments/sarama-o-karamacaarai-raajaya-baimaa) · too_short, low_script_token_share
 - [src_or_koraput_labour_office_p0008](https://koraput.odisha.gov.in/departments/sarama-o-karamacaarai-raajaya-baimaa) · low_script_token_share
 - [src_wave1_official_19_p0004](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/may/doc202558551701.pdf#page=4) · too_many_long_tokens
+- [src_pmmvy_p0004](https://wcd.gov.in/offerings/pradhan-mantri-matru-vandana-yojana#documet) · too_short
+- [src_pmmvy_p0005](https://wcd.gov.in/offerings/pradhan-mantri-matru-vandana-yojana#question_0) · too_short
+- [src_pmmvy_p0008](https://wcd.gov.in/offerings/pradhan-mantri-matru-vandana-yojana#benefit) · too_short
+- [src_women_child_pib_overview_p0001](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=157054&id=157054&lang=1&reg=3) · too_short
+- [src_women_child_pib_overview_p0002](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=157054&id=157054&lang=1&reg=3) · too_short
+- [src_nsp_p0001](https://scholarships.gov.in/Students) · too_short
+- [src_nsp_p0006](https://scholarships.gov.in/Students) · too_short
+- [src_nsp_p0007](https://scholarships.gov.in/Students) · too_short
+- [src_nsp_p0009](https://scholarships.gov.in/Students) · too_short
+- [src_nsp_scholarships_current_p0001](https://scholarships.gov.in/All-Scholarships) · too_short
+- [src_nsp_scholarships_current_p0004](https://scholarships.gov.in/All-Scholarships) · too_short
+- [src_nsp_scholarships_current_p0010](https://scholarships.gov.in/All-Scholarships) · too_short
+- [src_nsp_scholarships_current_p0011](https://scholarships.gov.in/All-Scholarships) · too_short
+- [src_nsp_scholarships_current_p0012](https://scholarships.gov.in/All-Scholarships) · too_short
+- [src_nsp_scholarships_current_p0017](https://scholarships.gov.in/All-Scholarships) · too_short
+- [src_nsp_scholarships_current_p0019](https://scholarships.gov.in/All-Scholarships) · too_short
+- [src_nsp_scholarships_current_p0020](https://scholarships.gov.in/All-Scholarships) · too_short
+- [src_nsp_scholarships_current_p0021](https://scholarships.gov.in/All-Scholarships) · too_short
+- [src_nsp_scholarships_current_p0022](https://scholarships.gov.in/All-Scholarships) · too_short
+- [src_nsp_scholarships_current_p0026](https://scholarships.gov.in/All-Scholarships) · too_short
+- [src_nsp_scholarships_current_p0027](https://scholarships.gov.in/All-Scholarships) · too_short
+- [src_nsp_scholarships_current_p0028](https://scholarships.gov.in/All-Scholarships) · too_short
+- [src_nsp_scholarships_current_p0032](https://scholarships.gov.in/All-Scholarships) · too_short
+- [src_vb_g_ram_g_p0001](https://www.pib.gov.in/FaqDetails.aspx?ModuleId=4&NoteId=158511&lang=1&reg=48) · too_short
+- [src_pmkvy_p0001](https://www.msde.gov.in/static/uploads/2025/09/20d9aac4ce972a765e83f28682536ee0.pdf#page=1) · too_short
+- [src_pmkvy_p0002](https://www.msde.gov.in/static/uploads/2025/09/20d9aac4ce972a765e83f28682536ee0.pdf#page=2) · low_letter_density, too_many_long_tokens
+- [src_pmkvy_p0003](https://www.msde.gov.in/static/uploads/2025/09/20d9aac4ce972a765e83f28682536ee0.pdf#page=3) · low_letter_density, too_many_long_tokens
+- [src_pmkvy_p0006](https://www.msde.gov.in/static/uploads/2025/09/20d9aac4ce972a765e83f28682536ee0.pdf#page=6) · too_short
+- [src_pmkvy_p0011](https://www.msde.gov.in/static/uploads/2025/09/20d9aac4ce972a765e83f28682536ee0.pdf#page=11) · too_short
+- [src_pmkvy_p0014](https://www.msde.gov.in/static/uploads/2025/09/20d9aac4ce972a765e83f28682536ee0.pdf#page=14) · too_short
+- [src_pmkvy_p0018](https://www.msde.gov.in/static/uploads/2025/09/20d9aac4ce972a765e83f28682536ee0.pdf#page=18) · too_short
+- [src_pmkvy_p0023](https://www.msde.gov.in/static/uploads/2025/09/20d9aac4ce972a765e83f28682536ee0.pdf#page=23) · too_short
+- [src_pmkvy_p0032](https://www.msde.gov.in/static/uploads/2025/09/20d9aac4ce972a765e83f28682536ee0.pdf#page=32) · too_short
+- [src_pmkvy_p0035](https://www.msde.gov.in/static/uploads/2025/09/20d9aac4ce972a765e83f28682536ee0.pdf#page=35) · too_short
+- [src_pmkvy_p0039](https://www.msde.gov.in/static/uploads/2025/09/20d9aac4ce972a765e83f28682536ee0.pdf#page=39) · too_short
+- [src_pmkvy_p0044](https://www.msde.gov.in/static/uploads/2025/09/20d9aac4ce972a765e83f28682536ee0.pdf#page=44) · too_short
+- [src_pmkvy_p0047](https://www.msde.gov.in/static/uploads/2025/09/20d9aac4ce972a765e83f28682536ee0.pdf#page=47) · too_short
+- [src_pmkvy_p0054](https://www.msde.gov.in/static/uploads/2025/09/20d9aac4ce972a765e83f28682536ee0.pdf#page=54) · too_short
+- [src_pmkvy_p0056](https://www.msde.gov.in/static/uploads/2025/09/20d9aac4ce972a765e83f28682536ee0.pdf#page=56) · too_short, low_script_token_share
+- [src_pmkvy_p0068](https://www.msde.gov.in/static/uploads/2025/09/20d9aac4ce972a765e83f28682536ee0.pdf#page=68) · too_short
+- [src_ncs_p0001](https://ncs.gov.in/) · too_short
+- [src_ncs_p0009](https://ncs.gov.in/) · too_short
+- [src_ncs_p0010](https://ncs.gov.in/) · too_short
+- [src_ncs_p0011](https://ncs.gov.in/) · too_short, low_letter_density, low_script_token_share
+- [src_ncs_p0012](https://ncs.gov.in/) · too_short
+- [src_ncs_p0013](https://ncs.gov.in/) · too_short
+- [src_ncs_p0014](https://ncs.gov.in/) · too_short
+- [src_ncs_p0015](https://ncs.gov.in/) · too_short
+- [src_ncs_p0016](https://ncs.gov.in/) · too_short
+- [src_mudra_p0001](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=4&NoteId=158727&lang=1&reg=3) · too_short
+- [src_mudra_p0002](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=4&NoteId=158727&lang=1&reg=3) · too_short
+- [src_pm_vishwakarma_p0001](https://www.dcmsme.gov.in/PMV-Ebook/PMV.pdf#page=1) · too_short
+- [src_pm_vishwakarma_p0004](https://www.dcmsme.gov.in/PMV-Ebook/PMV.pdf#page=4) · low_letter_density, low_script_token_share
+- [src_pmuy_p0001](https://pmuy.gov.in/faq.html) · too_short
+- [src_pmuy_p0037](https://pmuy.gov.in/faq.html) · too_short
+- [src_pmuy_p0041](https://pmuy.gov.in/faq.html) · too_short
+- [src_pmuy_p0042](https://pmuy.gov.in/faq.html) · too_short
+- [src_pmuy_p0044](https://pmuy.gov.in/faq.html) · too_short
+- [src_pmuy_p0045](https://pmuy.gov.in/faq.html) · too_short
+- [src_pmuy_p0046](https://pmuy.gov.in/faq.html) · too_short
+- [src_pmuy_p0048](https://pmuy.gov.in/faq.html) · too_short
+- [src_pmuy_p0049](https://pmuy.gov.in/faq.html) · too_short
+- [src_pmuy_p0051](https://pmuy.gov.in/faq.html) · too_short
+- [src_pm_surya_ghar_p0007](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/mar/doc2025313520001.pdf#page=7) · low_script_token_share, too_many_long_tokens
+- [src_sbm_g_p0038](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc202611750301.pdf#page=38) · too_short
+- [src_sbm_g_p0042](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc202611750301.pdf#page=42) · too_short
+- [src_jal_jeevan_mission_p0001](https://jaljeevanmission.gov.in/node/1445) · too_short
+- [src_ujjwala_2026_pib_p0001](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294378&lang=1&reg=3#Titleh2) · low_letter_density, low_script_token_share
+- [src_jjm_hindi_rules_p0001](https://jaljeevanmission.gov.in/node/1448) · too_short, low_script_token_share
+- [src_solar_2026_factsheet_p0006](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10462_20261113_13064301.pdf#page=6) · too_many_long_tokens
+- [src_solar_2026_factsheet_p0007](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10462_20261113_13064301.pdf#page=7) · low_script_token_share, too_many_long_tokens
+- [src_jjm_hindi_rules_9ddb614a2c_p0001](https://jaljeevanmission.gov.in/sites/default/files/guideline/JJM-Guideline-Hindi.pdf#page=1) · No source extraction passed the Indic quality gate
+- [src_jjm_hindi_rules_9ddb614a2c_p0004](https://jaljeevanmission.gov.in/sites/default/files/guideline/JJM-Guideline-Hindi.pdf#page=4) · No source extraction passed the Indic quality gate
+- [src_jjm_hindi_rules_9ddb614a2c_p0017](https://jaljeevanmission.gov.in/sites/default/files/guideline/JJM-Guideline-Hindi.pdf#page=17) · No source extraction passed the Indic quality gate
+- [src_jjm_hindi_rules_9ddb614a2c_p0021](https://jaljeevanmission.gov.in/sites/default/files/guideline/JJM-Guideline-Hindi.pdf#page=21) · No source extraction passed the Indic quality gate
+- [src_jjm_hindi_rules_9ddb614a2c_p0022](https://jaljeevanmission.gov.in/sites/default/files/guideline/JJM-Guideline-Hindi.pdf#page=22) · No source extraction passed the Indic quality gate
+- [src_jjm_hindi_rules_9ddb614a2c_p0032](https://jaljeevanmission.gov.in/sites/default/files/guideline/JJM-Guideline-Hindi.pdf#page=32) · No source extraction passed the Indic quality gate
+- [src_jjm_hindi_rules_9ddb614a2c_p0033](https://jaljeevanmission.gov.in/sites/default/files/guideline/JJM-Guideline-Hindi.pdf#page=33) · No source extraction passed the Indic quality gate
+- [src_jjm_hindi_rules_9ddb614a2c_p0047](https://jaljeevanmission.gov.in/sites/default/files/guideline/JJM-Guideline-Hindi.pdf#page=47) · No source extraction passed the Indic quality gate
+- [src_jjm_hindi_rules_9ddb614a2c_p0117](https://jaljeevanmission.gov.in/sites/default/files/guideline/JJM-Guideline-Hindi.pdf#page=117) · No source extraction passed the Indic quality gate
+- [src_jjm_hindi_rules_9ddb614a2c_p0149](https://jaljeevanmission.gov.in/sites/default/files/guideline/JJM-Guideline-Hindi.pdf#page=149) · No source extraction passed the Indic quality gate
+- [src_jjm_hindi_rules_9ddb614a2c_p0195](https://jaljeevanmission.gov.in/sites/default/files/guideline/JJM-Guideline-Hindi.pdf#page=195) · No source extraction passed the Indic quality gate
+- [src_jjm_hindi_rules_9ddb614a2c_p0196](https://jaljeevanmission.gov.in/sites/default/files/guideline/JJM-Guideline-Hindi.pdf#page=196) · No source extraction passed the Indic quality gate
+- [src_jjm_hindi_rules_9ddb614a2c_p0197](https://jaljeevanmission.gov.in/sites/default/files/guideline/JJM-Guideline-Hindi.pdf#page=197) · No source extraction passed the Indic quality gate
+- [src_jjm_hindi_rules_9ddb614a2c_p0198](https://jaljeevanmission.gov.in/sites/default/files/guideline/JJM-Guideline-Hindi.pdf#page=198) · No source extraction passed the Indic quality gate
+- [src_jjm_hindi_rules_9ddb614a2c_p0199](https://jaljeevanmission.gov.in/sites/default/files/guideline/JJM-Guideline-Hindi.pdf#page=199) · No source extraction passed the Indic quality gate
+- [src_jjm_hindi_rules_9ddb614a2c_p0200](https://jaljeevanmission.gov.in/sites/default/files/guideline/JJM-Guideline-Hindi.pdf#page=200) · low_script_token_share
 
 ## Baseline retrieval before the repair
 

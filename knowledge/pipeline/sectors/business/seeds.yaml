@@ -1,0 +1,152 @@
+[
+  {
+    "id": "src_pm_svanidhi",
+    "domain": "business",
+    "schemes": [
+      "pm_svanidhi"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2338250&lang=1&reg=3",
+    "title": "PM SVANidhi street vendor credit",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "www.pib.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_pmegp",
+    "domain": "business",
+    "schemes": [
+      "pmegp"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.common-pmegp.msme.gov.in/Home/FAQ",
+    "title": "Prime Minister Employment Generation Programme",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "www.common-pmegp.msme.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_mudra",
+    "domain": "business",
+    "schemes": [
+      "mudra"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=4&NoteId=158727&lang=1&reg=3",
+    "title": "Pradhan Mantri Mudra Yojana",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "www.pib.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_stand_up_india",
+    "domain": "business",
+    "schemes": [
+      "stand_up_india"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/apr/doc202544534501.pdf",
+    "title": "Stand-Up India enterprise loans",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "static.pib.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_pm_vishwakarma",
+    "domain": "business",
+    "schemes": [
+      "pm_vishwakarma"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.dcmsme.gov.in/PMV-Ebook/PMV.pdf",
+    "title": "PM Vishwakarma artisan support",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "www.dcmsme.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_or_mission_shakti_loan",
+    "domain": "business",
+    "schemes": [
+      "or_mission_shakti_loan"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://missionshakti.odisha.gov.in/en/programme/mission-shakti-loan-state-interest-subvention",
+    "title": "Odisha Mission Shakti Loan",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "state",
+    "state": "IN-OR",
+    "publisher": "missionshakti.odisha.gov.in",
+    "pdf": false
+  },
+  {
+    "domain": "business",
+    "schemes": [
+      "pm_vishwakarma"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "www.pib.gov.in",
+    "id": "src_vishwakarma_features",
+    "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1959098&lang=2&reg=48",
+    "title": "PIB PM Vishwakarma guidelines and scope",
+    "pdf": false
+  },
+  {
+    "domain": "business",
+    "schemes": [
+      "pm_svanidhi"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "www.mohua.gov.in",
+    "id": "src_svanidhi_guidelines",
+    "url": "https://www.mohua.gov.in/documents/guidelines/guidelines-pradhan-mantri-street-vendor-atmanirbhar-nidhi-pm-svanidhi-scheme-UTM0EDNtQWa",
+    "title": "Housing and Urban Affairs street vendor programme guidelines",
+    "pdf": false
+  }
+]

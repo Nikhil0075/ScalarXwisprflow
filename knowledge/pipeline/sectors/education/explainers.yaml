@@ -1,0 +1,155 @@
+[
+  {
+    "scheme": "nsp",
+    "sources": [
+      "src_nsp"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "National Scholarship Portal",
+      "राष्ट्रीय छात्रवृत्ति पोर्टल",
+      "ଜାତୀୟ ଛାତ୍ରବୃତ୍ତି ପୋର୍ଟାଲ୍"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "pm_yasasvi",
+    "sources": [
+      "src_pm_yasasvi"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "PM YASASVI scholarships",
+      "पीएम यशस्वी छात्रवृत्ति",
+      "ପିଏମ ଯଶସ୍ୱୀ ଛାତ୍ରବୃତ୍ତି"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "sc_pre_matric",
+    "sources": [
+      "src_sc_pre_matric"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "SC Pre-Matric Scholarship",
+      "अनुसूचित जाति प्री मैट्रिक छात्रवृत्ति",
+      "ଅନୁସୂଚିତ ଜାତି ପ୍ରାକ୍-ମାଟ୍ରିକ ଛାତ୍ରବୃତ୍ତି"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "sc_post_matric",
+    "sources": [
+      "src_sc_post_matric"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "SC Post-Matric Scholarship",
+      "अनुसूचित जाति पोस्ट मैट्रिक छात्रवृत्ति",
+      "ଅନୁସୂଚିତ ଜାତି ପୋଷ୍ଟ-ମାଟ୍ରିକ ଛାତ୍ରବୃତ୍ତି"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "pm_poshan",
+    "sources": [
+      "src_pm_poshan"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "School meals for eligible children under the programme.",
+      "योजना के तहत पात्र बच्चों के लिए स्कूल में भोजन।",
+      "ଯୋଜନା ଅଧୀନରେ ଯୋଗ୍ୟ ପିଲାଙ୍କ ପାଇଁ ସ୍କୁଲରେ ଭୋଜନ।"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "pm_usp_csss",
+    "sources": [
+      "src_pm_usp_csss"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "PM-USP College Scholarship",
+      "पीएम-यूएसपी कॉलेज छात्रवृत्ति",
+      "ପିଏମ-ୟୁଏସପି କଲେଜ ଛାତ୍ରବୃତ୍ତି"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "nmms",
+    "sources": [
+      "src_nmms"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "National Means-cum-Merit Scholarship",
+      "राष्ट्रीय साधन सह मेधा छात्रवृत्ति",
+      "ଜାତୀୟ ଆର୍ଥିକ ସ୍ଥିତି ଓ ମେଧା ଛାତ୍ରବୃତ୍ତି"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "or_state_scholarships",
+    "sources": [
+      "src_or_state_scholarships"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Odisha State Scholarship Portal",
+      "ओडिशा राज्य छात्रवृत्ति पोर्टल",
+      "ଓଡ଼ିଶା ରାଜ୍ୟ ଛାତ୍ରବୃତ୍ତି ପୋର୍ଟାଲ୍"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "or_laptop_dbt",
+    "sources": [
+      "src_or_laptop_dbt"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Odisha laptop assistance for students",
+      "ओडिशा छात्र लैपटॉप सहायता",
+      "ଓଡ଼ିଶା ଛାତ୍ରଛାତ୍ରୀ ଲାପଟପ୍ ସହାୟତା"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  }
+]

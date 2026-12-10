@@ -192,6 +192,8 @@ def build_chunks(seed, source, pages, disabilities, duplicate_check):
             if count < MIN:
                 row["length_exception"] = "page or section boundary"
             if not legacy:
+                if page.get("extraction_method") in OCR_REPAIRS and NUMERIC_CLAIM.search(text):
+                    continue
                 if not usable({**row, "extraction_method": page.get("extraction_method")}) or not duplicate_check.accept(text, {
                     k: row[k] for k in ("domain", "chunk_id", "source_id", "page_id", "url")
                 }):
