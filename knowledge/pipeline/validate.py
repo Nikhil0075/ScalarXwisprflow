@@ -1,11 +1,13 @@
 from __future__ import annotations
 
+import json
+
 from collections import Counter
 from urllib.parse import urlsplit
 
 from .chunk import DuplicateCheck
 from .clean import AADHAAR, PHONE, language
-from .common import AG_CATEGORIES, AG_FIELDS, AG_P0, AG_STAGES, CATEGORIES, FIELDS, MB, P0, ROOT, STAGES, official, sha, write
+from .common import AG_CATEGORIES, AG_FIELDS, AG_P0, AG_STAGES, CATEGORIES, FIELDS, MB, P0, ROOT, STAGES, official, sector_ids, sha, write
 from .quality import usable
 
 
@@ -52,7 +54,7 @@ def validate(sources, pages, chunks, terms, schemes, documents, offices, disabil
     ))
     bad_lengths, duplicates, bad_languages = [], [], []
     short = 0
-    repeat = {d: DuplicateCheck() for d in ("disability", "agriculture")}
+    repeat = {d: DuplicateCheck() for d in sector_ids()}
     for ch in chunks:
         n = len(ch["text"].split())
         level = ch["level"]
@@ -121,7 +123,7 @@ def validate(sources, pages, chunks, terms, schemes, documents, offices, disabil
     odia_total = sum(ch["domain"] == "disability" and ch["lang"] == "or" for ch in quality)
     add("Disability Hindi coverage target", hindi_total >= 400, f"{hindi_total} usable chunks")
     add("Disability Odia coverage target", odia_total >= 80, f"{odia_total} usable chunks")
-    add("Requested record domains", all(r.get("domain") in {"disability", "agriculture"} for r in
+    add("Requested record domains", all(r.get("domain") in set(sector_ids()) for r in
         [*sources.values(), *pages, *chunks, *terms, *schemes, *documents, *offices, *questions]))
     questions = [q for q in questions if q["domain"] == "disability"]
     terms = [t for t in terms if t["domain"] == "disability"]
@@ -148,6 +150,10 @@ def save(checks, payload_size):
     values.append(("Unpacked package size recorded", payload_size > 0, f"{payload_size / MB:.2f} MB"))
     values.append(("Unpacked package reaches 100 MB target", payload_size >= 100 * MB, "Coverage target, no filler files"))
     passed = all(status for _, status, _ in values)
+    # Machine-readable copy for the data platform's run log (ops.quality_checks).
+    write("reports/validation.json", json.dumps(
+        [{"check": label, "passed": bool(status), "detail": str(details)} for label, status, details in values],
+        ensure_ascii=False, indent=1))
     body = "\n".join(f"| {'PASS' if status else 'GAP'} | {label} | {details} |" for label, status, details in values)
     write("reports/validation.md", f"# Build validation\n\n**{'Corpus checks passed' if passed else 'Coverage gaps remain'}**\n\n| Status | Check | Detail |\n| --- | --- | --- |\n{body}\n")
     return passed

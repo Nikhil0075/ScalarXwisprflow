@@ -9,7 +9,7 @@
  * Nothing is stored: each request is one ephemeral run over the session the phone sends.
  */
 import "server-only";
-import { FunctionTool, InMemoryRunner, LlmAgent, isFinalResponse } from "@google/adk";
+import { FunctionTool, Gemini, InMemoryRunner, LlmAgent, isFinalResponse } from "@google/adk";
 import { z } from "zod";
 import { headline, OUTCOME_STYLE, summarize as summarizeTemplate } from "../core/explain";
 import { loc } from "../core/i18n";
@@ -22,9 +22,20 @@ import { parseLand } from "../core/farm";
 import { sectorOf } from "../core/sectors";
 import { checkClaims, isClean, UNSURE } from "../safety/claims";
 import { relationForPrompt } from "../core/relation";
+import { ensureCredentials, gcpProject, geminiVertexLocation, vertexGeminiEnabled } from "../gcp.server";
+import { searchVertexRag, vertexRagEnabled } from "../knowledge/vertex-rag.server";
 
-export const agentKey = () => process.env.GEMINI_API_KEY?.trim() || process.env.GOOGLE_GENAI_API_KEY?.trim() || process.env.GOOGLE_API_KEY?.trim() || null;
+const apiKey = () => process.env.GEMINI_API_KEY?.trim() || process.env.GOOGLE_GENAI_API_KEY?.trim() || process.env.GOOGLE_API_KEY?.trim() || null;
+/** Truthy when the agent can run: Gemini on Vertex AI (GCP project) or a Gemini API key. */
+export const agentKey = () => (vertexGeminiEnabled() ? "vertex" : apiKey());
 export const agentModel = () => process.env.GEMINI_MODEL?.trim() || "gemini-3.5-flash-lite";
+
+/** Gemini through Vertex AI when a GCP project is set (paid from the project's credits), else the API key. */
+function agentLlm(model = agentModel()): string | Gemini {
+  if (!vertexGeminiEnabled()) return model;
+  ensureCredentials();
+  return new Gemini({ model, vertexai: true, project: gcpProject()!, location: geminiVertexLocation() });
+}
 
 /**
  * Journeys that never go to the Gemini agent (deterministic rules + templates only).
@@ -102,7 +113,16 @@ function nextQuestionText(s: Session): string {
  * @param askedConfirm the read-back the person was actually asked BEFORE this turn (if any).
  *   Only that one may be confirmed — a number the parser caught this turn must be read back first.
  */
-type TurnState = { session: Session; sources: Hit[]; changed: boolean; used: string[]; phrased?: { field: FieldId; question: string }; ruleLines: string[] };
+type TurnState = {
+  session: Session;
+  sources: Hit[];
+  changed: boolean;
+  used: string[];
+  phrased?: { field: FieldId; question: string };
+  ruleLines: string[];
+  /** Vertex RAG search on the person's own words, started with the turn so it runs while Gemini thinks. */
+  prefetch?: Promise<Hit[]>;
+};
 
 const SCRIPT: Record<Lang, RegExp> = { hi: /[\u0900-\u097F]/, or: /[\u0B00-\u0B7F]/, en: /^[^\u0900-\u097F\u0B00-\u0B7F]*$/ };
 
@@ -194,11 +214,26 @@ function makeTools(state: TurnState, askedConfirm: FieldId | null) {
       query: z.string().describe("The question in the person's own words or keywords"),
       scheme: z.enum(["udid", "adip", "pension", "pre_matric", "post_matric", "pm_kisan", "od_cm_kisan", "pmfby", "kcc", "pm_kmy"]).optional(),
     }),
-    execute: ({ query, scheme }) => {
+    execute: async ({ query, scheme }) => {
       state.used.push("search_knowledge");
       // Search the sector this conversation is about; before a need is known, both.
       const domain = sectorOf(state.session.needs);
-      const hits = searchKnowledge(query, { lang: lang(), scheme, k: 3, domain });
+      // Built-in search (hand-written answers per scheme + official passages) is always used; with
+      // Vertex AI RAG Engine set up, its passages from the full official documents are mixed in.
+      // Any Vertex failure or timeout just leaves the built-in results.
+      const local = searchKnowledge(query, { lang: lang(), scheme, k: 3, domain });
+      let hits: Hit[] = local;
+      if (vertexRagEnabled()) {
+        // Usually already finished: it was started on the person's words when the turn began.
+        const remote = await (state.prefetch ?? searchVertexRag(query, { domain, k: 3 })).catch((e) => {
+          console.error(`[rag] vertex failed, using built-in search: ${e instanceof Error ? e.message.slice(0, 160) : e}`);
+          return [] as Hit[];
+        });
+        if (remote.length) {
+          state.used.push("rag:vertex");
+          hits = mergeHits(local, remote, 4);
+        }
+      }
       for (const h of hits) if (!state.sources.some((x) => x.id === h.id)) state.sources.push(h);
       return hits.length ? { results: hits.map((h) => ({ text: h.text, source: h.source_url })) } : { results: [], note: "nothing found" };
     },
@@ -243,6 +278,16 @@ function makeTools(state: TurnState, askedConfirm: FieldId | null) {
   return [setFacts, answerConfirmation, search, eligibility, phrase];
 }
 
+/** Best of each search in turn (built-in first: its hand-written answers are the most direct), no repeats. */
+export function mergeHits(local: Hit[], remote: Hit[], k: number): Hit[] {
+  const out: Hit[] = [];
+  const key = (h: Hit) => h.text.replace(/\s+/g, " ").slice(0, 80);
+  const seen = new Set<string>();
+  for (let i = 0; out.length < k && (i < local.length || i < remote.length); i++)
+    for (const h of [local[i], remote[i]]) if (h && out.length < k && !seen.has(key(h))) (seen.add(key(h)), out.push(h));
+  return out;
+}
+
 function withTimeout<T>(p: Promise<T>, ms: number): Promise<T> {
   return new Promise((resolve, reject) => {
     const t = setTimeout(() => reject(new Error("agent_timeout")), ms);
@@ -258,13 +303,17 @@ export async function runAgentTurn(input: { session: Session; text: string; hist
   const askedConfirm = before.kind === "confirm" ? before.field : null;
   const det = applyInput(input.session, { type: "text", text: input.text });
   const state: TurnState = { session: det.session, sources: [], changed: false, used: [], ruleLines: [] };
+  if (vertexRagEnabled() && input.text.trim().length > 8) {
+    state.prefetch = searchVertexRag(input.text, { domain: sectorOf(det.session.needs), k: 3 });
+    state.prefetch.catch(() => {}); // unused when no search happens; errors are handled where it is awaited
+  }
   const wasDone = nextStep(input.session).kind === "done";
   const lang = state.session.lang;
   const model = agentModel();
 
   const agent = new LlmAgent({
     name: "sahayak",
-    model,
+    model: agentLlm(model),
     instruction: INSTRUCTION,
     tools: makeTools(state, askedConfirm),
     generateContentConfig: { temperature: 0.3, maxOutputTokens: 400 },
@@ -388,7 +437,7 @@ export async function summarizeForSpeech(session: Session, conversation: string[
     results: sum.results.map((r) => ({ scheme: loc(r.scheme, "name", L), outcome: OUTCOME_STYLE[r.outcome][L === "or" ? "or" : L === "hi" ? "hi" : "en"], detail: headline(r, L).full })),
     papers: sum.documents.map((d) => (L === "hi" ? d.info.hi : L === "or" ? d.info.or ?? d.info.en : d.info.en)),
   };
-  const agent = new LlmAgent({ name: "sahayak_summary", model: agentModel(), instruction: SUMMARY_INSTRUCTION, generateContentConfig: { temperature: 0.4, maxOutputTokens: 300 } });
+  const agent = new LlmAgent({ name: "sahayak_summary", model: agentLlm(), instruction: SUMMARY_INSTRUCTION, generateContentConfig: { temperature: 0.4, maxOutputTokens: 300 } });
   const runner = new InMemoryRunner({ agent, appName: "sahayak_setu_summary" });
   let text = "";
   const run = async () => {

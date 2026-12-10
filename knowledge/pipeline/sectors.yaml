@@ -1,0 +1,15 @@
+# Sector registry. Every sector gets its own bronze/silver/gold partitions, its own Vertex AI
+# RAG store and its own glossary category. To add a sector:
+#   1. add an entry here with a seeds file (same format as agriculture_seeds.yaml; each seed
+#      needs id, url, title, publisher, jurisdiction, doc_type, priority, schemes, categories);
+#   2. the next platform run fetches, builds and publishes it — no code changes.
+# schedule: how often the platform re-checks the sector's official sources for changes.
+sectors:
+  - id: disability
+    name: Disability
+    description: Rights, certificates, assistive devices, pensions and scholarships for persons with disabilities.
+    schedule: daily
+  - id: agriculture
+    name: Farmers and agriculture
+    description: Income support, crop insurance, credit, soil health and market schemes for farmers.
+    schedule: daily

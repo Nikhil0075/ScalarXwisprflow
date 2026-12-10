@@ -1,0 +1,8 @@
+# Upload only what the job image needs; caches come from gs://<project>-sahayak-lake/workspace at run time.
+.gcloudignore
+raw/
+.build/
+out/
+manual_inbox/
+**/__pycache__/
+.pytest_cache/

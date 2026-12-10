@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import argparse
+import os
 import re
 import threading
 import time
@@ -14,7 +15,7 @@ from lxml import html
 
 from . import manual
 
-from .common import BUILD, MB, RAW, json_file, load_yaml, now, official, plain, read_json, sha
+from .common import BUILD, MB, RAW, json_file, load_yaml, now, official, plain, read_json, sectors, sha
 
 USER_AGENT = "SahayakSetuKB/0.1 (research; contact via repo)"
 ROBOT_TOKEN = "sahayaksetukb"
@@ -195,7 +196,18 @@ class Fetcher:
                         pass
             self.robots[origin] = rules
 
-    def cached(self, url, limit=MAX_FILE):
+    def refreshes(self, seed):
+        """Scheduled runs can re-check only some priority tiers (SAHAYAK_REFRESH_PRIORITIES=P0,P1)
+        and sectors (SAHAYAK_REFRESH_SECTORS=agriculture); the rest come from the cache."""
+        if not self.refresh:
+            return False
+        tiers = {t.strip().upper() for t in os.environ.get("SAHAYAK_REFRESH_PRIORITIES", "").split(",") if t.strip()}
+        wanted = {t.strip() for t in os.environ.get("SAHAYAK_REFRESH_SECTORS", "").split(",") if t.strip()}
+        return (not tiers or str(seed.get("priority", "")).upper() in tiers) and (
+            not wanted or seed.get("domain", "disability") in wanted)
+
+    def cached(self, url, limit=MAX_FILE, refresh=None):
+        refresh = self.refresh if refresh is None else refresh
         key = sha(url.encode())
         meta_path = self.blobs / (key + ".json")
         blob_path = self.blobs / (key + ".bin")
@@ -215,7 +227,7 @@ class Fetcher:
             if previous and previous["sha256"] == receipt["sha256"] and previous.get("fetched_via") == "manual":
                 return previous, payload
             return receipt, payload
-        if self.offline or not self.refresh:
+        if self.offline or not refresh:
             if available:
                 data = blob_path.read_bytes()
                 if sha(data) == previous["sha256"]:
@@ -226,7 +238,7 @@ class Fetcher:
         elif available and not any((previous.get("etag"), previous.get("last_modified"))):
             return {**previous, "refresh_note": "cached copy retained; server gave no conditional validators"}, blob_path.read_bytes()
         headers = {}
-        if available and self.refresh:
+        if available and refresh:
             if previous.get("etag"):
                 headers["If-None-Match"] = previous["etag"]
             if previous.get("last_modified"):
@@ -312,13 +324,13 @@ def select_links(tree, url, pattern, limit):
 def fetch_one(fetcher, seed):
     try:
         excerpt = RAW / "evidence" / (seed["id"] + ".json")
-        if (seed.get("page_allowlist") or seed.get("office_directory")) and excerpt.is_file() and not fetcher.refresh:
+        if (seed.get("page_allowlist") or seed.get("office_directory")) and excerpt.is_file() and not fetcher.refreshes(seed):
             cached = read_json(excerpt)
             if cached.get("page_allowlist") == seed.get("page_allowlist"):
                 return seed, {**cached["fetch"], "excerpt_format": cached.get("format", "pdf_excerpt")}, excerpt.read_bytes(), True, None
         if SKIP.search(f"{seed['title']} {seed['url']}"):
             raise FetchError("excluded by privacy intake rule")
-        meta, data = fetcher.cached(seed["url"])
+        meta, data = fetcher.cached(seed["url"], refresh=fetcher.refreshes(seed))
         if len(data) < 120:
             raise FetchError("empty response")
         pdf = b"%PDF-" in data[:1024]
@@ -334,6 +346,11 @@ def fetch_one(fetcher, seed):
 
 
 def seeds():
+    # Sectors added through the registry bring their own seed file (sectors.yaml → seeds:).
+    for sector in sectors():
+        if sector.get("seeds"):
+            for seed in load_yaml(sector["seeds"]):
+                yield {"domain": sector["id"], **seed}
     yield from load_yaml("agriculture_seeds.yaml")
     yield from load_yaml("agriculture_additional.yaml")
     yield from load_yaml("repair_seeds.yaml")

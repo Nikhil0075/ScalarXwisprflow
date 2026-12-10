@@ -14,7 +14,7 @@ from pipeline.quality import OCR_REPAIRS, usable
 from pipeline.repair_report import report as report_repairs
 from pipeline.chunk import NUMERIC_CLAIM, DuplicateCheck, build_chunks
 from pipeline.clean import AADHAAR, PHONE, clean_text, language, remove_contacts
-from pipeline.common import BUILD, MB, RAW, ROOT, cite, json_file, jsonl, load_yaml, read_jsonl, sha, write
+from pipeline.common import BUILD, MB, RAW, ROOT, cite, json_file, jsonl, load_yaml, read_jsonl, sector_ids, sha, write
 from pipeline.eval_set import questions
 from pipeline.extract import ExtractionError, extract
 from pipeline.fetch import Fetcher, collect
@@ -234,7 +234,7 @@ def run(args):
     disability_sources = {sid: src for sid, src in sources.items() if src["domain"] == "disability"}
     disability_pages = [p for p in pages if p["domain"] == "disability"]
     disabilities = glossary.taxonomy(disability_sources, disability_pages)
-    duplicate_by_domain = {domain: DuplicateCheck() for domain in ("disability", "agriculture")}
+    duplicate_by_domain = {domain: DuplicateCheck() for domain in sector_ids()}
     duplicates = duplicate_by_domain["disability"]
     chunks = []
     page_by_id = {p["page_id"]: p for p in pages}

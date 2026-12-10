@@ -9,9 +9,9 @@ const nextConfig: NextConfig = {
   // Load ws as a normal Node package: bundling it breaks its optional native helper
   // ("b.unmask is not a function" on the first frame of /api/stt-live).
   serverExternalPackages: ["ws", "@vercel/functions"],
-  // The agent reads the corpus from disk at runtime; ship only these two files with its function.
+  // The agent reads the corpus (and, with Vertex RAG, the source list) from disk at runtime; ship only these files.
   outputFileTracingIncludes: {
-    "/api/agent": ["./knowledge/processed/chunks.jsonl", "./knowledge/glossary/terms.jsonl"],
+    "/api/agent": ["./knowledge/processed/chunks.jsonl", "./knowledge/glossary/terms.jsonl", "./knowledge/sources.jsonl"],
   },
 };
 

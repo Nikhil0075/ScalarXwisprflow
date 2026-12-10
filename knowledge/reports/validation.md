@@ -47,5 +47,5 @@
 | PASS | 120 questions, 30 per language, around 15 out of scope | 124 questions, 16 designed out of scope, 20 unanswerable in this build |
 | PASS | Answerable question references resolve |  |
 | PASS | Retrieval file below 40 MB |  |
-| PASS | Unpacked package size recorded | 278.93 MB |
+| PASS | Unpacked package size recorded | 278.94 MB |
 | PASS | Unpacked package reaches 100 MB target | Coverage target, no filler files |

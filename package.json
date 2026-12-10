@@ -16,11 +16,13 @@
     "odia:review": "node ./node_modules/jiti/lib/jiti-cli.mjs scripts/odia-review.ts",
     "odia:apply": "node ./node_modules/jiti/lib/jiti-cli.mjs scripts/odia-apply.ts",
     "live:check": "node --env-file=.env ./node_modules/jiti/lib/jiti-cli.mjs scripts/live-check.ts",
+    "rag:setup": "node --env-file=.env ./node_modules/jiti/lib/jiti-cli.mjs scripts/rag-setup.ts",
     "sample:qr": "node ./node_modules/jiti/lib/jiti-cli.mjs scripts/sample-qr.ts"
   },
   "dependencies": {
     "@google/adk": "^2.5.0",
     "@vercel/functions": "^3.12.0",
+    "google-auth-library": "^10.9.1",
     "jsqr": "^1.4.0",
     "next": "^15.5.0",
     "react": "^19.1.0",

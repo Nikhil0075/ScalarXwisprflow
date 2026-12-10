@@ -414,6 +414,30 @@ flowchart LR
 
 Each scheme is data: **rules, questions, papers and sources**. Disability and farming are the first two packs; pensions, health cover, housing or state schemes follow the same path without touching the voice, agent or UI code.
 
+### Data platform (Google Cloud, Mumbai)
+
+The knowledge the agent cites is run as a managed data platform ([knowledge/dataplatform](knowledge/dataplatform/README.md)).
+
+```mermaid
+flowchart LR
+    W["Official sites<br/>(gov.in PDFs, portals)"] --> B["Bronze<br/>Cloud Storage archive<br/>every version kept"]
+    B --> S["Silver<br/>BigQuery, full history<br/>(SCD2 + versioned text)"]
+    S --> G["Gold candidates"] --> Q{"Quality gates"}
+    Q -- pass --> GOLD["Gold<br/>served passages, schemes,<br/>glossary, freshness"]
+    Q -- fail --> KEEP["Last good gold keeps serving"]
+    GOLD --> RAG["Vertex AI RAG Engine<br/>one store per sector"]
+    GOLD --> CAT["Knowledge Catalog<br/>business glossary + lineage"]
+    GOLD --> DATA["/data page"]
+    SCH["Cloud Scheduler"] --> JOB["Cloud Run Jobs<br/>daily P0 · weekly all"] --> W
+```
+
+- **Fresh data:** the jobs re-check official sites using HTTP validators. Only changed documents flow on, and only changed search documents are re-embedded.
+- **History:** every version stays in bronze and silver.
+- **Quality gates:** each run checks for Aadhaar-like numbers, missing citations, large drops and site outages. If a gate fails, gold is not changed.
+- **New sectors:** add an entry to `knowledge/pipeline/sectors.yaml`.
+- **Glossary:** a multilingual glossary (English, Hindi, Hinglish, Odia) lives in Google Knowledge Catalog.
+- **Status page:** `/data` shows freshness, runs, gates and the glossary.
+
 ---
 
 ## Optional AI layers

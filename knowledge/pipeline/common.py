@@ -53,6 +53,15 @@ def load_yaml(name):
     return yaml.safe_load((INPUT / name).read_text(encoding="utf-8"))
 
 
+def sectors():
+    """The sector registry (pipeline/sectors.yaml): one entry per knowledge domain."""
+    return load_yaml("sectors.yaml")["sectors"]
+
+
+def sector_ids():
+    return tuple(s["id"] for s in sectors())
+
+
 def read_json(path, default=None):
     if not path.exists():
         return default

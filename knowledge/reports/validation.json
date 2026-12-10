@@ -1,0 +1,227 @@
+[
+ {
+  "check": "Official source hosts and provenance",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "check": "Original file SHA-256 and size",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "check": "Record citations resolve to source and hash",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "check": "Glossary, catalog, and disability cross-references",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "check": "Closed taxonomies, scheme and page IDs",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "check": "Chunk word limits and documented short clauses",
+  "passed": true,
+  "detail": "1,762 short page/section exceptions"
+ },
+ {
+  "check": "Duplicate and near-duplicate chunks",
+  "passed": true,
+  "detail": "0 duplicates"
+ },
+ {
+  "check": "Chunk script agrees with language",
+  "passed": true,
+  "detail": "0 mismatches"
+ },
+ {
+  "check": "Verbatim chunk, eligibility and conflict quotes",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "check": "Plain-language parent and translation flags",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "check": "Aadhaar-like identifiers or unapproved phone strings in extracted text",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "check": "Chunk usability gate and domain",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "check": "P0 depth · adip",
+  "passed": true,
+  "detail": "413 chunks, 25 sources, 65 Hindi, 4 Odia, levels L0, L1, L2, L3"
+ },
+ {
+  "check": "P0 Odia coverage · adip",
+  "passed": true,
+  "detail": "4 usable chunks"
+ },
+ {
+  "check": "P0 depth · kcc",
+  "passed": true,
+  "detail": "74 chunks, 7 sources, 14 Hindi, 1 Odia, levels L1, L2, L3"
+ },
+ {
+  "check": "P0 depth · pension",
+  "passed": true,
+  "detail": "209 chunks, 13 sources, 18 Hindi, 5 Odia, levels L0, L1, L2, L3"
+ },
+ {
+  "check": "P0 Odia coverage · pension",
+  "passed": true,
+  "detail": "5 usable chunks"
+ },
+ {
+  "check": "P0 depth · pm_kisan",
+  "passed": true,
+  "detail": "98 chunks, 14 sources, 60 Hindi, 6 Odia, levels L1, L2, L3"
+ },
+ {
+  "check": "P0 depth · pm_kmy",
+  "passed": true,
+  "detail": "111 chunks, 12 sources, 61 Hindi, 1 Odia, levels L1, L2, L3"
+ },
+ {
+  "check": "P0 depth · pmfby",
+  "passed": true,
+  "detail": "648 chunks, 10 sources, 24 Hindi, 1 Odia, levels L1, L2, L3"
+ },
+ {
+  "check": "P0 depth · post_matric",
+  "passed": true,
+  "detail": "369 chunks, 25 sources, 115 Hindi, 1 Odia, levels L1, L2, L3"
+ },
+ {
+  "check": "P0 Odia coverage · post_matric",
+  "passed": true,
+  "detail": "No official Odia text located in this build"
+ },
+ {
+  "check": "P0 depth · pre_matric",
+  "passed": true,
+  "detail": "356 chunks, 26 sources, 114 Hindi, 1 Odia, levels L1, L2, L3"
+ },
+ {
+  "check": "P0 Odia coverage · pre_matric",
+  "passed": true,
+  "detail": "No official Odia text located in this build"
+ },
+ {
+  "check": "P0 depth · udid",
+  "passed": true,
+  "detail": "566 chunks, 24 sources, 145 Hindi, 3 Odia, levels L0, L1, L2, L3"
+ },
+ {
+  "check": "P0 Odia coverage · udid",
+  "passed": true,
+  "detail": "No official Odia text located in this build"
+ },
+ {
+  "check": "Agriculture glossary depth",
+  "passed": true,
+  "detail": "362 source-linked concepts"
+ },
+ {
+  "check": "Agriculture question depth",
+  "passed": true,
+  "detail": "144 fixtures"
+ },
+ {
+  "check": "Agriculture catalog depth · soil_health_card",
+  "passed": true,
+  "detail": "51 chunks"
+ },
+ {
+  "check": "Agriculture catalog depth · pm_kusum",
+  "passed": true,
+  "detail": "136 chunks"
+ },
+ {
+  "check": "Agriculture catalog depth · smam",
+  "passed": true,
+  "detail": "117 chunks"
+ },
+ {
+  "check": "Agriculture catalog depth · pdmc",
+  "passed": true,
+  "detail": "95 chunks"
+ },
+ {
+  "check": "Agriculture catalog depth · pkvy",
+  "passed": true,
+  "detail": "14 chunks"
+ },
+ {
+  "check": "Agriculture catalog depth · pmmsy",
+  "passed": true,
+  "detail": "16 chunks"
+ },
+ {
+  "check": "Agriculture catalog depth · enam",
+  "passed": true,
+  "detail": "25 chunks"
+ },
+ {
+  "check": "Disability Hindi coverage target",
+  "passed": true,
+  "detail": "538 usable chunks"
+ },
+ {
+  "check": "Disability Odia coverage target",
+  "passed": false,
+  "detail": "20 usable chunks"
+ },
+ {
+  "check": "Requested record domains",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "check": "21 Schedule disability types",
+  "passed": true,
+  "detail": "21 verified labels"
+ },
+ {
+  "check": "300 glossary concepts with all four language labels",
+  "passed": true,
+  "detail": "544 glossary concepts"
+ },
+ {
+  "check": "120 questions, 30 per language, around 15 out of scope",
+  "passed": true,
+  "detail": "124 questions, 16 designed out of scope, 20 unanswerable in this build"
+ },
+ {
+  "check": "Answerable question references resolve",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "check": "Retrieval file below 40 MB",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "check": "Unpacked package size recorded",
+  "passed": true,
+  "detail": "278.94 MB"
+ },
+ {
+  "check": "Unpacked package reaches 100 MB target",
+  "passed": true,
+  "detail": "Coverage target, no filler files"
+ }
+]
