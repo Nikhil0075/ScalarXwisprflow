@@ -85,7 +85,8 @@
         "ଓଡ଼ିଶା ଅନ୍ତ୍ୟୋଦୟ ଗୃହ ଯୋଜନା"
       ],
       "sources": [
-        "src_or_antyodaya_gruha"
+        "src_or_antyodaya_gruha",
+        "src_or_antyodaya_department"
       ],
       "portal": "https://rh.odisha.gov.in/guidelines/Antyodaya_Gruha_Jojana_Guideline.pdf",
       "status": "active",
@@ -103,7 +104,8 @@
         "ଓଡ଼ିଶା ନିର୍ମାଣ ଶ୍ରମିକ ପକ୍କା ଘର"
       ],
       "sources": [
-        "src_or_nirman_pucca"
+        "src_or_nirman_pucca",
+        "src_or_nirman_guidelines"
       ],
       "portal": "https://rh.odisha.gov.in/aboutus.php",
       "status": "unverified",
@@ -112,6 +114,29 @@
       ],
       "life_events": [
         "housing_need"
+      ]
+    },
+    "jh_abua_awas": {
+      "name": [
+        "Jharkhand Abua Awas Yojana",
+        "झारखंड अबुआ आवास योजना",
+        "ଝାଡ଼ଖଣ୍ଡ ଆବୁଆ ଆବାସ ଯୋଜନା"
+      ],
+      "sources": [
+        "src_jh_abua_awas"
+      ],
+      "portal": "https://seraikela.nic.in/scheme/abua-aawash-yojna/",
+      "status": "unverified",
+      "audience": [
+        "bpl"
+      ],
+      "life_events": [
+        "housing_need"
+      ],
+      "summary": [
+        "Abua Awas helps eligible households in Jharkhand build a permanent home. Ask the panchayat Mukhiya or block office about applying.",
+        "अबुआ आवास झारखंड के पात्र परिवारों को पक्का घर बनाने में मदद देता है। आवेदन के लिए पंचायत के मुखिया या प्रखंड कार्यालय से पूछें।",
+        "ଆବୁଆ ଆବାସ ଝାଡ଼ଖଣ୍ଡର ଯୋଗ୍ୟ ପରିବାରଙ୍କୁ ପକ୍କା ଘର କରିବାରେ ସହାୟତା କରେ। ଆବେଦନ ପାଇଁ ପଞ୍ଚାୟତ ମୁଖିଆ କିମ୍ବା ବ୍ଲକ କାର୍ଯ୍ୟାଳୟକୁ ପଚାରନ୍ତୁ।"
       ]
     }
   },

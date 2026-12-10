@@ -1,0 +1,87 @@
+[
+  {
+    "scheme": "rail_concession_pwd",
+    "sources": [
+      "src_rail_concession_pwd"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Railway Divyangjan concession card",
+      "रेलवे दिव्यांगजन रियायत कार्ड",
+      "ରେଳ ଦିବ୍ୟାଙ୍ଗଜନ ରିହାତି କାର୍ଡ"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "rail_concession_forms",
+    "sources": [
+      "src_rail_concession_forms"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Indian Railways concession forms",
+      "भारतीय रेल रियायत फॉर्म",
+      "ଭାରତୀୟ ରେଳ ରିହାତି ଫର୍ମ"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "od_bus_concession",
+    "sources": [
+      "src_od_bus_concession"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Odisha bus fare concessions",
+      "ओडिशा बस किराया रियायत",
+      "ଓଡ଼ିଶା ବସ୍ ଭଡ଼ା ରିହାତି"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "dl_dtc_pass",
+    "sources": [
+      "src_dl_dtc_pass"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Transport pass options under the Delhi Transport Corporation’s published rules.",
+      "दिल्ली परिवहन निगम के नियमों में बताए गए बस पास विकल्प।",
+      "ଦିଲ୍ଲୀ ପରିବହନ ନିଗମ ନିୟମରେ ଥିବା ବସ୍ ପାସ୍ ବିକଳ୍ପ।"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "tn_student_bus_pass",
+    "sources": [
+      "src_tn_student_bus_pass"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Chennai student bus pass",
+      "चेन्नई छात्र बस पास",
+      "ଚେନ୍ନାଇ ଛାତ୍ର ବସ୍ ପାସ୍"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  }
+]

@@ -93,7 +93,9 @@
         "ଓଡ଼ିଶା ରାଜ୍ୟ ଖାଦ୍ୟ ସୁରକ୍ଷା ଯୋଜନା"
       ],
       "sources": [
-        "src_or_sfss"
+        "src_or_sfss",
+        "src_or_sfss_rollout",
+        "src_or_sfss_manual"
       ],
       "portal": "https://foodcommission.odisha.gov.in/faq/",
       "status": "unverified",
@@ -101,6 +103,42 @@
         "bpl"
       ],
       "life_events": []
+    },
+    "or_aahaar_overview": {
+      "name": [
+        "Odisha Aahaar programme",
+        "ओडिशा आहार कार्यक्रम",
+        "ଓଡ଼ିଶା ଆହାର କାର୍ଯ୍ୟକ୍ରମ"
+      ],
+      "sources": [
+        "src_or_aahaar_overview"
+      ],
+      "portal": "https://urban.odisha.gov.in/sites/default/files/2023-09/AAHAR.pdf",
+      "status": "unverified",
+      "audience": [
+        "bpl"
+      ],
+      "life_events": [
+        "food_insecurity"
+      ]
+    },
+    "rj_annapurna_rasoi": {
+      "name": [
+        "Rajasthan Shree Annapurna Rasoi Yojana",
+        "राजस्थान श्री अन्नपूर्णा रसोई योजना",
+        "ରାଜସ୍ଥାନ ଶ୍ରୀ ଅନ୍ନପୂର୍ଣ୍ଣା ରୋଷେଇ ଯୋଜନା"
+      ],
+      "sources": [
+        "src_rj_annapurna_rasoi"
+      ],
+      "portal": "https://shreeannapurnarasoi.rajasthan.gov.in/",
+      "status": "unverified",
+      "audience": [
+        "bpl"
+      ],
+      "life_events": [
+        "food_insecurity"
+      ]
     }
   },
   "rules": [],

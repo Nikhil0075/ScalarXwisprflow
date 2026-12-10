@@ -343,5 +343,106 @@
     "publisher": "static.pib.gov.in",
     "pdf": true,
     "doc_type": "guideline"
+  },
+  {
+    "id": "src_or_niramaya_medicines",
+    "domain": "health",
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "schemes": [
+      "or_niramaya_medicines"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "Niramaya",
+    "language": "en",
+    "url": "https://www.e-niramaya.odisha.gov.in/FAQ.html",
+    "title": "Odisha Niramaya free medicines",
+    "priority": "P1",
+    "publisher": "www.e-niramaya.odisha.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_or_gjay_info",
+    "domain": "health",
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "schemes": [
+      "or_gjay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "schemes?",
+    "language": "en",
+    "url": "https://scbmch.odisha.gov.in/en/light/subpage/different-government-schemes",
+    "title": "Odisha public hospital scheme guidance",
+    "priority": "P1",
+    "publisher": "scbmch.odisha.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_rj_maa_arogya",
+    "domain": "health",
+    "state": "IN-RJ",
+    "jurisdiction": "state",
+    "schemes": [
+      "rj_maa_arogya"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "Ayushman",
+    "language": "en",
+    "url": "https://maayojana.rajasthan.gov.in/",
+    "title": "Rajasthan Mukhyamantri Ayushman Arogya Yojana",
+    "priority": "P1",
+    "publisher": "maayojana.rajasthan.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_or_gjay_pib",
+    "domain": "health",
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "schemes": [
+      "or_gjay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "Gopabandhu Jan Arogya",
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2092541&lang=2&reg=48",
+    "title": "Odisha Gopabandhu Jan Arogya Yojana convergence with PM-JAY",
+    "priority": "P1",
+    "publisher": "Press Information Bureau",
+    "doc_type": "press_release",
+    "pdf": false
+  },
+  {
+    "id": "src_ct_slum_health",
+    "domain": "health",
+    "state": "IN-CT",
+    "jurisdiction": "state",
+    "schemes": [
+      "ct_slum_health"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "slum",
+    "language": "en",
+    "url": "https://mohla-manpur-ambagarhchowki.cg.gov.in/en/scheme/chief-minister-slum-health-scheme/",
+    "title": "Chhattisgarh Chief Minister Slum Health Scheme",
+    "priority": "P1",
+    "publisher": "mohla-manpur-ambagarhchowki.cg.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "policy_state": "dated_source"
   }
 ]

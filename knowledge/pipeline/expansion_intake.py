@@ -38,6 +38,14 @@ def safe_link(url):
             and not EXTRA_CONTACT.search(unquote(parts.fragment)))
 
 
+def html_parser(data):
+    try:
+        data.decode("utf-8")
+    except UnicodeDecodeError:
+        return None
+    return html.HTMLParser(encoding="utf-8")
+
+
 def clear_pages(data, seed, url, pdf):
     # Unlike the legacy extractor, this does not save unscreened extraction output.
     from .extract import ExtractionError, html_content, pdf_content
@@ -47,7 +55,10 @@ def clear_pages(data, seed, url, pdf):
         raise ExtractionError("privacy-sensitive source title or address")
     native_only = seed.get("native_only", False)
     settings = {**seed, "skip_initial_ocr": native_only or seed.get("skip_initial_ocr", seed["language"] == "en")}
-    pages, _ = (pdf_content if pdf else html_content)(data, settings, url)
+    if pdf:
+        pages, _ = pdf_content(data, settings, url)
+    else:
+        pages, _ = html_content(data, settings, url, parser=html_parser(data))
     safe = []
     excluded = []
     for page in pages:
@@ -89,7 +100,7 @@ def directory_links(data, seed, url):
     """Discover named scheme pages only from designated official indexes."""
     from .fetch import select_links
 
-    tree = html.fromstring(data)
+    tree = html.fromstring(data, parser=html_parser(data))
     scoped = tree.xpath("//main|//*[@id='main-content']|//*[@role='main']")
     for link in select_links(scoped[0] if scoped else tree, url, seed["discover"], seed.get("limit", 40), ("services", "schemeid")):
         label = link["title"].strip(" .:-")

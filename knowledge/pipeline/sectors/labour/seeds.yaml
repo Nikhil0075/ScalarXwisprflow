@@ -223,5 +223,125 @@
     "publisher": "www.pib.gov.in",
     "pdf": false,
     "doc_type": "portal_page"
+  },
+  {
+    "id": "src_up_migrant_support",
+    "domain": "labour",
+    "state": "IN-UP",
+    "jurisdiction": "state",
+    "schemes": [
+      "up_migrant_support"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "Migrant Workers",
+    "language": "en",
+    "url": "https://nri.up.gov.in/en/article/migrant-workers",
+    "title": "Uttar Pradesh migrant worker support",
+    "priority": "P1",
+    "publisher": "nri.up.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_mp_worker_tools",
+    "domain": "labour",
+    "state": "IN-MP",
+    "jurisdiction": "state",
+    "schemes": [
+      "mp_worker_tools"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "औजार",
+    "language": "hi",
+    "url": "https://www.cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=882",
+    "title": "Madhya Pradesh construction worker tools grant",
+    "priority": "P1",
+    "publisher": "www.cmhelpline.mp.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_mp_worker_death",
+    "domain": "labour",
+    "state": "IN-MP",
+    "jurisdiction": "state",
+    "schemes": [
+      "mp_worker_death"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "अनुग्रह सहायता",
+    "language": "hi",
+    "url": "https://www.cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=336",
+    "title": "Madhya Pradesh construction worker death and funeral assistance",
+    "priority": "P1",
+    "publisher": "www.cmhelpline.mp.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_mp_worker_cycle",
+    "domain": "labour",
+    "state": "IN-MP",
+    "jurisdiction": "state",
+    "schemes": [
+      "mp_worker_cycle"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "(?:सायकल|साइकिल)",
+    "language": "hi",
+    "url": "https://www.cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=775",
+    "title": "Madhya Pradesh construction worker cycle grant",
+    "priority": "P1",
+    "publisher": "www.cmhelpline.mp.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_mp_labour_exgratia",
+    "domain": "labour",
+    "state": "IN-MP",
+    "jurisdiction": "state",
+    "schemes": [
+      "mp_labour_exgratia"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "अनुग्रह सहायता",
+    "language": "hi",
+    "url": "https://www.cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=903",
+    "title": "Madhya Pradesh Labour Welfare Board ex gratia assistance",
+    "priority": "P1",
+    "publisher": "www.cmhelpline.mp.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_rj_vishwakarma_pension",
+    "domain": "labour",
+    "state": "IN-RJ",
+    "jurisdiction": "state",
+    "schemes": [
+      "rj_vishwakarma_pension"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "विश्वकर्मा",
+    "language": "hi",
+    "url": "https://vishwakarmapension.rajasthan.gov.in/Home/About",
+    "title": "Rajasthan Vishwakarma unorganised worker pension",
+    "priority": "P1",
+    "publisher": "vishwakarmapension.rajasthan.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false
   }
 ]

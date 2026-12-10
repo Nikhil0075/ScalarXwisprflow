@@ -1,0 +1,104 @@
+[
+  {
+    "scheme": "nalsa_legal_aid",
+    "sources": [
+      "src_nalsa_legal_aid"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Legal assistance for people who qualify under the applicable law.",
+      "लागू कानून के तहत पात्र लोगों के लिए कानूनी सहायता।",
+      "ଲାଗୁ ଆଇନ ଅନୁଯାୟୀ ଯୋଗ୍ୟ ଲୋକଙ୍କ ପାଇଁ ଆଇନ ସହାୟତା।"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "nalsa_victim_compensation",
+    "sources": [
+      "src_nalsa_victim_compensation"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Guidance on compensation schemes for eligible victims.",
+      "पात्र पीड़ितों के लिए मुआवज़ा योजनाओं की जानकारी।",
+      "ଯୋଗ୍ୟ ପୀଡ଼ିତଙ୍କ ପାଇଁ କ୍ଷତିପୂରଣ ଯୋଜନାର ସୂଚନା।"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "tele_law",
+    "sources": [
+      "src_tele_law"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Tele-Law legal advice",
+      "टेली लॉ कानूनी सलाह",
+      "ଟେଲି ଲ ଆଇନ ପରାମର୍ଶ"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "nyaya_bandhu",
+    "sources": [
+      "src_nyaya_bandhu"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Nyaya Bandhu pro bono legal services",
+      "न्याय बंधु निःशुल्क विधिक सेवा",
+      "ନ୍ୟାୟ ବନ୍ଧୁ ମାଗଣା ଆଇନ ସେବା"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "or_oslsa_legal_aid",
+    "sources": [
+      "src_or_oslsa_legal_aid"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Odisha State Legal Services assistance",
+      "ओडिशा राज्य विधिक सेवा सहायता",
+      "ଓଡ଼ିଶା ରାଜ୍ୟ ଆଇନ ସେବା ସହାୟତା"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "hp_legal_aid",
+    "sources": [
+      "src_hp_legal_aid"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Himachal Pradesh legal aid",
+      "हिमाचल प्रदेश कानूनी सहायता",
+      "ହିମାଚଳ ପ୍ରଦେଶ ଆଇନ ସହାୟତା"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  }
+]

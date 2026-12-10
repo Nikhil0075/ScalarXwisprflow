@@ -175,5 +175,45 @@
       152,
       153
     ]
+  },
+  {
+    "id": "src_br_cm_pratigya",
+    "domain": "skills_employment",
+    "state": "IN-BR",
+    "jurisdiction": "state",
+    "schemes": [
+      "br_cm_pratigya"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "(?:Pratigya|प्रतिज्ञा)",
+    "language": "en",
+    "url": "https://cmpratigya.bihar.gov.in/",
+    "title": "Bihar Chief Minister Pratigya internship programme",
+    "priority": "P1",
+    "publisher": "cmpratigya.bihar.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_naps_pib_update",
+    "domain": "skills_employment",
+    "state": "IN",
+    "jurisdiction": "central",
+    "schemes": [
+      "naps"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "NAPS",
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2289894&lang=1&reg=48",
+    "title": "National Apprenticeship Promotion Scheme features",
+    "priority": "P1",
+    "publisher": "Press Information Bureau",
+    "doc_type": "press_release",
+    "pdf": false
   }
 ]

@@ -30,8 +30,8 @@ class ExtractionError(Exception):
     pass
 
 
-def html_content(data, seed, url):
-    tree = html.fromstring(data)
+def html_content(data, seed, url, *, parser=None):
+    tree = html.fromstring(data, parser=parser)
     containers = tree.xpath(
         "//main|//*[@role='main']|//*[@id='main-content']|//*[@id='content']|"
         "//*[contains(concat(' ', normalize-space(@class), ' '), ' inner-content ')]|"

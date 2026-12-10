@@ -83,3 +83,33 @@ sectors:
     seeds: sectors/utility_sanitation/seeds.yaml
     discovery_pattern: 'lpg|ujjwala|solar|electricity|swachh|toilet|water|tap|sanitation|बिजली|ପାଣି'
 
+  - id: public_safety_justice
+    name: Public Safety, Law & Justice
+    description: Legal aid, public legal advice and compensation.
+    schedule: weekly
+    seeds: sectors/public_safety_justice/seeds.yaml
+    discovery_pattern: 'free legal aid|legal service|victim compensation|tele.law|nyaya|lawyer|pro bono|विधिक|କାନୁନ'
+  - id: transport
+    name: Transport & Infrastructure
+    description: Public transport assistance and concessions.
+    schedule: weekly
+    seeds: sectors/transport/seeds.yaml
+    discovery_pattern: 'railway concession|bus pass|fare concession|free bus|bus ticket|बस पास|ବସ ପାସ'
+  - id: sports_culture
+    name: Sports & Culture
+    description: Assistance for athletes and artists.
+    schedule: weekly
+    seeds: sectors/sports_culture/seeds.yaml
+    discovery_pattern: 'sports|artist|kalakar|khelo|athlet|culture|कलाकार|କଳାକାର'
+  - id: science_it
+    name: Science, IT & Communications
+    description: Digital literacy, documents and citizen service access.
+    schedule: weekly
+    seeds: sectors/science_it/seeds.yaml
+    discovery_pattern: 'digital literacy|common service cent|digilocker|academic depository|CSC|डिजिटल'
+  - id: tourism
+    name: Travel & Tourism
+    description: Welfare travel and tourism skills programmes.
+    schedule: weekly
+    seeds: sectors/tourism/seeds.yaml
+    discovery_pattern: 'tirth|pilgrimage|tourism train|tourist guide|तीर्थ|ତୀର୍ଥ'

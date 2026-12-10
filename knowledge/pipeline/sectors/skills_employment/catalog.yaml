@@ -108,9 +108,34 @@
         "ଜାତୀୟ ଶିକ୍ଷାନବିଶ ପ୍ରୋତ୍ସାହନ ଯୋଜନା"
       ],
       "sources": [
-        "src_naps"
+        "src_naps",
+        "src_naps_pib_update"
       ],
       "portal": "https://www.msde.gov.in/offerings/schemes-and-services/apprenticeship",
+      "status": "unverified",
+      "audience": [
+        "student",
+        "worker"
+      ],
+      "life_events": [
+        "employment"
+      ],
+      "summary": [
+        "NAPS helps eligible apprentices do on-the-job training. The government pays part of the stipend directly to their bank account.",
+        "एनएपीएस पात्र प्रशिक्षुओं को काम करते हुए सीखने में मदद करती है। सरकार मिलने वाली प्रशिक्षण राशि का कुछ हिस्सा सीधे उनके बैंक खाते में देती है।",
+        "ଏନଏପିଏସ ଯୋଗ୍ୟ ଶିକ୍ଷାନବିଶଙ୍କୁ କାମ କରି ଶିଖିବାରେ ସାହାଯ୍ୟ କରେ। ସରକାର ତାଲିମ ଭତ୍ତାର କିଛି ଅଂଶ ସିଧାସଳଖ ତାଙ୍କ ବ୍ୟାଙ୍କ ଖାତାକୁ ଦିଅନ୍ତି।"
+      ]
+    },
+    "br_cm_pratigya": {
+      "name": [
+        "Bihar Chief Minister Pratigya internship programme",
+        "बिहार मुख्यमंत्री प्रतिज्ञा योजना",
+        "ବିହାର ମୁଖ୍ୟମନ୍ତ୍ରୀ ପ୍ରତିଜ୍ଞା ଯୋଜନା"
+      ],
+      "sources": [
+        "src_br_cm_pratigya"
+      ],
+      "portal": "https://cmpratigya.bihar.gov.in/",
       "status": "unverified",
       "audience": [
         "student",

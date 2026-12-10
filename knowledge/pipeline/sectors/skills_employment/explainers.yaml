@@ -87,13 +87,13 @@
   {
     "scheme": "naps",
     "sources": [
-      "src_naps"
+      "src_naps_pib_update"
     ],
-    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "evidence": "NAPS",
     "text": [
-      "National Apprenticeship Promotion Scheme",
-      "राष्ट्रीय प्रशिक्षुता प्रोत्साहन योजना",
-      "ଜାତୀୟ ଶିକ୍ଷାନବିଶ ପ୍ରୋତ୍ସାହନ ଯୋଜନା"
+      "NAPS helps eligible apprentices do on-the-job training. The government pays part of the stipend directly to their bank account.",
+      "एनएपीएस पात्र प्रशिक्षुओं को काम करते हुए सीखने में मदद करती है। सरकार मिलने वाली प्रशिक्षण राशि का कुछ हिस्सा सीधे उनके बैंक खाते में देती है।",
+      "ଏନଏପିଏସ ଯୋଗ୍ୟ ଶିକ୍ଷାନବିଶଙ୍କୁ କାମ କରି ଶିଖିବାରେ ସାହାଯ୍ୟ କରେ। ସରକାର ତାଲିମ ଭତ୍ତାର କିଛି ଅଂଶ ସିଧାସଳଖ ତାଙ୍କ ବ୍ୟାଙ୍କ ଖାତାକୁ ଦିଅନ୍ତି।"
     ],
     "draft": true,
     "review": {

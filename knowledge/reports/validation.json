@@ -27,7 +27,7 @@
  {
   "check": "Chunk word limits and documented short clauses",
   "passed": true,
-  "detail": "2,461 short page/section exceptions"
+  "detail": "2,746 short page/section exceptions"
  },
  {
   "check": "Duplicate and near-duplicate chunks",
@@ -232,22 +232,22 @@
  {
   "check": "Top-five source coverage · business · en",
   "passed": false,
-  "detail": "8/12"
+  "detail": "10/12"
  },
  {
   "check": "Top-five source coverage · business · hi",
   "passed": false,
-  "detail": "8/12"
+  "detail": "10/12"
  },
  {
   "check": "Top-five source coverage · business · hinglish",
   "passed": false,
-  "detail": "8/12"
+  "detail": "10/12"
  },
  {
   "check": "Top-five source coverage · business · or",
   "passed": false,
-  "detail": "8/12"
+  "detail": "10/12"
  },
  {
   "check": "Welfare evaluation fixtures · education",
@@ -257,22 +257,22 @@
  {
   "check": "Top-five source coverage · education · en",
   "passed": false,
-  "detail": "6/18"
+  "detail": "14/18"
  },
  {
   "check": "Top-five source coverage · education · hi",
   "passed": false,
-  "detail": "6/18"
+  "detail": "14/18"
  },
  {
   "check": "Top-five source coverage · education · hinglish",
   "passed": false,
-  "detail": "6/18"
+  "detail": "14/18"
  },
  {
   "check": "Top-five source coverage · education · or",
   "passed": false,
-  "detail": "5/18"
+  "detail": "13/18"
  },
  {
   "check": "Welfare evaluation fixtures · food_security",
@@ -281,23 +281,23 @@
  },
  {
   "check": "Top-five source coverage · food_security · en",
-  "passed": false,
-  "detail": "9/11"
+  "passed": true,
+  "detail": "11/11"
  },
  {
   "check": "Top-five source coverage · food_security · hi",
-  "passed": false,
-  "detail": "9/11"
+  "passed": true,
+  "detail": "11/11"
  },
  {
   "check": "Top-five source coverage · food_security · hinglish",
-  "passed": false,
-  "detail": "9/11"
+  "passed": true,
+  "detail": "11/11"
  },
  {
   "check": "Top-five source coverage · food_security · or",
-  "passed": false,
-  "detail": "8/11"
+  "passed": true,
+  "detail": "10/11"
  },
  {
   "check": "Welfare evaluation fixtures · health",
@@ -307,22 +307,22 @@
  {
   "check": "Top-five source coverage · health · en",
   "passed": true,
-  "detail": "14/16"
+  "detail": "16/16"
  },
  {
   "check": "Top-five source coverage · health · hi",
   "passed": true,
-  "detail": "14/16"
+  "detail": "16/16"
  },
  {
   "check": "Top-five source coverage · health · hinglish",
   "passed": true,
-  "detail": "14/16"
+  "detail": "16/16"
  },
  {
   "check": "Top-five source coverage · health · or",
   "passed": true,
-  "detail": "14/16"
+  "detail": "16/16"
  },
  {
   "check": "Welfare evaluation fixtures · housing",
@@ -375,29 +375,79 @@
   "detail": "12/14"
  },
  {
+  "check": "Welfare evaluation fixtures · public_safety_justice",
+  "passed": true,
+  "detail": "56 questions"
+ },
+ {
+  "check": "Top-five source coverage · public_safety_justice · en",
+  "passed": false,
+  "detail": "6/12"
+ },
+ {
+  "check": "Top-five source coverage · public_safety_justice · hi",
+  "passed": false,
+  "detail": "6/12"
+ },
+ {
+  "check": "Top-five source coverage · public_safety_justice · hinglish",
+  "passed": false,
+  "detail": "6/12"
+ },
+ {
+  "check": "Top-five source coverage · public_safety_justice · or",
+  "passed": false,
+  "detail": "6/12"
+ },
+ {
+  "check": "Welfare evaluation fixtures · science_it",
+  "passed": true,
+  "detail": "52 questions"
+ },
+ {
+  "check": "Top-five source coverage · science_it · en",
+  "passed": false,
+  "detail": "9/11"
+ },
+ {
+  "check": "Top-five source coverage · science_it · hi",
+  "passed": false,
+  "detail": "9/11"
+ },
+ {
+  "check": "Top-five source coverage · science_it · hinglish",
+  "passed": false,
+  "detail": "9/11"
+ },
+ {
+  "check": "Top-five source coverage · science_it · or",
+  "passed": false,
+  "detail": "9/11"
+ },
+ {
   "check": "Welfare evaluation fixtures · skills_employment",
   "passed": true,
   "detail": "56 questions"
  },
  {
   "check": "Top-five source coverage · skills_employment · en",
-  "passed": false,
-  "detail": "10/12"
+  "passed": true,
+  "detail": "12/12"
  },
  {
   "check": "Top-five source coverage · skills_employment · hi",
-  "passed": false,
-  "detail": "10/12"
+  "passed": true,
+  "detail": "12/12"
  },
  {
   "check": "Top-five source coverage · skills_employment · hinglish",
-  "passed": false,
-  "detail": "10/12"
+  "passed": true,
+  "detail": "12/12"
  },
  {
   "check": "Top-five source coverage · skills_employment · or",
-  "passed": false,
-  "detail": "10/12"
+  "passed": true,
+  "detail": "12/12"
  },
  {
   "check": "Welfare evaluation fixtures · social_welfare",
@@ -407,22 +457,97 @@
  {
   "check": "Top-five source coverage · social_welfare · en",
   "passed": false,
-  "detail": "12/20"
+  "detail": "14/20"
  },
  {
   "check": "Top-five source coverage · social_welfare · hi",
   "passed": false,
-  "detail": "12/20"
+  "detail": "14/20"
  },
  {
   "check": "Top-five source coverage · social_welfare · hinglish",
   "passed": false,
-  "detail": "12/20"
+  "detail": "14/20"
  },
  {
   "check": "Top-five source coverage · social_welfare · or",
   "passed": false,
-  "detail": "12/20"
+  "detail": "14/20"
+ },
+ {
+  "check": "Welfare evaluation fixtures · sports_culture",
+  "passed": true,
+  "detail": "52 questions"
+ },
+ {
+  "check": "Top-five source coverage · sports_culture · en",
+  "passed": true,
+  "detail": "11/11"
+ },
+ {
+  "check": "Top-five source coverage · sports_culture · hi",
+  "passed": true,
+  "detail": "11/11"
+ },
+ {
+  "check": "Top-five source coverage · sports_culture · hinglish",
+  "passed": true,
+  "detail": "11/11"
+ },
+ {
+  "check": "Top-five source coverage · sports_culture · or",
+  "passed": true,
+  "detail": "11/11"
+ },
+ {
+  "check": "Welfare evaluation fixtures · tourism",
+  "passed": true,
+  "detail": "52 questions"
+ },
+ {
+  "check": "Top-five source coverage · tourism · en",
+  "passed": false,
+  "detail": "8/11"
+ },
+ {
+  "check": "Top-five source coverage · tourism · hi",
+  "passed": false,
+  "detail": "8/11"
+ },
+ {
+  "check": "Top-five source coverage · tourism · hinglish",
+  "passed": false,
+  "detail": "8/11"
+ },
+ {
+  "check": "Top-five source coverage · tourism · or",
+  "passed": false,
+  "detail": "8/11"
+ },
+ {
+  "check": "Welfare evaluation fixtures · transport",
+  "passed": true,
+  "detail": "52 questions"
+ },
+ {
+  "check": "Top-five source coverage · transport · en",
+  "passed": false,
+  "detail": "9/11"
+ },
+ {
+  "check": "Top-five source coverage · transport · hi",
+  "passed": false,
+  "detail": "9/11"
+ },
+ {
+  "check": "Top-five source coverage · transport · hinglish",
+  "passed": false,
+  "detail": "9/11"
+ },
+ {
+  "check": "Top-five source coverage · transport · or",
+  "passed": false,
+  "detail": "9/11"
  },
  {
   "check": "Welfare evaluation fixtures · utility_sanitation",
@@ -457,22 +582,22 @@
  {
   "check": "Top-five source coverage · women_child · en",
   "passed": false,
-  "detail": "10/16"
+  "detail": "12/16"
  },
  {
   "check": "Top-five source coverage · women_child · hi",
   "passed": false,
-  "detail": "10/16"
+  "detail": "12/16"
  },
  {
   "check": "Top-five source coverage · women_child · hinglish",
   "passed": false,
-  "detail": "10/16"
+  "detail": "12/16"
  },
  {
   "check": "Top-five source coverage · women_child · or",
   "passed": false,
-  "detail": "10/16"
+  "detail": "12/16"
  },
  {
   "check": "21 Schedule disability types",
@@ -497,6 +622,6 @@
  {
   "check": "Unpacked package size recorded",
   "passed": true,
-  "detail": "316.64 MB"
+  "detail": "323.20 MB"
  }
 ]

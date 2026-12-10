@@ -1,0 +1,208 @@
+[
+  {
+    "id": "src_nalsa_legal_aid",
+    "domain": "public_safety_justice",
+    "schemes": [
+      "nalsa_legal_aid"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://nalsa.gov.in/legal-aid/",
+    "title": "NALSA free legal aid",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "nalsa.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_nalsa_victim_compensation",
+    "domain": "public_safety_justice",
+    "schemes": [
+      "nalsa_victim_compensation"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://nalsa.gov.in/victim-compensation/",
+    "title": "Victim Compensation Scheme",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "nalsa.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_tele_law",
+    "domain": "public_safety_justice",
+    "schemes": [
+      "tele_law"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://tele-law.doj.gov.in/",
+    "title": "Tele-Law legal advice",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "tele-law.doj.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_nyaya_bandhu",
+    "domain": "public_safety_justice",
+    "schemes": [
+      "nyaya_bandhu"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://nyayabandhu.doj.gov.in/",
+    "title": "Nyaya Bandhu pro bono legal services",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "nyayabandhu.doj.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_or_oslsa_legal_aid",
+    "domain": "public_safety_justice",
+    "schemes": [
+      "or_oslsa_legal_aid"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://oslsa.odisha.gov.in/?page_id=1110",
+    "title": "Odisha State Legal Services assistance",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "state",
+    "state": "IN-OR",
+    "publisher": "oslsa.odisha.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_hp_legal_aid",
+    "domain": "public_safety_justice",
+    "schemes": [
+      "hp_legal_aid"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://himachalpradesh.nalsa.gov.in/legal-aid/",
+    "title": "Himachal Pradesh legal aid",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "state",
+    "state": "IN-HP",
+    "publisher": "himachalpradesh.nalsa.gov.in",
+    "pdf": false
+  },
+  {
+    "domain": "public_safety_justice",
+    "schemes": [
+      "nalsa_legal_aid"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "nalsa.gov.in",
+    "id": "src_nalsa_public_faq",
+    "url": "https://nalsa.gov.in/faqs/",
+    "title": "NALSA official legal aid questions",
+    "pdf": false
+  },
+  {
+    "domain": "public_safety_justice",
+    "schemes": [
+      "nalsa_legal_aid"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "nalsa.gov.in",
+    "id": "src_nalsa_womens_assistance",
+    "url": "https://nalsa.gov.in/womens-assistance/",
+    "title": "NALSA official legal services for women",
+    "pdf": false
+  },
+  {
+    "domain": "public_safety_justice",
+    "schemes": [
+      "nalsa_victim_compensation"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "guideline",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "publisher": "oslsa.odisha.gov.in",
+    "id": "src_oslsa_compensation",
+    "url": "https://oslsa.odisha.gov.in/wp-content/uploads/2019/08/Compensation-Scheme-for-Women-VictimsSurvivors-of-1.pdf",
+    "title": "Odisha Legal Services Authority copy of compensation scheme",
+    "pdf": true,
+    "state": "IN-OR",
+    "page_allowlist": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ]
+  },
+  {
+    "domain": "public_safety_justice",
+    "schemes": [
+      "tele_law",
+      "nyaya_bandhu"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "nyayasetu.doj.gov.in",
+    "id": "src_nyaya_setu",
+    "url": "https://nyayasetu.doj.gov.in/",
+    "title": "Department of Justice unified legal service access",
+    "pdf": false
+  }
+]

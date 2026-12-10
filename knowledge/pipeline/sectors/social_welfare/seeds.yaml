@@ -1461,5 +1461,313 @@
     "scheme_directory": true,
     "index_only": true,
     "limit": 120
+  },
+  {
+    "id": "src_rj_old_age_pension",
+    "domain": "social_welfare",
+    "state": "IN-RJ",
+    "jurisdiction": "state",
+    "schemes": [
+      "rj_old_age_pension"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "पेंशन",
+    "language": "hi",
+    "url": "https://sje.rajasthan.gov.in/Schemes/pension_old_age.pdf",
+    "title": "Rajasthan old age pension",
+    "priority": "P1",
+    "publisher": "sje.rajasthan.gov.in",
+    "doc_type": "guideline",
+    "pdf": true
+  },
+  {
+    "id": "src_mp_social_security_pension",
+    "domain": "social_welfare",
+    "state": "IN-MP",
+    "jurisdiction": "state",
+    "schemes": [
+      "mp_social_security_pension"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "पेंशन",
+    "language": "hi",
+    "url": "https://socialjustice.mp.gov.in/social-assistance",
+    "title": "Madhya Pradesh social security pension",
+    "priority": "P1",
+    "publisher": "socialjustice.mp.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_br_mvp_y",
+    "domain": "social_welfare",
+    "state": "IN-BR",
+    "jurisdiction": "state",
+    "schemes": [
+      "br_old_age_pension"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "पेंशन",
+    "language": "hi",
+    "url": "https://betastate.bihar.gov.in/file_2/FileUpload/2024/Apr/08-Apr-2024/38/DyPage/bc6f131a-d9b1-4d96-ae7f-7df8a03304ad.pdf",
+    "title": "Bihar Mukhyamantri Vridhjan Pension Yojana",
+    "priority": "P1",
+    "publisher": "betastate.bihar.gov.in",
+    "doc_type": "guideline",
+    "pdf": true
+  },
+  {
+    "id": "src_br_laxmibai_pension",
+    "domain": "social_welfare",
+    "state": "IN-BR",
+    "jurisdiction": "state",
+    "schemes": [
+      "br_laxmibai_pension"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "Pension",
+    "language": "en",
+    "url": "https://www.sspmis.bihar.gov.in/LBSPS/Home/aboutUs",
+    "title": "Bihar Lakshmi Bai Social Security Pension",
+    "priority": "P1",
+    "publisher": "www.sspmis.bihar.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_jh_sarvajan_pension",
+    "domain": "social_welfare",
+    "state": "IN-JH",
+    "jurisdiction": "state",
+    "schemes": [
+      "jh_sarvajan_pension"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "पेंशन",
+    "language": "hi",
+    "url": "https://cm.jharkhand.gov.in/sites/default/files/press-release/2026-02/Press_Release-2-03-02-2026%28Hindi%29.pdf",
+    "title": "Jharkhand Sarvajan Pension",
+    "priority": "P1",
+    "publisher": "cm.jharkhand.gov.in",
+    "doc_type": "guideline",
+    "pdf": true
+  },
+  {
+    "id": "src_up_old_age_pension",
+    "domain": "social_welfare",
+    "state": "IN-UP",
+    "jurisdiction": "state",
+    "schemes": [
+      "up_old_age_pension"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "पेंशन",
+    "language": "hi",
+    "url": "https://sspy-up.gov.in/HindiPages/oldage_h.aspx",
+    "title": "Uttar Pradesh old age pension",
+    "priority": "P1",
+    "publisher": "sspy-up.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_up_widow_pension",
+    "domain": "social_welfare",
+    "state": "IN-UP",
+    "jurisdiction": "state",
+    "schemes": [
+      "up_widow_pension"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "पेंशन",
+    "language": "hi",
+    "url": "https://sspy-up.gov.in/HindiPages/widow_h.aspx",
+    "title": "Uttar Pradesh widow pension",
+    "priority": "P1",
+    "publisher": "sspy-up.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_mp_sc_relief",
+    "domain": "social_welfare",
+    "state": "IN-MP",
+    "jurisdiction": "state",
+    "schemes": [
+      "mp_sc_relief"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "अत्याचार",
+    "language": "hi",
+    "url": "https://www.cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=14",
+    "title": "Madhya Pradesh state relief for Scheduled Caste households in distress",
+    "priority": "P1",
+    "publisher": "www.cmhelpline.mp.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_mp_unmarried_pension",
+    "domain": "social_welfare",
+    "state": "IN-MP",
+    "jurisdiction": "state",
+    "schemes": [
+      "mp_unmarried_pension"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "अविवाहिता",
+    "language": "hi",
+    "url": "https://www.cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=572",
+    "title": "Madhya Pradesh pension for unmarried women",
+    "priority": "P1",
+    "publisher": "www.cmhelpline.mp.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_mp_samagra_pension",
+    "domain": "social_welfare",
+    "state": "IN-MP",
+    "jurisdiction": "state",
+    "schemes": [
+      "mp_social_security_pension"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "समग्र सामाजिक सुरक्षा पेंशन",
+    "language": "hi",
+    "url": "https://www.cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=355",
+    "title": "Madhya Pradesh Samagra Social Security Pension",
+    "priority": "P1",
+    "publisher": "www.cmhelpline.mp.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_br_kabir_antyeshti",
+    "domain": "social_welfare",
+    "state": "IN-BR",
+    "jurisdiction": "state",
+    "schemes": [
+      "br_kabir_antyeshti"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "अंत्येष्टि",
+    "language": "hi",
+    "url": "https://state.bihar.gov.in/cache/39/Chhatra%20Yojna/Mukhyamantri%20Samajik%20Sahayata%20Evam%20Protsahan%20Chhatra%20Yojna/KAAY.pdf",
+    "title": "Bihar Kabir Antyeshti Anudan Yojana",
+    "priority": "P1",
+    "publisher": "state.bihar.gov.in",
+    "doc_type": "guideline",
+    "pdf": true,
+    "policy_state": "dated_source"
+  },
+  {
+    "id": "src_br_family_benefit",
+    "domain": "social_welfare",
+    "state": "IN-BR",
+    "jurisdiction": "state",
+    "schemes": [
+      "br_family_benefit"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "परिवार लाभ",
+    "language": "hi",
+    "url": "https://esuvidha.bihar.gov.in/ESUV/Documents/MPLY.pdf",
+    "title": "Bihar Mukhyamantri Parivar Labh Yojana",
+    "priority": "P1",
+    "publisher": "esuvidha.bihar.gov.in",
+    "doc_type": "guideline",
+    "pdf": true,
+    "page_allowlist": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "policy_state": "dated_source"
+  },
+  {
+    "id": "src_smile_pib_update",
+    "domain": "social_welfare",
+    "state": "IN",
+    "jurisdiction": "central",
+    "schemes": [
+      "smile"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "SMILE",
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2159470&lang=2&reg=48",
+    "title": "Ministry of Social Justice SMILE transgender support",
+    "priority": "P1",
+    "publisher": "Press Information Bureau",
+    "doc_type": "press_release",
+    "pdf": false
+  },
+  {
+    "id": "src_avyay_dec2026",
+    "domain": "social_welfare",
+    "state": "IN",
+    "jurisdiction": "central",
+    "schemes": [
+      "avyay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "AVYAY",
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345800&lang=1&reg=48",
+    "title": "Atal Vayo Abhyuday Yojana December 2026 official update",
+    "priority": "P1",
+    "publisher": "Press Information Bureau",
+    "doc_type": "press_release",
+    "pdf": false
+  },
+  {
+    "id": "src_pm_ajay_pib_oct2026",
+    "domain": "social_welfare",
+    "state": "IN",
+    "jurisdiction": "central",
+    "schemes": [
+      "pm_ajay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "PM-AJAY",
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160188&id=160188&lang=2&reg=48",
+    "title": "PM-AJAY official programme and eligibility information",
+    "priority": "P1",
+    "publisher": "Press Information Bureau",
+    "doc_type": "press_release",
+    "pdf": false
   }
 ]

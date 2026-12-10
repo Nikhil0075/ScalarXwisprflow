@@ -1,0 +1,128 @@
+{
+  "schemes": {
+    "nalsa_legal_aid": {
+      "name": [
+        "NALSA free legal aid",
+        "नालसा मुफ्त कानूनी सहायता",
+        "ନାଲସା ମାଗଣା ଆଇନ ସହାୟତା"
+      ],
+      "sources": [
+        "src_nalsa_legal_aid",
+        "src_nalsa_public_faq",
+        "src_nalsa_womens_assistance"
+      ],
+      "portal": "https://nalsa.gov.in/legal-aid/",
+      "status": "active",
+      "audience": [
+        "any"
+      ],
+      "life_events": [
+        "legal_need"
+      ],
+      "summary": [
+        "Legal assistance for people who qualify under the applicable law.",
+        "लागू कानून के तहत पात्र लोगों के लिए कानूनी सहायता।",
+        "ଲାଗୁ ଆଇନ ଅନୁଯାୟୀ ଯୋଗ୍ୟ ଲୋକଙ୍କ ପାଇଁ ଆଇନ ସହାୟତା।"
+      ]
+    },
+    "nalsa_victim_compensation": {
+      "name": [
+        "Victim Compensation Scheme",
+        "पीड़ित मुआवज़ा योजना",
+        "ପୀଡ଼ିତ କ୍ଷତିପୂରଣ ଯୋଜନା"
+      ],
+      "sources": [
+        "src_nalsa_victim_compensation",
+        "src_oslsa_compensation"
+      ],
+      "portal": "https://nalsa.gov.in/victim-compensation/",
+      "status": "unverified",
+      "audience": [
+        "any"
+      ],
+      "life_events": [
+        "violence"
+      ],
+      "summary": [
+        "Guidance on compensation schemes for eligible victims.",
+        "पात्र पीड़ितों के लिए मुआवज़ा योजनाओं की जानकारी।",
+        "ଯୋଗ୍ୟ ପୀଡ଼ିତଙ୍କ ପାଇଁ କ୍ଷତିପୂରଣ ଯୋଜନାର ସୂଚନା।"
+      ]
+    },
+    "tele_law": {
+      "name": [
+        "Tele-Law legal advice",
+        "टेली लॉ कानूनी सलाह",
+        "ଟେଲି ଲ ଆଇନ ପରାମର୍ଶ"
+      ],
+      "sources": [
+        "src_tele_law",
+        "src_nyaya_setu"
+      ],
+      "portal": "https://tele-law.doj.gov.in/",
+      "status": "active",
+      "audience": [
+        "any"
+      ],
+      "life_events": [
+        "legal_need"
+      ]
+    },
+    "nyaya_bandhu": {
+      "name": [
+        "Nyaya Bandhu pro bono legal services",
+        "न्याय बंधु निःशुल्क विधिक सेवा",
+        "ନ୍ୟାୟ ବନ୍ଧୁ ମାଗଣା ଆଇନ ସେବା"
+      ],
+      "sources": [
+        "src_nyaya_bandhu"
+      ],
+      "portal": "https://nyayabandhu.doj.gov.in/",
+      "status": "unverified",
+      "audience": [
+        "any"
+      ],
+      "life_events": [
+        "legal_need"
+      ]
+    },
+    "or_oslsa_legal_aid": {
+      "name": [
+        "Odisha State Legal Services assistance",
+        "ओडिशा राज्य विधिक सेवा सहायता",
+        "ଓଡ଼ିଶା ରାଜ୍ୟ ଆଇନ ସେବା ସହାୟତା"
+      ],
+      "sources": [
+        "src_or_oslsa_legal_aid"
+      ],
+      "portal": "https://oslsa.odisha.gov.in/?page_id=1110",
+      "status": "unverified",
+      "audience": [
+        "any"
+      ],
+      "life_events": [
+        "legal_need"
+      ]
+    },
+    "hp_legal_aid": {
+      "name": [
+        "Himachal Pradesh legal aid",
+        "हिमाचल प्रदेश कानूनी सहायता",
+        "ହିମାଚଳ ପ୍ରଦେଶ ଆଇନ ସହାୟତା"
+      ],
+      "sources": [
+        "src_hp_legal_aid"
+      ],
+      "portal": "https://himachalpradesh.nalsa.gov.in/legal-aid/",
+      "status": "unverified",
+      "audience": [
+        "any"
+      ],
+      "life_events": [
+        "legal_need"
+      ]
+    }
+  },
+  "rules": [],
+  "conflicts": []
+}

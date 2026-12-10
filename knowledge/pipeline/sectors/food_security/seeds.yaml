@@ -876,5 +876,94 @@
     "url": "https://nfsa.gov.in/State/WB",
     "doc_type": "portal_page",
     "pdf": false
+  },
+  {
+    "id": "src_or_sfss_rollout",
+    "domain": "food_security",
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "schemes": [
+      "or_sfss"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "State Food Security Scheme",
+    "language": "en",
+    "url": "https://food.odisha.gov.in/en/e-bitaran-odisha/archive-rollout-phase",
+    "title": "Odisha State Food Security Scheme rollout documents",
+    "priority": "P1",
+    "publisher": "food.odisha.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "policy_state": "dated_source"
+  },
+  {
+    "id": "src_or_sfss_manual",
+    "domain": "food_security",
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "schemes": [
+      "or_sfss"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "(?:State Food Security Scheme|SFSS)",
+    "language": "en",
+    "url": "https://food.odisha.gov.in/sites/default/files/2020-06/User_Manual.pdf",
+    "title": "Odisha State Food Security Scheme user manual",
+    "priority": "P1",
+    "publisher": "food.odisha.gov.in",
+    "doc_type": "guideline",
+    "pdf": true,
+    "page_allowlist": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "policy_state": "dated_source"
+  },
+  {
+    "id": "src_or_aahaar_overview",
+    "domain": "food_security",
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "schemes": [
+      "or_aahaar_overview"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "Aahaar",
+    "language": "en",
+    "url": "https://urban.odisha.gov.in/sites/default/files/2023-09/AAHAR.pdf",
+    "title": "Odisha Aahaar programme",
+    "priority": "P1",
+    "publisher": "urban.odisha.gov.in",
+    "doc_type": "guideline",
+    "pdf": true,
+    "policy_state": "dated_source"
+  },
+  {
+    "id": "src_rj_annapurna_rasoi",
+    "domain": "food_security",
+    "state": "IN-RJ",
+    "jurisdiction": "state",
+    "schemes": [
+      "rj_annapurna_rasoi"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "(?:अन्नपूर्णा|Annpurna|Annapurna)",
+    "language": "en",
+    "url": "https://shreeannapurnarasoi.rajasthan.gov.in/",
+    "title": "Rajasthan Shree Annapurna Rasoi Yojana",
+    "priority": "P1",
+    "publisher": "shreeannapurnarasoi.rajasthan.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false
   }
 ]

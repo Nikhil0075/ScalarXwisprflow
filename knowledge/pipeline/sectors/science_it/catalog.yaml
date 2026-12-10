@@ -1,0 +1,83 @@
+{
+  "schemes": {
+    "pmgdisha": {
+      "name": [
+        "Pradhan Mantri Gramin Digital Saksharta Abhiyan",
+        "प्रधानमंत्री ग्रामीण डिजिटल साक्षरता अभियान",
+        "ପ୍ରଧାନମନ୍ତ୍ରୀ ଗ୍ରାମୀଣ ଡିଜିଟାଲ ସାକ୍ଷରତା ଅଭିଯାନ"
+      ],
+      "sources": [
+        "src_pmgdisha"
+      ],
+      "portal": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2037600&lang=2&reg=48",
+      "status": "historical",
+      "audience": [
+        "any"
+      ],
+      "life_events": []
+    },
+    "digilocker": {
+      "name": [
+        "DigiLocker digital documents",
+        "डिजिलॉकर डिजिटल दस्तावेज़",
+        "ଡିଜିଲକର ଡିଜିଟାଲ ଦଲିଲ"
+      ],
+      "sources": [
+        "src_digilocker",
+        "src_digilocker_fetch_manual"
+      ],
+      "portal": "https://wb.digilocker.gov.in/web/about/faq",
+      "status": "active",
+      "audience": [
+        "any"
+      ],
+      "life_events": [],
+      "summary": [
+        "Access and share issued digital documents through DigiLocker.",
+        "डिजिलॉकर में जारी डिजिटल दस्तावेज़ देखें और साझा करें।",
+        "ଡିଜିଲକରରେ ଜାରି ଡିଜିଟାଲ ଦଲିଲ ଦେଖନ୍ତୁ ଓ ସେୟାର କରନ୍ତୁ।"
+      ]
+    },
+    "common_service_centres": {
+      "name": [
+        "Common Service Centres",
+        "सामान्य सेवा केंद्र",
+        "ସାଧାରଣ ସେବା କେନ୍ଦ୍ର"
+      ],
+      "sources": [
+        "src_common_service_centres"
+      ],
+      "portal": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2202905&lang=1&reg=1",
+      "status": "active",
+      "audience": [
+        "any"
+      ],
+      "life_events": [],
+      "summary": [
+        "A local access point for supported digital public services.",
+        "उपलब्ध डिजिटल सरकारी सेवाओं के लिए स्थानीय केंद्र।",
+        "ଉପଲବ୍ଧ ଡିଜିଟାଲ ସରକାରୀ ସେବା ପାଇଁ ସ୍ଥାନୀୟ କେନ୍ଦ୍ର।"
+      ]
+    },
+    "nad": {
+      "name": [
+        "National Academic Depository",
+        "राष्ट्रीय शैक्षणिक डिपॉजिटरी",
+        "ଜାତୀୟ ଶିକ୍ଷାଗତ ଦଲିଲ ଭଣ୍ଡାର"
+      ],
+      "sources": [
+        "src_nad"
+      ],
+      "portal": "https://nad.digilocker.gov.in/faq",
+      "status": "active",
+      "audience": [
+        "student"
+      ],
+      "life_events": [
+        "school"
+      ]
+    }
+  },
+  "rules": [],
+  "conflicts": []
+}

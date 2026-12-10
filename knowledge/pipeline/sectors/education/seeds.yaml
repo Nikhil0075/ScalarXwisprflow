@@ -228,5 +228,156 @@
     "state": "IN-OR",
     "discover": "guideline|modalities|financial assistance|eligibility",
     "limit": 12
+  },
+  {
+    "id": "src_jh_guruji_credit_card",
+    "domain": "education",
+    "state": "IN-JH",
+    "jurisdiction": "state",
+    "schemes": [
+      "jh_guruji_credit_card"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "(?:स्टूडेंट क्रेडिट कार्ड|एससीसी)",
+    "language": "hi",
+    "url": "https://www.jharkhand.gov.in/PDepartment/ViewDoc?id=D013DO0058SD0013815092026122014192",
+    "title": "Jharkhand Guruji Student Credit Card scheme amendment",
+    "priority": "P1",
+    "publisher": "www.jharkhand.gov.in",
+    "doc_type": "guideline",
+    "pdf": true,
+    "page_allowlist": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  {
+    "id": "src_jh_guruji_press",
+    "domain": "education",
+    "state": "IN-JH",
+    "jurisdiction": "state",
+    "schemes": [
+      "jh_guruji_credit_card"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "स्टूडेंट क्रेडिट कार्ड",
+    "language": "hi",
+    "url": "https://cm.jharkhand.gov.in/node/16026",
+    "title": "Jharkhand Guruji Student Credit Card implementation",
+    "priority": "P1",
+    "publisher": "cm.jharkhand.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_yasasvi_pib",
+    "domain": "education",
+    "state": "IN",
+    "jurisdiction": "central",
+    "schemes": [
+      "pm_yasasvi"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "YASASVI",
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287626&lang=1&reg=3",
+    "title": "PM YASASVI scholarship components official update",
+    "priority": "P1",
+    "publisher": "Press Information Bureau",
+    "doc_type": "press_release",
+    "pdf": false
+  },
+  {
+    "id": "src_nmmss_pib_extension",
+    "domain": "education",
+    "state": "IN",
+    "jurisdiction": "central",
+    "schemes": [
+      "nmms"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "NMMSS",
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2330936&lang=1&reg=3",
+    "title": "National Means-cum-Merit Scholarship 2026 application notice",
+    "priority": "P1",
+    "publisher": "Press Information Bureau",
+    "doc_type": "press_release",
+    "pdf": false,
+    "policy_state": "dated_source"
+  },
+  {
+    "id": "src_pm_usp_pib",
+    "domain": "education",
+    "state": "IN",
+    "jurisdiction": "central",
+    "schemes": [
+      "pm_usp_csss"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "PM-USP",
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294003&lang=2&reg=48",
+    "title": "PM-USP College and University scholarships",
+    "priority": "P1",
+    "publisher": "Press Information Bureau",
+    "doc_type": "press_release",
+    "pdf": false
+  },
+  {
+    "id": "src_sc_school_scholarships_pib",
+    "domain": "education",
+    "state": "IN",
+    "jurisdiction": "central",
+    "schemes": [
+      "sc_pre_matric",
+      "sc_post_matric"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "(?:Pre.Matric|Post.Matric)",
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346743&lang=1&reg=1",
+    "title": "Scheduled Caste pre-matric and post-matric scholarships official update",
+    "priority": "P1",
+    "publisher": "Press Information Bureau",
+    "doc_type": "press_release",
+    "pdf": false
+  },
+  {
+    "id": "src_odisha_laptop_2025_call",
+    "domain": "education",
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "schemes": [
+      "or_laptop_dbt"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "(?:Godabarisha|Laptop DBT)",
+    "language": "en",
+    "url": "https://dhe.odisha.gov.in/node/196452",
+    "title": "Odisha Godabarisha laptop DBT scheme 2025 application notice",
+    "priority": "P1",
+    "publisher": "dhe.odisha.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "policy_state": "dated_source"
   }
 ]

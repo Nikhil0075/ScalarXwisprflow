@@ -192,5 +192,3 @@ def sector_cards(domain, sources, pages):
             row["domain"] = domain
             result[key] = row
     return list(result.values())
-
-

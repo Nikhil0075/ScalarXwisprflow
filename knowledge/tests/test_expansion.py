@@ -1,7 +1,7 @@
 
 from pipeline.chunk import DuplicateCheck
 from pipeline.common import official
-from pipeline.expansion_intake import NAME_LIST, redact, route_candidate, safe_link
+from pipeline.expansion_intake import NAME_LIST, clear_pages, redact, route_candidate, safe_link
 from pipeline.fetch import Fetcher
 from pipeline.sector import STATE_CODES, metadata, routing
 
@@ -21,6 +21,17 @@ def test_expansion_privacy_filters_identifiers_and_detects_name_lists():
     assert NAME_LIST.search("List of Selected Candidates")
     assert not safe_link("https://official.gov.in/application?phone=1234")
     assert safe_link("https://official.gov.in/files/2026261243-operational-guidelines.pdf")
+
+
+def test_indic_html_without_charset_keeps_its_native_script():
+    title = "समग्र सामाजिक सुरक्षा पेंशन योजना"
+    data = (f"<html><body><main><h1>{title}</h1>"
+            "<p>पात्र लोग पेंशन के लिए आवेदन कर सकते हैं। आवेदन के लिए पंचायत कार्यालय से संपर्क करें।</p>"
+            "</main></body></html>").encode()
+    pages, excluded = clear_pages(data, {"title": title, "language": "hi", "content_pattern": title},
+                                  "https://example.gov.in/pension", False)
+    assert not excluded
+    assert any(page["title"] == title and page["extraction_lang"] == "hi" for page in pages)
 
 
 def test_routing_has_all_states_and_protects_child_schemes():

@@ -148,5 +148,107 @@
     "url": "https://www.mohua.gov.in/documents/guidelines/guidelines-pradhan-mantri-street-vendor-atmanirbhar-nidhi-pm-svanidhi-scheme-UTM0EDNtQWa",
     "title": "Housing and Urban Affairs street vendor programme guidelines",
     "pdf": false
+  },
+  {
+    "id": "src_up_cm_yuva",
+    "domain": "business",
+    "state": "IN-UP",
+    "jurisdiction": "state",
+    "schemes": [
+      "up_cm_yuva"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "Yuva",
+    "language": "en",
+    "url": "https://msme1connect.up.gov.in/scheme-list/-mukhyamantri-yuva-udyami-vikas-abhiyan-yojana-%28cm-yuva%29",
+    "title": "Uttar Pradesh CM Yuva enterprise programme",
+    "priority": "P1",
+    "publisher": "msme1connect.up.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_up_yuva_swarojgar",
+    "domain": "business",
+    "state": "IN-UP",
+    "jurisdiction": "state",
+    "schemes": [
+      "up_yuva_swarojgar"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "Swarojgar",
+    "language": "en",
+    "url": "https://msme1connect.up.gov.in/scheme-list/mukhyamantri-yuva-swarojgar-yojana",
+    "title": "Uttar Pradesh Yuva Swarojgar Yojana",
+    "priority": "P1",
+    "publisher": "msme1connect.up.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_ct_saksham_suraksha",
+    "domain": "business",
+    "state": "IN-CT",
+    "jurisdiction": "state",
+    "schemes": [
+      "ct_saksham_suraksha"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "loan facilities",
+    "language": "en",
+    "url": "https://mohla-manpur-ambagarhchowki.cg.gov.in/en/scheme/chief-minister-saksham-suraksha-yojana/",
+    "title": "Chhattisgarh Saksham Suraksha Yojana",
+    "priority": "P1",
+    "publisher": "mohla-manpur-ambagarhchowki.cg.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "policy_state": "dated_source"
+  },
+  {
+    "id": "src_ct_pauni_pasari",
+    "domain": "business",
+    "state": "IN-CT",
+    "jurisdiction": "state",
+    "schemes": [
+      "ct_pauni_pasari"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "Pauni Pasari",
+    "language": "en",
+    "url": "https://mohla-manpur-ambagarhchowki.cg.gov.in/en/scheme/chhattisgarh-pauni-pasari-scheme/",
+    "title": "Chhattisgarh Pauni Pasari Scheme",
+    "priority": "P1",
+    "publisher": "mohla-manpur-ambagarhchowki.cg.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "policy_state": "dated_source"
+  },
+  {
+    "id": "src_pmegp_pib_eligibility",
+    "domain": "business",
+    "state": "IN",
+    "jurisdiction": "central",
+    "schemes": [
+      "pmegp"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "PMEGP",
+    "language": "en",
+    "url": "https://www.pib.gov.in/newsite/archiveContent.aspx?lang=2&reg=48&relid=286631",
+    "title": "Prime Minister Employment Generation Programme eligibility and subsidy",
+    "priority": "P1",
+    "publisher": "Press Information Bureau",
+    "doc_type": "press_release",
+    "pdf": false
   }
 ]

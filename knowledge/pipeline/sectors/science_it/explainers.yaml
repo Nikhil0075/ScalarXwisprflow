@@ -1,0 +1,70 @@
+[
+  {
+    "scheme": "pmgdisha",
+    "sources": [
+      "src_pmgdisha"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Pradhan Mantri Gramin Digital Saksharta Abhiyan",
+      "प्रधानमंत्री ग्रामीण डिजिटल साक्षरता अभियान",
+      "ପ୍ରଧାନମନ୍ତ୍ରୀ ଗ୍ରାମୀଣ ଡିଜିଟାଲ ସାକ୍ଷରତା ଅଭିଯାନ"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "digilocker",
+    "sources": [
+      "src_digilocker"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Access and share issued digital documents through DigiLocker.",
+      "डिजिलॉकर में जारी डिजिटल दस्तावेज़ देखें और साझा करें।",
+      "ଡିଜିଲକରରେ ଜାରି ଡିଜିଟାଲ ଦଲିଲ ଦେଖନ୍ତୁ ଓ ସେୟାର କରନ୍ତୁ।"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "common_service_centres",
+    "sources": [
+      "src_common_service_centres"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "A local access point for supported digital public services.",
+      "उपलब्ध डिजिटल सरकारी सेवाओं के लिए स्थानीय केंद्र।",
+      "ଉପଲବ୍ଧ ଡିଜିଟାଲ ସରକାରୀ ସେବା ପାଇଁ ସ୍ଥାନୀୟ କେନ୍ଦ୍ର।"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "nad",
+    "sources": [
+      "src_nad"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "National Academic Depository",
+      "राष्ट्रीय शैक्षणिक डिपॉजिटरी",
+      "ଜାତୀୟ ଶିକ୍ଷାଗତ ଦଲିଲ ଭଣ୍ଡାର"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  }
+]

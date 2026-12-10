@@ -82,6 +82,24 @@
         "मिशन के तहत ग्रामीण घरों तक नल का पानी।",
         "ମିଶନ ଅଧୀନରେ ଗ୍ରାମୀଣ ଘରକୁ ନଳ ପାଣି ସେବା।"
       ]
+    },
+    "mp_lpg_refill": {
+      "name": [
+        "Madhya Pradesh LPG refill subsidy",
+        "मध्य प्रदेश गैस सिलेंडर रिफिल अनुदान",
+        "ମଧ୍ୟପ୍ରଦେଶ ଗ୍ୟାସ ସିଲିଣ୍ଡର ରିଫିଲ ସହାୟତା"
+      ],
+      "sources": [
+        "src_mp_lpg_refill"
+      ],
+      "portal": "https://www.cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=965",
+      "status": "unverified",
+      "audience": [
+        "woman"
+      ],
+      "life_events": [
+        "energy_need"
+      ]
     }
   },
   "rules": [

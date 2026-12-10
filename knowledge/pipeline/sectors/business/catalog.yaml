@@ -31,7 +31,8 @@
         "ପ୍ରଧାନମନ୍ତ୍ରୀ ରୋଜଗାର ସୃଷ୍ଟି କାର୍ଯ୍ୟକ୍ରମ"
       ],
       "sources": [
-        "src_pmegp"
+        "src_pmegp",
+        "src_pmegp_pib_eligibility"
       ],
       "portal": "https://www.common-pmegp.msme.gov.in/Home/FAQ",
       "status": "active",
@@ -41,6 +42,11 @@
       ],
       "life_events": [
         "employment"
+      ],
+      "summary": [
+        "If you are starting a new small non-farm business, PMEGP can help with part of the cost through a subsidy linked to a bank loan.",
+        "अगर आप खेती से अलग नया छोटा कारोबार शुरू कर रहे हैं, तो पीएमईजीपी बैंक ऋण से जुड़े अनुदान के ज़रिए खर्च का कुछ हिस्सा दे सकती है।",
+        "ଚାଷ ବାହାରେ ନୂଆ ଛୋଟ ବ୍ୟବସାୟ ଆରମ୍ଭ କଲେ, ପିଏମଇଜିପି ବ୍ୟାଙ୍କ ଋଣ ସହ ଯୋଡ଼ା ଅନୁଦାନ ମାଧ୍ୟମରେ ଖର୍ଚ୍ଚର କିଛି ଅଂଶ ଦେଇପାରେ।"
       ]
     },
     "mudra": {
@@ -119,6 +125,78 @@
       "status": "unverified",
       "audience": [
         "woman"
+      ],
+      "life_events": [
+        "employment"
+      ]
+    },
+    "up_cm_yuva": {
+      "name": [
+        "Uttar Pradesh CM Yuva enterprise programme",
+        "उत्तर प्रदेश मुख्यमंत्री युवा उद्यमी विकास",
+        "ଉତ୍ତରପ୍ରଦେଶ ମୁଖ୍ୟମନ୍ତ୍ରୀ ଯୁବ ଉଦ୍ୟୋଗୀ ବିକାଶ"
+      ],
+      "sources": [
+        "src_up_cm_yuva"
+      ],
+      "portal": "https://msme1connect.up.gov.in/scheme-list/-mukhyamantri-yuva-udyami-vikas-abhiyan-yojana-%28cm-yuva%29",
+      "status": "unverified",
+      "audience": [
+        "worker"
+      ],
+      "life_events": [
+        "employment"
+      ]
+    },
+    "up_yuva_swarojgar": {
+      "name": [
+        "Uttar Pradesh Yuva Swarojgar Yojana",
+        "उत्तर प्रदेश युवा स्वरोजगार योजना",
+        "ଉତ୍ତରପ୍ରଦେଶ ଯୁବ ସ୍ୱରୋଜଗାର ଯୋଜନା"
+      ],
+      "sources": [
+        "src_up_yuva_swarojgar"
+      ],
+      "portal": "https://msme1connect.up.gov.in/scheme-list/mukhyamantri-yuva-swarojgar-yojana",
+      "status": "unverified",
+      "audience": [
+        "worker"
+      ],
+      "life_events": [
+        "employment"
+      ]
+    },
+    "ct_saksham_suraksha": {
+      "name": [
+        "Chhattisgarh Saksham Suraksha Yojana",
+        "छत्तीसगढ़ मुख्यमंत्री सक्षम सुरक्षा योजना",
+        "ଛତିଶଗଡ଼ ମୁଖ୍ୟମନ୍ତ୍ରୀ ସକ୍ଷମ ସୁରକ୍ଷା ଯୋଜନା"
+      ],
+      "sources": [
+        "src_ct_saksham_suraksha"
+      ],
+      "portal": "https://mohla-manpur-ambagarhchowki.cg.gov.in/en/scheme/chief-minister-saksham-suraksha-yojana/",
+      "status": "unverified",
+      "audience": [
+        "woman"
+      ],
+      "life_events": [
+        "employment"
+      ]
+    },
+    "ct_pauni_pasari": {
+      "name": [
+        "Chhattisgarh Pauni Pasari Scheme",
+        "छत्तीसगढ़ पौनी पसारी योजना",
+        "ଛତିଶଗଡ଼ ପୌନୀ ପସାରୀ ଯୋଜନା"
+      ],
+      "sources": [
+        "src_ct_pauni_pasari"
+      ],
+      "portal": "https://mohla-manpur-ambagarhchowki.cg.gov.in/en/scheme/chhattisgarh-pauni-pasari-scheme/",
+      "status": "unverified",
+      "audience": [
+        "artisan"
       ],
       "life_events": [
         "employment"

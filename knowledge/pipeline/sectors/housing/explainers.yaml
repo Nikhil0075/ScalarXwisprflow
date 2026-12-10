@@ -83,5 +83,22 @@
       "hi": "check_against_source",
       "or": "native_speaker_needed"
     }
+  },
+  {
+    "scheme": "jh_abua_awas",
+    "sources": [
+      "src_jh_abua_awas"
+    ],
+    "evidence": "Abu(?:a|wa)",
+    "text": [
+      "Abua Awas helps eligible households in Jharkhand build a permanent home. Ask the panchayat Mukhiya or block office about applying.",
+      "अबुआ आवास झारखंड के पात्र परिवारों को पक्का घर बनाने में मदद देता है। आवेदन के लिए पंचायत के मुखिया या प्रखंड कार्यालय से पूछें।",
+      "ଆବୁଆ ଆବାସ ଝାଡ଼ଖଣ୍ଡର ଯୋଗ୍ୟ ପରିବାରଙ୍କୁ ପକ୍କା ଘର କରିବାରେ ସହାୟତା କରେ। ଆବେଦନ ପାଇଁ ପଞ୍ଚାୟତ ମୁଖିଆ କିମ୍ବା ବ୍ଲକ କାର୍ଯ୍ୟାଳୟକୁ ପଚାରନ୍ତୁ।"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
   }
 ]

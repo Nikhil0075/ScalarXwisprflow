@@ -19,13 +19,13 @@
   {
     "scheme": "pm_yasasvi",
     "sources": [
-      "src_pm_yasasvi"
+      "src_yasasvi_pib"
     ],
-    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "evidence": "YASASVI",
     "text": [
-      "PM YASASVI scholarships",
-      "पीएम यशस्वी छात्रवृत्ति",
-      "ପିଏମ ଯଶସ୍ୱୀ ଛାତ୍ରବୃତ୍ତି"
+      "This programme helps eligible OBC, EBC and DNT students pay for school or college. It has separate scholarships before and after matriculation.",
+      "यह योजना पात्र ओबीसी, ईबीसी और डीएनटी छात्रों की स्कूल या कॉलेज की पढ़ाई में मदद करती है। मैट्रिक से पहले और बाद के लिए अलग छात्रवृत्तियाँ हैं।",
+      "ଏହି ଯୋଜନା ଯୋଗ୍ୟ ଓବିସି, ଇବିସି ଓ ଡିଏନଟି ଛାତ୍ରଛାତ୍ରୀଙ୍କ ସ୍କୁଲ କିମ୍ବା କଲେଜ ପଢ଼ା ପାଇଁ ସହାୟତା କରେ। ମାଟ୍ରିକ୍ ପୂର୍ବ ଓ ପରେ ଅଲଗା ଛାତ୍ରବୃତ୍ତି ରହିଛି।"
     ],
     "draft": true,
     "review": {
@@ -36,13 +36,13 @@
   {
     "scheme": "sc_pre_matric",
     "sources": [
-      "src_sc_pre_matric"
+      "src_sc_school_scholarships_pib"
     ],
-    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "evidence": "Pre.Matric",
     "text": [
-      "SC Pre-Matric Scholarship",
-      "अनुसूचित जाति प्री मैट्रिक छात्रवृत्ति",
-      "ଅନୁସୂଚିତ ଜାତି ପ୍ରାକ୍-ମାଟ୍ରିକ ଛାତ୍ରବୃତ୍ତି"
+      "This scholarship helps eligible Scheduled Caste students continue their school studies before matriculation.",
+      "यह छात्रवृत्ति पात्र अनुसूचित जाति के बच्चों को मैट्रिक से पहले स्कूल की पढ़ाई जारी रखने में मदद करती है।",
+      "ଏହି ଛାତ୍ରବୃତ୍ତି ଯୋଗ୍ୟ ଅନୁସୂଚିତ ଜାତି ଛାତ୍ରଛାତ୍ରୀଙ୍କୁ ମାଟ୍ରିକ୍ ପୂର୍ବରୁ ସ୍କୁଲ ପଢ଼ା ଜାରି ରଖିବାରେ ସାହାଯ୍ୟ କରେ।"
     ],
     "draft": true,
     "review": {
@@ -53,13 +53,13 @@
   {
     "scheme": "sc_post_matric",
     "sources": [
-      "src_sc_post_matric"
+      "src_sc_school_scholarships_pib"
     ],
-    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "evidence": "Post.Matric",
     "text": [
-      "SC Post-Matric Scholarship",
-      "अनुसूचित जाति पोस्ट मैट्रिक छात्रवृत्ति",
-      "ଅନୁସୂଚିତ ଜାତି ପୋଷ୍ଟ-ମାଟ୍ରିକ ଛାତ୍ରବୃତ୍ତି"
+      "This scholarship helps eligible Scheduled Caste students from economically weaker families continue studying after Class 10.",
+      "यह छात्रवृत्ति कम आय वाले पात्र अनुसूचित जाति परिवारों के छात्रों को दसवीं के बाद पढ़ाई जारी रखने में मदद करती है।",
+      "ଏହି ଛାତ୍ରବୃତ୍ତି ଯୋଗ୍ୟ କମ୍ ଆୟର ଅନୁସୂଚିତ ଜାତି ପରିବାରର ଛାତ୍ରଛାତ୍ରୀଙ୍କୁ ଦଶମ ଶ୍ରେଣୀ ପରେ ପଢ଼ା ଜାରି ରଖିବାକୁ ସାହାଯ୍ୟ କରେ।"
     ],
     "draft": true,
     "review": {
@@ -87,13 +87,13 @@
   {
     "scheme": "pm_usp_csss",
     "sources": [
-      "src_pm_usp_csss"
+      "src_pm_usp_pib"
     ],
-    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "evidence": "PM-USP",
     "text": [
-      "PM-USP College Scholarship",
-      "पीएम-यूएसपी कॉलेज छात्रवृत्ति",
-      "ପିଏମ-ୟୁଏସପି କଲେଜ ଛାତ୍ରବୃତ୍ତି"
+      "PM-USP includes a college and university scholarship for eligible students from economically weaker families.",
+      "पीएम-यूएसपी में कम आय वाले परिवारों के पात्र छात्रों के लिए कॉलेज और विश्वविद्यालय की छात्रवृत्ति है।",
+      "ପିଏମ ୟୁଏସପିରେ କମ୍ ଆୟର ପରିବାରର ଯୋଗ୍ୟ ଛାତ୍ରଛାତ୍ରୀଙ୍କ ପାଇଁ କଲେଜ ଓ ବିଶ୍ୱବିଦ୍ୟାଳୟ ଛାତ୍ରବୃତ୍ତି ରହିଛି।"
     ],
     "draft": true,
     "review": {

@@ -354,5 +354,65 @@
     "publisher": "www.pib.gov.in",
     "pdf": false,
     "doc_type": "portal_page"
+  },
+  {
+    "id": "src_or_antyodaya_department",
+    "domain": "housing",
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "schemes": [
+      "or_antyodaya_gruha"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "Antyodaya",
+    "language": "en",
+    "url": "https://panchayat.odisha.gov.in/en/schemes/rural-housing",
+    "title": "Odisha Antyodaya Gruha Yojana departmental guidance",
+    "priority": "P1",
+    "publisher": "panchayat.odisha.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_or_nirman_guidelines",
+    "domain": "housing",
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "schemes": [
+      "or_nirman_pucca"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "(?:Nirman|Nirmanashramik|NSPGY)",
+    "language": "en",
+    "url": "https://bocboard.labdirodisha.gov.in/Building/homecontent/NSPGY/Guidelines%20%20of%20NSPGY%20for%20Rural%20%20%20Areas.pdf",
+    "title": "Odisha Nirman Shramik Pucca Ghar Yojana rural guidelines",
+    "priority": "P1",
+    "publisher": "bocboard.labdirodisha.gov.in",
+    "doc_type": "guideline",
+    "pdf": true
+  },
+  {
+    "id": "src_jh_abua_awas",
+    "domain": "housing",
+    "state": "IN-JH",
+    "jurisdiction": "state",
+    "schemes": [
+      "jh_abua_awas"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "Abu(?:a|wa)",
+    "language": "en",
+    "url": "https://seraikela.nic.in/scheme/abua-aawash-yojna/",
+    "title": "Jharkhand Abua Awas Yojana",
+    "priority": "P1",
+    "publisher": "seraikela.nic.in",
+    "doc_type": "portal_page",
+    "pdf": false
   }
 ]

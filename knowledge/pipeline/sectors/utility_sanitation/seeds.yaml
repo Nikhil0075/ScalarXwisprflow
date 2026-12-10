@@ -131,5 +131,25 @@
     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10462_20261113_13064301.pdf",
     "title": "November 2026 official rooftop solar factsheet",
     "pdf": true
+  },
+  {
+    "id": "src_mp_lpg_refill",
+    "domain": "utility_sanitation",
+    "state": "IN-MP",
+    "jurisdiction": "state",
+    "schemes": [
+      "mp_lpg_refill"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "रिफिल",
+    "language": "hi",
+    "url": "https://www.cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=965",
+    "title": "Madhya Pradesh LPG refill subsidy",
+    "priority": "P1",
+    "publisher": "www.cmhelpline.mp.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false
   }
 ]

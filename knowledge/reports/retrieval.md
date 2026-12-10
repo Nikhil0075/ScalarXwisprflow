@@ -13,26 +13,26 @@ Scores measure whether a cited source appears in the top five. They do not measu
 | banking_insurance | hi | — | 11/11 |
 | banking_insurance | hinglish | — | 11/11 |
 | banking_insurance | or | — | 11/11 |
-| business | en | — | 8/8 |
-| business | hi | — | 8/8 |
-| business | hinglish | — | 8/8 |
-| business | or | — | 8/8 |
+| business | en | — | 10/10 |
+| business | hi | — | 10/10 |
+| business | hinglish | — | 10/10 |
+| business | or | — | 10/10 |
 | disability | en | 16/26 | 16/26 |
 | disability | hi | 7/26 | 6/26 |
 | disability | hinglish | 16/26 | 16/26 |
 | disability | or | 18/26 | 16/26 |
-| education | en | — | 6/6 |
-| education | hi | — | 6/6 |
-| education | hinglish | — | 6/6 |
-| education | or | — | 5/6 |
-| food_security | en | — | 9/9 |
-| food_security | hi | — | 9/9 |
-| food_security | hinglish | — | 9/9 |
-| food_security | or | — | 8/9 |
-| health | en | — | 14/14 |
-| health | hi | — | 14/14 |
-| health | hinglish | — | 14/14 |
-| health | or | — | 14/14 |
+| education | en | — | 14/18 |
+| education | hi | — | 14/18 |
+| education | hinglish | — | 14/18 |
+| education | or | — | 13/18 |
+| food_security | en | — | 11/11 |
+| food_security | hi | — | 11/11 |
+| food_security | hinglish | — | 11/11 |
+| food_security | or | — | 10/11 |
+| health | en | — | 16/16 |
+| health | hi | — | 16/16 |
+| health | hinglish | — | 16/16 |
+| health | or | — | 16/16 |
 | housing | en | — | 7/7 |
 | housing | hi | — | 7/7 |
 | housing | hinglish | — | 7/7 |
@@ -41,22 +41,42 @@ Scores measure whether a cited source appears in the top five. They do not measu
 | labour | hi | — | 12/12 |
 | labour | hinglish | — | 12/12 |
 | labour | or | — | 12/12 |
-| skills_employment | en | — | 10/10 |
-| skills_employment | hi | — | 10/10 |
-| skills_employment | hinglish | — | 10/10 |
-| skills_employment | or | — | 10/10 |
-| social_welfare | en | — | 12/16 |
-| social_welfare | hi | — | 12/16 |
-| social_welfare | hinglish | — | 12/16 |
-| social_welfare | or | — | 12/16 |
+| public_safety_justice | en | — | 6/6 |
+| public_safety_justice | hi | — | 6/6 |
+| public_safety_justice | hinglish | — | 6/6 |
+| public_safety_justice | or | — | 6/6 |
+| science_it | en | — | 9/9 |
+| science_it | hi | — | 9/9 |
+| science_it | hinglish | — | 9/9 |
+| science_it | or | — | 9/9 |
+| skills_employment | en | — | 12/12 |
+| skills_employment | hi | — | 12/12 |
+| skills_employment | hinglish | — | 12/12 |
+| skills_employment | or | — | 12/12 |
+| social_welfare | en | — | 14/18 |
+| social_welfare | hi | — | 14/18 |
+| social_welfare | hinglish | — | 14/18 |
+| social_welfare | or | — | 14/18 |
+| sports_culture | en | — | 11/11 |
+| sports_culture | hi | — | 11/11 |
+| sports_culture | hinglish | — | 11/11 |
+| sports_culture | or | — | 11/11 |
+| tourism | en | — | 8/8 |
+| tourism | hi | — | 8/8 |
+| tourism | hinglish | — | 8/8 |
+| tourism | or | — | 8/8 |
+| transport | en | — | 9/9 |
+| transport | hi | — | 9/9 |
+| transport | hinglish | — | 9/9 |
+| transport | or | — | 9/9 |
 | utility_sanitation | en | — | 9/11 |
 | utility_sanitation | hi | — | 9/11 |
 | utility_sanitation | hinglish | — | 9/11 |
 | utility_sanitation | or | — | 9/11 |
-| women_child | en | — | 10/10 |
-| women_child | hi | — | 10/10 |
-| women_child | hinglish | — | 10/10 |
-| women_child | or | — | 10/10 |
+| women_child | en | — | 12/16 |
+| women_child | hi | — | 12/16 |
+| women_child | hinglish | — | 12/16 |
+| women_child | or | — | 12/16 |
 
 ## Answerable queries to improve
 
@@ -192,7 +212,39 @@ Scores measure whether a cited source appears in the top five. They do not measu
 - hinglish · Odisha ABADANA senior citizen support ka fayda kise milta hai?
 - or · ଓଡ଼ିଶା ଅବଦାନ ବରିଷ୍ଠ ନାଗରିକ ସହାୟତାର ସୁବିଧା କିଏ ପାଇବେ?
 - or · ଅନ୍ତ୍ୟୋଦୟ ଅନ୍ନ ଯୋଜନାର ସୁବିଧା କିଏ ପାଇବେ?
+- en · How can I apply for Mission Shakti women's support?
+- hi · मिशन शक्ति महिला सहायता के लिए आवेदन कैसे करूँ?
+- hinglish · Mission Shakti women's support mein apply kaise karu?
+- or · ମିଶନ ଶକ୍ତି ମହିଳା ସହାୟତା ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
+- en · How can I apply for One Stop Centre for women?
+- hi · महिलाओं का वन स्टॉप सेंटर के लिए आवेदन कैसे करूँ?
+- hinglish · One Stop Centre for women mein apply kaise karu?
+- or · ମହିଳାଙ୍କ ୱାନ୍ ଷ୍ଟପ୍ ସେଣ୍ଟର ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
+- en · Who can get help under Mission Shakti women's support?
+- hi · मिशन शक्ति महिला सहायता का लाभ किसे मिलता है?
+- hinglish · Mission Shakti women's support ka fayda kise milta hai?
+- or · ମିଶନ ଶକ୍ତି ମହିଳା ସହାୟତାର ସୁବିଧା କିଏ ପାଇବେ?
+- en · Who can get help under One Stop Centre for women?
+- hi · महिलाओं का वन स्टॉप सेंटर का लाभ किसे मिलता है?
+- hinglish · One Stop Centre for women ka fayda kise milta hai?
+- or · ମହିଳାଙ୍କ ୱାନ୍ ଷ୍ଟପ୍ ସେଣ୍ଟରର ସୁବିଧା କିଏ ପାଇବେ?
+- en · How can I apply for PM YASASVI scholarships?
+- hi · पीएम यशस्वी छात्रवृत्ति के लिए आवेदन कैसे करूँ?
+- hinglish · PM YASASVI scholarships mein apply kaise karu?
+- or · ପିଏମ ଯଶସ୍ୱୀ ଛାତ୍ରବୃତ୍ତି ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
+- en · How can I apply for Odisha laptop assistance for students?
+- hi · ओडिशा छात्र लैपटॉप सहायता के लिए आवेदन कैसे करूँ?
+- hinglish · Odisha laptop assistance for students mein apply kaise karu?
+- or · ଓଡ଼ିଶା ଛାତ୍ରଛାତ୍ରୀ ଲାପଟପ୍ ସହାୟତା ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
+- en · Who can get help under PM YASASVI scholarships?
+- hi · पीएम यशस्वी छात्रवृत्ति का लाभ किसे मिलता है?
+- hinglish · PM YASASVI scholarships ka fayda kise milta hai?
+- or · ପିଏମ ଯଶସ୍ୱୀ ଛାତ୍ରବୃତ୍ତିର ସୁବିଧା କିଏ ପାଇବେ?
 - or · ଓଡ଼ିଶା ରାଜ୍ୟ ଛାତ୍ରବୃତ୍ତି ପୋର୍ଟାଲ୍ର ସୁବିଧା କିଏ ପାଇବେ?
+- en · Who can get help under Odisha laptop assistance for students?
+- hi · ओडिशा छात्र लैपटॉप सहायता का लाभ किसे मिलता है?
+- hinglish · Odisha laptop assistance for students ka fayda kise milta hai?
+- or · ଓଡ଼ିଶା ଛାତ୍ରଛାତ୍ରୀ ଲାପଟପ୍ ସହାୟତାର ସୁବିଧା କିଏ ପାଇବେ?
 - en · How can I apply for Jal Jeevan Mission 2.0?
 - hi · जल जीवन मिशन 2.0 के लिए आवेदन कैसे करूँ?
 - hinglish · Jal Jeevan Mission 2.0 mein apply kaise karu?
@@ -208,38 +260,14 @@ Scores measure whether a cited source appears in the top five. They do not measu
 - disability · hi · पेंशन के आवेदन के बारे में कहाँ पूछूँ?
 - disability · hinglish · Pension ka application puchhne kahan jaun?
 - disability · or · ପେନସନ ଆବେଦନ ବିଷୟରେ କେଉଁଠି ପଚାରିବି?
-- social_welfare · en · How can I apply for SMILE social inclusion scheme?
-- social_welfare · hi · स्माइल सामाजिक समावेशन योजना के लिए आवेदन कैसे करूँ?
-- social_welfare · hinglish · SMILE social inclusion scheme mein apply kaise karu?
-- social_welfare · or · ସ୍ମାଇଲ୍ ସାମାଜିକ ଅନ୍ତର୍ଭୁକ୍ତି ଯୋଜନା ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
 - social_welfare · en · How can I apply for Bihar Mukhyamantri Vridhjan Pension?
 - social_welfare · hi · बिहार मुख्यमंत्री वृद्धजन पेंशन के लिए आवेदन कैसे करूँ?
 - social_welfare · hinglish · Bihar Mukhyamantri Vridhjan Pension mein apply kaise karu?
 - social_welfare · or · ବିହାର ମୁଖ୍ୟମନ୍ତ୍ରୀ ବୃଦ୍ଧଜନ ଭତ୍ତା ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
-- social_welfare · en · Who can get help under SMILE social inclusion scheme?
-- social_welfare · hi · स्माइल सामाजिक समावेशन योजना का लाभ किसे मिलता है?
-- social_welfare · hinglish · SMILE social inclusion scheme ka fayda kise milta hai?
-- social_welfare · or · ସ୍ମାଇଲ୍ ସାମାଜିକ ଅନ୍ତର୍ଭୁକ୍ତି ଯୋଜନାର ସୁବିଧା କିଏ ପାଇବେ?
 - social_welfare · en · Who can get help under Bihar Mukhyamantri Vridhjan Pension?
 - social_welfare · hi · बिहार मुख्यमंत्री वृद्धजन पेंशन का लाभ किसे मिलता है?
 - social_welfare · hinglish · Bihar Mukhyamantri Vridhjan Pension ka fayda kise milta hai?
 - social_welfare · or · ବିହାର ମୁଖ୍ୟମନ୍ତ୍ରୀ ବୃଦ୍ଧଜନ ଭତ୍ତାର ସୁବିଧା କିଏ ପାଇବେ?
-- health · en · How can I apply for Odisha Gopabandhu Jan Arogya Yojana?
-- health · hi · ओडिशा गोपबंधु जन आरोग्य योजना के लिए आवेदन कैसे करूँ?
-- health · hinglish · Gopabandhu Jan Arogya BSKY card mein apply kaise karu?
-- health · or · ଓଡ଼ିଶା ଗୋପବନ୍ଧୁ ଜନ ଆରୋଗ୍ୟ ଯୋଜନା ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
-- health · en · Who can get help under Odisha Gopabandhu Jan Arogya Yojana?
-- health · hi · ओडिशा गोपबंधु जन आरोग्य योजना का लाभ किसे मिलता है?
-- health · hinglish · Gopabandhu Jan Arogya BSKY card ka fayda kise milta hai?
-- health · or · ଓଡ଼ିଶା ଗୋପବନ୍ଧୁ ଜନ ଆରୋଗ୍ୟ ଯୋଜନାର ସୁବିଧା କିଏ ପାଇବେ?
-- food_security · en · How can I apply for Odisha State Food Security Scheme?
-- food_security · hi · ओडिशा राज्य खाद्य सुरक्षा योजना के लिए आवेदन कैसे करूँ?
-- food_security · hinglish · Odisha State Food Security Scheme mein apply kaise karu?
-- food_security · or · ଓଡ଼ିଶା ରାଜ୍ୟ ଖାଦ୍ୟ ସୁରକ୍ଷା ଯୋଜନା ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
-- food_security · en · Who can get help under Odisha State Food Security Scheme?
-- food_security · hi · ओडिशा राज्य खाद्य सुरक्षा योजना का लाभ किसे मिलता है?
-- food_security · hinglish · Odisha State Food Security Scheme ka fayda kise milta hai?
-- food_security · or · ଓଡ଼ିଶା ରାଜ୍ୟ ଖାଦ୍ୟ ସୁରକ୍ଷା ଯୋଜନାର ସୁବିଧା କିଏ ପାଇବେ?
 - housing · en · How can I apply for Odisha Antyodaya Gruha Yojana?
 - housing · hi · ओडिशा अंत्योदय गृह योजना के लिए आवेदन कैसे करूँ?
 - housing · hinglish · Odisha Antyodaya Gruha Yojana mein apply kaise karu?
@@ -264,99 +292,63 @@ Scores measure whether a cited source appears in the top five. They do not measu
 - labour · hi · बंधुआ मज़दूर पुनर्वास का लाभ किसे मिलता है?
 - labour · hinglish · Bonded labour rehabilitation ka fayda kise milta hai?
 - labour · or · ବନ୍ଧୁଆ ଶ୍ରମିକ ପୁନର୍ବାସର ସୁବିଧା କିଏ ପାଇବେ?
-- women_child · en · How can I apply for Mission Shakti women's support?
-- women_child · hi · मिशन शक्ति महिला सहायता के लिए आवेदन कैसे करूँ?
-- women_child · hinglish · Mission Shakti women's support mein apply kaise karu?
-- women_child · or · ମିଶନ ଶକ୍ତି ମହିଳା ସହାୟତା ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
-- women_child · en · How can I apply for One Stop Centre for women?
-- women_child · hi · महिलाओं का वन स्टॉप सेंटर के लिए आवेदन कैसे करूँ?
-- women_child · hinglish · One Stop Centre for women mein apply kaise karu?
-- women_child · or · ମହିଳାଙ୍କ ୱାନ୍ ଷ୍ଟପ୍ ସେଣ୍ଟର ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
-- women_child · en · How can I apply for Odisha Subhadra Yojana?
-- women_child · hi · ओडिशा सुभद्रा योजना के लिए आवेदन कैसे करूँ?
-- women_child · hinglish · Odisha Subhadra yojana mein apply kaise karu?
-- women_child · or · ଓଡ଼ିଶା ସୁଭଦ୍ରା ଯୋଜନା ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
-- women_child · en · Who can get help under Mission Shakti women's support?
-- women_child · hi · मिशन शक्ति महिला सहायता का लाभ किसे मिलता है?
-- women_child · hinglish · Mission Shakti women's support ka fayda kise milta hai?
-- women_child · or · ମିଶନ ଶକ୍ତି ମହିଳା ସହାୟତାର ସୁବିଧା କିଏ ପାଇବେ?
-- women_child · en · Who can get help under One Stop Centre for women?
-- women_child · hi · महिलाओं का वन स्टॉप सेंटर का लाभ किसे मिलता है?
-- women_child · hinglish · One Stop Centre for women ka fayda kise milta hai?
-- women_child · or · ମହିଳାଙ୍କ ୱାନ୍ ଷ୍ଟପ୍ ସେଣ୍ଟରର ସୁବିଧା କିଏ ପାଇବେ?
-- women_child · en · Who can get help under Odisha Subhadra Yojana?
-- women_child · hi · ओडिशा सुभद्रा योजना का लाभ किसे मिलता है?
-- women_child · hinglish · Odisha Subhadra yojana ka fayda kise milta hai?
-- women_child · or · ଓଡ଼ିଶା ସୁଭଦ୍ରା ଯୋଜନାର ସୁବିଧା କିଏ ପାଇବେ?
-- education · en · How can I apply for PM YASASVI scholarships?
-- education · hi · पीएम यशस्वी छात्रवृत्ति के लिए आवेदन कैसे करूँ?
-- education · hinglish · PM YASASVI scholarships mein apply kaise karu?
-- education · or · ପିଏମ ଯଶସ୍ୱୀ ଛାତ୍ରବୃତ୍ତି ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
-- education · en · How can I apply for SC Pre-Matric Scholarship?
-- education · hi · अनुसूचित जाति प्री मैट्रिक छात्रवृत्ति के लिए आवेदन कैसे करूँ?
-- education · hinglish · SC Pre-Matric Scholarship mein apply kaise karu?
-- education · or · ଅନୁସୂଚିତ ଜାତି ପ୍ରାକ୍-ମାଟ୍ରିକ ଛାତ୍ରବୃତ୍ତି ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
-- education · en · How can I apply for SC Post-Matric Scholarship?
-- education · hi · अनुसूचित जाति पोस्ट मैट्रिक छात्रवृत्ति के लिए आवेदन कैसे करूँ?
-- education · hinglish · SC Post-Matric Scholarship mein apply kaise karu?
-- education · or · ଅନୁସୂଚିତ ଜାତି ପୋଷ୍ଟ-ମାଟ୍ରିକ ଛାତ୍ରବୃତ୍ତି ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
-- education · en · How can I apply for PM-USP College Scholarship?
-- education · hi · पीएम-यूएसपी कॉलेज छात्रवृत्ति के लिए आवेदन कैसे करूँ?
-- education · hinglish · PM-USP College Scholarship mein apply kaise karu?
-- education · or · ପିଏମ-ୟୁଏସପି କଲେଜ ଛାତ୍ରବୃତ୍ତି ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
-- education · en · How can I apply for National Means-cum-Merit Scholarship?
-- education · hi · राष्ट्रीय साधन सह मेधा छात्रवृत्ति के लिए आवेदन कैसे करूँ?
-- education · hinglish · National Means-cum-Merit Scholarship mein apply kaise karu?
-- education · or · ଜାତୀୟ ଆର୍ଥିକ ସ୍ଥିତି ଓ ମେଧା ଛାତ୍ରବୃତ୍ତି ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
-- education · en · How can I apply for Odisha laptop assistance for students?
-- education · hi · ओडिशा छात्र लैपटॉप सहायता के लिए आवेदन कैसे करूँ?
-- education · hinglish · Odisha laptop assistance for students mein apply kaise karu?
-- education · or · ଓଡ଼ିଶା ଛାତ୍ରଛାତ୍ରୀ ଲାପଟପ୍ ସହାୟତା ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
-- education · en · Who can get help under PM YASASVI scholarships?
-- education · hi · पीएम यशस्वी छात्रवृत्ति का लाभ किसे मिलता है?
-- education · hinglish · PM YASASVI scholarships ka fayda kise milta hai?
-- education · or · ପିଏମ ଯଶସ୍ୱୀ ଛାତ୍ରବୃତ୍ତିର ସୁବିଧା କିଏ ପାଇବେ?
-- education · en · Who can get help under SC Pre-Matric Scholarship?
-- education · hi · अनुसूचित जाति प्री मैट्रिक छात्रवृत्ति का लाभ किसे मिलता है?
-- education · hinglish · SC Pre-Matric Scholarship ka fayda kise milta hai?
-- education · or · ଅନୁସୂଚିତ ଜାତି ପ୍ରାକ୍-ମାଟ୍ରିକ ଛାତ୍ରବୃତ୍ତିର ସୁବିଧା କିଏ ପାଇବେ?
-- education · en · Who can get help under SC Post-Matric Scholarship?
-- education · hi · अनुसूचित जाति पोस्ट मैट्रिक छात्रवृत्ति का लाभ किसे मिलता है?
-- education · hinglish · SC Post-Matric Scholarship ka fayda kise milta hai?
-- education · or · ଅନୁସୂଚିତ ଜାତି ପୋଷ୍ଟ-ମାଟ୍ରିକ ଛାତ୍ରବୃତ୍ତିର ସୁବିଧା କିଏ ପାଇବେ?
-- education · en · Who can get help under PM-USP College Scholarship?
-- education · hi · पीएम-यूएसपी कॉलेज छात्रवृत्ति का लाभ किसे मिलता है?
-- education · hinglish · PM-USP College Scholarship ka fayda kise milta hai?
-- education · or · ପିଏମ-ୟୁଏସପି କଲେଜ ଛାତ୍ରବୃତ୍ତିର ସୁବିଧା କିଏ ପାଇବେ?
-- education · en · Who can get help under National Means-cum-Merit Scholarship?
-- education · hi · राष्ट्रीय साधन सह मेधा छात्रवृत्ति का लाभ किसे मिलता है?
-- education · hinglish · National Means-cum-Merit Scholarship ka fayda kise milta hai?
-- education · or · ଜାତୀୟ ଆର୍ଥିକ ସ୍ଥିତି ଓ ମେଧା ଛାତ୍ରବୃତ୍ତିର ସୁବିଧା କିଏ ପାଇବେ?
-- education · en · Who can get help under Odisha laptop assistance for students?
-- education · hi · ओडिशा छात्र लैपटॉप सहायता का लाभ किसे मिलता है?
-- education · hinglish · Odisha laptop assistance for students ka fayda kise milta hai?
-- education · or · ଓଡ଼ିଶା ଛାତ୍ରଛାତ୍ରୀ ଲାପଟପ୍ ସହାୟତାର ସୁବିଧା କିଏ ପାଇବେ?
-- skills_employment · en · How can I apply for National Apprenticeship Promotion Scheme?
-- skills_employment · hi · राष्ट्रीय प्रशिक्षुता प्रोत्साहन योजना के लिए आवेदन कैसे करूँ?
-- skills_employment · hinglish · National Apprenticeship Promotion Scheme mein apply kaise karu?
-- skills_employment · or · ଜାତୀୟ ଶିକ୍ଷାନବିଶ ପ୍ରୋତ୍ସାହନ ଯୋଜନା ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
-- skills_employment · en · Who can get help under National Apprenticeship Promotion Scheme?
-- skills_employment · hi · राष्ट्रीय प्रशिक्षुता प्रोत्साहन योजना का लाभ किसे मिलता है?
-- skills_employment · hinglish · National Apprenticeship Promotion Scheme ka fayda kise milta hai?
-- skills_employment · or · ଜାତୀୟ ଶିକ୍ଷାନବିଶ ପ୍ରୋତ୍ସାହନ ଯୋଜନାର ସୁବିଧା କିଏ ପାଇବେ?
-- business · en · How can I apply for Prime Minister Employment Generation Programme?
-- business · hi · प्रधानमंत्री रोजगार सृजन कार्यक्रम के लिए आवेदन कैसे करूँ?
-- business · hinglish · Prime Minister Employment Generation Programme mein apply kaise karu?
-- business · or · ପ୍ରଧାନମନ୍ତ୍ରୀ ରୋଜଗାର ସୃଷ୍ଟି କାର୍ଯ୍ୟକ୍ରମ ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
 - business · en · How can I apply for Odisha Mission Shakti Loan?
 - business · hi · ओडिशा मिशन शक्ति ऋण के लिए आवेदन कैसे करूँ?
 - business · hinglish · Odisha Mission Shakti Loan mein apply kaise karu?
 - business · or · ଓଡ଼ିଶା ମିଶନ ଶକ୍ତି ଋଣ ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
-- business · en · Who can get help under Prime Minister Employment Generation Programme?
-- business · hi · प्रधानमंत्री रोजगार सृजन कार्यक्रम का लाभ किसे मिलता है?
-- business · hinglish · Prime Minister Employment Generation Programme ka fayda kise milta hai?
-- business · or · ପ୍ରଧାନମନ୍ତ୍ରୀ ରୋଜଗାର ସୃଷ୍ଟି କାର୍ଯ୍ୟକ୍ରମର ସୁବିଧା କିଏ ପାଇବେ?
 - business · en · Who can get help under Odisha Mission Shakti Loan?
 - business · hi · ओडिशा मिशन शक्ति ऋण का लाभ किसे मिलता है?
 - business · hinglish · Odisha Mission Shakti Loan ka fayda kise milta hai?
 - business · or · ଓଡ଼ିଶା ମିଶନ ଶକ୍ତି ଋଣର ସୁବିଧା କିଏ ପାଇବେ?
+- public_safety_justice · en · How can I apply for Tele-Law legal advice?
+- public_safety_justice · hi · टेली लॉ कानूनी सलाह के लिए आवेदन कैसे करूँ?
+- public_safety_justice · hinglish · Tele-Law legal advice mein apply kaise karu?
+- public_safety_justice · or · ଟେଲି ଲ ଆଇନ ପରାମର୍ଶ ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
+- public_safety_justice · en · How can I apply for Nyaya Bandhu pro bono legal services?
+- public_safety_justice · hi · न्याय बंधु निःशुल्क विधिक सेवा के लिए आवेदन कैसे करूँ?
+- public_safety_justice · hinglish · Nyaya Bandhu pro bono legal services mein apply kaise karu?
+- public_safety_justice · or · ନ୍ୟାୟ ବନ୍ଧୁ ମାଗଣା ଆଇନ ସେବା ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
+- public_safety_justice · en · How can I apply for Odisha State Legal Services assistance?
+- public_safety_justice · hi · ओडिशा राज्य विधिक सेवा सहायता के लिए आवेदन कैसे करूँ?
+- public_safety_justice · hinglish · Odisha State Legal Services assistance mein apply kaise karu?
+- public_safety_justice · or · ଓଡ଼ିଶା ରାଜ୍ୟ ଆଇନ ସେବା ସହାୟତା ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
+- public_safety_justice · en · Who can get help under Tele-Law legal advice?
+- public_safety_justice · hi · टेली लॉ कानूनी सलाह का लाभ किसे मिलता है?
+- public_safety_justice · hinglish · Tele-Law legal advice ka fayda kise milta hai?
+- public_safety_justice · or · ଟେଲି ଲ ଆଇନ ପରାମର୍ଶର ସୁବିଧା କିଏ ପାଇବେ?
+- public_safety_justice · en · Who can get help under Nyaya Bandhu pro bono legal services?
+- public_safety_justice · hi · न्याय बंधु निःशुल्क विधिक सेवा का लाभ किसे मिलता है?
+- public_safety_justice · hinglish · Nyaya Bandhu pro bono legal services ka fayda kise milta hai?
+- public_safety_justice · or · ନ୍ୟାୟ ବନ୍ଧୁ ମାଗଣା ଆଇନ ସେବାର ସୁବିଧା କିଏ ପାଇବେ?
+- public_safety_justice · en · Who can get help under Odisha State Legal Services assistance?
+- public_safety_justice · hi · ओडिशा राज्य विधिक सेवा सहायता का लाभ किसे मिलता है?
+- public_safety_justice · hinglish · Odisha State Legal Services assistance ka fayda kise milta hai?
+- public_safety_justice · or · ଓଡ଼ିଶା ରାଜ୍ୟ ଆଇନ ସେବା ସହାୟତାର ସୁବିଧା କିଏ ପାଇବେ?
+- transport · en · How can I apply for Delhi DTC bus pass?
+- transport · hi · दिल्ली डीटीसी बस पास के लिए आवेदन कैसे करूँ?
+- transport · hinglish · Delhi DTC bus pass mein apply kaise karu?
+- transport · or · ଦିଲ୍ଲୀ ଡିଟିସି ବସ୍ ପାସ୍ ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
+- transport · en · Who can get help under Delhi DTC bus pass?
+- transport · hi · दिल्ली डीटीसी बस पास का लाभ किसे मिलता है?
+- transport · hinglish · Delhi DTC bus pass ka fayda kise milta hai?
+- transport · or · ଦିଲ୍ଲୀ ଡିଟିସି ବସ୍ ପାସ୍ର ସୁବିଧା କିଏ ପାଇବେ?
+- science_it · en · How can I apply for National Academic Depository?
+- science_it · hi · राष्ट्रीय शैक्षणिक डिपॉजिटरी के लिए आवेदन कैसे करूँ?
+- science_it · hinglish · National Academic Depository mein apply kaise karu?
+- science_it · or · ଜାତୀୟ ଶିକ୍ଷାଗତ ଦଲିଲ ଭଣ୍ଡାର ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
+- science_it · en · Who can get help under National Academic Depository?
+- science_it · hi · राष्ट्रीय शैक्षणिक डिपॉजिटरी का लाभ किसे मिलता है?
+- science_it · hinglish · National Academic Depository ka fayda kise milta hai?
+- science_it · or · ଜାତୀୟ ଶିକ୍ଷାଗତ ଦଲିଲ ଭଣ୍ଡାରର ସୁବିଧା କିଏ ପାଇବେ?
+- tourism · en · How can I apply for Madhya Pradesh Mukhyamantri Tirth Darshan?
+- tourism · hi · मध्य प्रदेश मुख्यमंत्री तीर्थ दर्शन के लिए आवेदन कैसे करूँ?
+- tourism · hinglish · Madhya Pradesh Mukhyamantri Tirth Darshan mein apply kaise karu?
+- tourism · or · ମଧ୍ୟପ୍ରଦେଶ ମୁଖ୍ୟମନ୍ତ୍ରୀ ତୀର୍ଥ ଦର୍ଶନ ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
+- tourism · en · Who can get help under Madhya Pradesh Mukhyamantri Tirth Darshan?
+- tourism · hi · मध्य प्रदेश मुख्यमंत्री तीर्थ दर्शन का लाभ किसे मिलता है?
+- tourism · hinglish · Madhya Pradesh Mukhyamantri Tirth Darshan ka fayda kise milta hai?
+- tourism · or · ମଧ୍ୟପ୍ରଦେଶ ମୁଖ୍ୟମନ୍ତ୍ରୀ ତୀର୍ଥ ଦର୍ଶନର ସୁବିଧା କିଏ ପାଇବେ?
+- tourism · en · Which papers are needed for Madhya Pradesh Mukhyamantri Tirth Darshan?
+- tourism · hi · मध्य प्रदेश मुख्यमंत्री तीर्थ दर्शन के लिए कौन से कागज़ चाहिए?
+- tourism · hinglish · Madhya Pradesh Mukhyamantri Tirth Darshan ke liye kya kagaz lagenge?
+- tourism · or · ମଧ୍ୟପ୍ରଦେଶ ମୁଖ୍ୟମନ୍ତ୍ରୀ ତୀର୍ଥ ଦର୍ଶନ ପାଇଁ କେଉଁ କାଗଜ ଦରକାର?

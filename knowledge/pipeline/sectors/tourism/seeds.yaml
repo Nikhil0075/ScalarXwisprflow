@@ -1,0 +1,142 @@
+[
+  {
+    "id": "src_or_senior_pilgrimage",
+    "domain": "tourism",
+    "schemes": [
+      "or_senior_pilgrimage"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://dot.odisha.gov.in/en/baristha-nagarika-tirtha-yatra-yojana-bntyy",
+    "title": "Odisha Baristha Nagarika Tirtha Yatra",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "state",
+    "state": "IN-OR",
+    "publisher": "dot.odisha.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_mp_senior_pilgrimage",
+    "domain": "tourism",
+    "schemes": [
+      "mp_senior_pilgrimage"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://dharmasva.mp.gov.in/schemes/view/Z1cwQVVEeE5ZSEg1T3ZrTnV6S0FsZz09",
+    "title": "Madhya Pradesh Mukhyamantri Tirth Darshan",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "state",
+    "state": "IN-MP",
+    "publisher": "dharmasva.mp.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_rj_senior_pilgrimage",
+    "domain": "tourism",
+    "schemes": [
+      "rj_senior_pilgrimage"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://janaadhaar.rajasthan.gov.in/content/dam/doitassets/janaadhaar/PDF/State_Schemes_Notified_under_Aadhaar/37.Devasthan%20varishath%20nagrik%20Tirth%20Yatra.pdf",
+    "title": "Rajasthan senior citizen pilgrimage",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "state",
+    "state": "IN-RJ",
+    "publisher": "janaadhaar.rajasthan.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_hsrt",
+    "domain": "tourism",
+    "schemes": [
+      "hsrt"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://tourism.gov.in/sites/default/files/2023-07/EOI%20for%20imparting%20HSRT%20training%20under%20CBSP%20Scheme_1.pdf",
+    "title": "Hunar Se Rozgar Tak tourism training",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "tourism.gov.in",
+    "pdf": true
+  },
+  {
+    "domain": "tourism",
+    "schemes": [
+      "or_senior_pilgrimage"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "guideline",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "publisher": "dot.odisha.gov.in",
+    "id": "src_or_bntyy_revised",
+    "url": "https://dot.odisha.gov.in/sites/default/files/2022-06/Baristha%20Nagarika%20Tirtha%20Yatra%20Yojana%20%28BNTYY%29%20Revised%20Guideline%202018.pdf",
+    "title": "Odisha senior citizen pilgrimage revised guidelines",
+    "pdf": true,
+    "state": "IN-OR"
+  },
+  {
+    "domain": "tourism",
+    "schemes": [
+      "or_senior_pilgrimage"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "publisher": "yatra.odisha.gov.in",
+    "id": "src_or_yatra_portal",
+    "url": "https://yatra.odisha.gov.in/",
+    "title": "Odisha pilgrimage scheme application service",
+    "pdf": false,
+    "state": "IN-OR"
+  },
+  {
+    "domain": "tourism",
+    "schemes": [
+      "hsrt"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "guideline",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "data.tourism.gov.in",
+    "id": "src_tourism_report_hsrt",
+    "url": "https://data.tourism.gov.in/mrd/Uploads/annual-reports/Ministry%20of%20Tourism%20Annual%20Report_2024-25_ENGLISH_0_1.pdf",
+    "title": "Tourism Ministry report excerpt on service-provider training",
+    "pdf": true,
+    "page_allowlist": [
+      83,
+      84,
+      85,
+      86,
+      87,
+      88
+    ]
+  }
+]

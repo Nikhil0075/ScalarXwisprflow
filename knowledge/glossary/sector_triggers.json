@@ -1,6 +1,9 @@
 {
   "disability": {
     "en": [
+      "disability card",
+      "assistive device",
+      "benefit for disabled people",
       "UDID card",
       "unique disability ID",
       "disability ID",
@@ -672,6 +675,9 @@
       "National Fund for Persons with Disabilities"
     ],
     "hi": [
+      "दिव्यांग",
+      "विकलांग",
+      "दिव्यांग कार्ड",
       "यूडीआईडी कार्ड",
       "दिव्यांगता प्रमाणपत्र",
       "हाल की फ़ोटो",
@@ -1217,6 +1223,9 @@
       "दिव्यांगजनों के लिए राष्ट्रीय निधि"
     ],
     "hinglish": [
+      "viklang card",
+      "udi id",
+      "divyang pension",
       "you di aai di card",
       "UDID card",
       "divyang praman patra",
@@ -2289,6 +2298,8 @@
       "National Fund for Persons with Disabilities"
     ],
     "or": [
+      "ଦିବ୍ୟାଙ୍ଗ",
+      "ଭିନ୍ନକ୍ଷମ କାର୍ଡ",
       "ୟୁଡିଆଇଡି କାର୍ଡ",
       "ଦିବ୍ୟାଙ୍ଗ ପ୍ରମାଣପତ୍ର",
       "ବର୍ତ୍ତମାନର ଫଟୋ",
@@ -2837,6 +2848,9 @@
   },
   "agriculture": {
     "en": [
+      "farmer scheme",
+      "crop loss",
+      "farm pension",
       "farmer family",
       "landholding farmer",
       "cultivable land",
@@ -2920,7 +2934,6 @@
       "insurance policy",
       "claim settlement",
       "claim amount",
-      "crop loss",
       "crop damage",
       "loss intimation",
       "loss assessment",
@@ -3212,6 +3225,9 @@
       "SDRF and NDRF crop-loss assistance"
     ],
     "hi": [
+      "किसान",
+      "फसल बीमा",
+      "किस्त नहीं आई",
       "किसान परिवार",
       "भूमिधारक किसान",
       "खेती योग्य जमीन",
@@ -3270,7 +3286,6 @@
       "स्वीकृति रसीद",
       "शहरी किसान",
       "ग्रामीण परिवार",
-      "फसल बीमा",
       "मौसम आधारित फसल बीमा",
       "बीमा कंपनी",
       "बीमित फसल",
@@ -3576,6 +3591,10 @@
       "एसडीआरएफ और एनडीआरएफ फसल नुकसान सहायता"
     ],
     "hinglish": [
+      "kisan",
+      "fasal bima",
+      "pm kisaan",
+      "kist nahi aayi",
       "kisan parivar",
       "farmer family",
       "zameen wala kisan",
@@ -3680,7 +3699,6 @@
       "urban farmer",
       "gaon ka parivar",
       "rural household",
-      "fasal bima",
       "crop insurance",
       "mausam wala fasal bima",
       "weather based crop insurance",
@@ -4227,6 +4245,9 @@
       "SDRF and NDRF crop-loss assistance"
     ],
     "or": [
+      "ଚାଷୀ",
+      "ଫସଲ ବୀମା",
+      "ଚାଷୀ ଭତ୍ତା",
       "ଚାଷୀ ପରିବାର",
       "ଜମିଧାରୀ ଚାଷୀ",
       "ଚାଷଯୋଗ୍ୟ ଜମି",
@@ -4285,7 +4306,6 @@
       "ଆବେଦନ ରସିଦ",
       "ସହରାଞ୍ଚଳ ଚାଷୀ",
       "ଗ୍ରାମୀଣ ପରିବାର",
-      "ଫସଲ ବୀମା",
       "ପାଣିପାଗ ଭିତ୍ତିକ ଫସଲ ବୀମା",
       "ବୀମା କମ୍ପାନୀ",
       "ବୀମା ହୋଇଥିବା ଫସଲ",
@@ -4596,6 +4616,9 @@
   },
   "social_welfare": {
     "en": [
+      "old age pension",
+      "widow benefit",
+      "pension stopped",
       "pension",
       "social security",
       "widow",
@@ -4605,12 +4628,21 @@
       "National Widow Pension",
       "National Family Benefit Scheme",
       "Atal Vayo Abhyuday Yojana",
+      "SMILE social inclusion scheme",
       "PM Anusuchit Jaati Abhyuday Yojana",
       "Odisha Madhu Babu Pension Yojana",
       "Odisha Sweekruti",
-      "Odisha ABADANA senior citizen support"
+      "Odisha ABADANA senior citizen support",
+      "Rajasthan old age pension",
+      "Madhya Pradesh social security pension",
+      "Jharkhand Sarvajan Pension",
+      "Madhya Pradesh state relief for Scheduled Caste households in distress",
+      "Madhya Pradesh pension for unmarried women"
     ],
     "hi": [
+      "बुढ़ापा पेंशन",
+      "विधवा भत्ता",
+      "पेंशन बंद",
       "पेंशन",
       "सामाजिक सुरक्षा",
       "विधवा",
@@ -4620,12 +4652,21 @@
       "राष्ट्रीय विधवा पेंशन",
       "राष्ट्रीय परिवार लाभ योजना",
       "अटल वयो अभ्युदय योजना",
+      "स्माइल सामाजिक समावेशन योजना",
       "प्रधानमंत्री अनुसूचित जाति अभ्युदय योजना",
       "ओडिशा मधु बाबू पेंशन योजना",
       "ओडिशा स्वीकृति योजना",
-      "ओडिशा अबदाना वरिष्ठ नागरिक सहायता"
+      "ओडिशा अबदाना वरिष्ठ नागरिक सहायता",
+      "राजस्थान वृद्धावस्था पेंशन",
+      "मध्य प्रदेश सामाजिक सुरक्षा पेंशन",
+      "झारखंड सर्वजन पेंशन",
+      "मध्य प्रदेश अत्याचार निवारण अधिनियम आर्थिक सहायता",
+      "मध्य प्रदेश मुख्यमंत्री अविवाहिता पेंशन"
     ],
     "hinglish": [
+      "budhapa pension",
+      "vidhwa pension",
+      "pension ruk gayi",
       "pension",
       "samajik suraksha",
       "social security",
@@ -4639,12 +4680,20 @@
       "National Widow Pension",
       "National Family Benefit Scheme",
       "Atal Vayo Abhyuday Yojana",
+      "SMILE social inclusion scheme",
       "PM Anusuchit Jaati Abhyuday Yojana",
       "Odisha Madhu Babu Pension Yojana",
       "Odisha Sweekruti",
-      "Odisha ABADANA senior citizen support"
+      "Odisha ABADANA senior citizen support",
+      "Rajasthan old age pension",
+      "Madhya Pradesh social security pension",
+      "Jharkhand Sarvajan Pension",
+      "Madhya Pradesh state relief for Scheduled Caste households in distress",
+      "Madhya Pradesh pension for unmarried women"
     ],
     "or": [
+      "ବାର୍ଦ୍ଧକ୍ୟ ଭତ୍ତା",
+      "ବିଧବା ଭତ୍ତା",
       "ପେନସନ",
       "ସାମାଜିକ ସୁରକ୍ଷା",
       "ବିଧବା",
@@ -4654,10 +4703,16 @@
       "ଜାତୀୟ ବିଧବା ଭତ୍ତା",
       "ଜାତୀୟ ପରିବାର ମଙ୍ଗଳ ଯୋଜନା",
       "ଅଟଳ ବୟୋ ଅଭ୍ୟୁଦୟ ଯୋଜନା",
+      "ସ୍ମାଇଲ୍ ସାମାଜିକ ଅନ୍ତର୍ଭୁକ୍ତି ଯୋଜନା",
       "ପ୍ରଧାନମନ୍ତ୍ରୀ ଅନୁସୂଚିତ ଜାତି ଅଭ୍ୟୁଦୟ ଯୋଜନା",
       "ଓଡ଼ିଶା ମଧୁ ବାବୁ ପେନସନ ଯୋଜନା",
       "ଓଡ଼ିଶା ସ୍ୱୀକୃତି ଯୋଜନା",
-      "ଓଡ଼ିଶା ଅବଦାନ ବରିଷ୍ଠ ନାଗରିକ ସହାୟତା"
+      "ଓଡ଼ିଶା ଅବଦାନ ବରିଷ୍ଠ ନାଗରିକ ସହାୟତା",
+      "ରାଜସ୍ଥାନ ବାର୍ଦ୍ଧକ୍ୟ ଭତ୍ତା",
+      "ମଧ୍ୟପ୍ରଦେଶ ସାମାଜିକ ସୁରକ୍ଷା ପେନସନ",
+      "ଝାଡ଼ଖଣ୍ଡ ସର୍ବଜନ ପେନସନ",
+      "ମଧ୍ୟପ୍ରଦେଶ ଅନୁସୂଚିତ ଜାତି ପାଇଁ ଆର୍ଥିକ ସହାୟତା",
+      "ମଧ୍ୟପ୍ରଦେଶ ଅବିବାହିତ ମହିଳା ପେନସନ"
     ],
     "review": {
       "or": "native_speaker_needed"
@@ -4665,8 +4720,10 @@
   },
   "health": {
     "en": [
-      "hospital",
       "Ayushman card",
+      "free treatment",
+      "hospital benefit",
+      "hospital",
       "treatment",
       "pregnancy",
       "nutrition",
@@ -4676,11 +4733,15 @@
       "Janani Shishu Suraksha Karyakram",
       "Pradhan Mantri Surakshit Matritva Abhiyan",
       "Ni-kshay Poshan Yojana",
-      "Rashtriya Bal Swasthya Karyakram"
+      "Rashtriya Bal Swasthya Karyakram",
+      "Odisha Gopabandhu Jan Arogya Yojana",
+      "Odisha Niramaya free medicines",
+      "Chhattisgarh Chief Minister Slum Health Scheme"
     ],
     "hi": [
-      "अस्पताल",
       "आयुष्मान कार्ड",
+      "अस्पताल",
+      "मुफ्त इलाज",
       "इलाज",
       "गर्भावस्था",
       "पोषण",
@@ -4690,9 +4751,16 @@
       "जननी शिशु सुरक्षा कार्यक्रम",
       "प्रधानमंत्री सुरक्षित मातृत्व अभियान",
       "नि-क्षय पोषण योजना",
-      "राष्ट्रीय बाल स्वास्थ्य कार्यक्रम"
+      "राष्ट्रीय बाल स्वास्थ्य कार्यक्रम",
+      "ओडिशा गोपबंधु जन आरोग्य योजना",
+      "ओडिशा निरामय मुफ्त दवाएँ",
+      "छत्तीसगढ़ मुख्यमंत्री स्लम स्वास्थ्य योजना"
     ],
     "hinglish": [
+      "ayushmaan card",
+      "ilaaj",
+      "aspatal ka card",
+      "golden card",
       "aspatal",
       "hospital",
       "ayushman card",
@@ -4709,11 +4777,16 @@
       "Janani Shishu Suraksha Karyakram",
       "Pradhan Mantri Surakshit Matritva Abhiyan",
       "Ni-kshay Poshan Yojana",
-      "Rashtriya Bal Swasthya Karyakram"
+      "Rashtriya Bal Swasthya Karyakram",
+      "Gopabandhu Jan Arogya BSKY card",
+      "Odisha Gopabandhu Jan Arogya Yojana",
+      "Odisha Niramaya free medicines",
+      "Chhattisgarh Chief Minister Slum Health Scheme"
     ],
     "or": [
-      "ଡାକ୍ତରଖାନା",
       "ଆୟୁଷ୍ମାନ କାର୍ଡ",
+      "ଡାକ୍ତରଖାନା",
+      "ମାଗଣା ଚିକିତ୍ସା",
       "ଚିକିତ୍ସା",
       "ଗର୍ଭାବସ୍ଥା",
       "ପୋଷଣ",
@@ -4723,7 +4796,10 @@
       "ଜନନୀ ଶିଶୁ ସୁରକ୍ଷା କାର୍ଯ୍ୟକ୍ରମ",
       "ପ୍ରଧାନମନ୍ତ୍ରୀ ସୁରକ୍ଷିତ ମାତୃତ୍ୱ ଅଭିଯାନ",
       "ନିକ୍ଷୟ ପୋଷଣ ଯୋଜନା",
-      "ଜାତୀୟ ଶିଶୁ ସ୍ୱାସ୍ଥ୍ୟ କାର୍ଯ୍ୟକ୍ରମ"
+      "ଜାତୀୟ ଶିଶୁ ସ୍ୱାସ୍ଥ୍ୟ କାର୍ଯ୍ୟକ୍ରମ",
+      "ଓଡ଼ିଶା ଗୋପବନ୍ଧୁ ଜନ ଆରୋଗ୍ୟ ଯୋଜନା",
+      "ଓଡ଼ିଶା ନିରାମୟ ମାଗଣା ଔଷଧ",
+      "ଛତିଶଗଡ଼ ମୁଖ୍ୟମନ୍ତ୍ରୀ ବସ୍ତି ସ୍ୱାସ୍ଥ୍ୟ ଯୋଜନା"
     ],
     "review": {
       "or": "native_speaker_needed"
@@ -4732,6 +4808,8 @@
   "food_security": {
     "en": [
       "ration card",
+      "grain not received",
+      "food shop",
       "fair price shop",
       "foodgrains",
       "portability",
@@ -4739,9 +4817,15 @@
       "National Food Security Act ration",
       "Pradhan Mantri Garib Kalyan Anna Yojana",
       "One Nation One Ration Card",
-      "Antyodaya Anna Yojana"
+      "Antyodaya Anna Yojana",
+      "Odisha State Food Security Scheme",
+      "Odisha Aahaar programme",
+      "Rajasthan Shree Annapurna Rasoi Yojana"
     ],
     "hi": [
+      "राशन",
+      "राशन नहीं मिला",
+      "सरकारी अनाज",
       "राशन कार्ड",
       "राशन दुकान",
       "अनाज",
@@ -4750,10 +4834,15 @@
       "राष्ट्रीय खाद्य सुरक्षा राशन",
       "प्रधानमंत्री गरीब कल्याण अन्न योजना",
       "एक देश एक राशन कार्ड",
-      "अंत्योदय अन्न योजना"
+      "अंत्योदय अन्न योजना",
+      "ओडिशा राज्य खाद्य सुरक्षा योजना",
+      "ओडिशा आहार कार्यक्रम",
+      "राजस्थान श्री अन्नपूर्णा रसोई योजना"
     ],
     "hinglish": [
       "rashan card",
+      "ration nahi mila",
+      "anaj nahi mila",
       "ration card",
       "ration dukan",
       "fair price shop",
@@ -4766,10 +4855,15 @@
       "National Food Security Act ration",
       "Pradhan Mantri Garib Kalyan Anna Yojana",
       "One Nation One Ration Card",
-      "Antyodaya Anna Yojana"
+      "Antyodaya Anna Yojana",
+      "Odisha State Food Security Scheme",
+      "Odisha Aahaar programme",
+      "Rajasthan Shree Annapurna Rasoi Yojana"
     ],
     "or": [
+      "ରାସନ",
       "ରାସନ କାର୍ଡ",
+      "ରାସନ ମିଳିଲା ନାହିଁ",
       "ରାସନ ଦୋକାନ",
       "ଖାଦ୍ୟଶସ୍ୟ",
       "ଅନ୍ୟ ସ୍ଥାନରେ ରାସନ",
@@ -4777,7 +4871,10 @@
       "ଜାତୀୟ ଖାଦ୍ୟ ସୁରକ୍ଷା ରାସନ",
       "ପ୍ରଧାନମନ୍ତ୍ରୀ ଗରିବ କଲ୍ୟାଣ ଅନ୍ନ ଯୋଜନା",
       "ଏକ ଦେଶ ଏକ ରାସନ କାର୍ଡ",
-      "ଅନ୍ତ୍ୟୋଦୟ ଅନ୍ନ ଯୋଜନା"
+      "ଅନ୍ତ୍ୟୋଦୟ ଅନ୍ନ ଯୋଜନା",
+      "ଓଡ଼ିଶା ରାଜ୍ୟ ଖାଦ୍ୟ ସୁରକ୍ଷା ଯୋଜନା",
+      "ଓଡ଼ିଶା ଆହାର କାର୍ଯ୍ୟକ୍ରମ",
+      "ରାଜସ୍ଥାନ ଶ୍ରୀ ଅନ୍ନପୂର୍ଣ୍ଣା ରୋଷେଇ ଯୋଜନା"
     ],
     "review": {
       "or": "native_speaker_needed"
@@ -4785,26 +4882,36 @@
   },
   "housing": {
     "en": [
-      "housing",
+      "need a house",
+      "house application",
       "pucca house",
+      "housing",
       "rural housing",
       "urban housing",
       "rent",
       "PMAY Gramin",
       "PMAY Urban 2.0",
-      "PM JANMAN housing"
+      "PM JANMAN housing",
+      "Jharkhand Abua Awas Yojana"
     ],
     "hi": [
       "आवास",
+      "मकान",
+      "पक्का घर",
       "पक्का मकान",
       "ग्रामीण आवास",
       "शहरी आवास",
       "किराया",
       "प्रधानमंत्री आवास योजना ग्रामीण",
       "प्रधानमंत्री आवास योजना शहरी 2.0",
-      "पीएम जनमन आवास"
+      "पीएम जनमन आवास",
+      "झारखंड अबुआ आवास योजना"
     ],
     "hinglish": [
+      "ghar",
+      "awas yojna",
+      "makaan",
+      "pakka ghar",
       "awas",
       "housing",
       "pakka makan",
@@ -4817,9 +4924,11 @@
       "rent",
       "PMAY Gramin",
       "PMAY Urban 2.0",
-      "PM JANMAN housing"
+      "PM JANMAN housing",
+      "Jharkhand Abua Awas Yojana"
     ],
     "or": [
+      "ଘର",
       "ଆବାସ",
       "ପକ୍କା ଘର",
       "ଗ୍ରାମୀଣ ଆବାସ",
@@ -4827,7 +4936,8 @@
       "ଭଡ଼ା",
       "ପ୍ରଧାନମନ୍ତ୍ରୀ ଆବାସ ଯୋଜନା ଗ୍ରାମୀଣ",
       "ପ୍ରଧାନମନ୍ତ୍ରୀ ଆବାସ ଯୋଜନା ସହରୀ ୨.୦",
-      "ପିଏମ ଜନମନ ଆବାସ"
+      "ପିଏମ ଜନମନ ଆବାସ",
+      "ଝାଡ଼ଖଣ୍ଡ ଆବୁଆ ଆବାସ ଯୋଜନା"
     ],
     "review": {
       "or": "native_speaker_needed"
@@ -4835,30 +4945,47 @@
   },
   "labour": {
     "en": [
+      "labour card",
+      "construction worker",
+      "e-Shram",
       "worker",
       "unorganised worker",
-      "construction worker",
       "registration",
       "e-Shram card",
       "Pradhan Mantri Shram Yogi Maandhan",
       "Construction Workers Welfare Boards",
       "Atal Beemit Vyakti Kalyan Yojana",
       "Odisha construction worker registration",
-      "Odisha construction worker death and funeral assistance"
+      "Odisha construction worker death and funeral assistance",
+      "Uttar Pradesh migrant worker support",
+      "Madhya Pradesh construction worker tools grant",
+      "Madhya Pradesh construction worker death and funeral assistance",
+      "Madhya Pradesh construction worker cycle grant",
+      "Madhya Pradesh Labour Welfare Board ex gratia assistance"
     ],
     "hi": [
+      "श्रम कार्ड",
+      "ई श्रम",
+      "निर्माण मज़दूर",
       "मज़दूर",
       "असंगठित मज़दूर",
-      "निर्माण मज़दूर",
       "पंजीकरण",
       "ई-श्रम कार्ड",
       "प्रधानमंत्री श्रम योगी मानधन",
       "निर्माण श्रमिक कल्याण बोर्ड",
       "अटल बीमित व्यक्ति कल्याण योजना",
       "ओडिशा निर्माण श्रमिक पंजीकरण",
-      "ओडिशा निर्माण श्रमिक मृत्यु और अंतिम संस्कार सहायता"
+      "ओडिशा निर्माण श्रमिक मृत्यु और अंतिम संस्कार सहायता",
+      "उत्तर प्रदेश प्रवासी मज़दूर सहायता",
+      "मध्य प्रदेश निर्माण श्रमिक औजार अनुदान",
+      "मध्य प्रदेश निर्माण श्रमिक मृत्यु और अंत्येष्टि सहायता",
+      "मध्य प्रदेश निर्माण श्रमिक साइकिल अनुदान",
+      "मध्य प्रदेश श्रम कल्याण मंडल अनुग्रह सहायता"
     ],
     "hinglish": [
+      "labour card",
+      "e sharam",
+      "mazdoor card",
       "mazdoor",
       "worker",
       "asangathit mazdoor",
@@ -4871,19 +4998,31 @@
       "Construction Workers Welfare Boards",
       "Atal Beemit Vyakti Kalyan Yojana",
       "Odisha construction worker registration",
-      "Odisha construction worker death and funeral assistance"
+      "Odisha construction worker death and funeral assistance",
+      "Uttar Pradesh migrant worker support",
+      "Madhya Pradesh construction worker tools grant",
+      "Madhya Pradesh construction worker death and funeral assistance",
+      "Madhya Pradesh construction worker cycle grant",
+      "Madhya Pradesh Labour Welfare Board ex gratia assistance"
     ],
     "or": [
+      "ଶ୍ରମ କାର୍ଡ",
+      "ଇ ଶ୍ରମ",
+      "ନିର୍ମାଣ ଶ୍ରମିକ",
       "ଶ୍ରମିକ",
       "ଅସଂଗଠିତ ଶ୍ରମିକ",
-      "ନିର୍ମାଣ ଶ୍ରମିକ",
       "ପଞ୍ଜୀକରଣ",
       "ଇ-ଶ୍ରମ କାର୍ଡ",
       "ପ୍ରଧାନମନ୍ତ୍ରୀ ଶ୍ରମ ଯୋଗୀ ମାନଧନ",
       "ନିର୍ମାଣ ଶ୍ରମିକ କଲ୍ୟାଣ ବୋର୍ଡ",
       "ଅଟଳ ବୀମିତ ବ୍ୟକ୍ତି କଲ୍ୟାଣ ଯୋଜନା",
       "ଓଡ଼ିଶା ନିର୍ମାଣ ଶ୍ରମିକ ପଞ୍ଜୀକରଣ",
-      "ଓଡ଼ିଶା ନିର୍ମାଣ ଶ୍ରମିକ ମୃତ୍ୟୁ ଓ ଅନ୍ତ୍ୟେଷ୍ଟି ସହାୟତା"
+      "ଓଡ଼ିଶା ନିର୍ମାଣ ଶ୍ରମିକ ମୃତ୍ୟୁ ଓ ଅନ୍ତ୍ୟେଷ୍ଟି ସହାୟତା",
+      "ଉତ୍ତରପ୍ରଦେଶ ପ୍ରବାସୀ ଶ୍ରମିକ ସହାୟତା",
+      "ମଧ୍ୟପ୍ରଦେଶ ନିର୍ମାଣ ଶ୍ରମିକ ଉପକରଣ ସହାୟତା",
+      "ମଧ୍ୟପ୍ରଦେଶ ନିର୍ମାଣ ଶ୍ରମିକ ମୃତ୍ୟୁ ଏବଂ ଅନ୍ତ୍ୟେଷ୍ଟି ସହାୟତା",
+      "ମଧ୍ୟପ୍ରଦେଶ ନିର୍ମାଣ ଶ୍ରମିକ ସାଇକେଲ ସହାୟତା",
+      "ମଧ୍ୟପ୍ରଦେଶ ଶ୍ରମ କଲ୍ୟାଣ ବୋର୍ଡ ସହାୟତା"
     ],
     "review": {
       "or": "native_speaker_needed"
@@ -4891,6 +5030,9 @@
   },
   "banking_insurance": {
     "en": [
+      "Jan Dhan",
+      "insurance claim",
+      "benefit in bank",
       "bank account",
       "life insurance",
       "accident insurance",
@@ -4903,6 +5045,9 @@
       "Direct Benefit Transfer"
     ],
     "hi": [
+      "जन धन खाता",
+      "बीमा दावा",
+      "बैंक में पैसा",
       "बैंक खाता",
       "जीवन बीमा",
       "दुर्घटना बीमा",
@@ -4915,6 +5060,9 @@
       "प्रत्यक्ष लाभ अंतरण"
     ],
     "hinglish": [
+      "jan dhan khata",
+      "bima claim",
+      "account me paisa",
       "bank khata",
       "bank account",
       "jeevan bima",
@@ -4931,6 +5079,9 @@
       "Direct Benefit Transfer"
     ],
     "or": [
+      "ଜନ ଧନ ଖାତା",
+      "ବୀମା ଦାବି",
+      "ବ୍ୟାଙ୍କ ଟଙ୍କା",
       "ବ୍ୟାଙ୍କ ଖାତା",
       "ଜୀବନ ବୀମା",
       "ଦୁର୍ଘଟଣା ବୀମା",
@@ -4948,28 +5099,44 @@
   },
   "women_child": {
     "en": [
+      "maternity money",
+      "Anganwadi",
+      "child support",
       "maternity benefit",
       "anganwadi",
       "child protection",
       "girl child",
       "Pradhan Mantri Matru Vandana Yojana",
+      "Mission Shakti women's support",
+      "One Stop Centre for women",
       "Mission Vatsalya child protection",
       "Saksham Anganwadi and Poshan 2.0",
       "Sukanya Samriddhi Account",
-      "Odisha Mamata PMMVY"
+      "Odisha Subhadra Yojana",
+      "Odisha Mamata PMMVY",
+      "Chhattisgarh Chief Minister Kanya Marriage Scheme"
     ],
     "hi": [
-      "मातृत्व लाभ",
+      "गर्भवती की मदद",
       "आंगनवाड़ी",
+      "बच्चे की सहायता",
+      "मातृत्व लाभ",
       "बाल संरक्षण",
       "बालिका",
       "प्रधानमंत्री मातृ वंदना योजना",
+      "मिशन शक्ति महिला सहायता",
+      "महिलाओं का वन स्टॉप सेंटर",
       "मिशन वात्सल्य बाल संरक्षण",
       "सक्षम आंगनवाड़ी और पोषण 2.0",
       "सुकन्या समृद्धि खाता",
-      "ओडिशा ममता पीएमएमवीवाई"
+      "ओडिशा सुभद्रा योजना",
+      "ओडिशा ममता पीएमएमवीवाई",
+      "छत्तीसगढ़ मुख्यमंत्री कन्या विवाह योजना"
     ],
     "hinglish": [
+      "garbhvati madad",
+      "aanganwadi",
+      "matru vandana",
       "maa ke liye madad",
       "maternity benefit",
       "anganwadi",
@@ -4978,21 +5145,32 @@
       "beti",
       "girl child",
       "Pradhan Mantri Matru Vandana Yojana",
+      "Mission Shakti women's support",
+      "One Stop Centre for women",
       "Mission Vatsalya child protection",
       "Saksham Anganwadi and Poshan 2.0",
       "Sukanya Samriddhi Account",
-      "Odisha Mamata PMMVY"
+      "Odisha Subhadra yojana",
+      "Odisha Subhadra Yojana",
+      "Odisha Mamata PMMVY",
+      "Chhattisgarh Chief Minister Kanya Marriage Scheme"
     ],
     "or": [
-      "ମାତୃତ୍ୱ ସହାୟତା",
+      "ଗର୍ଭବତୀ ସହାୟତା",
       "ଅଙ୍ଗନବାଡ଼ି",
+      "ଶିଶୁ ସହାୟତା",
+      "ମାତୃତ୍ୱ ସହାୟତା",
       "ଶିଶୁ ସୁରକ୍ଷା",
       "ଝିଅ",
       "ପ୍ରଧାନମନ୍ତ୍ରୀ ମାତୃ ବନ୍ଦନା ଯୋଜନା",
+      "ମିଶନ ଶକ୍ତି ମହିଳା ସହାୟତା",
+      "ମହିଳାଙ୍କ ୱାନ୍ ଷ୍ଟପ୍ ସେଣ୍ଟର",
       "ମିଶନ ବାତ୍ସଲ୍ୟ ଶିଶୁ ସୁରକ୍ଷା",
       "ସକ୍ଷମ ଅଙ୍ଗନବାଡ଼ି ଓ ପୋଷଣ ୨.୦",
       "ସୁକନ୍ୟା ସମୃଦ୍ଧି ଖାତା",
-      "ଓଡ଼ିଶା ମମତା ପିଏମଏମଭିୱାଇ"
+      "ଓଡ଼ିଶା ସୁଭଦ୍ରା ଯୋଜନା",
+      "ଓଡ଼ିଶା ମମତା ପିଏମଏମଭିୱାଇ",
+      "ଛତିଶଗଡ଼ ମୁଖ୍ୟମନ୍ତ୍ରୀ କନ୍ୟା ବିବାହ ଯୋଜନା"
     ],
     "review": {
       "or": "native_speaker_needed"
@@ -5000,41 +5178,78 @@
   },
   "education": {
     "en": [
+      "scholarship money",
+      "school meals",
+      "student grant",
       "scholarship",
       "student",
       "renewal",
       "hostel",
       "National Scholarship Portal",
+      "PM YASASVI scholarships",
+      "SC Pre-Matric Scholarship",
+      "SC Post-Matric Scholarship",
       "PM POSHAN school meals",
-      "Odisha State Scholarship Portal"
+      "PM-USP College Scholarship",
+      "National Means-cum-Merit Scholarship",
+      "Odisha State Scholarship Portal",
+      "Odisha laptop assistance for students",
+      "Jharkhand Guruji Student Credit Card scheme amendment"
     ],
     "hi": [
       "छात्रवृत्ति",
+      "स्कूल का खाना",
+      "स्कॉलरशिप",
       "विद्यार्थी",
       "नवीकरण",
       "छात्रावास",
       "राष्ट्रीय छात्रवृत्ति पोर्टल",
+      "पीएम यशस्वी छात्रवृत्ति",
+      "अनुसूचित जाति प्री मैट्रिक छात्रवृत्ति",
+      "अनुसूचित जाति पोस्ट मैट्रिक छात्रवृत्ति",
       "पीएम पोषण स्कूल भोजन",
-      "ओडिशा राज्य छात्रवृत्ति पोर्टल"
+      "पीएम-यूएसपी कॉलेज छात्रवृत्ति",
+      "राष्ट्रीय साधन सह मेधा छात्रवृत्ति",
+      "ओडिशा राज्य छात्रवृत्ति पोर्टल",
+      "ओडिशा छात्र लैपटॉप सहायता",
+      "झारखंड गुरुजी स्टूडेंट क्रेडिट कार्ड योजना"
     ],
     "hinglish": [
+      "school scholarship",
+      "madhyahn bhojan",
+      "scholarship ka paisa",
       "scholarship",
       "student",
       "renew",
       "renewal",
       "hostel",
       "National Scholarship Portal",
+      "PM YASASVI scholarships",
+      "SC Pre-Matric Scholarship",
+      "SC Post-Matric Scholarship",
       "PM POSHAN school meals",
-      "Odisha State Scholarship Portal"
+      "PM-USP College Scholarship",
+      "National Means-cum-Merit Scholarship",
+      "Odisha State Scholarship Portal",
+      "Odisha laptop assistance for students",
+      "Jharkhand Guruji Student Credit Card scheme amendment"
     ],
     "or": [
       "ଛାତ୍ରବୃତ୍ତି",
+      "ସ୍କୁଲ ଭୋଜନ",
       "ଛାତ୍ରଛାତ୍ରୀ",
       "ନବୀକରଣ",
       "ଛାତ୍ରାବାସ",
       "ଜାତୀୟ ଛାତ୍ରବୃତ୍ତି ପୋର୍ଟାଲ୍",
+      "ପିଏମ ଯଶସ୍ୱୀ ଛାତ୍ରବୃତ୍ତି",
+      "ଅନୁସୂଚିତ ଜାତି ପ୍ରାକ୍-ମାଟ୍ରିକ ଛାତ୍ରବୃତ୍ତି",
+      "ଅନୁସୂଚିତ ଜାତି ପୋଷ୍ଟ-ମାଟ୍ରିକ ଛାତ୍ରବୃତ୍ତି",
       "ପିଏମ ପୋଷଣ ସ୍କୁଲ ଭୋଜନ",
-      "ଓଡ଼ିଶା ରାଜ୍ୟ ଛାତ୍ରବୃତ୍ତି ପୋର୍ଟାଲ୍"
+      "ପିଏମ-ୟୁଏସପି କଲେଜ ଛାତ୍ରବୃତ୍ତି",
+      "ଜାତୀୟ ଆର୍ଥିକ ସ୍ଥିତି ଓ ମେଧା ଛାତ୍ରବୃତ୍ତି",
+      "ଓଡ଼ିଶା ରାଜ୍ୟ ଛାତ୍ରବୃତ୍ତି ପୋର୍ଟାଲ୍",
+      "ଓଡ଼ିଶା ଛାତ୍ରଛାତ୍ରୀ ଲାପଟପ୍ ସହାୟତା",
+      "ଝାଡ଼ଖଣ୍ଡ ଗୁରୁଜୀ ଛାତ୍ର କ୍ରେଡିଟ୍ କାର୍ଡ ଯୋଜନା"
     ],
     "review": {
       "or": "native_speaker_needed"
@@ -5043,7 +5258,9 @@
   "skills_employment": {
     "en": [
       "job card",
+      "work wanted",
       "training",
+      "job registration",
       "apprenticeship",
       "employment",
       "job seeker",
@@ -5051,10 +5268,14 @@
       "MGNREGA job card and transition",
       "Pradhan Mantri Kaushal Vikas Yojana 4.0",
       "Deen Dayal Upadhyaya Grameen Kaushalya Yojana",
-      "National Career Service"
+      "National Career Service",
+      "National Apprenticeship Promotion Scheme"
     ],
     "hi": [
       "जॉब कार्ड",
+      "काम चाहिए",
+      "नौकरी",
+      "कौशल प्रशिक्षण",
       "प्रशिक्षण",
       "प्रशिक्षुता",
       "रोजगार",
@@ -5063,10 +5284,14 @@
       "मनरेगा जॉब कार्ड और बदलाव",
       "प्रधानमंत्री कौशल विकास योजना 4.0",
       "दीन दयाल उपाध्याय ग्रामीण कौशल्य योजना",
-      "राष्ट्रीय करियर सेवा"
+      "राष्ट्रीय करियर सेवा",
+      "राष्ट्रीय प्रशिक्षुता प्रोत्साहन योजना"
     ],
     "hinglish": [
       "job card",
+      "manrega kaam",
+      "naukri chahiye",
+      "kaushal training",
       "training",
       "apprentice",
       "apprenticeship",
@@ -5079,10 +5304,12 @@
       "MGNREGA job card and transition",
       "Pradhan Mantri Kaushal Vikas Yojana 4.0",
       "Deen Dayal Upadhyaya Grameen Kaushalya Yojana",
-      "National Career Service"
+      "National Career Service",
+      "National Apprenticeship Promotion Scheme"
     ],
     "or": [
       "ଜବ୍ କାର୍ଡ",
+      "କାମ ଦରକାର",
       "ତାଲିମ",
       "ଶିକ୍ଷାନବିଶ",
       "ରୋଜଗାର",
@@ -5091,7 +5318,8 @@
       "ମନରେଗା ଜବ୍ କାର୍ଡ ଓ ପରିବର୍ତ୍ତନ",
       "ପ୍ରଧାନମନ୍ତ୍ରୀ କୌଶଳ ବିକାଶ ଯୋଜନା ୪.୦",
       "ଦୀନ ଦୟାଲ ଉପାଧ୍ୟାୟ ଗ୍ରାମୀଣ କୌଶଳ ଯୋଜନା",
-      "ଜାତୀୟ କ୍ୟାରିଅର ସେବା"
+      "ଜାତୀୟ କ୍ୟାରିଅର ସେବା",
+      "ଜାତୀୟ ଶିକ୍ଷାନବିଶ ପ୍ରୋତ୍ସାହନ ଯୋଜନା"
     ],
     "review": {
       "or": "native_speaker_needed"
@@ -5099,28 +5327,47 @@
   },
   "business": {
     "en": [
+      "vendor loan",
+      "small business credit",
+      "artisan tools",
       "street vendor",
       "enterprise",
       "loan",
       "artisan",
       "working capital",
       "PM SVANidhi street vendor credit",
+      "Prime Minister Employment Generation Programme",
       "Pradhan Mantri Mudra Yojana",
       "Stand-Up India enterprise loans",
-      "PM Vishwakarma artisan support"
+      "PM Vishwakarma artisan support",
+      "Uttar Pradesh CM Yuva enterprise programme",
+      "Uttar Pradesh Yuva Swarojgar Yojana",
+      "Chhattisgarh Saksham Suraksha Yojana",
+      "Chhattisgarh Pauni Pasari Scheme"
     ],
     "hi": [
+      "रेहड़ी ऋण",
+      "दुकान का कर्ज़",
+      "कारीगर औज़ार",
       "रेहड़ी पटरी वाला",
       "उद्यम",
       "ऋण",
       "कारीगर",
       "कार्यशील पूंजी",
       "पीएम स्वनिधि रेहड़ी पटरी ऋण",
+      "प्रधानमंत्री रोजगार सृजन कार्यक्रम",
       "प्रधानमंत्री मुद्रा योजना",
       "स्टैंड अप इंडिया उद्यम ऋण",
-      "पीएम विश्वकर्मा कारीगर सहायता"
+      "पीएम विश्वकर्मा कारीगर सहायता",
+      "उत्तर प्रदेश मुख्यमंत्री युवा उद्यमी विकास",
+      "उत्तर प्रदेश युवा स्वरोजगार योजना",
+      "छत्तीसगढ़ मुख्यमंत्री सक्षम सुरक्षा योजना",
+      "छत्तीसगढ़ पौनी पसारी योजना"
     ],
     "hinglish": [
+      "rehdi loan",
+      "mudra karz",
+      "vishwakarma toolkit",
       "rehri wala",
       "street vendor",
       "vyapar",
@@ -5132,21 +5379,34 @@
       "kaam ki punji",
       "working capital",
       "PM SVANidhi street vendor credit",
+      "Prime Minister Employment Generation Programme",
       "Pradhan Mantri Mudra Yojana",
       "Stand-Up India enterprise loans",
       "Vishwakarma karigar yojana",
-      "PM Vishwakarma artisan support"
+      "PM Vishwakarma artisan support",
+      "Uttar Pradesh CM Yuva enterprise programme",
+      "Uttar Pradesh Yuva Swarojgar Yojana",
+      "Chhattisgarh Saksham Suraksha Yojana",
+      "Chhattisgarh Pauni Pasari Scheme"
     ],
     "or": [
+      "ଦୋକାନ ଋଣ",
+      "ଉଠା ଦୋକାନ",
+      "କାରିଗର ଯନ୍ତ୍ର",
       "ଉଠା ଦୋକାନୀ",
       "ଉଦ୍ୟୋଗ",
       "ଋଣ",
       "କାରିଗର",
       "କାର୍ଯ୍ୟକାରୀ ପୁଞ୍ଜି",
       "ପିଏମ ସ୍ୱନିଧି ଉଠା ଦୋକାନୀ ଋଣ",
+      "ପ୍ରଧାନମନ୍ତ୍ରୀ ରୋଜଗାର ସୃଷ୍ଟି କାର୍ଯ୍ୟକ୍ରମ",
       "ପ୍ରଧାନମନ୍ତ୍ରୀ ମୁଦ୍ରା ଯୋଜନା",
       "ଷ୍ଟାଣ୍ଡ ଅପ୍ ଇଣ୍ଡିଆ ଉଦ୍ୟୋଗ ଋଣ",
-      "ପିଏମ ବିଶ୍ୱକର୍ମା କାରିଗର ସହାୟତା"
+      "ପିଏମ ବିଶ୍ୱକର୍ମା କାରିଗର ସହାୟତା",
+      "ଉତ୍ତରପ୍ରଦେଶ ମୁଖ୍ୟମନ୍ତ୍ରୀ ଯୁବ ଉଦ୍ୟୋଗୀ ବିକାଶ",
+      "ଉତ୍ତରପ୍ରଦେଶ ଯୁବ ସ୍ୱରୋଜଗାର ଯୋଜନା",
+      "ଛତିଶଗଡ଼ ମୁଖ୍ୟମନ୍ତ୍ରୀ ସକ୍ଷମ ସୁରକ୍ଷା ଯୋଜନା",
+      "ଛତିଶଗଡ଼ ପୌନୀ ପସାରୀ ଯୋଜନା"
     ],
     "review": {
       "or": "native_speaker_needed"
@@ -5154,28 +5414,39 @@
   },
   "utility_sanitation": {
     "en": [
+      "cooking gas",
+      "toilet grant",
+      "tap water",
+      "solar panel",
       "LPG",
       "toilet",
-      "tap water",
       "electricity",
       "rooftop solar",
       "Pradhan Mantri Ujjwala Yojana",
       "PM Surya Ghar Muft Bijli Yojana",
       "Swachh Bharat Mission Gramin",
-      "Jal Jeevan Mission 2.0"
+      "Jal Jeevan Mission 2.0",
+      "Madhya Pradesh LPG refill subsidy"
     ],
     "hi": [
       "रसोई गैस",
       "शौचालय",
+      "नल पानी",
+      "सोलर",
       "नल का पानी",
       "बिजली",
       "छत पर सौर ऊर्जा",
       "प्रधानमंत्री उज्ज्वला योजना",
       "पीएम सूर्य घर मुफ्त बिजली योजना",
       "स्वच्छ भारत मिशन ग्रामीण",
-      "जल जीवन मिशन 2.0"
+      "जल जीवन मिशन 2.0",
+      "मध्य प्रदेश गैस सिलेंडर रिफिल अनुदान"
     ],
     "hinglish": [
+      "gas connection",
+      "ujwala",
+      "ghar ka nal",
+      "solar bijli",
       "gas cylinder",
       "LPG",
       "shauchalay",
@@ -5189,18 +5460,291 @@
       "Pradhan Mantri Ujjwala Yojana",
       "PM Surya Ghar Muft Bijli Yojana",
       "Swachh Bharat Mission Gramin",
-      "Jal Jeevan Mission 2.0"
+      "Jal Jeevan Mission 2.0",
+      "Madhya Pradesh LPG refill subsidy"
     ],
     "or": [
-      "ରୋଷେଇ ଗ୍ୟାସ",
+      "ଗ୍ୟାସ ସଂଯୋଗ",
       "ଶୌଚାଳୟ",
       "ନଳ ପାଣି",
+      "ସୌର ବିଦ୍ୟୁତ",
+      "ରୋଷେଇ ଗ୍ୟାସ",
       "ବିଦ୍ୟୁତ",
       "ଛାତ ସୌର ଶକ୍ତି",
       "ପ୍ରଧାନମନ୍ତ୍ରୀ ଉଜ୍ଜ୍ୱଳା ଯୋଜନା",
       "ପିଏମ ସୂର୍ଯ୍ୟ ଘର ମୁକ୍ତ ବିଜୁଳି ଯୋଜନା",
       "ସ୍ୱଚ୍ଛ ଭାରତ ମିଶନ ଗ୍ରାମୀଣ",
-      "ଜଳ ଜୀବନ ମିଶନ ୨.୦"
+      "ଜଳ ଜୀବନ ମିଶନ ୨.୦",
+      "ମଧ୍ୟପ୍ରଦେଶ ଗ୍ୟାସ ସିଲିଣ୍ଡର ରିଫିଲ ସହାୟତା"
+    ],
+    "review": {
+      "or": "native_speaker_needed"
+    }
+  },
+  "public_safety_justice": {
+    "en": [
+      "free lawyer",
+      "legal aid",
+      "compensation",
+      "victim compensation",
+      "mediation",
+      "grievance",
+      "legal services",
+      "NALSA free legal aid",
+      "Victim Compensation Scheme",
+      "Himachal Pradesh legal aid"
+    ],
+    "hi": [
+      "मुफ्त वकील",
+      "कानूनी मदद",
+      "मुआवज़ा",
+      "कानूनी सहायता",
+      "पीड़ित मुआवजा",
+      "मध्यस्थता",
+      "शिकायत",
+      "विधिक सेवाएं",
+      "नालसा मुफ्त कानूनी सहायता",
+      "पीड़ित मुआवज़ा योजना",
+      "हिमाचल प्रदेश कानूनी सहायता"
+    ],
+    "hinglish": [
+      "muft vakil",
+      "kanooni madad",
+      "muawza",
+      "legal aid",
+      "victim compensation",
+      "samjhauta",
+      "mediation",
+      "shikayat",
+      "grievance",
+      "kanooni sewa",
+      "legal services",
+      "NALSA free legal aid",
+      "Victim Compensation Scheme",
+      "Himachal Pradesh legal aid"
+    ],
+    "or": [
+      "ମାଗଣା ଓକିଲ",
+      "ଆଇନ ସହାୟତା",
+      "କ୍ଷତିପୂରଣ",
+      "ପୀଡ଼ିତ କ୍ଷତିପୂରଣ",
+      "ମଧ୍ୟସ୍ଥତା",
+      "ଅଭିଯୋଗ",
+      "ଆଇନ ସେବା",
+      "ନାଲସା ମାଗଣା ଆଇନ ସହାୟତା",
+      "ପୀଡ଼ିତ କ୍ଷତିପୂରଣ ଯୋଜନା",
+      "ହିମାଚଳ ପ୍ରଦେଶ ଆଇନ ସହାୟତା"
+    ],
+    "review": {
+      "or": "native_speaker_needed"
+    }
+  },
+  "transport": {
+    "en": [
+      "bus pass",
+      "rail concession",
+      "fare discount",
+      "fare",
+      "transport",
+      "Railway Divyangjan concession card",
+      "Indian Railways concession forms",
+      "Odisha bus fare concessions",
+      "Chennai student bus pass"
+    ],
+    "hi": [
+      "बस पास",
+      "ट्रेन किराये में छूट",
+      "किराया",
+      "यातायात",
+      "रेलवे दिव्यांगजन रियायत कार्ड",
+      "भारतीय रेल रियायत फॉर्म",
+      "ओडिशा बस किराया रियायत",
+      "चेन्नई छात्र बस पास"
+    ],
+    "hinglish": [
+      "bus pass",
+      "train chhoot",
+      "railway concession",
+      "kiraya",
+      "fare",
+      "yaatayat",
+      "transport",
+      "Railway Divyangjan concession card",
+      "Indian Railways concession forms",
+      "Odisha bus fare concessions",
+      "Chennai student bus pass"
+    ],
+    "or": [
+      "ବସ ପାସ୍",
+      "ରେଳ ରିହାତି",
+      "ଭଡ଼ା ରିହାତି",
+      "ଭଡ଼ା",
+      "ପରିବହନ",
+      "ରେଳ ଦିବ୍ୟାଙ୍ଗଜନ ରିହାତି କାର୍ଡ",
+      "ଭାରତୀୟ ରେଳ ରିହାତି ଫର୍ମ",
+      "ଓଡ଼ିଶା ବସ୍ ଭଡ଼ା ରିହାତି",
+      "ଚେନ୍ନାଇ ଛାତ୍ର ବସ୍ ପାସ୍"
+    ],
+    "review": {
+      "or": "native_speaker_needed"
+    }
+  },
+  "sports_culture": {
+    "en": [
+      "sports training",
+      "artist pension",
+      "athlete support",
+      "sportsperson",
+      "artist",
+      "pension",
+      "culture",
+      "Khelo India sports development",
+      "National welfare for sportspersons",
+      "Pension to meritorious sportspersons",
+      "Odisha Mukhyamantri Kalakar Sahayata"
+    ],
+    "hi": [
+      "खेल प्रशिक्षण",
+      "कलाकार पेंशन",
+      "खिलाड़ी सहायता",
+      "खिलाड़ी",
+      "कलाकार",
+      "पेंशन",
+      "संस्कृति",
+      "खेलो इंडिया खेल विकास",
+      "राष्ट्रीय खिलाड़ी कल्याण",
+      "मेधावी खिलाड़ियों की पेंशन",
+      "ओडिशा मुख्यमंत्री कलाकार सहायता"
+    ],
+    "hinglish": [
+      "khelo india",
+      "kalakar pension",
+      "khiladi help",
+      "khiladi",
+      "sportsperson",
+      "kalakar",
+      "artist",
+      "pension",
+      "sanskriti",
+      "culture",
+      "Khelo India sports development",
+      "National welfare for sportspersons",
+      "Pension to meritorious sportspersons",
+      "Odisha Mukhyamantri Kalakar Sahayata"
+    ],
+    "or": [
+      "ଖେଳ ତାଲିମ",
+      "କଳାକାର ପେନସନ",
+      "କ୍ରୀଡ଼ା ସହାୟତା",
+      "ଖେଳାଳି",
+      "କଳାକାର",
+      "ପେନସନ",
+      "ସଂସ୍କୃତି",
+      "ଖେଲୋ ଇଣ୍ଡିଆ କ୍ରୀଡ଼ା ବିକାଶ",
+      "ଜାତୀୟ ଖେଳାଳି କଲ୍ୟାଣ",
+      "ମେଧାବୀ ଖେଳାଳିଙ୍କ ପେନସନ",
+      "ଓଡ଼ିଶା ମୁଖ୍ୟମନ୍ତ୍ରୀ କଳାକାର ସହାୟତା"
+    ],
+    "review": {
+      "or": "native_speaker_needed"
+    }
+  },
+  "science_it": {
+    "en": [
+      "computer literacy",
+      "CSC",
+      "digital papers",
+      "digital literacy",
+      "common service centre",
+      "digital document",
+      "Pradhan Mantri Gramin Digital Saksharta Abhiyan",
+      "DigiLocker digital documents",
+      "Common Service Centres"
+    ],
+    "hi": [
+      "कंप्यूटर सीखना",
+      "जन सेवा केंद्र",
+      "डिजिलॉकर",
+      "डिजिटल साक्षरता",
+      "डिजिटल दस्तावेज",
+      "प्रधानमंत्री ग्रामीण डिजिटल साक्षरता अभियान",
+      "डिजिलॉकर डिजिटल दस्तावेज़",
+      "सामान्य सेवा केंद्र"
+    ],
+    "hinglish": [
+      "computer seekhna",
+      "csc centre",
+      "digi locker",
+      "computer chalana",
+      "digital literacy",
+      "CSC jana",
+      "common service centre",
+      "online kagaz",
+      "digital document",
+      "Pradhan Mantri Gramin Digital Saksharta Abhiyan",
+      "DigiLocker digital documents",
+      "Common Service Centres"
+    ],
+    "or": [
+      "କମ୍ପ୍ୟୁଟର ଶିଖିବା",
+      "ସେବା କେନ୍ଦ୍ର",
+      "ଡିଜିଲକର",
+      "ଡିଜିଟାଲ ସାକ୍ଷରତା",
+      "ସାଧାରଣ ସେବା କେନ୍ଦ୍ର",
+      "ଡିଜିଟାଲ ଦଲିଲ",
+      "ପ୍ରଧାନମନ୍ତ୍ରୀ ଗ୍ରାମୀଣ ଡିଜିଟାଲ ସାକ୍ଷରତା ଅଭିଯାନ",
+      "ଡିଜିଲକର ଡିଜିଟାଲ ଦଲିଲ"
+    ],
+    "review": {
+      "or": "native_speaker_needed"
+    }
+  },
+  "tourism": {
+    "en": [
+      "pilgrimage assistance",
+      "senior trip",
+      "tourism training",
+      "tourist guide",
+      "pilgrimage",
+      "hospitality",
+      "Odisha Baristha Nagarika Tirtha Yatra",
+      "Rajasthan senior citizen pilgrimage",
+      "Hunar Se Rozgar Tak tourism training"
+    ],
+    "hi": [
+      "तीर्थ यात्रा सहायता",
+      "बुज़ुर्ग यात्रा",
+      "पर्यटन प्रशिक्षण",
+      "पर्यटक गाइड",
+      "तीर्थयात्रा",
+      "आतिथ्य",
+      "ओडिशा वरिष्ठ नागरिक तीर्थ यात्रा",
+      "राजस्थान वरिष्ठ नागरिक तीर्थ यात्रा",
+      "हुनर से रोज़गार तक पर्यटन प्रशिक्षण"
+    ],
+    "hinglish": [
+      "teerth yatra",
+      "buzurg yatra",
+      "tour guide training",
+      "tour guide",
+      "tourist guide",
+      "pilgrimage",
+      "hotel ka kaam",
+      "hospitality",
+      "Odisha Baristha Nagarika Tirtha Yatra",
+      "Rajasthan senior citizen pilgrimage",
+      "Hunar Se Rozgar Tak tourism training"
+    ],
+    "or": [
+      "ତୀର୍ଥଯାତ୍ରା ସହାୟତା",
+      "ବରିଷ୍ଠ ଯାତ୍ରା",
+      "ପର୍ଯ୍ୟଟନ ତାଲିମ",
+      "ପର୍ଯ୍ୟଟକ ଗାଇଡ୍",
+      "ତୀର୍ଥଯାତ୍ରା",
+      "ଆତିଥ୍ୟ",
+      "ଓଡ଼ିଶା ବରିଷ୍ଠ ନାଗରିକ ତୀର୍ଥ ଯାତ୍ରା",
+      "ରାଜସ୍ଥାନ ବରିଷ୍ଠ ନାଗରିକ ତୀର୍ଥଯାତ୍ରା",
+      "ହୁନର ସେ ରୋଜଗାର ତକ୍ ପର୍ଯ୍ୟଟନ ତାଲିମ"
     ],
     "review": {
       "or": "native_speaker_needed"

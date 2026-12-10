@@ -1,0 +1,102 @@
+[
+  {
+    "id": "src_pmgdisha",
+    "domain": "science_it",
+    "schemes": [
+      "pmgdisha"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2037600&lang=2&reg=48",
+    "title": "Pradhan Mantri Gramin Digital Saksharta Abhiyan",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "www.pib.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_digilocker",
+    "domain": "science_it",
+    "schemes": [
+      "digilocker"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://wb.digilocker.gov.in/web/about/faq",
+    "title": "DigiLocker digital documents",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "wb.digilocker.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_common_service_centres",
+    "domain": "science_it",
+    "schemes": [
+      "common_service_centres"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2202905&lang=1&reg=1",
+    "title": "Common Service Centres",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "www.pib.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_nad",
+    "domain": "science_it",
+    "schemes": [
+      "nad"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://nad.digilocker.gov.in/faq",
+    "title": "National Academic Depository",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "nad.digilocker.gov.in",
+    "pdf": false
+  },
+  {
+    "domain": "science_it",
+    "schemes": [
+      "digilocker"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "guideline",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "cdn.digilocker.gov.in",
+    "id": "src_digilocker_fetch_manual",
+    "url": "https://cdn.digilocker.gov.in/nad/assets/user_manual/dl_fetch_document.pdf",
+    "title": "DigiLocker official digital document guide",
+    "pdf": true,
+    "page_allowlist": [
+      1,
+      2,
+      3,
+      4
+    ]
+  }
+]

@@ -252,9 +252,12 @@ def run(args):
     duplicates = duplicate_by_domain["disability"]
     chunks = []
     page_by_id = {p["page_id"]: p for p in pages}
+    pages_by_source = {}
+    for page in pages:
+        pages_by_source.setdefault(page["source_id"], []).append(page)
     for sid, source in sources.items():
         seed = {**seed_by_id[sid], "schemes": source["scheme_ids"]}
-        chunks.extend(build_chunks(seed, source, (p for p in pages if p["source_id"] == sid), disabilities, duplicate_by_domain[source["domain"]]))
+        chunks.extend(build_chunks(seed, source, pages_by_source.get(sid, []), disabilities, duplicate_by_domain[source["domain"]]))
     chunks = [row for row in chunks if usable({**row, "extraction_method": page_by_id[row["page_id"]]["extraction_method"]})]
     # Build the authored view before adding glossary short definitions.
     terms = glossary.cards(disability_sources, disability_pages, disabilities)

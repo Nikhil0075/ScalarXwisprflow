@@ -36,13 +36,13 @@
   {
     "scheme": "one_stop_centre",
     "sources": [
-      "src_one_stop_centre"
+      "src_mission_shakti_pib_centres"
     ],
-    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "evidence": "One Stop Centre",
     "text": [
-      "A service for women affected by violence to seek coordinated support.",
-      "हिंसा से प्रभावित महिलाओं के लिए एक जगह सहायता।",
-      "ହିଂସା ପ୍ରଭାବିତ ମହିଳାଙ୍କ ପାଇଁ ଏକ ସ୍ଥାନରେ ସହାୟତା।"
+      "Women affected by violence can get counselling, medical and legal help and short-term shelter at a One Stop Centre.",
+      "हिंसा से प्रभावित महिलाएँ वन स्टॉप सेंटर में परामर्श, इलाज, कानूनी मदद और कुछ समय के लिए रहने की जगह पा सकती हैं।",
+      "ହିଂସାର ଶିକାର ମହିଳାମାନେ ୱାନ୍ ଷ୍ଟପ୍ ସେଣ୍ଟରରେ ପରାମର୍ଶ, ଚିକିତ୍ସା, ଆଇନ ସହାୟତା ଓ ଅଳ୍ପ ସମୟ ପାଇଁ ଆଶ୍ରୟ ପାଇପାରିବେ।"
     ],
     "draft": true,
     "review": {
@@ -104,13 +104,13 @@
   {
     "scheme": "or_subhadra",
     "sources": [
-      "src_or_subhadra"
+      "src_subhadra_department"
     ],
-    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "evidence": "SUBHADRA",
     "text": [
-      "Odisha Subhadra Yojana",
-      "ओडिशा सुभद्रा योजना",
-      "ଓଡ଼ିଶା ସୁଭଦ୍ରା ଯୋଜନା"
+      "Subhadra gives direct financial support to eligible women in Odisha.",
+      "सुभद्रा योजना ओडिशा की पात्र महिलाओं को सीधे आर्थिक मदद देती है।",
+      "ସୁଭଦ୍ରା ଯୋଜନା ଓଡ଼ିଶାର ଯୋଗ୍ୟ ମହିଳାଙ୍କୁ ସିଧାସଳଖ ଆର୍ଥିକ ସହାୟତା ଦିଏ।"
     ],
     "draft": true,
     "review": {

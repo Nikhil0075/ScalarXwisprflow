@@ -255,5 +255,115 @@
       23,
       24
     ]
+  },
+  {
+    "id": "src_rj_palanhar",
+    "domain": "women_child",
+    "state": "IN-RJ",
+    "jurisdiction": "state",
+    "schemes": [
+      "rj_palanhar"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "पालनहार",
+    "language": "hi",
+    "url": "https://sje.rajasthan.gov.in/Misc/GuidlineofPalanharScheme.pdf",
+    "title": "Rajasthan Palanhar Yojana",
+    "priority": "P1",
+    "publisher": "sje.rajasthan.gov.in",
+    "doc_type": "guideline",
+    "pdf": true
+  },
+  {
+    "id": "src_ct_mahtari_vandan",
+    "domain": "women_child",
+    "state": "IN-CT",
+    "jurisdiction": "state",
+    "schemes": [
+      "ct_mahtari_vandan"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "Mahtari",
+    "language": "en",
+    "url": "https://finance.cg.gov.in/budget_doc/2026-2027/key_Highlight/Key_Highlight-E.pdf",
+    "title": "Chhattisgarh Mahtari Vandan Yojana",
+    "priority": "P1",
+    "publisher": "finance.cg.gov.in",
+    "doc_type": "guideline",
+    "pdf": true,
+    "page_allowlist": [
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "policy_state": "dated_source"
+  },
+  {
+    "id": "src_ct_kanya_marriage",
+    "domain": "women_child",
+    "state": "IN-CT",
+    "jurisdiction": "state",
+    "schemes": [
+      "ct_kanya_marriage"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "financial assistance for girl marriage",
+    "language": "en",
+    "url": "https://mohla-manpur-ambagarhchowki.cg.gov.in/en/scheme/chief-minister-kanya-marriage-scheme/",
+    "title": "Chhattisgarh Chief Minister Kanya Marriage Scheme",
+    "priority": "P1",
+    "publisher": "mohla-manpur-ambagarhchowki.cg.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "policy_state": "dated_source"
+  },
+  {
+    "id": "src_mission_shakti_pib_centres",
+    "domain": "women_child",
+    "state": "IN",
+    "jurisdiction": "central",
+    "schemes": [
+      "mission_shakti",
+      "one_stop_centre"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "One Stop Centre",
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296046&lang=1&reg=3",
+    "title": "Mission Shakti guidelines and One Stop Centres official update",
+    "priority": "P1",
+    "publisher": "Press Information Bureau",
+    "doc_type": "press_release",
+    "pdf": false
+  },
+  {
+    "id": "src_subhadra_department",
+    "domain": "women_child",
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "schemes": [
+      "or_subhadra"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "SUBHADRA",
+    "language": "en",
+    "url": "https://wcd.odisha.gov.in/en/node/184943",
+    "title": "Odisha department Subhadra scheme guidance",
+    "priority": "P1",
+    "publisher": "wcd.odisha.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false
   }
 ]

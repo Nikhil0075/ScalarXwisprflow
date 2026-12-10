@@ -123,7 +123,7 @@ def corrected_text(page, target, record, body, ocr, tessdata, scripts, temp):
         candidate = logical_matra(raw) if target == "hi" else raw
         if candidate_ok(candidate, target, method):
             return method, candidate, False
-    if shutil.which("pdftotext"):
+    if temp is not None and shutil.which("pdftotext"):
         if not temp.exists():
             temp.write_bytes(body)
         for method, text in pdf_poppler(temp, record["page"]):
@@ -198,7 +198,7 @@ def repair_pages(seed, meta, body, pages, fmt, *, cache=True, allow_repair=True)
 
     with ExitStack() as stack:
         doc = stack.enter_context(pymupdf.open(stream=body, filetype="pdf"))
-        temp = Path(stack.enter_context(tempfile.TemporaryDirectory(dir=BUILD))) / "original.pdf"
+        temp = Path(stack.enter_context(tempfile.TemporaryDirectory(dir=BUILD))) / "original.pdf" if cache else None
         workers = make_ocr(stack, tessdata, scripts)
         for record, lang, key in pending:
             try:

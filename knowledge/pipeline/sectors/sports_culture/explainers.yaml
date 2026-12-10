@@ -1,0 +1,70 @@
+[
+  {
+    "scheme": "khelo_india",
+    "sources": [
+      "src_khelo_india"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Khelo India sports development",
+      "खेलो इंडिया खेल विकास",
+      "ଖେଲୋ ଇଣ୍ଡିଆ କ୍ରୀଡ଼ା ବିକାଶ"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "sportsperson_welfare",
+    "sources": [
+      "src_sportsperson_welfare"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "National welfare for sportspersons",
+      "राष्ट्रीय खिलाड़ी कल्याण",
+      "ଜାତୀୟ ଖେଳାଳି କଲ୍ୟାଣ"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "sportsperson_pension",
+    "sources": [
+      "src_sportsperson_pension"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Pension to meritorious sportspersons",
+      "मेधावी खिलाड़ियों की पेंशन",
+      "ମେଧାବୀ ଖେଳାଳିଙ୍କ ପେନସନ"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "or_artist_pension",
+    "sources": [
+      "src_or_artist_pension"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Odisha Mukhyamantri Kalakar Sahayata",
+      "ओडिशा मुख्यमंत्री कलाकार सहायता",
+      "ଓଡ଼ିଶା ମୁଖ୍ୟମନ୍ତ୍ରୀ କଳାକାର ସହାୟତା"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  }
+]

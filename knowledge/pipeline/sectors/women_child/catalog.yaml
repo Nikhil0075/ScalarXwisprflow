@@ -34,7 +34,8 @@
         "ମିଶନ ଶକ୍ତି ମହିଳା ସହାୟତା"
       ],
       "sources": [
-        "src_mission_shakti"
+        "src_mission_shakti",
+        "src_mission_shakti_pib_centres"
       ],
       "portal": "https://missionshakti.wcd.gov.in/",
       "status": "unverified",
@@ -50,7 +51,8 @@
         "ମହିଳାଙ୍କ ୱାନ୍ ଷ୍ଟପ୍ ସେଣ୍ଟର"
       ],
       "sources": [
-        "src_one_stop_centre"
+        "src_one_stop_centre",
+        "src_mission_shakti_pib_centres"
       ],
       "portal": "https://www.wcd.gov.in/women/one-stop-centre-header",
       "status": "active",
@@ -61,9 +63,9 @@
         "violence"
       ],
       "summary": [
-        "A service for women affected by violence to seek coordinated support.",
-        "हिंसा से प्रभावित महिलाओं के लिए एक जगह सहायता।",
-        "ହିଂସା ପ୍ରଭାବିତ ମହିଳାଙ୍କ ପାଇଁ ଏକ ସ୍ଥାନରେ ସହାୟତା।"
+        "Women affected by violence can get counselling, medical and legal help and short-term shelter at a One Stop Centre.",
+        "हिंसा से प्रभावित महिलाएँ वन स्टॉप सेंटर में परामर्श, इलाज, कानूनी मदद और कुछ समय के लिए रहने की जगह पा सकती हैं।",
+        "ହିଂସାର ଶିକାର ମହିଳାମାନେ ୱାନ୍ ଷ୍ଟପ୍ ସେଣ୍ଟରରେ ପରାମର୍ଶ, ଚିକିତ୍ସା, ଆଇନ ସହାୟତା ଓ ଅଳ୍ପ ସମୟ ପାଇଁ ଆଶ୍ରୟ ପାଇପାରିବେ।"
       ]
     },
     "mission_vatsalya": {
@@ -137,7 +139,8 @@
       ],
       "sources": [
         "src_or_subhadra",
-        "src_or_subhadra_sop"
+        "src_or_subhadra_sop",
+        "src_subhadra_department"
       ],
       "portal": "https://wcd.odisha.gov.in/sites/default/files/2025-06/148.%20Lt.%20No.%2019188Dt.%2029.08.2024%20Circulation%20of%20Subhadra%20guideline%20English.pdf",
       "status": "active",
@@ -145,7 +148,12 @@
         "woman"
       ],
       "life_events": [],
-      "spoken": "Odisha Subhadra yojana"
+      "spoken": "Odisha Subhadra yojana",
+      "summary": [
+        "Subhadra gives direct financial support to eligible women in Odisha.",
+        "सुभद्रा योजना ओडिशा की पात्र महिलाओं को सीधे आर्थिक मदद देती है।",
+        "ସୁଭଦ୍ରା ଯୋଜନା ଓଡ଼ିଶାର ଯୋଗ୍ୟ ମହିଳାଙ୍କୁ ସିଧାସଳଖ ଆର୍ଥିକ ସହାୟତା ଦିଏ।"
+      ]
     },
     "or_mamata_pmmvy": {
       "name": [
@@ -169,6 +177,59 @@
         "birth"
       ],
       "minor_likely": true
+    },
+    "rj_palanhar": {
+      "name": [
+        "Rajasthan Palanhar Yojana",
+        "राजस्थान पालनहार योजना",
+        "ରାଜସ୍ଥାନ ପାଳନହାର ଯୋଜନା"
+      ],
+      "sources": [
+        "src_rj_palanhar"
+      ],
+      "portal": "https://sje.rajasthan.gov.in/Misc/GuidlineofPalanharScheme.pdf",
+      "status": "unverified",
+      "audience": [
+        "child"
+      ],
+      "life_events": [
+        "child_protection"
+      ]
+    },
+    "ct_mahtari_vandan": {
+      "name": [
+        "Chhattisgarh Mahtari Vandan Yojana",
+        "छत्तीसगढ़ महतारी वंदन योजना",
+        "ଛତିଶଗଡ଼ ମହତାରୀ ବନ୍ଦନ ଯୋଜନା"
+      ],
+      "sources": [
+        "src_ct_mahtari_vandan"
+      ],
+      "portal": "https://finance.cg.gov.in/budget_doc/2026-2027/key_Highlight/Key_Highlight-E.pdf",
+      "status": "unverified",
+      "audience": [
+        "woman"
+      ],
+      "life_events": []
+    },
+    "ct_kanya_marriage": {
+      "name": [
+        "Chhattisgarh Chief Minister Kanya Marriage Scheme",
+        "छत्तीसगढ़ मुख्यमंत्री कन्या विवाह योजना",
+        "ଛତିଶଗଡ଼ ମୁଖ୍ୟମନ୍ତ୍ରୀ କନ୍ୟା ବିବାହ ଯୋଜନା"
+      ],
+      "sources": [
+        "src_ct_kanya_marriage"
+      ],
+      "portal": "https://mohla-manpur-ambagarhchowki.cg.gov.in/en/scheme/chief-minister-kanya-marriage-scheme/",
+      "status": "unverified",
+      "audience": [
+        "woman",
+        "bpl"
+      ],
+      "life_events": [
+        "marriage"
+      ]
     }
   },
   "rules": [],

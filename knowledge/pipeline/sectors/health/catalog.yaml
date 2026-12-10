@@ -176,7 +176,9 @@
         "ଓଡ଼ିଶା ଗୋପବନ୍ଧୁ ଜନ ଆରୋଗ୍ୟ ଯୋଜନା"
       ],
       "sources": [
-        "src_or_gjay"
+        "src_or_gjay",
+        "src_or_gjay_info",
+        "src_or_gjay_pib"
       ],
       "portal": "https://gjaydashboard.odisha.gov.in/About",
       "status": "active",
@@ -187,6 +189,60 @@
         "illness"
       ],
       "spoken": "Gopabandhu Jan Arogya BSKY card"
+    },
+    "or_niramaya_medicines": {
+      "name": [
+        "Odisha Niramaya free medicines",
+        "ओडिशा निरामय मुफ्त दवाएँ",
+        "ଓଡ଼ିଶା ନିରାମୟ ମାଗଣା ଔଷଧ"
+      ],
+      "sources": [
+        "src_or_niramaya_medicines"
+      ],
+      "portal": "https://www.e-niramaya.odisha.gov.in/FAQ.html",
+      "status": "unverified",
+      "audience": [
+        "any"
+      ],
+      "life_events": [
+        "illness"
+      ]
+    },
+    "rj_maa_arogya": {
+      "name": [
+        "Rajasthan Mukhyamantri Ayushman Arogya Yojana",
+        "राजस्थान मुख्यमंत्री आयुष्मान आरोग्य योजना",
+        "ରାଜସ୍ଥାନ ମୁଖ୍ୟମନ୍ତ୍ରୀ ଆୟୁଷ୍ମାନ ଆରୋଗ୍ୟ ଯୋଜନା"
+      ],
+      "sources": [
+        "src_rj_maa_arogya"
+      ],
+      "portal": "https://maayojana.rajasthan.gov.in/",
+      "status": "unverified",
+      "audience": [
+        "bpl"
+      ],
+      "life_events": [
+        "illness"
+      ]
+    },
+    "ct_slum_health": {
+      "name": [
+        "Chhattisgarh Chief Minister Slum Health Scheme",
+        "छत्तीसगढ़ मुख्यमंत्री स्लम स्वास्थ्य योजना",
+        "ଛତିଶଗଡ଼ ମୁଖ୍ୟମନ୍ତ୍ରୀ ବସ୍ତି ସ୍ୱାସ୍ଥ୍ୟ ଯୋଜନା"
+      ],
+      "sources": [
+        "src_ct_slum_health"
+      ],
+      "portal": "https://mohla-manpur-ambagarhchowki.cg.gov.in/en/scheme/chief-minister-slum-health-scheme/",
+      "status": "unverified",
+      "audience": [
+        "bpl"
+      ],
+      "life_events": [
+        "illness"
+      ]
     }
   },
   "rules": [
