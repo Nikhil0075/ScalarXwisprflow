@@ -47,14 +47,15 @@
       "general"
     ],
     "language": "en",
-    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=4&NoteId=158727&lang=1&reg=3",
-    "title": "Pradhan Mantri Mudra Yojana",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2240159&lang=2&reg=48",
+    "publisher": "Ministry of Micro, Small and Medium Enterprises",
+    "title": "Pradhan Mantri MUDRA Yojana eligibility and loan categories",
+    "priority": "P1",
     "doc_type": "portal_page",
-    "priority": "P0",
-    "jurisdiction": "central",
+    "pdf": false,
     "state": "IN",
-    "publisher": "www.pib.gov.in",
-    "pdf": false
+    "jurisdiction": "central",
+    "native_only": true
   },
   {
     "id": "src_stand_up_india",

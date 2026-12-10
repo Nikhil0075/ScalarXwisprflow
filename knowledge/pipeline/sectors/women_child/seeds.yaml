@@ -66,14 +66,15 @@
       "general"
     ],
     "language": "en",
-    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296046&lang=1&reg=3",
-    "title": "Mission Vatsalya child protection",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291037&lang=1&reg=3",
+    "publisher": "Ministry of Women and Child Development",
+    "title": "Mission Vatsalya child protection and Child Helpline",
+    "priority": "P1",
     "doc_type": "portal_page",
-    "priority": "P0",
-    "jurisdiction": "central",
+    "pdf": false,
     "state": "IN",
-    "publisher": "www.pib.gov.in",
-    "pdf": false
+    "jurisdiction": "central",
+    "native_only": true
   },
   {
     "id": "src_poshan_2",
@@ -385,5 +386,26 @@
     "state": "IN",
     "jurisdiction": "central",
     "native_only": true
+  },
+  {
+    "id": "src_r2_or_mamata_service",
+    "domain": "women_child",
+    "schemes": [
+      "or_mamata_pmmvy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://mamata-pmmvy.odisha.gov.in/",
+    "publisher": "Odisha Department of Women and Child Development",
+    "title": "MAMATA–PMMVY public portal in Odia and English",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "alternate_of": "src_or_mamata_pmmvy"
   }
 ]

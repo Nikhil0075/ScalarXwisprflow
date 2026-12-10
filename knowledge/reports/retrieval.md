@@ -21,14 +21,14 @@ Scores measure whether a cited source appears in the top five. They do not measu
 | disability | hi | 7/26 | 6/26 |
 | disability | hinglish | 16/26 | 16/26 |
 | disability | or | 18/26 | 16/26 |
-| education | en | — | 14/18 |
-| education | hi | — | 14/18 |
-| education | hinglish | — | 14/18 |
-| education | or | — | 13/18 |
+| education | en | — | 17/18 |
+| education | hi | — | 18/18 |
+| education | hinglish | — | 18/18 |
+| education | or | — | 18/18 |
 | food_security | en | — | 11/11 |
 | food_security | hi | — | 11/11 |
 | food_security | hinglish | — | 11/11 |
-| food_security | or | — | 10/11 |
+| food_security | or | — | 11/11 |
 | health | en | — | 16/16 |
 | health | hi | — | 16/16 |
 | health | hinglish | — | 16/16 |
@@ -53,10 +53,10 @@ Scores measure whether a cited source appears in the top five. They do not measu
 | skills_employment | hi | — | 12/12 |
 | skills_employment | hinglish | — | 12/12 |
 | skills_employment | or | — | 12/12 |
-| social_welfare | en | — | 14/18 |
-| social_welfare | hi | — | 14/18 |
-| social_welfare | hinglish | — | 14/18 |
-| social_welfare | or | — | 14/18 |
+| social_welfare | en | — | 18/18 |
+| social_welfare | hi | — | 18/18 |
+| social_welfare | hinglish | — | 18/18 |
+| social_welfare | or | — | 18/18 |
 | sports_culture | en | — | 11/11 |
 | sports_culture | hi | — | 11/11 |
 | sports_culture | hinglish | — | 11/11 |
@@ -69,14 +69,14 @@ Scores measure whether a cited source appears in the top five. They do not measu
 | transport | hi | — | 9/9 |
 | transport | hinglish | — | 9/9 |
 | transport | or | — | 9/9 |
-| utility_sanitation | en | — | 9/11 |
-| utility_sanitation | hi | — | 9/11 |
-| utility_sanitation | hinglish | — | 9/11 |
-| utility_sanitation | or | — | 9/11 |
-| women_child | en | — | 12/16 |
-| women_child | hi | — | 12/16 |
-| women_child | hinglish | — | 12/16 |
-| women_child | or | — | 12/16 |
+| utility_sanitation | en | — | 11/11 |
+| utility_sanitation | hi | — | 11/11 |
+| utility_sanitation | hinglish | — | 11/11 |
+| utility_sanitation | or | — | 11/11 |
+| women_child | en | — | 16/16 |
+| women_child | hi | — | 16/16 |
+| women_child | hinglish | — | 16/16 |
+| women_child | or | — | 16/16 |
 
 ## Answerable queries to improve
 
@@ -195,64 +195,7 @@ Scores measure whether a cited source appears in the top five. They do not measu
 - en · Flood ruined my field. Where can I read about relief?
 - hi · बाढ़ में खेत खराब हुआ। राहत की जानकारी कहाँ मिलेगी?
 - or · ବନ୍ୟାରେ ଫସଲ ନଷ୍ଟ। ରିଲିଫ ବିଷୟରେ କେଉଁଠି ଜାଣିବି?
-- en · How can I apply for Odisha Madhu Babu Pension Yojana?
-- hi · ओडिशा मधु बाबू पेंशन योजना के लिए आवेदन कैसे करूँ?
-- hinglish · Odisha Madhu Babu Pension Yojana mein apply kaise karu?
-- or · ଓଡ଼ିଶା ମଧୁ ବାବୁ ପେନସନ ଯୋଜନା ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
-- en · How can I apply for Odisha ABADANA senior citizen support?
-- hi · ओडिशा अबदाना वरिष्ठ नागरिक सहायता के लिए आवेदन कैसे करूँ?
-- hinglish · Odisha ABADANA senior citizen support mein apply kaise karu?
-- or · ଓଡ଼ିଶା ଅବଦାନ ବରିଷ୍ଠ ନାଗରିକ ସହାୟତା ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
-- en · Who can get help under Odisha Madhu Babu Pension Yojana?
-- hi · ओडिशा मधु बाबू पेंशन योजना का लाभ किसे मिलता है?
-- hinglish · Odisha Madhu Babu Pension Yojana ka fayda kise milta hai?
-- or · ଓଡ଼ିଶା ମଧୁ ବାବୁ ପେନସନ ଯୋଜନାର ସୁବିଧା କିଏ ପାଇବେ?
-- en · Who can get help under Odisha ABADANA senior citizen support?
-- hi · ओडिशा अबदाना वरिष्ठ नागरिक सहायता का लाभ किसे मिलता है?
-- hinglish · Odisha ABADANA senior citizen support ka fayda kise milta hai?
-- or · ଓଡ଼ିଶା ଅବଦାନ ବରିଷ୍ଠ ନାଗରିକ ସହାୟତାର ସୁବିଧା କିଏ ପାଇବେ?
-- or · ଅନ୍ତ୍ୟୋଦୟ ଅନ୍ନ ଯୋଜନାର ସୁବିଧା କିଏ ପାଇବେ?
-- en · How can I apply for Mission Shakti women's support?
-- hi · मिशन शक्ति महिला सहायता के लिए आवेदन कैसे करूँ?
-- hinglish · Mission Shakti women's support mein apply kaise karu?
-- or · ମିଶନ ଶକ୍ତି ମହିଳା ସହାୟତା ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
-- en · How can I apply for One Stop Centre for women?
-- hi · महिलाओं का वन स्टॉप सेंटर के लिए आवेदन कैसे करूँ?
-- hinglish · One Stop Centre for women mein apply kaise karu?
-- or · ମହିଳାଙ୍କ ୱାନ୍ ଷ୍ଟପ୍ ସେଣ୍ଟର ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
-- en · Who can get help under Mission Shakti women's support?
-- hi · मिशन शक्ति महिला सहायता का लाभ किसे मिलता है?
-- hinglish · Mission Shakti women's support ka fayda kise milta hai?
-- or · ମିଶନ ଶକ୍ତି ମହିଳା ସହାୟତାର ସୁବିଧା କିଏ ପାଇବେ?
-- en · Who can get help under One Stop Centre for women?
-- hi · महिलाओं का वन स्टॉप सेंटर का लाभ किसे मिलता है?
-- hinglish · One Stop Centre for women ka fayda kise milta hai?
-- or · ମହିଳାଙ୍କ ୱାନ୍ ଷ୍ଟପ୍ ସେଣ୍ଟରର ସୁବିଧା କିଏ ପାଇବେ?
-- en · How can I apply for PM YASASVI scholarships?
-- hi · पीएम यशस्वी छात्रवृत्ति के लिए आवेदन कैसे करूँ?
-- hinglish · PM YASASVI scholarships mein apply kaise karu?
-- or · ପିଏମ ଯଶସ୍ୱୀ ଛାତ୍ରବୃତ୍ତି ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
-- en · How can I apply for Odisha laptop assistance for students?
-- hi · ओडिशा छात्र लैपटॉप सहायता के लिए आवेदन कैसे करूँ?
-- hinglish · Odisha laptop assistance for students mein apply kaise karu?
-- or · ଓଡ଼ିଶା ଛାତ୍ରଛାତ୍ରୀ ଲାପଟପ୍ ସହାୟତା ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
-- en · Who can get help under PM YASASVI scholarships?
-- hi · पीएम यशस्वी छात्रवृत्ति का लाभ किसे मिलता है?
-- hinglish · PM YASASVI scholarships ka fayda kise milta hai?
-- or · ପିଏମ ଯଶସ୍ୱୀ ଛାତ୍ରବୃତ୍ତିର ସୁବିଧା କିଏ ପାଇବେ?
-- or · ଓଡ଼ିଶା ରାଜ୍ୟ ଛାତ୍ରବୃତ୍ତି ପୋର୍ଟାଲ୍ର ସୁବିଧା କିଏ ପାଇବେ?
-- en · Who can get help under Odisha laptop assistance for students?
-- hi · ओडिशा छात्र लैपटॉप सहायता का लाभ किसे मिलता है?
-- hinglish · Odisha laptop assistance for students ka fayda kise milta hai?
-- or · ଓଡ଼ିଶା ଛାତ୍ରଛାତ୍ରୀ ଲାପଟପ୍ ସହାୟତାର ସୁବିଧା କିଏ ପାଇବେ?
-- en · How can I apply for Jal Jeevan Mission 2.0?
-- hi · जल जीवन मिशन 2.0 के लिए आवेदन कैसे करूँ?
-- hinglish · Jal Jeevan Mission 2.0 mein apply kaise karu?
-- or · ଜଳ ଜୀବନ ମିଶନ ୨.୦ ପାଇଁ କେମିତି ଆବେଦନ କରିବି?
-- en · Who can get help under Jal Jeevan Mission 2.0?
-- hi · जल जीवन मिशन 2.0 का लाभ किसे मिलता है?
-- hinglish · Jal Jeevan Mission 2.0 ka fayda kise milta hai?
-- or · ଜଳ ଜୀବନ ମିଶନ ୨.୦ର ସୁବିଧା କିଏ ପାଇବେ?
+- en · Who can get help under National Scholarship Portal?
 
 ## Unanswerable in-scope queries
 

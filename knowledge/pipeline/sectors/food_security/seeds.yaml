@@ -1066,5 +1066,68 @@
     "state": "IN",
     "jurisdiction": "central",
     "native_only": true
+  },
+  {
+    "id": "src_r2_or_food_services",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "or_sfss"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://food.odisha.gov.in/citizen-information/citizen-services",
+    "publisher": "Odisha Food Supplies and Consumer Welfare Department",
+    "title": "Food and ration-card citizen services in Odia",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "alternate_of": "src_r2_odisha_sfss"
+  },
+  {
+    "id": "src_r2_aay_nfsa",
+    "domain": "food_security",
+    "schemes": [
+      "aay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.nfsa.gov.in/portal/Coverage_Entitlements_NFSA_AA",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "Antyodaya eligibility categories and NFSA entitlements",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2_hi_aay_mp",
+    "domain": "food_security",
+    "schemes": [
+      "aay",
+      "nfsa"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://cmhelpline.mp.gov.in/KnowYourEntitleDetail.aspx?Schemeid=109&pointvalue=0&status=BySchemeFor",
+    "publisher": "Madhya Pradesh Department of Food, Civil Supplies and Consumer Protection",
+    "title": "Madhya Pradesh Antyodaya and priority family ration application in Hindi",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-MP",
+    "jurisdiction": "state",
+    "native_only": true
   }
 ]

@@ -170,7 +170,8 @@
     "jurisdiction": "state",
     "state": "IN-OR",
     "publisher": "ssepd.odisha.gov.in",
-    "pdf": false
+    "pdf": false,
+    "notice_heading": "^ABADANA \\(Scheme for Welfare"
   },
   {
     "id": "src_br_old_age_pension",
@@ -1851,6 +1852,172 @@
     "url": "https://angul.odisha.gov.in/or/more/servicesmadhau-baabau-paenasana-yaojanaa-emabaipai-waai",
     "publisher": "Angul district administration",
     "title": "Madhu Babu Pension service information in Odia",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "alternate_of": "src_or_mbp_pension"
+  },
+  {
+    "id": "src_r2_hi_nsap_rename",
+    "domain": "social_welfare",
+    "schemes": [
+      "nsap_family",
+      "nsap_old_age",
+      "nsap_widow"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323330&lang=3&reg=3",
+    "publisher": "Ministry of Rural Development",
+    "title": "NSAP continuation and new names in Hindi",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "alternate_of": "src_nsap_family"
+  },
+  {
+    "id": "src_r2_hi_nsap_access",
+    "domain": "social_welfare",
+    "schemes": [
+      "nsap_family",
+      "nsap_old_age",
+      "nsap_widow"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294320&lang=2&reg=48",
+    "publisher": "Ministry of Rural Development",
+    "title": "NSAP implementation in Hindi",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "alternate_of": "src_wave1_official_18"
+  },
+  {
+    "id": "src_r2_or_dhenkanal_forms",
+    "domain": "social_welfare",
+    "schemes": [
+      "or_mbp_pension",
+      "nsap_old_age",
+      "nsap_widow",
+      "nsap_family"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://dhenkanal.odisha.gov.in/more/form",
+    "publisher": "Dhenkanal district administration",
+    "title": "Pension and family benefit application form directory in Odia",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "alternate_of": "src_nsap_welfare_odia"
+  },
+  {
+    "id": "src_r2_abadana_guidelines",
+    "domain": "social_welfare",
+    "schemes": [
+      "or_abadana"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://ssepd.odisha.gov.in/sites/default/files/2024-04/ABADANA%20guidelines.pdf",
+    "publisher": "Odisha Department of Social Security and Empowerment of Persons with Disabilities",
+    "title": "ABADANA operational guidelines",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "page_allowlist": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  {
+    "id": "src_r2_mbp_rules_2026",
+    "domain": "social_welfare",
+    "schemes": [
+      "or_mbp_pension"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://ssepd.odisha.gov.in/sites/default/files/2026-03/18%20GUIDELINES%20ON%20MADHU%20BABU%20PENSION%20YOJNA%20%28MBPY%29_0.pdf",
+    "publisher": "Odisha Department of Social Security and Empowerment of Persons with Disabilities",
+    "title": "Madhu Babu Pension rules and age proof",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "page_allowlist": [
+      49,
+      50,
+      51,
+      52,
+      53
+    ]
+  },
+  {
+    "id": "src_r2_mbp_cm",
+    "domain": "social_welfare",
+    "schemes": [
+      "or_mbp_pension"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://cm.odisha.gov.in/en/node/1832",
+    "publisher": "Office of the Chief Minister of Odisha",
+    "title": "Madhu Babu Pension revised application and payment process",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true
+  },
+  {
+    "id": "src_r2_mbp_eligible",
+    "domain": "social_welfare",
+    "schemes": [
+      "or_mbp_pension"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://ssepd.odisha.gov.in/or/schemes-programmes/schemes/madhau-baabau-paenasana-yaojanaa",
+    "publisher": "Odisha Department of Social Security and Empowerment of Persons with Disabilities",
+    "title": "Madhu Babu Pension eligibility and disbursement",
     "priority": "P1",
     "doc_type": "portal_page",
     "pdf": false,

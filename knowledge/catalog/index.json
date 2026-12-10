@@ -703,7 +703,7 @@
       ],
       "minor_likely": false,
       "states_applicable": [
-        "IN"
+        "IN-OR"
       ]
     },
     "nsap_widow": {
@@ -716,7 +716,7 @@
       ],
       "minor_likely": false,
       "states_applicable": [
-        "IN"
+        "IN-OR"
       ]
     },
     "nsap_family": {
@@ -728,7 +728,7 @@
       ],
       "minor_likely": false,
       "states_applicable": [
-        "IN"
+        "IN-OR"
       ]
     },
     "avyay": {
@@ -877,7 +877,7 @@
       ],
       "minor_likely": false,
       "states_applicable": [
-        "IN"
+        "IN-OR"
       ]
     },
     "pmjay_vay_vandana": {
@@ -889,7 +889,7 @@
       ],
       "minor_likely": false,
       "states_applicable": [
-        "IN"
+        "IN-OR"
       ]
     },
     "jsy": {
@@ -1105,7 +1105,7 @@
       ],
       "minor_likely": false,
       "states_applicable": [
-        "IN"
+        "IN-MP"
       ]
     },
     "or_sfss": {

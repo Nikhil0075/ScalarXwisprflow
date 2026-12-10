@@ -315,5 +315,27 @@
     "state": "IN",
     "jurisdiction": "central",
     "native_only": true
+  },
+  {
+    "id": "src_r2_hi_jan_suraksha",
+    "domain": "banking_insurance",
+    "schemes": [
+      "pmsby",
+      "pmjjby"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2267143&lang=2&reg=48",
+    "publisher": "Ministry of Finance",
+    "title": "Insurance eligibility and renewal in Hindi",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "alternate_of": "src_r2_jansuraksha_2026"
   }
 ]

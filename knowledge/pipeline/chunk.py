@@ -5,7 +5,7 @@ from collections import defaultdict
 
 from .clean import NOISE, PAGE_NUMBER, clean_text, language, remove_contacts, separate_languages
 from .common import cite, sha
-from .quality import OCR_REPAIRS, usable
+from .quality import OCR_REPAIRS, editorial_noise, usable
 from .sector import LEGACY
 from .tag import tags
 
@@ -60,10 +60,14 @@ def page_fragments(page, seed):
         text = remove_contacts(clean_text(block["text"]))
         if not text or PAGE_NUMBER.fullmatch(text) or NOISE.match(text):
             continue
+        if seed["domain"] not in LEGACY and editorial_noise(text):
+            continue
         kind = block["kind"]
         if kind == "margin":
             continue
         if kind == "heading":
+            if not page["ocr"] and seed.get("notice_heading") and re.search(seed["notice_heading"], text, re.I):
+                yield heading, text, language(text, seed["language"]), "notice_heading"
             if len(parts) and (len(" ".join(p[2] for p in parts).split()) >= MIN or seed["doc_type"] == "act"):
                 yield from pack(parts, heading, page, seed)
                 parts = []
@@ -155,7 +159,7 @@ def build_chunks(seed, source, pages, disabilities, duplicate_check):
         for heading, text, lang, kind in page_fragments(page, seed):
             count = len(text.split())
             lang = language(text, lang)
-            short_official = bool(seed.get("only_matching_blocks")) and 5 <= count < 12
+            short_official = (bool(seed.get("only_matching_blocks")) or kind == "notice_heading") and 5 <= count < 12
             if (count < 12 and not short_official) or legacy and not duplicate_check.accept(text):
                 continue
             labels = tags(seed, heading, text, disabilities)

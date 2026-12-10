@@ -3,6 +3,7 @@ import re
 
 from .clean import clean_text, remove_contacts
 from .common import cite, official
+from .retrieval_names import catalog_aliases
 from .scheme_cards import CardEvidence
 from .sector import configurations, metadata
 
@@ -147,7 +148,7 @@ def build_catalog(sources, pages, chunks, glossary_terms, discovered=None):
             "source_ids": [src["source_id"] for src in available],
             "citations": [cite(src) for src in available], **cite(primary),
             "machine_translated": {"hi": True, "or": True}, "reviewed": False,
-            **({"aliases": entry.get("aliases", "").split(",") + [entry.get("spoken", "")]}
+            **({"aliases": catalog_aliases(key, entry)}
                if primary["domain"] not in {"disability", "agriculture"} else {}),
             **metadata(primary["domain"], key, entry),
         })

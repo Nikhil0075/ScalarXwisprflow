@@ -8,7 +8,7 @@ from pathlib import Path
 import re
 from zipfile import ZIP_DEFLATED, ZipFile
 
-from pipeline import agriculture, catalog, expansion, glossary, media, report, validate
+from pipeline import agriculture, catalog, expansion, glossary, media, report, retrieval_names, validate
 from pipeline.repair import repair_pages
 from pipeline.quality import OCR_REPAIRS, usable
 from pipeline.repair_report import report as report_repairs
@@ -295,6 +295,7 @@ def run(args):
     scheme_ids = {row["scheme_id"] for row in schemes}
     for chunk in chunks:
         chunk["scheme_ids"] = [sid for sid in chunk["scheme_ids"] if sid in scheme_ids]
+    retrieval_names.add_labels(chunks, schemes)
     for item in [*documents, *offices]:
         item["domain"] = sources[item["source_id"]]["domain"]
     apply_routing(sources, pages, schemes, chunks, offices)

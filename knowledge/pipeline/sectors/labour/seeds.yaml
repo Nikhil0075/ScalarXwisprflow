@@ -383,5 +383,88 @@
     "state": "IN",
     "jurisdiction": "central",
     "native_only": true
+  },
+  {
+    "id": "src_r2_or_rayagada_workers",
+    "domain": "labour",
+    "schemes": [
+      "or_construction_welfare",
+      "bocw"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://rayagada.odisha.gov.in/or/departments/sarama-o-karamacaarai-raajaya-baimaa",
+    "publisher": "Rayagada District Labour Office",
+    "title": "Odisha construction worker registration in Odia",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "alternate_of": "src_or_construction_welfare"
+  },
+  {
+    "id": "src_r2_odisha_worker_enrolment",
+    "domain": "labour",
+    "schemes": [
+      "or_construction_welfare"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://blogodishaone.odisha.gov.in/registration-of-construction-worker/",
+    "publisher": "Odisha One, Government of Odisha",
+    "title": "Eligibility and registration of Odisha construction workers",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true
+  },
+  {
+    "id": "src_r2_or_rayagada_workers_current",
+    "domain": "labour",
+    "schemes": [
+      "or_construction_welfare"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://rayagada.odisha.gov.in/departments/sarama-o-karamacaarai-raajaya-baimaa",
+    "publisher": "Rayagada District Labour Office",
+    "title": "Odisha construction worker registration in Odia",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "alternate_of": "src_r2_odisha_worker_enrolment"
+  },
+  {
+    "id": "src_r2_bocw_eligibility",
+    "domain": "labour",
+    "schemes": [
+      "bocw"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1947415&lang=2&reg=48",
+    "publisher": "Ministry of Labour and Employment",
+    "title": "Construction worker welfare board registration criteria",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
   }
 ]

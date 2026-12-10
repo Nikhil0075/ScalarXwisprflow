@@ -2,6 +2,12 @@
 import fs from "node:fs";
 import { usable } from "../../lib/knowledge/quality";
 
+const administrativeBlocks = JSON.parse(fs.readFileSync("knowledge/tests/administrative_blocks.json", "utf8"));
+for (const { kind, text, app_usable } of administrativeBlocks) {
+  const actual = usable({ text, lang: "en", trust: "official", ocr: false, level: "L2" });
+  if (actual !== app_usable) throw new Error(`Review the knowledge pipeline parity expectation for ${kind}`);
+}
+
 const ids = fs
   .readFileSync("knowledge/processed/chunks.jsonl", "utf8")
   .split("\n")

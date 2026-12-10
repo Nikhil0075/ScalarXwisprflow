@@ -3,6 +3,7 @@ from pathlib import Path
 import re
 
 from .common import cite, load_yaml, sha
+from .retrieval_names import add_term_variants, variants
 from .sector import input_path, sector_data
 
 NUMBERS_OR = (
@@ -187,8 +188,11 @@ def sector_cards(domain, sources, pages):
         source = next((sources[s] for s in spec.get("sources", []) if s in sources), None)
         if source and key not in result:
             en, hi, or_ = spec["name"]
+            spoken = variants().get(key, {}).get("hinglish", [])
             row = term_record((prefix + "_" + key, "scheme", source["categories"][0], en, hi,
-                               spec.get("spoken", en), or_, spec.get("aliases", "")), source)
+                               spec.get("spoken", spoken[0] if spoken else en), or_, spec.get("aliases", "")), source)
             row["domain"] = domain
             result[key] = row
+        if key in result:
+            add_term_variants(result[key], key)
     return list(result.values())

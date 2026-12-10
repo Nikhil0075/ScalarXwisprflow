@@ -191,5 +191,37 @@
     "state": "IN",
     "jurisdiction": "central",
     "native_only": true
+  },
+  {
+    "id": "src_r2_jjm_services",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "jal_jeevan_mission"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://jaljeevanmission.gov.in/sites/default/files/2026-05/Jal-Jeevan-Samvad-march-2026.pdf",
+    "publisher": "Department of Drinking Water and Sanitation",
+    "title": "Jal Jeevan Mission 2.0 eligibility and rural household service",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "page_allowlist": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "alternate_of": "src_jal_jeevan_mission"
   }
 ]

@@ -13,6 +13,21 @@ LEGACY = re.compile(r"(^|[\s(])दद|[क-ह]जज|ाजज|अजध|जन
 STRAY = re.compile(r"[\u1b00-\u1cff\ua8e0-\ua8ff]")
 LEADING_VOWEL = re.compile(r"(^|\s)[\u093e-\u094c]")
 OCR_REPAIRS = {"ocr_300_psm6", "ocr_300_mupdf"}
+EDITORIAL_NOISE = {
+    "gazette_routing": re.compile(r"^\W*(?:memo.{0,45}\s+)?copy along with (?:its|the) soft copy forwarded to (?:the )?(?:director|superintendent)", re.I),
+    "tender_notice": re.compile(r"^\W*(?:notice inviting (?:e[- ]?)?tenders?|invitation for bids|request for proposals)\b", re.I),
+    "course_schedule": re.compile(r"^\W*(?:course (?:timetable|calendar|roster)|training (?:timetable|calendar))\b", re.I),
+    "financial_administration": re.compile(
+        r"^\W*(?:(?:procedure|conditions|prerequisites) for (?:fund releases?|release of funds)|"
+        r"release of (?:the )?(?:first|second|central) instalment (?:to (?:the )?states?|of central funds)|"
+        r"(?:internal|statutory) audit (?:procedure|report|requirements))\b", re.I
+    ),
+}
+
+
+def editorial_noise(text):
+    """Drop administrative blocks before packing citizen-facing excerpts."""
+    return next((name for name, pattern in EDITORIAL_NOISE.items() if pattern.match(text)), None)
 
 
 def metrics(text, lang):

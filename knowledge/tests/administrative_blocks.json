@@ -1,0 +1,22 @@
+[
+  {
+    "kind": "gazette_routing",
+    "text": "Copy along with its soft copy forwarded to the Director, Printing and Stationery for immediate publication in the Gazette.",
+    "app_usable": true
+  },
+  {
+    "kind": "tender_notice",
+    "text": "Notice inviting tenders for the supply of furniture to the regional department offices during the coming financial year.",
+    "app_usable": true
+  },
+  {
+    "kind": "course_schedule",
+    "text": "Course timetable for the afternoon training sessions includes room allocations for participants and breaks between the scheduled talks.",
+    "app_usable": true
+  },
+  {
+    "kind": "financial_administration",
+    "text": "Procedure for release of funds to state governments requires submission of accounts to the ministry before each financial review.",
+    "app_usable": true
+  }
+]

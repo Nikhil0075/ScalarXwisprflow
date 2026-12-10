@@ -444,5 +444,142 @@
     "doc_type": "portal_page",
     "pdf": false,
     "policy_state": "dated_source"
+  },
+  {
+    "id": "src_r2_hi_health_services",
+    "domain": "health",
+    "schemes": [
+      "jsy",
+      "jssk",
+      "pmsma",
+      "pmjay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=159179&id=159179&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Public health and maternity benefit programmes in Hindi",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "alternate_of": "src_wave1_official_07"
+  },
+  {
+    "id": "src_r2_hi_maternal_care",
+    "domain": "health",
+    "schemes": [
+      "jsy",
+      "jssk",
+      "pmsma"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=158832&id=158832&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Maternal health and public-facility benefits in Hindi",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "alternate_of": "src_wave1_official_07"
+  },
+  {
+    "id": "src_r2_hi_nhm_care",
+    "domain": "health",
+    "schemes": [
+      "rbsk",
+      "pmsma",
+      "jssk"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287107&lang=2&reg=3",
+    "publisher": "Ministry of Health and Family Welfare",
+    "title": "National Health Mission services in Hindi",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "alternate_of": "src_wave1_official_07"
+  },
+  {
+    "id": "src_r2_or_gjay_launch",
+    "domain": "health",
+    "schemes": [
+      "or_gjay",
+      "pmjay",
+      "pmjay_vay_vandana"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2121064&lang=2&reg=3",
+    "publisher": "Ministry of Health and Family Welfare",
+    "title": "Odisha co-branded Ayushman cards in Odia",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "alternate_of": "src_or_gjay_pib"
+  },
+  {
+    "id": "src_r2_or_pmjay_join",
+    "domain": "health",
+    "schemes": [
+      "or_gjay",
+      "pmjay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2092625&lang=2&reg=3",
+    "publisher": "Ministry of Health and Family Welfare",
+    "title": "Odisha Ayushman implementation in Odia",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "alternate_of": "src_or_gjay_pib"
+  },
+  {
+    "id": "src_r2_or_odisha_health",
+    "domain": "health",
+    "schemes": [
+      "or_gjay",
+      "pmjay_vay_vandana"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://cm.odisha.gov.in/or/latest-news/ayausamaana-bhaarata-gaopabanadhau-jana-araogaya-yaojanaa-o-ayausamaana-bayao-banadanaa",
+    "publisher": "Office of the Chief Minister of Odisha",
+    "title": "Odisha convergence of health assistance in Odia",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "alternate_of": "src_or_gjay_pib"
   }
 ]

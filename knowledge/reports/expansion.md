@@ -19,17 +19,17 @@ Jurisdiction values are normalized to central or state. The state code preserves
 | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
 | disability | 203 | 145 | 58 | 19 | 3178 | en 2,620, hi 538, or 20 | 0 localized explainers |
 | agriculture | 131 | 83 | 48 | 16 | 1534 | en 1,321, hi 193, or 20 | 0 localized explainers |
-| social_welfare | 85 | 50 | 35 | 14 | 230 | en 191, hi 33, or 6 | 6 localized explainers |
-| health | 21 | 11 | 10 | 10 | 64 | en 62, hi 1, or 1 | 2 localized explainers |
-| food_security | 53 | 47 | 6 | 7 | 212 | en 204, hi 7, or 1 | 2 localized explainers |
+| social_welfare | 92 | 56 | 36 | 14 | 258 | en 211, hi 38, or 9 | 8 localized explainers |
+| health | 27 | 17 | 10 | 10 | 115 | en 62, hi 38, or 15 | 2 localized explainers |
+| food_security | 56 | 50 | 6 | 7 | 215 | en 206, hi 8, or 1 | 2 localized explainers |
 | housing | 23 | 15 | 8 | 4 | 547 | en 540, hi 6, or 1 | 2 localized explainers |
-| labour | 20 | 17 | 3 | 11 | 102 | en 91, hi 7, or 4 | 4 localized explainers |
-| banking_insurance | 16 | 11 | 5 | 5 | 40 | en 38, hi 1, or 1 | 2 localized explainers |
-| women_child | 19 | 11 | 8 | 9 | 109 | en 99, hi 5, or 5 | 10 localized explainers |
-| education | 37 | 21 | 16 | 10 | 91 | en 76, hi 11, or 4 | 8 localized explainers |
+| labour | 24 | 20 | 4 | 11 | 152 | en 132, hi 7, or 13 | 4 localized explainers |
+| banking_insurance | 17 | 12 | 5 | 5 | 42 | en 40, hi 1, or 1 | 2 localized explainers |
+| women_child | 20 | 12 | 8 | 9 | 119 | en 107, hi 6, or 6 | 12 localized explainers |
+| education | 40 | 23 | 17 | 10 | 105 | en 81, hi 19, or 5 | 10 localized explainers |
 | skills_employment | 11 | 8 | 3 | 6 | 144 | en 132, hi 6, or 6 | 12 localized explainers |
-| business | 16 | 12 | 4 | 9 | 106 | en 96, hi 5, or 5 | 10 localized explainers |
-| utility_sanitation | 11 | 11 | 0 | 5 | 390 | en 124, hi 263, or 3 | 6 localized explainers |
+| business | 16 | 12 | 4 | 9 | 107 | en 97, hi 5, or 5 | 10 localized explainers |
+| utility_sanitation | 12 | 12 | 0 | 5 | 405 | en 139, hi 263, or 3 | 6 localized explainers |
 | public_safety_justice | 10 | 5 | 5 | 3 | 114 | en 108, hi 3, or 3 | 6 localized explainers |
 | transport | 8 | 6 | 2 | 4 | 29 | en 22, hi 4, or 3 | 6 localized explainers |
 | sports_culture | 6 | 6 | 0 | 4 | 173 | en 165, hi 4, or 4 | 8 localized explainers |
@@ -40,11 +40,11 @@ Jurisdiction values are normalized to central or state. The state code preserves
 
 | Region | Official sources | Schemes | Wave 1 schemes | Passages |
 | --- | ---: | ---: | ---: | ---: |
-| Central (IN) | 322 | 97 | 29 | 6690 |
-| Odisha (IN-OR) | 51 | 22 | 9 | 281 |
+| Central (IN) | 333 | 97 | 29 | 6777 |
+| Odisha (IN-OR) | 62 | 22 | 9 | 367 |
 | Uttar Pradesh (IN-UP) | 6 | 3 | 1 | 24 |
 | Bihar (IN-BR) | 3 | 0 | 0 | 3 |
-| Madhya Pradesh (IN-MP) | 13 | 8 | 7 | 15 |
+| Madhya Pradesh (IN-MP) | 14 | 8 | 7 | 16 |
 | Rajasthan (IN-RJ) | 4 | 3 | 2 | 31 |
 | Jharkhand (IN-JH) | 6 | 3 | 2 | 16 |
 | Chhattisgarh (IN-CT) | 7 | 4 | 1 | 6 |
@@ -88,17 +88,17 @@ Counts include all questions declared in scope. A missing expected source counts
 | --- | ---: | ---: | ---: | ---: |
 | disability | 16/27 | 6/27 | 16/27 | 16/27 |
 | agriculture | 20/32 | 12/32 | 17/32 | 14/32 |
-| social_welfare | 14/20 | 14/20 | 14/20 | 14/20 |
+| social_welfare | 18/20 | 18/20 | 18/20 | 18/20 |
 | health | 16/16 | 16/16 | 16/16 | 16/16 |
-| food_security | 11/11 | 11/11 | 11/11 | 10/11 |
+| food_security | 11/11 | 11/11 | 11/11 | 11/11 |
 | housing | 7/11 | 7/11 | 7/11 | 7/11 |
 | labour | 12/14 | 12/14 | 12/14 | 12/14 |
 | banking_insurance | 11/11 | 11/11 | 11/11 | 11/11 |
-| women_child | 12/16 | 12/16 | 12/16 | 12/16 |
-| education | 14/18 | 14/18 | 14/18 | 13/18 |
+| women_child | 16/16 | 16/16 | 16/16 | 16/16 |
+| education | 17/18 | 18/18 | 18/18 | 18/18 |
 | skills_employment | 12/12 | 12/12 | 12/12 | 12/12 |
 | business | 10/12 | 10/12 | 10/12 | 10/12 |
-| utility_sanitation | 9/11 | 9/11 | 9/11 | 9/11 |
+| utility_sanitation | 11/11 | 11/11 | 11/11 | 11/11 |
 | public_safety_justice | 6/12 | 6/12 | 6/12 | 6/12 |
 | transport | 9/11 | 9/11 | 9/11 | 9/11 |
 | sports_culture | 11/11 | 11/11 | 11/11 | 11/11 |
@@ -117,16 +117,16 @@ Counts include all questions declared in scope. A missing expected source counts
 | Sector | Schemes | eligibility | documents | where_to_apply | portal | helpline | department | benefit_summary |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | social_welfare | 14 | 43% | 21% | 43% | 71% | 0% | 50% | 43% |
-| All expanded sectors | 107 | 36% | 22% | 37% | 73% | 6% | 25% | 46% |
+| All expanded sectors | 107 | 36% | 22% | 37% | 73% | 6% | 28% | 46% |
 | health | 10 | 50% | 0% | 30% | 100% | 10% | 10% | 60% |
 | food_security | 7 | 0% | 14% | 57% | 86% | 0% | 0% | 43% |
 | housing | 4 | 25% | 50% | 75% | 100% | 0% | 50% | 75% |
 | labour | 11 | 55% | 45% | 55% | 82% | 9% | 45% | 36% |
 | banking_insurance | 5 | 80% | 80% | 80% | 100% | 0% | 40% | 40% |
-| women_child | 9 | 33% | 22% | 11% | 56% | 11% | 22% | 44% |
-| education | 10 | 30% | 0% | 10% | 70% | 0% | 50% | 50% |
+| women_child | 9 | 33% | 22% | 11% | 56% | 11% | 33% | 44% |
+| education | 10 | 30% | 0% | 10% | 70% | 0% | 60% | 50% |
 | skills_employment | 6 | 33% | 0% | 33% | 50% | 17% | 17% | 50% |
-| business | 9 | 33% | 33% | 33% | 78% | 0% | 11% | 33% |
+| business | 9 | 33% | 33% | 33% | 78% | 0% | 22% | 33% |
 | utility_sanitation | 5 | 60% | 20% | 60% | 80% | 0% | 20% | 80% |
 | public_safety_justice | 3 | 33% | 33% | 67% | 100% | 67% | 0% | 100% |
 | transport | 4 | 0% | 25% | 25% | 75% | 0% | 0% | 0% |
@@ -240,7 +240,7 @@ Counts include all questions declared in scope. A missing expected source counts
 
 - `one_stop_centre` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A number explicitly published for this scheme still needs verification.
 
-- `mission_vatsalya` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A scheme home or application URL still needs verification. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
+- `mission_vatsalya` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A scheme home or application URL still needs verification. A number explicitly published for this scheme still needs verification. A short multilingual summary still needs a source citation.
 
 - `poshan_2` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A scheme home or application URL still needs verification. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
 
@@ -260,7 +260,7 @@ Counts include all questions declared in scope. A missing expected source counts
 
 - `sc_post_matric` · An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A number explicitly published for this scheme still needs verification.
 
-- `pm_poshan` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation.
+- `pm_poshan` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A number explicitly published for this scheme still needs verification.
 
 - `pm_usp_csss` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A scheme home or application URL still needs verification. A number explicitly published for this scheme still needs verification.
 
@@ -288,7 +288,7 @@ Counts include all questions declared in scope. A missing expected source counts
 
 - `pmegp` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A number explicitly published for this scheme still needs verification.
 
-- `mudra` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A scheme home or application URL still needs verification. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
+- `mudra` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A scheme home or application URL still needs verification. A number explicitly published for this scheme still needs verification. A short multilingual summary still needs a source citation.
 
 - `stand_up_india` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A scheme home or application URL still needs verification. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
 

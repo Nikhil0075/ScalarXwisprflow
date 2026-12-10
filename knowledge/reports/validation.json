@@ -27,7 +27,7 @@
  {
   "check": "Chunk word limits and documented short clauses",
   "passed": true,
-  "detail": "2,798 short page/section exceptions"
+  "detail": "2,862 short page/section exceptions"
  },
  {
   "check": "Duplicate and near-duplicate chunks",
@@ -57,7 +57,7 @@
  {
   "check": "scheme card completeness",
   "passed": false,
-  "detail": "eligibility 39/107 (36%), documents 24/107 (22%), where_to_apply 40/107 (37%), portal 78/107 (73%), helpline 6/107 (6%), department 27/107 (25%), benefit_summary 49/107 (46%)"
+  "detail": "eligibility 39/107 (36%), documents 24/107 (22%), where_to_apply 40/107 (37%), portal 78/107 (73%), helpline 6/107 (6%), department 30/107 (28%), benefit_summary 49/107 (46%)"
  },
  {
   "check": "scheme card completeness · health",
@@ -87,12 +87,12 @@
  {
   "check": "scheme card completeness · women_child",
   "passed": false,
-  "detail": "eligibility 3/9 (33%), documents 2/9 (22%), where_to_apply 1/9 (11%), portal 5/9 (56%), helpline 1/9 (11%), department 2/9 (22%), benefit_summary 4/9 (44%)"
+  "detail": "eligibility 3/9 (33%), documents 2/9 (22%), where_to_apply 1/9 (11%), portal 5/9 (56%), helpline 1/9 (11%), department 3/9 (33%), benefit_summary 4/9 (44%)"
  },
  {
   "check": "scheme card completeness · education",
   "passed": false,
-  "detail": "eligibility 3/10 (30%), documents 0/10 (0%), where_to_apply 1/10 (10%), portal 7/10 (70%), helpline 0/10 (0%), department 5/10 (50%), benefit_summary 5/10 (50%)"
+  "detail": "eligibility 3/10 (30%), documents 0/10 (0%), where_to_apply 1/10 (10%), portal 7/10 (70%), helpline 0/10 (0%), department 6/10 (60%), benefit_summary 5/10 (50%)"
  },
  {
   "check": "scheme card completeness · skills_employment",
@@ -102,7 +102,7 @@
  {
   "check": "scheme card completeness · business",
   "passed": false,
-  "detail": "eligibility 3/9 (33%), documents 3/9 (33%), where_to_apply 3/9 (33%), portal 7/9 (78%), helpline 0/9 (0%), department 1/9 (11%), benefit_summary 3/9 (33%)"
+  "detail": "eligibility 3/9 (33%), documents 3/9 (33%), where_to_apply 3/9 (33%), portal 7/9 (78%), helpline 0/9 (0%), department 2/9 (22%), benefit_summary 3/9 (33%)"
  },
  {
   "check": "scheme card completeness · utility_sanitation",
@@ -136,7 +136,7 @@
  },
  {
   "check": "Plain-language parent and translation flags",
-  "passed": true,
+  "passed": false,
   "detail": ""
  },
  {
@@ -346,23 +346,23 @@
  },
  {
   "check": "Top-five source coverage · education · en",
-  "passed": false,
-  "detail": "14/18"
+  "passed": true,
+  "detail": "17/18"
  },
  {
   "check": "Top-five source coverage · education · hi",
-  "passed": false,
-  "detail": "14/18"
+  "passed": true,
+  "detail": "18/18"
  },
  {
   "check": "Top-five source coverage · education · hinglish",
-  "passed": false,
-  "detail": "14/18"
+  "passed": true,
+  "detail": "18/18"
  },
  {
   "check": "Top-five source coverage · education · or",
-  "passed": false,
-  "detail": "13/18"
+  "passed": true,
+  "detail": "18/18"
  },
  {
   "check": "Welfare evaluation fixtures · food_security",
@@ -387,7 +387,7 @@
  {
   "check": "Top-five source coverage · food_security · or",
   "passed": true,
-  "detail": "10/11"
+  "detail": "11/11"
  },
  {
   "check": "Welfare evaluation fixtures · health",
@@ -546,23 +546,23 @@
  },
  {
   "check": "Top-five source coverage · social_welfare · en",
-  "passed": false,
-  "detail": "14/20"
+  "passed": true,
+  "detail": "18/20"
  },
  {
   "check": "Top-five source coverage · social_welfare · hi",
-  "passed": false,
-  "detail": "14/20"
+  "passed": true,
+  "detail": "18/20"
  },
  {
   "check": "Top-five source coverage · social_welfare · hinglish",
-  "passed": false,
-  "detail": "14/20"
+  "passed": true,
+  "detail": "18/20"
  },
  {
   "check": "Top-five source coverage · social_welfare · or",
-  "passed": false,
-  "detail": "14/20"
+  "passed": true,
+  "detail": "18/20"
  },
  {
   "check": "Welfare evaluation fixtures · sports_culture",
@@ -646,23 +646,23 @@
  },
  {
   "check": "Top-five source coverage · utility_sanitation · en",
-  "passed": false,
-  "detail": "9/11"
+  "passed": true,
+  "detail": "11/11"
  },
  {
   "check": "Top-five source coverage · utility_sanitation · hi",
-  "passed": false,
-  "detail": "9/11"
+  "passed": true,
+  "detail": "11/11"
  },
  {
   "check": "Top-five source coverage · utility_sanitation · hinglish",
-  "passed": false,
-  "detail": "9/11"
+  "passed": true,
+  "detail": "11/11"
  },
  {
   "check": "Top-five source coverage · utility_sanitation · or",
-  "passed": false,
-  "detail": "9/11"
+  "passed": true,
+  "detail": "11/11"
  },
  {
   "check": "Welfare evaluation fixtures · women_child",
@@ -671,23 +671,23 @@
  },
  {
   "check": "Top-five source coverage · women_child · en",
-  "passed": false,
-  "detail": "12/16"
+  "passed": true,
+  "detail": "16/16"
  },
  {
   "check": "Top-five source coverage · women_child · hi",
-  "passed": false,
-  "detail": "12/16"
+  "passed": true,
+  "detail": "16/16"
  },
  {
   "check": "Top-five source coverage · women_child · hinglish",
-  "passed": false,
-  "detail": "12/16"
+  "passed": true,
+  "detail": "16/16"
  },
  {
   "check": "Top-five source coverage · women_child · or",
-  "passed": false,
-  "detail": "12/16"
+  "passed": true,
+  "detail": "16/16"
  },
  {
   "check": "21 Schedule disability types",
@@ -712,6 +712,6 @@
  {
   "check": "Unpacked package size recorded",
   "passed": true,
-  "detail": "325.35 MB"
+  "detail": "329.39 MB"
  }
 ]
