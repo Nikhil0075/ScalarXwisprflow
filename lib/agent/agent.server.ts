@@ -19,6 +19,7 @@ import { ageDisplay, applyInput, classDisplay, nextStep, promptFor, type Session
 import type { Fact, FieldId, Lang, Need } from "../core/types";
 import { searchKnowledge, type Hit } from "../knowledge/search";
 import { ensureCorpus } from "../knowledge/corpus.server";
+import { applyRouted, routeIntent, type Routed } from "./intent.server";
 import { parseLand } from "../core/farm";
 import { sectorOf } from "../core/sectors";
 import { checkClaims, isClean, UNSURE } from "../safety/claims";
@@ -43,7 +44,7 @@ export function thinkingConfig(): { thinkingConfig?: { thinkingLevel: ThinkingLe
 export const agentModel = () => process.env.GEMINI_MODEL?.trim() || "gemini-3.5-flash-lite";
 
 /** Gemini through Vertex AI when a GCP project is set (paid from the project's credits), else the API key. */
-function agentLlm(model = agentModel()): string | Gemini {
+export function agentLlm(model = agentModel()): string | Gemini {
   if (!vertexGeminiEnabled()) return model;
   ensureCredentials();
   return new Gemini({ model, vertexai: true, project: gcpProject()!, location: geminiVertexLocation() });
@@ -88,6 +89,7 @@ How to reply:
 - Do NOT ask the next question yourself and do not ask any other question: the app adds NEXT_QUESTION after your words. Write only a short acknowledgement, or the answer to what they asked.
 - Never say you noted or saved something unless a tool result says saved: true. If a tool returns a note (e.g. land said in bigha), tell the person that briefly.
 - If NEXT_QUESTION is DONE, the person is on the results screen asking follow-up questions. Answer from RESULTS and search_knowledge, naming the scheme you mean (e.g. "ADIP योजना में…"). Use the RECENT CONVERSATION: "isme", "uske liye", "aur batao", "detail mein" refer to what was just discussed. If they ask for more detail, you may use up to 4 short sentences. Never just say "it is on the screen" — say what it is. You may restate a RESULTS line exactly as written.
+- INTENT (when given) is what a router found the person wants; the app has already acted on it. off_topic: in one kind sentence say you can help with disability and farmer benefits — no other answer. switch_help: acknowledge the new topic in a few words. greeting: greet back in a few words. repeat: say nothing new. Never re-ask which help they want if FACTS already has needs.
 - Make it feel like a kind, attentive person: notice what they told you (who it is FOR — son, mother, husband; their worry) and reflect it briefly, e.g. "आपके बेटे के लिए…". Never sound like a form.
 
 Rules you must never break:
@@ -319,6 +321,15 @@ export async function runAgentTurn(input: { session: Session; text: string; hist
     state.prefetch = searchVertexRag(input.text, { domain: sectorOf(det.session.needs), k: 3 });
     state.prefetch.catch(() => {}); // unused when no search happens; errors are handled where it is awaited
   }
+  // 2) Intent router: only when the word parser did not settle the turn (keeps clear turns fast).
+  let routed: Routed | null = null;
+  if (process.env.AGENT_ROUTER !== "0" && (!det.understood || (before.kind === "need" && !det.session.needs.length && !det.session.sector))) {
+    routed = await routeIntent(state.session, input.text, agentLlm(), { thinkingConfig: { thinkingLevel: ThinkingLevel.MINIMAL } });
+    if (routed) {
+      if (applyRouted(state.session, routed)) state.changed = true;
+      state.used.push(`intent:${routed.intent}`);
+    }
+  }
   const wasDone = nextStep(input.session).kind === "done";
   const lang = state.session.lang;
   const model = agentModel();
@@ -341,6 +352,7 @@ export async function runAgentTurn(input: { session: Session; text: string; hist
     state.session.about ? `FOR: ${relationForPrompt(state.session.about)}` : "",
     history ? `RECENT CONVERSATION:\n${history}` : "",
     `SAID: ${JSON.stringify(input.text)}`,
+    routed ? `INTENT: ${routed.intent}${routed.needs.length ? ` (help: ${routed.needs.join(",")})` : ""}` : "",
     `PARSER: ${det.understood ? "understood" : "not understood"}`,
     `FACTS: ${describeFacts(state.session)}`,
     `NEXT_QUESTION${nextStep(state.session).kind === "ask" ? ` (field=${(nextStep(state.session) as { field: string }).field})` : ""}: ${nextQuestionText(state.session)}`,

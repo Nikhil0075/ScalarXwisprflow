@@ -378,6 +378,26 @@
    "bytes": 112849
   },
   {
+   "key": "hi|किसान योजना में किस चीज़ की मदद चाहिए — पीएम किसान की किस्त, फसल बीमा, खेती का कर्ज़ (किसान क्रेडिट कार्ड), या किसान पेंशन?",
+   "lang": "hi",
+   "id": "t-askFarmNeed",
+   "kind": "prompt",
+   "text": "किसान योजना में किस चीज़ की मदद चाहिए — पीएम किसान की किस्त, फसल बीमा, खेती का कर्ज़ (किसान क्रेडिट कार्ड), या किसान पेंशन?",
+   "file": "hi/t-askFarmNeed.mp3",
+   "hash": "db652ff3dcda",
+   "bytes": 179722
+  },
+  {
+   "key": "hi|दिव्यांग सहायता में किस चीज़ की मदद चाहिए — दिव्यांग प्रमाण पत्र, व्हीलचेयर जैसे उपकरण, पेंशन, या पढ़ाई की छात्रवृत्ति?",
+   "lang": "hi",
+   "id": "t-askDisabilityNeed",
+   "kind": "prompt",
+   "text": "दिव्यांग सहायता में किस चीज़ की मदद चाहिए — दिव्यांग प्रमाण पत्र, व्हीलचेयर जैसे उपकरण, पेंशन, या पढ़ाई की छात्रवृत्ति?",
+   "file": "hi/t-askDisabilityNeed.mp3",
+   "hash": "874a11bd035b",
+   "bytes": 178050
+  },
+  {
    "key": "hi|किस चीज़ में मदद चाहिए? दिव्यांग सहायता या किसान योजना — बोलिए या नीचे तस्वीर दबाइए।",
    "lang": "hi",
    "id": "t-askNeed",
@@ -558,6 +578,26 @@
    "bytes": 97802
   },
   {
+   "key": "en|Which farmer help do you need — PM-KISAN instalment, crop insurance, a farm loan (Kisan Credit Card), or the farmer pension?",
+   "lang": "en",
+   "id": "t-askFarmNeed",
+   "kind": "prompt",
+   "text": "Which farmer help do you need — PM-KISAN instalment, crop insurance, a farm loan (Kisan Credit Card), or the farmer pension?",
+   "file": "en/t-askFarmNeed.mp3",
+   "hash": "3f288c5cf7cf",
+   "bytes": 155480
+  },
+  {
+   "key": "en|Which disability help do you need — the disability certificate, a device like a wheelchair, a pension, or a study scholarship?",
+   "lang": "en",
+   "id": "t-askDisabilityNeed",
+   "kind": "prompt",
+   "text": "Which disability help do you need — the disability certificate, a device like a wheelchair, a pension, or a study scholarship?",
+   "file": "en/t-askDisabilityNeed.mp3",
+   "hash": "fcd89a9cb595",
+   "bytes": 158406
+  },
+  {
    "key": "en|What do you need help with? Disability support or farmer schemes — speak, or tap a picture below.",
    "lang": "en",
    "id": "t-askNeed",
@@ -736,6 +776,26 @@
    "file": "or/t-greet.mp3",
    "hash": "9560ee92fbb0",
    "bytes": 123715
+  },
+  {
+   "key": "or|କୃଷକ ଯୋଜନାରେ କେଉଁ ସାହାଯ୍ୟ ଦରକାର — ପିଏମ କିଷାନ କିସ୍ତି, ଫସଲ ବୀମା, ଚାଷ ଋଣ (କିଷାନ କ୍ରେଡିଟ କାର୍ଡ), ନା କୃଷକ ପେନସନ?",
+   "lang": "or",
+   "id": "t-askFarmNeed",
+   "kind": "prompt",
+   "text": "କୃଷକ ଯୋଜନାରେ କେଉଁ ସାହାଯ୍ୟ ଦରକାର — ପିଏମ କିଷାନ କିସ୍ତି, ଫସଲ ବୀମା, ଚାଷ ଋଣ (କିଷାନ କ୍ରେଡିଟ କାର୍ଡ), ନା କୃଷକ ପେନସନ?",
+   "file": "or/t-askFarmNeed.mp3",
+   "hash": "2c1901a69500",
+   "bytes": 191843
+  },
+  {
+   "key": "or|ଦିବ୍ୟାଙ୍ଗ ସହାୟତାରେ କେଉଁ ସାହାଯ୍ୟ ଦରକାର — ଦିବ୍ୟାଙ୍ଗ ପ୍ରମାଣପତ୍ର, ହୁଇଲଚେୟାର ଭଳି ଉପକରଣ, ପେନସନ, ନା ପାଠପଢ଼ା ଛାତ୍ରବୃତ୍ତି?",
+   "lang": "or",
+   "id": "t-askDisabilityNeed",
+   "kind": "prompt",
+   "text": "ଦିବ୍ୟାଙ୍ଗ ସହାୟତାରେ କେଉଁ ସାହାଯ୍ୟ ଦରକାର — ଦିବ୍ୟାଙ୍ଗ ପ୍ରମାଣପତ୍ର, ହୁଇଲଚେୟାର ଭଳି ଉପକରଣ, ପେନସନ, ନା ପାଠପଢ଼ା ଛାତ୍ରବୃତ୍ତି?",
+   "file": "or/t-askDisabilityNeed.mp3",
+   "hash": "72107adc6022",
+   "bytes": 203964
   },
   {
    "key": "or|କେଉଁଥିରେ ସାହାଯ୍ୟ ଦରକାର? ଦିବ୍ୟାଙ୍ଗ ସହାୟତା ନା କୃଷକ ଯୋଜନା — କୁହନ୍ତୁ କିମ୍ବା ତଳେ ଛବି ଦବାନ୍ତୁ।",

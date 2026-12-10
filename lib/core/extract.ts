@@ -1,5 +1,6 @@
 import { findNumbers, matchesWord, parseCertificate, parseIncome, parseYesNo, tokenize, type Income } from "./normalize";
 import type { CertStatus, Need } from "./types";
+import type { Sector } from "./sectors";
 import { farmNeeds, mentionsOdisha, parseFarmerType, type FarmerType } from "./farm";
 
 /**
@@ -18,6 +19,10 @@ export interface Extracted {
   // agriculture sector
   farmerType?: FarmerType;
   inOdisha?: boolean;
+  /** "chhodiye ye, … batao": the new needs replace the old ones instead of adding to them. */
+  switchTopic?: boolean;
+  /** The person named a sector ("kisan yojana", "divyang") but not which help. */
+  sector?: Sector;
 }
 
 const NEED_WORDS: Partial<Record<Need, string[]>> = {
@@ -36,6 +41,20 @@ const NEED_WORDS: Partial<Record<Need, string[]>> = {
   ],
   udid: ["udid", "यूडीआईडी", "certificate", "सर्टिफिकेट", "praman", "प्रमाण", "card", "कार्ड", "ପ୍ରମାଣପତ୍ର", "ପ୍ରମାଣ", "ସାର୍ଟିଫିକେଟ", "ସର୍ଟିଫିକେଟ", "କାର୍ଡ", "pramanapatra"],
 };
+
+/** "Leave this" / "instead": the person is changing the topic. */
+const SWITCH_WORDS = [
+  "chhodo", "chhodiye", "chodo", "chodiye", "chhodie", "instead", "bajaye", "badle", "rehne", "rahne",
+  "छोड़ो", "छोड़िए", "छोड़िये", "छोड़", "बजाय", "बदले", "रहने",
+  "ଛାଡ଼ନ୍ତୁ", "ଛାଡ଼", "ବଦଳରେ",
+].map((w) => w.normalize("NFC"));
+
+/** Words that name the disability sector without saying which help. */
+const DISABILITY_CONTEXT = [
+  "divyang", "divyaang", "viklang", "handicap", "handicapped", "disabled", "disability", "apahij", "apang",
+  "दिव्यांग", "दिव्यांगता", "विकलांग", "विकलांगता", "अपाहिज", "अपंग", "हैंडीकैप",
+  "ଦିବ୍ୟାଙ୍ଗ", "ଭିନ୍ନକ୍ଷମ", "ଅକ୍ଷମ", "ବିକଳାଙ୍ଗ",
+].map((w) => w.normalize("NFC"));
 
 const DEVICE_NAMES: [string[], string][] = [
   [["wheelchair", "wheel", "whilchair", "व्हीलचेयर", "व्हील", "ହୁଇଲଚେୟାର", "ହ୍ୱିଲଚେୟାର"], "wheelchair"],
@@ -83,6 +102,11 @@ export function extract(input: string): Extracted {
   const farm = farmNeeds(tokens);
   if (farm.farmerPension) out.needs = out.needs.filter((n) => n !== "pension");
   for (const n of farm.needs) if (!out.needs.includes(n)) out.needs.push(n);
+  if (!out.needs.length) {
+    if (farm.farmerContext) out.sector = "agriculture";
+    else if (hasAny(DISABILITY_CONTEXT)) out.sector = "disability";
+  }
+  if (hasAny(SWITCH_WORDS)) out.switchTopic = true;
   const ft = parseFarmerType(input);
   if (ft) out.farmerType = ft;
   if (mentionsOdisha(input)) out.inOdisha = true;

@@ -181,6 +181,16 @@ export const T = {
     en: "Hello! I'm Sahayak Setu. Tell me what help you need, or tap a picture below.",
     or: "ନମସ୍କାର! ମୁଁ ସହାୟକ ସେତୁ। ଆପଣଙ୍କ ଅସୁବିଧା କୁହନ୍ତୁ, କିମ୍ବା ତଳେ ଥିବା ଛବି ଦବାନ୍ତୁ।",
   },
+  askFarmNeed: {
+    hi: "किसान योजना में किस चीज़ की मदद चाहिए — पीएम किसान की किस्त, फसल बीमा, खेती का कर्ज़ (किसान क्रेडिट कार्ड), या किसान पेंशन?",
+    en: "Which farmer help do you need — PM-KISAN instalment, crop insurance, a farm loan (Kisan Credit Card), or the farmer pension?",
+    or: "କୃଷକ ଯୋଜନାରେ କେଉଁ ସାହାଯ୍ୟ ଦରକାର — ପିଏମ କିଷାନ କିସ୍ତି, ଫସଲ ବୀମା, ଚାଷ ଋଣ (କିଷାନ କ୍ରେଡିଟ କାର୍ଡ), ନା କୃଷକ ପେନସନ?",
+  },
+  askDisabilityNeed: {
+    hi: "दिव्यांग सहायता में किस चीज़ की मदद चाहिए — दिव्यांग प्रमाण पत्र, व्हीलचेयर जैसे उपकरण, पेंशन, या पढ़ाई की छात्रवृत्ति?",
+    en: "Which disability help do you need — the disability certificate, a device like a wheelchair, a pension, or a study scholarship?",
+    or: "ଦିବ୍ୟାଙ୍ଗ ସହାୟତାରେ କେଉଁ ସାହାଯ୍ୟ ଦରକାର — ଦିବ୍ୟାଙ୍ଗ ପ୍ରମାଣପତ୍ର, ହୁଇଲଚେୟାର ଭଳି ଉପକରଣ, ପେନସନ, ନା ପାଠପଢ଼ା ଛାତ୍ରବୃତ୍ତି?",
+  },
   askNeed: {
     hi: "किस चीज़ में मदद चाहिए? दिव्यांग सहायता या किसान योजना — बोलिए या नीचे तस्वीर दबाइए।",
     en: "What do you need help with? Disability support or farmer schemes — speak, or tap a picture below.",

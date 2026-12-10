@@ -23,10 +23,12 @@ const NEED_WORDS: Partial<Record<Need, string[]>> = {
   farm_credit: nfc(["kcc", "loan", "karz", "karza", "karj", "credit", "लोन", "कर्ज", "कर्ज़", "क्रेडिट", "ଋଣ", "କ୍ରେଡିଟ", "ଲୋନ"]),
   farm_pension: nfc(["maandhan", "mandhan", "मानधन", "ମାନଧନ"]),
 };
+const MONEY = nfc(["paisa", "paise", "paisey", "rupaye", "rupay", "पैसा", "पैसे", "रुपये", "रुपए", "ଟଙ୍କା"]);
+const STOPPED = nfc(["band", "ruk", "ruka", "ruke", "rukh", "atak", "atka", "atke", "बंद", "रुक", "रुका", "रुके", "अटक", "अटका", "अटके", "ବନ୍ଦ", "ଅଟକି"]);
 const PENSION = nfc(["pension", "pention", "पेंशन", "ପେନସନ"]);
 
 /** Farmer needs in one utterance. Returns also whether "pension" here means the farmer pension. */
-export function farmNeeds(tokens: string[]): { needs: Need[]; farmerPension: boolean } {
+export function farmNeeds(tokens: string[]): { needs: Need[]; farmerPension: boolean; farmerContext: boolean } {
   const needs: Need[] = [];
   const farmerContext = hasAny(tokens, FARMER_CONTEXT);
   for (const [need, words] of Object.entries(NEED_WORDS) as [Need, string[]][]) if (hasAny(tokens, words)) needs.push(need);
@@ -36,9 +38,11 @@ export function farmNeeds(tokens: string[]): { needs: Need[]; farmerPension: boo
   if (needs.includes("crop_insurance") && !hasAny(tokens, nfc(["bima", "beema", "insurance", "pmfby", "बीमा", "ବୀମା", "kharab", "barbad", "नुकसान", "खराब", "बर्बाद", "ନଷ୍ଟ", "କ୍ଷତି"])) && needs.length > 1) {
     needs.splice(needs.indexOf("crop_insurance"), 1);
   }
+  // "paise aane band ho gaye" / "kist nahi aayi" → the PM-KISAN / CM-KISAN money
+  if (!needs.includes("farm_income") && hasAny(tokens, MONEY) && hasAny(tokens, STOPPED)) needs.push("farm_income");
   const farmerPension = farmerContext && hasAny(tokens, PENSION);
   if (farmerPension && !needs.includes("farm_pension")) needs.push("farm_pension");
-  return { needs, farmerPension };
+  return { needs, farmerPension, farmerContext };
 }
 
 const POSSESSIVE = nfc(["apni", "apna", "meri", "mera", "hamari", "hamara", "own", "my", "अपनी", "अपना", "मेरी", "मेरा", "हमारी", "हमारा", "ନିଜ", "ମୋ", "ମୋର", "ଆମ", "ଆମର"]);

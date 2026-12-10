@@ -18,6 +18,7 @@ import { relationLabel } from "@/lib/core/relation";
 import { detectSarvam, finishListening, holdListening, listen, playFiller, speak, SpeechError, speechInputAvailable, releaseMic, stopListening, stopSpeaking, watchForBargeIn } from "@/lib/speech";
 import { keytermsFor } from "@/lib/speech/keyterms";
 import { factChips, isKeyword, progress } from "@/lib/ui/chips";
+import { followUpInvite, followUps } from "@/lib/core/followups";
 import AadhaarSheet from "./AadhaarSheet";
 import Logo from "./Logo";
 import Orb, { type OrbStatus } from "./Orb";
@@ -106,6 +107,11 @@ export default function SahayakApp() {
   const [thread, setThread] = useState<{ q: string; a: string; sources: { title: string; url: string }[] }[]>([]);
   /** Asking by voice on the results screen: keep listening for follow-ups until the person goes quiet. */
   const followUp = useRef(false);
+  // "Kisan yojana" said before a specific need: show that sector's pictures.
+  useEffect(() => {
+    if (session.sector && !session.needs.length) setSectorTab(session.sector);
+  }, [session.sector, session.needs.length]);
+
   useEffect(() => {
     if (thread.length) document.getElementById("thread-end")?.scrollIntoView({ block: "center", behavior: "smooth" });
   }, [thread.length]);
@@ -242,7 +248,9 @@ export default function SahayakApp() {
       await waiting.done();
       if (run !== runId.current) return;
     }
-    say(text ?? summarize(s).spoken);
+    // Close by inviting the likely next question (only when the agent can answer it).
+    const invite = agent.current && !s.needs.some((n) => (LOCAL_ONLY_NEEDS as readonly string[]).includes(n)) ? followUpInvite(s.needs, s.lang) : "";
+    say(invite ? [text ?? summarize(s).spoken, invite] : (text ?? summarize(s).spoken));
   }
 
   /**
@@ -735,6 +743,30 @@ export default function SahayakApp() {
               </div>
             ))}
             <span id="thread-end" aria-hidden />
+            {(() => {
+              const next = followUps(session.needs, lang, thread.map((m) => m.q));
+              return next.length > 0 && status !== "thinking" ? (
+                <div className="flex flex-col gap-1.5">
+                  <p className="text-center text-sm font-semibold text-ink-soft">{L("लोग अक्सर यह भी पूछते हैं", "People often ask", "ଲୋକେ ପ୍ରାୟତଃ ପଚାରନ୍ତି")}</p>
+                  <div className="flex flex-wrap justify-center gap-2">
+                    {next.map((q) => (
+                      <button
+                        key={q}
+                        onClick={() => {
+                          cue("tap");
+                          voiceMode.current = false;
+                          followUp.current = false;
+                          handle({ type: "text", text: q });
+                        }}
+                        className="press rounded-full border-2 border-saffron/40 bg-white px-3.5 py-2 text-[16px] font-bold text-ink shadow-sm"
+                      >
+                        {q}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              ) : null;
+            })()}
             <button
               onClick={() => {
                 if (status === "listening") {

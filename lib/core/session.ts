@@ -6,6 +6,7 @@ import { incomeDisplay, requiredFields } from "./rules";
 import type { Fact, FactValue, Facts, FieldId, Lang, Need } from "./types";
 import { mentionsOdisha, parseFarmerType, parseLand } from "./farm";
 import { detectRelation, type Relation } from "./relation";
+import type { Sector } from "./sectors";
 
 /**
  * The whole conversation as a pure state machine.
@@ -27,6 +28,8 @@ export interface Session {
   place?: { state: string; district: string };
   /** Who the help is for ("mera beta" → son), from the first time it is said. Kept for the whole conversation. */
   about?: Relation;
+  /** Sector named before a specific need ("kisan yojana") — the need question then lists only its help. */
+  sector?: Sector;
 }
 
 /** What a confirmed Aadhaar scan contributes. See lib/aadhaar. */
@@ -138,12 +141,24 @@ const voiceFact = (value: FactValue, display: string, numeric: boolean): Fact =>
 
 function merge(s: Session, ex: Extracted, text = ""): boolean {
   let changed = false;
+  // After "kisan yojana", a bare "pension" means the farmer pension.
+  if (s.sector === "agriculture" && ex.needs.includes("pension")) ex.needs = ex.needs.map((n) => (n === "pension" ? "farm_pension" : n));
+  if (ex.sector && !s.needs.length && s.sector !== ex.sector) {
+    s.sector = ex.sector;
+    changed = true;
+  }
+  // "chhodiye ye, loan ke baare mein batao": switch to the new help (facts already given are kept).
+  if (ex.switchTopic && ex.needs.length && ex.needs.some((n) => !s.needs.includes(n))) {
+    s.needs = [];
+    s.sector = undefined;
+  }
   for (const n of ex.needs) {
     if (!s.needs.includes(n)) {
       s.needs.push(n);
       changed = true;
     }
   }
+  if (s.needs.length) s.sector = undefined; // a specific help was chosen: the sector hint has done its job
   const setIfFree = (field: FieldId, fact: Fact) => {
     if (s.facts[field]?.confirmed) return;
     s.facts[field] = fact;
@@ -267,7 +282,7 @@ function resolveConfirm(s: Session, field: FieldId, yes: boolean): Session {
 /** What the app says for a step (not for "done" — see explain.ts). */
 export function promptFor(s: Session, step: Step): string {
   const L = s.lang;
-  if (step.kind === "need") return T.askNeed[L];
+  if (step.kind === "need") return s.sector === "agriculture" ? T.askFarmNeed[L] : s.sector === "disability" ? T.askDisabilityNeed[L] : T.askNeed[L];
   if (step.kind === "ask") {
     const f = FIELDS[step.field];
     return f ? (L === "hi" ? f.q_hi : L === "or" ? (f.q_or ?? f.q_en) : f.q_en) : "";
