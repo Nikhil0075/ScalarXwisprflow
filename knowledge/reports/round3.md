@@ -101,7 +101,7 @@ State expansion is pending the card and native-passage targets. Bihar is first i
 - The canonical source rule prioritizes the source's declared priority, then reviewed Hindi font mappings for identical PDFs, then the stable ID. The PMUY and maternal health source IDs remain available.
 - The Odisha construction-worker Gazette contributes two passages from the order's relevant page. The maternal benefit-access and Jan Suraksha evidence remain available for card citations. Their passages overlap with the retained maternal-care and Jan Suraksha sources.
 - Disability and agriculture source, page, passage, card, glossary and evaluation records match main.
-- The offline cache manifest covers 1,502 files and 299,984,640 bytes.
+- The offline cache manifest covers 1,502 files and 299,985,133 bytes.
 - Catalog build · open-schemes.json: 16 sectors, 105 schemes (53 with where + documents)
 - Python tests · 34 passed in 16.87s
 - Vitest with two workers · Test Files  23 passed | 1 skipped (24) · Tests  185 passed | 15 skipped (200)
