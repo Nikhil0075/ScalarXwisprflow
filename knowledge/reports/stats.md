@@ -2,7 +2,7 @@
 
 - Official sources retained: **691**
 - Raw source payload: **229.57 MB**
-- RAG chunks: **7,847** · **21.34 MB**
+- RAG chunks: **7,849** · **21.34 MB**
 - Page/section records: **8,006** · OCR: **855**
 - Glossary concepts: **1,085**
 - Schemes: **142** · Office entries: **61**
@@ -14,7 +14,7 @@
 
 | Value | Count |
 | --- | ---: |
-| en | 6,045 |
+| en | 6,047 |
 | hi | 1,462 |
 | or | 340 |
 
@@ -24,7 +24,7 @@
 | --- | ---: |
 | L0 | 12 |
 | L1 | 187 |
-| L2 | 2,398 |
+| L2 | 2,400 |
 | L3 | 5,250 |
 
 ## Scheme
@@ -93,7 +93,7 @@
 | or_aahaar_overview | 16 |
 | or_abadana | 14 |
 | or_artist_pension | 15 |
-| or_construction_welfare | 49 |
+| or_construction_welfare | 51 |
 | or_gjay | 26 |
 | or_laptop_dbt | 1 |
 | or_mamata_pmmvy | 20 |
@@ -104,7 +104,7 @@
 | or_state_scholarships | 9 |
 | or_subhadra | 8 |
 | or_sweekruti | 22 |
-| or_worker_death_funeral | 38 |
+| or_worker_death_funeral | 40 |
 | pdmc | 95 |
 | pension | 209 |
 | pkvy | 14 |
@@ -179,7 +179,7 @@
 | farmer_pension | 110 |
 | financial_aid | 4 |
 | fisheries | 16 |
-| general | 3,145 |
+| general | 3,147 |
 | grievance | 53 |
 | income_support | 114 |
 | inputs_subsidy | 14 |

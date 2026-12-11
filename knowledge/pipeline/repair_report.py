@@ -1,11 +1,13 @@
 from collections import Counter, defaultdict
 
-from .common import BUILD, P0, jsonl, read_jsonl, write
+from .common import BUILD, P0, RAW, jsonl, read_jsonl, write
 from .quality import distribution
 
 
 def report(sources, pages, chunks):
-    directory = BUILD / "repair-baseline"
+    directory = RAW / "tooling" / "repair-baseline"
+    if not directory.is_dir():
+        directory = BUILD / "repair-baseline"
     old = read_jsonl(directory / "chunks.jsonl") if (directory / "chunks.jsonl").exists() else []
     new_by_id = {row["chunk_id"]: row for row in chunks}
     by_text = defaultdict(list)

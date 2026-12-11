@@ -163,6 +163,8 @@ def build_chunks(seed, source, pages, disabilities, duplicate_check):
     rows = []
     legacy = source["domain"] in LEGACY
     for page in pages:
+        if seed.get("index_pages") and page["page"] not in seed["index_pages"]:
+            continue
         if page.get("garble_score") and page.get("extraction_lang") in {"hi", "or"}:
             continue
         for heading, text, lang, kind in page_fragments(page, seed):

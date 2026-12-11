@@ -183,12 +183,12 @@ def repair_pages(seed, meta, body, pages, fmt, *, cache=True, allow_repair=True)
     if not candidates or not fmt.startswith("pdf"):
         return pages
 
-    cache_folder = BUILD / "indic_repair" / meta["sha256"]
+    cache_folder = RAW / "tooling" / "indic_repair" / meta["sha256"]
     pending = []
     for record, lang in candidates:
         model_tag = "-oriya" if "script/Oriya" in scripts[lang] else ""
         key = cache_folder / f"{record['page']}-{lang}{model_tag}-r1.json"
-        cached = read_json(key) if cache else None
+        cached = (read_json(key) or read_json(BUILD / "indic_repair" / meta["sha256"] / key.name)) if cache else None
         if cached:
             record.update(cached)
         else:

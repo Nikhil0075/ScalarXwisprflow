@@ -9,7 +9,7 @@
 | PASS | Record citations resolve to source and hash |  |
 | PASS | Glossary, catalog, and disability cross-references |  |
 | PASS | Closed taxonomies, scheme and page IDs |  |
-| PASS | Chunk word limits and documented short clauses | 3,007 short page/section exceptions |
+| PASS | Chunk word limits and documented short clauses | 3,008 short page/section exceptions |
 | PASS | Duplicate and near-duplicate chunks | 0 duplicates |
 | PASS | Chunk script agrees with language | 0 mismatches |
 | PASS | Verbatim chunk, eligibility and conflict quotes |  |
@@ -97,7 +97,7 @@
 | PASS | Welfare evaluation fixtures · labour | 40 questions with independent language rows |
 | PASS | Top-five source coverage · labour · en | 9/9 |
 | GAP | Top-five source coverage · labour · hi | 4/9 |
-| PASS | Top-five source coverage · labour · hinglish | 9/9 |
+| PASS | Top-five source coverage · labour · hinglish | 8/9 |
 | GAP | Top-five source coverage · labour · or | 7/9 |
 | PASS | Welfare evaluation fixtures · public_safety_justice | 40 questions with independent language rows |
 | PASS | Top-five source coverage · public_safety_justice · en | 9/9 |
@@ -148,4 +148,4 @@
 | PASS | 300 glossary concepts with all four language labels | 544 glossary concepts |
 | PASS | 120 questions, 30 per language, around 15 out of scope | 124 questions, 16 designed out of scope, 20 unanswerable in this build |
 | PASS | Answerable question references resolve |  |
-| PASS | Unpacked package size recorded | 351.61 MB |
+| PASS | Unpacked package size recorded | 382.58 MB |

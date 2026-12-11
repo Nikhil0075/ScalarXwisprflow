@@ -23,7 +23,7 @@ Jurisdiction values are normalized to central or state. The state code preserves
 | health | 54 | 35 | 19 | 10 | 131 | en 50, hi 53, or 28 | 2 localized explainers |
 | food_security | 80 | 70 | 10 | 7 | 279 | en 206, hi 22, or 51 | 2 localized explainers |
 | housing | 42 | 30 | 12 | 4 | 468 | en 397, hi 58, or 13 | 2 localized explainers |
-| labour | 43 | 36 | 7 | 11 | 194 | en 143, hi 32, or 19 | 4 localized explainers |
+| labour | 43 | 36 | 7 | 11 | 196 | en 145, hi 32, or 19 | 4 localized explainers |
 | banking_insurance | 34 | 27 | 7 | 5 | 98 | en 40, hi 35, or 23 | 2 localized explainers |
 | women_child | 51 | 39 | 12 | 9 | 203 | en 109, hi 42, or 52 | 12 localized explainers |
 | education | 59 | 32 | 27 | 10 | 118 | en 89, hi 23, or 6 | 10 localized explainers |
@@ -41,7 +41,7 @@ Jurisdiction values are normalized to central or state. The state code preserves
 | Region | Official sources | Schemes | Wave 1 schemes | Passages |
 | --- | ---: | ---: | ---: | ---: |
 | Central (IN) | 503 | 97 | 29 | 7163 |
-| Odisha (IN-OR) | 82 | 22 | 9 | 423 |
+| Odisha (IN-OR) | 82 | 22 | 9 | 425 |
 | Uttar Pradesh (IN-UP) | 7 | 3 | 1 | 25 |
 | Bihar (IN-BR) | 3 | 0 | 0 | 3 |
 | Madhya Pradesh (IN-MP) | 16 | 8 | 7 | 20 |
@@ -92,7 +92,7 @@ Counts include all questions declared in scope. A missing expected source counts
 | health | 9/9 | 9/9 | 9/9 | 9/9 |
 | food_security | 9/9 | 6/9 | 9/9 | 8/9 |
 | housing | 9/9 | 5/9 | 8/9 | 5/9 |
-| labour | 9/9 | 4/9 | 9/9 | 7/9 |
+| labour | 9/9 | 4/9 | 8/9 | 7/9 |
 | banking_insurance | 9/9 | 8/9 | 9/9 | 9/9 |
 | women_child | 9/9 | 9/9 | 8/9 | 8/9 |
 | education | 9/9 | 9/9 | 9/9 | 9/9 |

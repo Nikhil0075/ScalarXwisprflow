@@ -27,7 +27,7 @@
  {
   "check": "Chunk word limits and documented short clauses",
   "passed": true,
-  "detail": "3,007 short page/section exceptions"
+  "detail": "3,008 short page/section exceptions"
  },
  {
   "check": "Duplicate and near-duplicate chunks",
@@ -467,7 +467,7 @@
  {
   "check": "Top-five source coverage · labour · hinglish",
   "passed": true,
-  "detail": "9/9"
+  "detail": "8/9"
  },
  {
   "check": "Top-five source coverage · labour · or",
@@ -722,6 +722,6 @@
  {
   "check": "Unpacked package size recorded",
   "passed": true,
-  "detail": "351.61 MB"
+  "detail": "382.58 MB"
  }
 ]

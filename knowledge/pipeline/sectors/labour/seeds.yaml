@@ -907,7 +907,10 @@
       9
     ],
     "issue_date": "2019-05-30",
-    "index_only": true
+    "index_pages": [
+      5
+    ],
+    "procedural": true
   },
   {
     "id": "src_r2d_abvky_odisha_brochure",

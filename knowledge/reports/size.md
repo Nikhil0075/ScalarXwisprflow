@@ -10,7 +10,7 @@ Embedding tokens are rough estimates from text length, at four characters per to
 | health | 30,413,160 | 838,797 | 131 | 51,602 |
 | food_security | 43,320,705 | 1,994,784 | 279 | 46,262 |
 | housing | 46,040,838 | 1,359,009 | 468 | 142,794 |
-| labour | 39,672,741 | 851,512 | 194 | 54,101 |
+| labour | 39,672,741 | 851,512 | 196 | 54,629 |
 | banking_insurance | 7,225,386 | 723,451 | 98 | 42,722 |
 | women_child | 27,581,990 | 992,039 | 203 | 57,383 |
 | education | 14,995,220 | 429,547 | 118 | 38,082 |

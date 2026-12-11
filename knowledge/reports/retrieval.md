@@ -39,7 +39,7 @@ Scores measure whether a cited source appears in the top five. They do not measu
 | housing | or | — | 5/8 |
 | labour | en | — | 9/9 |
 | labour | hi | — | 4/9 |
-| labour | hinglish | — | 9/9 |
+| labour | hinglish | — | 8/9 |
 | labour | or | — | 7/9 |
 | public_safety_justice | en | — | 9/9 |
 | public_safety_justice | hi | — | 9/9 |
@@ -213,6 +213,7 @@ Scores measure whether a cited source appears in the top five. They do not measu
 - hi · मानधन के लिए बैंक की कौन-सी जानकारी लेकर सेवा केंद्र जाना चाहिए?
 - hi · ओडिशा में पंजीकृत निर्माण मज़दूर की मृत्यु के बाद परिवार दावा कहाँ जमा करे?
 - hi · ई-श्रम पोर्टल बार-बार लॉगिन पर अटक रहा है। मदद का नंबर कौन-सा है?
+- hinglish · construction site pe contractor badal gaya tha, BOCW registration ke liye 90 din ka kaam kaise count karte hain?
 - or · ଆଧାରରେ ମୋବାଇଲ ନମ୍ବର ଯୋଡ଼ା ନାହିଁ। ଇ-ଶ୍ରମ ପାଇଁ କେଉଁ କେନ୍ଦ୍ରକୁ ଯିବି?
 - or · ଇ-ଶ୍ରମ ପୋର୍ଟାଲରେ ଲଗଇନ ହେଉନି। କେଉଁ ହେଲ୍ପଡେସ୍କ ସହ କଥା ହେବି?
 - hi · पहली बार खाता खोल रहा हूँ। जन धन खाते में न्यूनतम पैसे रखना अनिवार्य है?
