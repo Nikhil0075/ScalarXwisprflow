@@ -54,6 +54,22 @@
           1,
           "students have to do a one-time registration (OTR) on the NSP, after which they have to apply for the scholarship scheme"
         ]
+      },
+      {
+        "doc_id": "nmms_rj_parent_income",
+        "evidence": [
+          "src_r3_nmms_raj_school",
+          3,
+          "Income Certificate of Parents(compulsory)"
+        ]
+      },
+      {
+        "doc_id": "nmms_rj_class7_marks",
+        "evidence": [
+          "src_r3_nmms_raj_school",
+          3,
+          "class 7th mark sheet (only from government schools)(compulsory)"
+        ]
       }
     ]
   },
@@ -83,6 +99,18 @@
         2,
         "the Union Ministry of Social Justice and Empowerment implements a comprehensive range of scholarship schemes"
       ]
+    },
+    "where_to_apply": {
+      "value": [
+        "Goa applicants for the SC pre-matric scholarship apply through the National Scholarship Portal.",
+        "गोवा में अनुसूचित जाति की प्री-मैट्रिक छात्रवृत्ति के लिए राष्ट्रीय छात्रवृत्ति पोर्टल पर आवेदन करें।",
+        "ଗୋଆରେ ଅନୁସୂଚିତ ଜାତି ପ୍ରି-ମାଟ୍ରିକ୍ ଛାତ୍ରବୃତ୍ତି ପାଇଁ ଜାତୀୟ ଛାତ୍ରବୃତ୍ତି ପୋର୍ଟାଲ୍‌ରେ ଆବେଦନ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r3_goa_scholarship_checklist",
+        18,
+        "Pre Matric Scholarship for SC Student - Apply on NSP Portal"
+      ]
     }
   },
   "sc_post_matric": {
@@ -111,7 +139,41 @@
         2,
         "the Union Ministry of Social Justice and Empowerment implements a comprehensive range of scholarship schemes"
       ]
-    }
+    },
+    "documents": [
+      {
+        "doc_id": "postmatric_tn_community",
+        "evidence": [
+          "src_r3_tn_post_matric",
+          5,
+          "Required Documents Community Certificate Income Certificate"
+        ]
+      },
+      {
+        "doc_id": "postmatric_tn_income",
+        "evidence": [
+          "src_r3_tn_post_matric",
+          5,
+          "Community Certificate Income Certificate Previous year mark sheet"
+        ]
+      },
+      {
+        "doc_id": "postmatric_tn_previous_marks",
+        "evidence": [
+          "src_r3_tn_post_matric",
+          5,
+          "Previous year mark sheet Bonafide certificate from institution Bank passbook copy"
+        ]
+      },
+      {
+        "doc_id": "postmatric_tn_bonafide",
+        "evidence": [
+          "src_r3_tn_post_matric",
+          5,
+          "Bonafide certificate from institution Bank passbook copy"
+        ]
+      }
+    ]
   },
   "pm_poshan": {
     "eligibility": [

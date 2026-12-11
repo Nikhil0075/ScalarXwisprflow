@@ -808,5 +808,91 @@
     "native_only": true,
     "article_layout": true,
     "local_example": true
+  },
+  {
+    "id": "src_r3_nl_ddugky_documents",
+    "domain": "skills_employment",
+    "schemes": [
+      "ddu_gky"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://ddugky.nagaland.gov.in/faq/",
+    "publisher": "Rural Development Department, Nagaland",
+    "title": "DDU-GKY applicant identification and document checklist, Nagaland",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-NL",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_only": true
+  },
+  {
+    "id": "src_r3_ram_worker_faq_public",
+    "domain": "skills_employment",
+    "schemes": [
+      "vb_g_ram_g",
+      "mgnrega"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/FaqDetails.aspx?ModuleId=4&NoteId=158511&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official question and answer document on employment guarantee cards and job demand",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_ram_registration_guide_hi",
+    "domain": "skills_employment",
+    "schemes": [
+      "vb_g_ram_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2331400&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Hindi official Rural Employment Guarantee grievance rules and filing channels",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_ram_job_card_background_hi",
+    "domain": "skills_employment",
+    "schemes": [
+      "vb_g_ram_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=158526&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Hindi rural worker registration and service background",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
   }
 ]

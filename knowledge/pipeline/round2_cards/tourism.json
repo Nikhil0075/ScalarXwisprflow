@@ -48,5 +48,17 @@
         "submit the same at O/O the Dist. Collector/ Tourist Officer of his/her respective district or any other authority designated by the Collector"
       ]
     }
+  },
+  "rj_senior_pilgrimage": {
+    "documents": [
+      {
+        "doc_id": "rj_pilgrimage_id_pending_aadhaar",
+        "evidence": [
+          "src_rj_senior_pilgrimage",
+          2,
+          "If he has enrolled, his Aadhaar Enrolment identification slip and Jan-Aadhaar Enrolment Identification slip; and (b) Any one of the following documents, namely:- (i) Bank or Post office Passbook with Photo"
+        ]
+      }
+    ]
   }
 }

@@ -993,5 +993,80 @@
         ]
       ]
     }
+  },
+  {
+    "id": "src_r3_nmms_raj_school",
+    "domain": "education",
+    "schemes": [
+      "nmms"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://rajshaladarpan.rajasthan.gov.in/sd1/NMMS/howtoapply.aspx",
+    "publisher": "School Education Department, Government of Rajasthan",
+    "title": "Rajasthan NMMS school application document checklist",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-RJ",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true
+  },
+  {
+    "id": "src_r3_tn_post_matric",
+    "domain": "education",
+    "schemes": [
+      "sc_post_matric"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://tnadw.tn.gov.in/scholarships/postmatric",
+    "publisher": "Adi Dravidar and Tribal Welfare Department, Tamil Nadu",
+    "title": "Tamil Nadu SC post-matric scholarship document checklist",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-TN",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_pages": [
+      2,
+      3,
+      5,
+      6
+    ]
+  },
+  {
+    "id": "src_r3_goa_scholarship_checklist",
+    "domain": "education",
+    "schemes": [
+      "sc_pre_matric",
+      "sc_post_matric"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://cmscholarship.goa.gov.in/flogin.aspx",
+    "publisher": "Government of Goa, CM Scholarship Portal",
+    "title": "Official Goa scholarship scheme checklists",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-GA",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_pages": [
+      17,
+      18,
+      19
+    ]
   }
 ]

@@ -111,6 +111,18 @@
         2,
         "राष्ट्रीय हेल्पलाइन नंबर 14555"
       ]
+    },
+    "benefit_summary": {
+      "value": [
+        "Ayushman Vay Vandana provides free health cover to people aged 70 or older regardless of their socioeconomic status.",
+        "आयुष्मान वय वंदना कार्ड 70 वर्ष और उससे अधिक आयु के सभी वरिष्ठ नागरिकों को उनकी सामाजिक-आर्थिक स्थिति के बावजूद 5 लाख रुपये का निःशुल्क स्वास्थ्य कवर प्रदान करता है।",
+        "ଆୟୁଷ୍ମାନ ବୟ ବନ୍ଦନା କାର୍ଡରେ ୭୦ ବର୍ଷ ବା ତାଠାରୁ ଅଧିକ ବୟସର ବରିଷ୍ଠ ନାଗରିକଙ୍କୁ ଆୟ ନିର୍ବିଶେଷରେ ମାଗଣା ସ୍ୱାସ୍ଥ୍ୟ ସୁରକ୍ଷା ମିଳେ।"
+      ],
+      "evidence": [
+        "src_r3_pmjay_vay_vandana_hi",
+        2,
+        "आयुष्मान वय वंदना कार्ड 70 वर्ष और उससे अधिक आयु के सभी वरिष्ठ नागरिकों को उनकी सामाजिक-आर्थिक स्थिति के बावजूद 5 लाख रुपये का निःशुल्क स्वास्थ्य कवर प्रदान करता है।"
+      ]
     }
   },
   "pmsma": {
@@ -179,7 +191,17 @@
         1,
         "The patient must be registered\\notified on the NIKSHAY portal"
       ]
-    }
+    },
+    "documents": [
+      {
+        "doc_id": "ag_bank_account_details",
+        "evidence": [
+          "src_r3_nikshay_ppsa_sop",
+          13,
+          "The hub agent/field coordinator collects the bank details of TB patients"
+        ]
+      }
+    ]
   },
   "ct_slum_health": {
     "benefit_summary": {
@@ -296,6 +318,46 @@
           "Beneficiaries: Scheduled Castes, Scheduled Tribes and all pregnant women below the poverty line"
         ]
       }
+    ],
+    "documents": [
+      {
+        "doc_id": "jsy_goa_mcp",
+        "evidence": [
+          "src_r3_jsy_goa_criteria",
+          1,
+          "ALL BPL FAMILIES a. Mother and Child Protection Card"
+        ]
+      },
+      {
+        "doc_id": "jsy_goa_bpl_or_aay",
+        "evidence": [
+          "src_r3_jsy_goa_criteria",
+          1,
+          "Photostat copy of BPL Ration Card OR Antyodaya Anna Yojana card"
+        ]
+      },
+      {
+        "doc_id": "jsy_goa_scst",
+        "evidence": [
+          "src_r3_jsy_goa_criteria",
+          1,
+          "SC/ST c. Mother and Child Protection Card a. Photostat copy of SC/ST status"
+        ]
+      }
     ]
+  },
+  "or_gjay": {
+    "benefit_summary": {
+      "value": [
+        "Eligible Odisha beneficiaries can use the co-branded health card for cashless treatment at participating hospitals, including outside Odisha.",
+        "ओडिशा के पात्र लाभार्थी सह-ब्रांडेड कार्ड से सूचीबद्ध अस्पतालों में कैशलेस इलाज करा सकते हैं, जिसमें ओडिशा के बाहर के अस्पताल भी शामिल हैं।",
+        "ଓଡ଼ିଶାର ଯୋଗ୍ୟ ହିତାଧିକାରୀ ସହ-ବ୍ରାଣ୍ଡେଡ୍ କାର୍ଡ ଦ୍ୱାରା ଓଡ଼ିଶା ବାହାରେ ଥିବା ତାଲିକାଭୁକ୍ତ ଡାକ୍ତରଖାନା ସମେତ ତାଲିକାଭୁକ୍ତ ଡାକ୍ତରଖାନାରେ ବିନା ନଗଦ ଦେୟରେ ଚିକିତ୍ସା ପାଇପାରିବେ।"
+      ],
+      "evidence": [
+        "src_r3_gjay_card_launch_hi",
+        2,
+        "ओडिशा के लाभार्थियों को निःशुल्क स्वास्थ्य सेवा सुविधा मिलेगी। राज्य के बाहर रहने वाले ओडिया लोगों को भी इसका लाभ मिलेगा। वे राज्य के बाहर के अस्पतालों में इस सुविधा का लाभ उठा सकते हैं।"
+      ]
+    }
   }
 }

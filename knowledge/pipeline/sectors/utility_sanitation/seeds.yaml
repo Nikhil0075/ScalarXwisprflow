@@ -857,5 +857,26 @@
     "jurisdiction": "central",
     "native_only": true,
     "article_layout": true
+  },
+  {
+    "id": "src_r3_wb_surya_documents",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "pm_surya_ghar"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://wb.gov.in/government-schemes-details-pm-surya-ghar-muft-bijli-yojana-scheme.aspx",
+    "publisher": "Government of West Bengal",
+    "title": "PM Surya Ghar documents and consumer application process in West Bengal",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-WB",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true
   }
 ]

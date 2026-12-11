@@ -223,6 +223,16 @@
           "The eligible age for IGNOAPS is 60 years"
         ]
       }
+    ],
+    "documents": [
+      {
+        "doc_id": "nsap_mn_form",
+        "evidence": [
+          "src_r3_nsap_manipur_form",
+          1,
+          "APPLICATION FOR NATIONAL SOCIAL ASSISTANCE PROGRAMME (NSAP) Pension Scheme: IGNOAPS IGNWPS IGNDPS"
+        ]
+      }
     ]
   },
   "nsap_widow": {
@@ -277,6 +287,16 @@
           "src_nsap_welfare_manual",
           12,
           "Indira Gandhi National Widow Pension Scheme (IGNWPS): The eligible age is 40 years"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "doc_id": "nsap_mn_form",
+        "evidence": [
+          "src_r3_nsap_manipur_form",
+          1,
+          "APPLICATION FOR NATIONAL SOCIAL ASSISTANCE PROGRAMME (NSAP) Pension Scheme: IGNOAPS IGNWPS IGNDPS"
         ]
       }
     ]
@@ -393,7 +413,17 @@
         1,
         "କୋଟା ବ୍ୟବସ୍ଥାର ଅବସାନ, ସମସ୍ତ ଯୋଗ୍ୟଙ୍କୁ ମିଳିବ ନିୟମିତ ସାମାଜିକ"
       ]
-    }
+    },
+    "documents": [
+      {
+        "doc_id": "mbpy_or_disability_gajapati",
+        "evidence": [
+          "src_r3_or_mbp_gajapati_dept",
+          3,
+          "ମେଡିକାଲ ବୋର୍ଡ ଦ୍ୱାରା ପ୍ରଦତ୍ତ୪୦% କିମ୍ବା ତା’ଠାରୁ ଅଧିକଭିନ୍ନକ୍ଷମ ପ୍ରମାଣପତ୍ର"
+        ]
+      }
+    ]
   },
   "or_abadana": {
     "benefit_summary": {
@@ -415,6 +445,14 @@
           "src_r2_abadana_guidelines",
           4,
           "The homes while considering applications or cases for admission, no distinction shall be made on the basis of religion, caste, sex, disability"
+        ]
+      },
+      {
+        "text_en": "The district describes people aged 60 and over as senior citizens for this programme.",
+        "evidence": [
+          "src_r3_or_mbp_gajapati_dept",
+          12,
+          "ବୟସ ସୀମା:୬୦ ବର୍ଷ ବା ତା’ଠାରୁ ଅଧିକ ବୟସ୍କ ବ୍ୟକ୍ତିଙ୍କୁ ବରିଷ୍ଠ ନାଗରିକ ଭାବେ ଗଣନା କରାଯାଏ।"
         ]
       }
     ]

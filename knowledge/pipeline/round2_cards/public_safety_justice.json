@@ -88,5 +88,29 @@
         "Toll-Free Legal Aid Helpline – 15100"
       ]
     }
+  },
+  "nalsa_victim_compensation": {
+    "documents": [
+      {
+        "doc_id": "nalsa_survivor_compensation_support",
+        "evidence": [
+          "src_r3_nalsa_victim_docs_daman_hi",
+          5,
+          "आवेदक राज्य के विधिक सेवा प्राधिकरण के समक्ष आवेदन प्रस्तुत कर सकते हैं और उसे एफआईआर, मेडिकल रिपोर्ट तथा यदि मामला निपटाया जा चुका है तो निर्णय या सिफारिश की प्रति के साथ संलग्न कर सकते हैं।"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "For the NALSA women's survivor compensation scheme, submit the application to the State Legal Services Authority.",
+        "महिला पीड़ित मुआवजा योजना के लिए राज्य विधिक सेवा प्राधिकरण को आवेदन दें।",
+        "ମହିଳା ପୀଡ଼ିତା କ୍ଷତିପୂରଣ ଯୋଜନା ପାଇଁ ରାଜ୍ୟ ଆଇନ ସେବା ପ୍ରାଧିକରଣକୁ ଆବେଦନ ଦିଅନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r3_nalsa_victim_docs_daman_hi",
+        5,
+        "आवेदक राज्य के विधिक सेवा प्राधिकरण के समक्ष आवेदन प्रस्तुत कर सकते हैं और उसे एफआईआर, मेडिकल रिपोर्ट तथा यदि मामला निपटाया जा चुका है तो निर्णय या सिफारिश की प्रति के साथ संलग्न कर सकते हैं।"
+      ]
+    }
   }
 }

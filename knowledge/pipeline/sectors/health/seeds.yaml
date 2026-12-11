@@ -1209,5 +1209,158 @@
       16
     ],
     "policy_state": "historical"
+  },
+  {
+    "id": "src_r3_nikshay_ppsa_sop",
+    "domain": "health",
+    "schemes": [
+      "nikshay_poshan"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://nti.gov.in/wp-content/uploads/2024/07/FINAL-24-006_PPSA-SOP_2.2.2024.pdf",
+    "publisher": "National Tuberculosis Institute",
+    "title": "National Ni-kshay Poshan recipient and banking verification instructions",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "page_allowlist": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "index_pages": [
+      13
+    ]
+  },
+  {
+    "id": "src_r3_jsy_goa_criteria",
+    "domain": "health",
+    "schemes": [
+      "jsy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://nhm.goa.gov.in/janani-suraksha-yojana-jsy-criteria/",
+    "publisher": "National Health Mission Goa",
+    "title": "Goa JSY registration conditions and documents",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-GA",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_pages": [
+      1
+    ]
+  },
+  {
+    "id": "src_r3_pmjay_sarathi_hi",
+    "domain": "health",
+    "schemes": [
+      "pmjay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2279048&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Hindi Ayushman card access and Ayushman Sarathi services",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_gjay_card_launch_hi",
+    "domain": "health",
+    "schemes": [
+      "or_gjay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2121009&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Hindi Odisha co-branded Ayushman and GJAY card guidance",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true,
+    "alternate_of": "src_r2_or_gjay_launch"
+  },
+  {
+    "id": "src_r3_pmjay_vay_vandana_or",
+    "domain": "health",
+    "schemes": [
+      "pmjay_vay_vandana"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2082486&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Odia Ayushman Vay Vandana eligibility and application guidance",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true,
+    "alternate_of": "src_r3_pmjay_vay_vandana_hi"
+  },
+  {
+    "id": "src_r3_pmjay_vay_vandana_hi",
+    "domain": "health",
+    "schemes": [
+      "pmjay_vay_vandana"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2082304&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Hindi Ayushman Vay Vandana eligibility and application guidance",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true
   }
 ]

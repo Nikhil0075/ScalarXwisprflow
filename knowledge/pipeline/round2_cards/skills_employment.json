@@ -29,7 +29,17 @@
         2,
         "through any adult member to the concerned Gram Panchayat"
       ]
-    }
+    },
+    "documents": [
+      {
+        "doc_id": "ram_written_work_request",
+        "evidence": [
+          "src_r3_ram_worker_faq_public",
+          2,
+          "Applications can be made orally, in writing through the same form 6 as before, or through digital platforms"
+        ]
+      }
+    ]
   },
   "mgnrega": {
     "where_to_apply": {
@@ -43,7 +53,17 @@
         2,
         "Workers without Job Cards may continue to register at the Gram Panchayat level"
       ]
-    }
+    },
+    "documents": [
+      {
+        "doc_id": "ram_written_work_request",
+        "evidence": [
+          "src_r3_ram_worker_faq_public",
+          2,
+          "Applications can be made orally, in writing through the same form 6 as before, or through digital platforms"
+        ]
+      }
+    ]
   },
   "ddu_gky": {
     "eligibility": [
@@ -83,7 +103,17 @@
         1,
         "ऑनलाइन आवेदन हेतु लिंक | https://ddugky.gov.in"
       ]
-    }
+    },
+    "documents": [
+      {
+        "doc_id": "ddugky_nl_id_examples",
+        "evidence": [
+          "src_r3_nl_ddugky_documents",
+          1,
+          "Birth Certificate.BPL Card of self or your household"
+        ]
+      }
+    ]
   },
   "ncs": {
     "helpline": {

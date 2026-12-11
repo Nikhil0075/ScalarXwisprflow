@@ -266,5 +266,29 @@
     "state": "IN",
     "jurisdiction": "central",
     "native_only": true
+  },
+  {
+    "id": "src_r3_nalsa_victim_docs_daman_hi",
+    "domain": "public_safety_justice",
+    "schemes": [
+      "nalsa_victim_compensation"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://damananddiu.nalsa.gov.in/hi/scheme/%E0%A4%AE%E0%A5%81%E0%A4%86%E0%A4%B5%E0%A4%9C%E0%A4%BC%E0%A4%BE-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE/",
+    "publisher": "Daman and Diu State Legal Services Authority",
+    "title": "Hindi legal authority checklist for the NALSA survivor compensation application",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-DH",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_pages": [
+      5
+    ]
   }
 ]

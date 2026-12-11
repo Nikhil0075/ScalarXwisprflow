@@ -302,6 +302,8 @@ Repaired OCR figures remain visible in the page transcription and are omitted fr
 | [src_r2c_or_mbp_dhenkanal_department](https://dhenkanal.odisha.gov.in/departments/jailalaa-saamaajaika-saurakasaa-kaarayayaalaya) | or | 1 | 100% → 100% | official_html (1) |
 | [src_r2d_smile_pib_2026_hi](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2226262&lang=2&reg=3) | hi | 1 | 100% → 100% | official_html (1) |
 | [src_r2d_pm_ajay_hindi_details](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=154386&id=154386&lang=2&reg=3) | hi | 1 | 100% → 100% | official_html (1) |
+| [src_r3_nsap_manipur_form](https://socialwelfare.mn.gov.in/media/filer_public/08/23/08236136-ac0c-46b6-a34e-c48164f59061/nsapapplicationform.pdf) | en | 2 | 50% → 50% | pdf_text (2) |
+| [src_r3_or_mbp_gajapati_dept](https://gajapati.odisha.gov.in/departments/jailalaa-saamaajaika-saurakasaa-kaarayayaalaya) | or | 14 | 100% → 100% | official_html (14) |
 | [src_directory_lucknow](https://lucknow.nic.in/schemes/) | en | 2 | 0% → 0% | official_html (2) |
 | [src_directory_bhopal](https://bhopal.nic.in/en/schemes/) | en | 2 | 0% → 0% | official_html (2) |
 | [src_directory_papumpare](https://papumpare.nic.in/schemes/) | en | 3 | 67% → 67% | official_html (3) |
@@ -365,6 +367,12 @@ Repaired OCR figures remain visible in the page transcription and are omitted fr
 | [src_r2d_jay_enrolment_or](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1996094&lang=2&reg=48) | or | 2 | 100% → 100% | official_html (2) |
 | [src_r2d_odisha_gjay_claims_or](https://cm.odisha.gov.in/or/latest-news/ayausamaana-bhaarata-gaopabanadhau-jana-araogaya-yaojanaa-o-ayausamaana-bayao-banadanaa) | or | 4 | 100% → 100% | official_html (4) |
 | [src_r2d_pmjay_odia_sept_mag](https://newindiasamachar.pib.gov.in/archive/pdf/NIS%20Odia%20September%2016-30.pdf) | or | 2 | 100% → 100% | pdf_text (2) |
+| [src_r3_nikshay_ppsa_sop](https://nti.gov.in/wp-content/uploads/2024/07/FINAL-24-006_PPSA-SOP_2.2.2024.pdf) | en | 5 | 100% → 100% | pdf_text (5) |
+| [src_r3_jsy_goa_criteria](https://nhm.goa.gov.in/janani-suraksha-yojana-jsy-criteria/) | en | 1 | 100% → 100% | official_html (1) |
+| [src_r3_pmjay_sarathi_hi](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2279048&lang=2&reg=48) | hi | 2 | 100% → 100% | official_html (2) |
+| [src_r3_gjay_card_launch_hi](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2121009&lang=2&reg=48) | hi | 2 | 100% → 100% | official_html (2) |
+| [src_r3_pmjay_vay_vandana_or](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2082486&lang=2&reg=48) | or | 2 | 50% → 50% | official_html (2) |
+| [src_r3_pmjay_vay_vandana_hi](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2082304&lang=2&reg=3) | hi | 2 | 50% → 50% | official_html (2) |
 | [src_nfsa](https://nfsa.gov.in/acts-rules) | en | 11 | 100% → 100% | official_html (11) |
 | [src_wave1_official_16](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10448_20261112_11530101.pdf) | hi | 4 | 50% → 75% | pdf_text (3), mupdf_ligatures (1) |
 | [src_wave1_official_17](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/oct/doc20251015667601.pdf) | en | 9 | 89% → 89% | pdf_text (9) |
@@ -592,6 +600,9 @@ Repaired OCR figures remain visible in the page transcription and are omitted fr
 | [src_r2d_nsp_helpdesk](https://scholarships.gov.in/nsphelpdesk) | en | 1 | 0% → 0% | official_html (1) |
 | [src_r2d_pm_poshan_guidelines_hi](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1887890&lang=2&reg=3) | hi | 1 | 100% → 100% | official_html (1) |
 | [src_r2d_pm_poshan_current_hi](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290166&lang=2&reg=3) | hi | 1 | 100% → 100% | official_html (1) |
+| [src_r3_nmms_raj_school](https://rajshaladarpan.rajasthan.gov.in/sd1/NMMS/howtoapply.aspx) | en | 3 | 67% → 67% | official_html (3) |
+| [src_r3_tn_post_matric](https://tnadw.tn.gov.in/scholarships/postmatric) | en | 9 | 56% → 56% | official_html (9) |
+| [src_r3_goa_scholarship_checklist](https://cmscholarship.goa.gov.in/flogin.aspx) | en | 44 | 43% → 43% | official_html (44) |
 | [src_nsp_scholarships_current_26465be093](https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_3039_G.pdf) | en | 6 | 100% → 100% | pdf_text (6) |
 | [src_nsp_scholarships_current_d93d7bd84d](https://scholarships.gov.in/public/schemeGuidelines/AICTE/PM_USPY(SSSJKL)SchemeSpecifications.pdf) | en | 5 | 100% → 100% | pdf_text (5) |
 | [src_nsp_scholarships_current_2d29dd0cbc](https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2010_G.pdf) | en | 3 | 100% → 100% | pdf_text (3) |
@@ -630,6 +641,10 @@ Repaired OCR figures remain visible in the page transcription and are omitted fr
 | [src_r2c_ram_delivery_rights_hi](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2327846&lang=2&reg=48) | hi | 2 | 50% → 50% | official_html (2) |
 | [src_r2d_ram_hindi_rules_release](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259720&lang=2&reg=3) | hi | 2 | 50% → 50% | official_html (2) |
 | [src_r2d_skill_credentials_or](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2339804&lang=2&reg=48) | or | 2 | 100% → 100% | official_html (2) |
+| [src_r3_nl_ddugky_documents](https://ddugky.nagaland.gov.in/faq/) | en | 1 | 100% → 100% | official_html (1) |
+| [src_r3_ram_worker_faq_public](https://www.pib.gov.in/FaqDetails.aspx?ModuleId=4&NoteId=158511&lang=2&reg=48) | en | 2 | 50% → 50% | official_html (2) |
+| [src_r3_ram_registration_guide_hi](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2331400&lang=2&reg=48) | hi | 2 | 100% → 100% | official_html (2) |
+| [src_r3_ram_job_card_background_hi](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=158526&lang=2&reg=3) | hi | 3 | 33% → 33% | official_html (3) |
 | [src_pm_svanidhi](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2338250&lang=1&reg=3) | en | 1 | 100% → 100% | official_html (1) |
 | [src_stand_up_india](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/apr/doc202544534501.pdf) | en | 3 | 100% → 100% | pdf_text (3) |
 | [src_pm_vishwakarma](https://www.dcmsme.gov.in/PMV-Ebook/PMV.pdf) | en | 52 | 96% → 96% | pdf_text (52) |
@@ -693,6 +708,7 @@ Repaired OCR figures remain visible in the page transcription and are omitted fr
 | [src_r2d_sbm_public_faq](https://swachhbharatmission.ddws.gov.in/index.php/faq) | en | 49 | 92% → 92% | official_html (49) |
 | [src_r2d_sbm_hindi_household](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=158750&lang=2&reg=3) | hi | 1 | 100% → 100% | official_html (1) |
 | [src_r2d_sbm_odia_services](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1853206&lang=2&reg=48) | or | 2 | 50% → 50% | official_html (2) |
+| [src_r3_wb_surya_documents](https://wb.gov.in/government-schemes-details-pm-surya-ghar-muft-bijli-yojana-scheme.aspx) | en | 1 | 100% → 100% | official_html (1) |
 | [src_jjm_hindi_rules_9ddb614a2c](https://jaljeevanmission.gov.in/sites/default/files/guideline/JJM-Guideline-Hindi.pdf) | hi | 194 | 0% → 92% | pdf_text (16), pdfminer (1), mupdf_ligatures (156), ocr_300_psm6 (21) |
 | [src_nalsa_legal_aid](https://nalsa.gov.in/legal-aid/) | en | 2 | 50% → 50% | official_html (2) |
 | [src_nalsa_victim_compensation](https://nalsa.gov.in/victim-compensation/) | en | 2 | 50% → 50% | official_html (2) |
@@ -701,6 +717,7 @@ Repaired OCR figures remain visible in the page transcription and are omitted fr
 | [src_nalsa_womens_assistance](https://nalsa.gov.in/womens-assistance/) | en | 10 | 80% → 80% | official_html (10) |
 | [src_r2c_nalsa_guide_hi](https://cdnbbsr.s3waas.gov.in/s3ec0487f7ee4fdb57bdfd52179947211b/uploads/2024/09/2024092466.pdf) | en | 2 | 50% → 50% | pdf_text (2) |
 | [src_r2c_hp_nalsa_citizen_hi](https://himachalpradesh.nalsa.gov.in/hi/विधिक-सहायता/) | hi | 2 | 100% → 100% | official_html (2) |
+| [src_r3_nalsa_victim_docs_daman_hi](https://damananddiu.nalsa.gov.in/hi/scheme/%E0%A4%AE%E0%A5%81%E0%A4%86%E0%A4%B5%E0%A4%9C%E0%A4%BC%E0%A4%BE-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE/) | hi | 6 | 83% → 83% | official_html (6) |
 | [src_rail_concession_pwd](https://scr.indianrailways.gov.in/ministry/our-division/preview/1655) | en | 1 | 100% → 100% | official_html (1) |
 | [src_od_bus_concession](https://odishatransport.gov.in/Application/uploadDocuments/Notification/Rules_1794567848.pdf) | en | 4 | 100% → 100% | pdf_text (4) |
 | [src_tn_student_bus_pass](https://mtcbus.tn.gov.in/Home/students/14) | en | 6 | 50% → 50% | official_html (6) |
@@ -1200,6 +1217,7 @@ Repaired OCR figures remain visible in the page transcription and are omitted fr
 - [src_r2c_nsap_renamed_hi_p0001](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160536&lang=1&reg=5) · too_short, low_script_token_share
 - [src_r2c_nsap_renamed_hi_p0002](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160536&lang=1&reg=5) · too_short
 - [src_r2c_nsap_flexible_disburse_hi_p0001](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2187330&lang=2&reg=48#Titleh2) · too_short
+- [src_r3_nsap_manipur_form_p0001](https://socialwelfare.mn.gov.in/media/filer_public/08/23/08236136-ac0c-46b6-a34e-c48164f59061/nsapapplicationform.pdf#page=1) · low_letter_density, too_many_long_tokens
 - [src_directory_lucknow_p0001](https://lucknow.nic.in/schemes/) · too_short
 - [src_directory_lucknow_p0002](https://lucknow.nic.in/schemes/) · too_short
 - [src_directory_bhopal_p0001](https://bhopal.nic.in/en/schemes/) · too_short
@@ -1285,6 +1303,8 @@ Repaired OCR figures remain visible in the page transcription and are omitted fr
 - [src_r2c_or_niramaya_state_hp_p0012](https://mentalhealthinstitute-scb.odisha.gov.in/en/light/subpage/oreVwqm0R8jMY3YAD13FM29lbAyjBZ) · too_short
 - [src_r2c_or_niramaya_state_hp_p0013](https://mentalhealthinstitute-scb.odisha.gov.in/en/light/subpage/oreVwqm0R8jMY3YAD13FM29lbAyjBZ) · too_short
 - [src_r2c_or_niramaya_state_hp_p0014](https://mentalhealthinstitute-scb.odisha.gov.in/en/light/subpage/oreVwqm0R8jMY3YAD13FM29lbAyjBZ) · too_short, low_script_token_share, too_many_long_tokens
+- [src_r3_pmjay_vay_vandana_or_p0001](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2082486&lang=2&reg=48#Titleh2) · too_short
+- [src_r3_pmjay_vay_vandana_hi_p0001](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2082304&lang=2&reg=3#Titleh2) · too_short
 - [src_wave1_official_16_p0004](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10448_20261112_11530101.pdf#page=4) · low_script_token_share
 - [src_wave1_official_17_p0010](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/oct/doc20251015667601.pdf#page=10) · low_script_token_share, too_many_long_tokens
 - [src_nfsa_region_or_p0001](https://nfsa.gov.in/State/OD) · too_short
@@ -2497,6 +2517,36 @@ Repaired OCR figures remain visible in the page transcription and are omitted fr
 - [src_r2d_nsp_public_docs_p0028](https://scholarships.gov.in/All-Scholarships) · too_short
 - [src_r2d_nsp_public_docs_p0032](https://scholarships.gov.in/All-Scholarships) · too_short
 - [src_r2d_nsp_helpdesk_p0001](https://scholarships.gov.in/nsphelpdesk) · too_many_long_tokens
+- [src_r3_nmms_raj_school_p0001](https://rajshaladarpan.rajasthan.gov.in/sd1/NMMS/howtoapply.aspx) · too_short
+- [src_r3_tn_post_matric_p0001](https://tnadw.tn.gov.in/scholarships/postmatric) · too_short
+- [src_r3_tn_post_matric_p0006](https://tnadw.tn.gov.in/scholarships/postmatric) · low_script_token_share
+- [src_r3_tn_post_matric_p0007](https://tnadw.tn.gov.in/scholarships/postmatric) · too_short
+- [src_r3_tn_post_matric_p0009](https://tnadw.tn.gov.in/scholarships/postmatric) · too_short
+- [src_r3_goa_scholarship_checklist_p0001](https://cmscholarship.goa.gov.in/flogin.aspx#mainHeading) · too_short
+- [src_r3_goa_scholarship_checklist_p0002](https://cmscholarship.goa.gov.in/flogin.aspx#innerHeading1) · too_short
+- [src_r3_goa_scholarship_checklist_p0004](https://cmscholarship.goa.gov.in/flogin.aspx#nestedHeading2) · too_short
+- [src_r3_goa_scholarship_checklist_p0005](https://cmscholarship.goa.gov.in/flogin.aspx#nestedHeading3) · too_short
+- [src_r3_goa_scholarship_checklist_p0006](https://cmscholarship.goa.gov.in/flogin.aspx#nestedHeading4) · too_short
+- [src_r3_goa_scholarship_checklist_p0008](https://cmscholarship.goa.gov.in/flogin.aspx#innerHeading2) · too_short
+- [src_r3_goa_scholarship_checklist_p0012](https://cmscholarship.goa.gov.in/flogin.aspx#nestedHeading25) · too_short
+- [src_r3_goa_scholarship_checklist_p0014](https://cmscholarship.goa.gov.in/flogin.aspx#innerHeading3) · too_short
+- [src_r3_goa_scholarship_checklist_p0020](https://cmscholarship.goa.gov.in/flogin.aspx#innerHeading4) · too_short
+- [src_r3_goa_scholarship_checklist_p0023](https://cmscholarship.goa.gov.in/flogin.aspx#innerHeading5) · too_short
+- [src_r3_goa_scholarship_checklist_p0026](https://cmscholarship.goa.gov.in/flogin.aspx#innerHeading2_newscm) · too_short
+- [src_r3_goa_scholarship_checklist_p0029](https://cmscholarship.goa.gov.in/flogin.aspx) · too_short
+- [src_r3_goa_scholarship_checklist_p0030](https://cmscholarship.goa.gov.in/flogin.aspx#nestedHeading1_new) · too_short
+- [src_r3_goa_scholarship_checklist_p0031](https://cmscholarship.goa.gov.in/flogin.aspx#nestedHeading2_new) · too_short
+- [src_r3_goa_scholarship_checklist_p0032](https://cmscholarship.goa.gov.in/flogin.aspx#nestedHeading3_new) · too_short
+- [src_r3_goa_scholarship_checklist_p0033](https://cmscholarship.goa.gov.in/flogin.aspx#nestedHeading4_new) · too_short
+- [src_r3_goa_scholarship_checklist_p0034](https://cmscholarship.goa.gov.in/flogin.aspx#nestedHeading6_new) · too_short
+- [src_r3_goa_scholarship_checklist_p0035](https://cmscholarship.goa.gov.in/flogin.aspx#nestedHeading7_new) · too_short
+- [src_r3_goa_scholarship_checklist_p0036](https://cmscholarship.goa.gov.in/flogin.aspx#nestedHeading8_new) · too_short
+- [src_r3_goa_scholarship_checklist_p0037](https://cmscholarship.goa.gov.in/flogin.aspx#nestedHeading9_new) · too_short
+- [src_r3_goa_scholarship_checklist_p0038](https://cmscholarship.goa.gov.in/flogin.aspx#nestedHeading24_new) · too_short
+- [src_r3_goa_scholarship_checklist_p0039](https://cmscholarship.goa.gov.in/flogin.aspx#nestedHeading25_new) · too_short
+- [src_r3_goa_scholarship_checklist_p0040](https://cmscholarship.goa.gov.in/flogin.aspx#nestedHeading11_new) · too_short
+- [src_r3_goa_scholarship_checklist_p0042](https://cmscholarship.goa.gov.in/flogin.aspx#nestedHeading13_new) · too_short
+- [src_r3_goa_scholarship_checklist_p0043](https://cmscholarship.goa.gov.in/flogin.aspx#nestedHeading16_new) · too_short
 - [src_vb_g_ram_g_p0001](https://www.pib.gov.in/FaqDetails.aspx?ModuleId=4&NoteId=158511&lang=1&reg=48) · too_short
 - [src_pmkvy_p0001](https://www.msde.gov.in/static/uploads/2025/09/20d9aac4ce972a765e83f28682536ee0.pdf#page=1) · too_short
 - [src_pmkvy_p0002](https://www.msde.gov.in/static/uploads/2025/09/20d9aac4ce972a765e83f28682536ee0.pdf#page=2) · low_letter_density, too_many_long_tokens
@@ -2545,6 +2595,9 @@ Repaired OCR figures remain visible in the page transcription and are omitted fr
 - [src_r2c_ram_dec2026_fact_hi_p0001](https://www.pib.gov.in/FactsheetDetails.aspx?ModuleId=16&NoteId=151137&id=151137&lang=2&reg=48) · too_short, low_script_token_share
 - [src_r2c_ram_delivery_rights_hi_p0001](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2327846&lang=2&reg=48#Titleh2) · too_short
 - [src_r2d_ram_hindi_rules_release_p0001](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259720&lang=2&reg=3#Titleh2) · too_short
+- [src_r3_ram_worker_faq_public_p0001](https://www.pib.gov.in/FaqDetails.aspx?ModuleId=4&NoteId=158511&lang=2&reg=48) · too_short, low_script_token_share
+- [src_r3_ram_job_card_background_hi_p0001](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=158526&lang=2&reg=3) · too_short, low_script_token_share
+- [src_r3_ram_job_card_background_hi_p0002](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=158526&lang=2&reg=3) · too_short
 - [src_pm_vishwakarma_p0001](https://www.dcmsme.gov.in/PMV-Ebook/PMV.pdf#page=1) · too_short
 - [src_pm_vishwakarma_p0004](https://www.dcmsme.gov.in/PMV-Ebook/PMV.pdf#page=4) · low_letter_density, low_script_token_share
 - [src_mudra_p0002](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2240159&lang=2&reg=48#Subtitleh3) · too_short
@@ -2643,6 +2696,7 @@ Repaired OCR figures remain visible in the page transcription and are omitted fr
 - [src_nalsa_womens_assistance_p0001](https://nalsa.gov.in/womens-assistance/) · too_short
 - [src_nalsa_womens_assistance_p0002](https://nalsa.gov.in/womens-assistance/) · too_short
 - [src_r2c_nalsa_guide_hi_p0002](https://cdnbbsr.s3waas.gov.in/s3ec0487f7ee4fdb57bdfd52179947211b/uploads/2024/09/2024092466.pdf#page=2) · low_letter_density, low_script_token_share
+- [src_r3_nalsa_victim_docs_daman_hi_p0006](https://damananddiu.nalsa.gov.in/hi/scheme/%E0%A4%AE%E0%A5%81%E0%A4%86%E0%A4%B5%E0%A4%9C%E0%A4%BC%E0%A4%BE-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE/) · too_short
 - [src_tn_student_bus_pass_p0001](https://mtcbus.tn.gov.in/Home/students/14) · too_short
 - [src_tn_student_bus_pass_p0004](https://mtcbus.tn.gov.in/Home/students/14) · too_short
 - [src_tn_student_bus_pass_p0006](https://mtcbus.tn.gov.in/Home/students/14) · too_short
