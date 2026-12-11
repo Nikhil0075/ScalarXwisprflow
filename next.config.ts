@@ -11,7 +11,9 @@ const nextConfig: NextConfig = {
   serverExternalPackages: ["ws", "@vercel/functions"],
   // The agent reads the corpus (and, with Vertex RAG, the source list) from disk at runtime; ship only these files.
   outputFileTracingIncludes: {
-    "/api/agent": ["./knowledge/processed/chunks.jsonl", "./knowledge/glossary/terms.jsonl", "./knowledge/sources.jsonl"],
+    "/api/agent": ["./knowledge/processed/chunks.jsonl", "./knowledge/glossary/terms.jsonl", "./knowledge/sources.jsonl", "./public/data/open-schemes.json"],
+    // No-AI answers on scholarship and child-scheme screens search the same passages.
+    "/api/search": ["./knowledge/processed/chunks.jsonl", "./knowledge/glossary/terms.jsonl", "./knowledge/sources.jsonl"],
   },
 };
 
