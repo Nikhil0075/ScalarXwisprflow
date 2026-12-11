@@ -1,0 +1,196 @@
+{
+  "pmay_u": {
+    "eligibility": [
+      {
+        "text_en": "Urban EWS, LIG and MIG applicants must not own a pucca house.",
+        "evidence": [
+          "src_r2_pmayu_faq",
+          5,
+          "Families belonging to EWS/LIG/MIG segments, living in urban areas, should not own a pucca house"
+        ]
+      },
+      {
+        "text_en": "One condition is that the applicant family has no pucca home anywhere in India.",
+        "evidence": [
+          "src_r2c_pmay_u_public_elig_hi",
+          3,
+          "ऐसे परिवार (पति, पत्नी, अविवाहित पुत्र/पुत्रियां) जिनके पास भारत में कहीं भी पक्का मकान नहीं है"
+        ]
+      },
+      {
+        "text_en": "The operational guidelines exclude beneficiaries who received a home under a central, state, union territory, or local government housing scheme in the past 20 years.",
+        "evidence": [
+          "src_r2c_pmay_u_hindi",
+          17,
+          "वैसे लाभार्थी जिन्हें शहरी या ग्रामीण क्षेत्रों में पिछले 20 वर्षों में केन्द्र सरकार, राज्य/संघ राज्य क्षेत्र सरकार और स्थानीय स्वशासन की किसी भी आवास योजना के तहत आवास आवंटित किया गया है, वे पीएमएवाई-यू 2.0 के तहत लाभ प्राप्त करने के पात्र नहीं होंगे।"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "doc_id": "aadhaar",
+        "evidence": [
+          "src_r2_pmayu_faq",
+          5,
+          "submit copy of their Adhar Card, bank account details, undertaking for meeting eligibility criteria as per prescribed format, land ownership documents in case of BLC"
+        ]
+      },
+      {
+        "doc_id": "ag_bank_account_details",
+        "evidence": [
+          "src_r2_pmayu_faq",
+          5,
+          "submit copy of their Adhar Card, bank account details, undertaking for meeting eligibility criteria as per prescribed format, land ownership documents in case of BLC"
+        ]
+      },
+      {
+        "doc_id": "land_ownership_document",
+        "evidence": [
+          "src_r2_pmayu_faq",
+          5,
+          "submit copy of their Adhar Card, bank account details, undertaking for meeting eligibility criteria as per prescribed format, land ownership documents in case of BLC"
+        ]
+      },
+      {
+        "doc_id": "housing_undertaking",
+        "evidence": [
+          "src_r2c_pmay_u_hindi",
+          17,
+          "सत्यापन करते समय लाभार्थी द्वारा एक वचन-पत्र भी दिया जाएगा"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Apply online through the PMAY Urban portal or through your urban local body.",
+        "पीएमएवाई शहरी पोर्टल पर ऑनलाइन या अपने शहरी स्थानीय निकाय के माध्यम से आवेदन करें।",
+        "ପିଏମ୍‌ଏୱାଇ ସହରୀ ପୋର୍ଟାଲରେ ଅନଲାଇନ୍ କିମ୍ବା ନିଜ ସହରାଞ୍ଚଳ ସ୍ଥାନୀୟ ସଂସ୍ଥା ମାଧ୍ୟମରେ ଆବେଦନ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r2c_pmay_u_public_elig_hi",
+        3,
+        "आवेदन pmay-urban.gov.in पर ऑनलाइन या स्थानीय यूएलबी के माध्यम से किए जा सकते हैं"
+      ]
+    },
+    "portal": {
+      "value": "https://pmaymis.gov.in/PMAYMIS2_2024/",
+      "evidence": [
+        "src_r2_pmayu_faq",
+        5,
+        "apply online and track their application status"
+      ]
+    },
+    "department": {
+      "value": "Ministry of Housing and Urban Affairs",
+      "evidence": [
+        "src_r2_pmayu_faq",
+        5,
+        "Ministry of Housing and Urban Affairs"
+      ]
+    }
+  },
+  "pmay_g": {
+    "documents": [
+      {
+        "doc_id": "aadhaar",
+        "evidence": [
+          "src_r2_pmayg_awaa_sop",
+          6,
+          "Any citizen with a valid Aadhaar number can login into AwaasPlus"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "In Madhya Pradesh, contact your Gram Panchayat or Janpad Panchayat.",
+        "मध्य प्रदेश में ग्राम पंचायत या जनपद पंचायत से संपर्क करें।",
+        "ମଧ୍ୟପ୍ରଦେଶରେ ଗ୍ରାମ ପଞ୍ଚାୟତ କିମ୍ବା ଜନପଦ ପଞ୍ଚାୟତ ସହ ଯୋଗାଯୋଗ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r2_pmayg_mp",
+        1,
+        "आवेदन/संपर्क/पंजीयन/प्रशिक्षण कहाँ करें | ग्राम पंचायत/जनपद पंचायत"
+      ]
+    },
+    "portal": {
+      "value": "https://pmayg.nic.in/",
+      "evidence": [
+        "src_r2_pmayg_mp",
+        1,
+        "ऑनलाइन आवेदन हेतु लिंक | https://pmayg.nic.in"
+      ]
+    },
+    "department": {
+      "value": "Ministry of Rural Development, Department of Rural Development",
+      "evidence": [
+        "src_pmay_g",
+        23,
+        "Department of Rural Development"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "Madhya Pradesh’s official service information requires inclusion on the applicable housing eligibility list and a Gram Sabha–verified waiting list.",
+        "evidence": [
+          "src_r2_pmayg_mp",
+          1,
+          "आवासप्‍लस की पात्रता सूची में नाम दर्ज हो तथा ग्राम सभा द्वारा सत्याेपित सूची की वरीयता क्रम मे नाम हो"
+        ]
+      },
+      {
+        "text_en": "Uttarakhand’s PMAY-G service describes support for rural families without a home or living in a kutcha or dilapidated house.",
+        "evidence": [
+          "src_r2c_uk_pmayg_hi",
+          3,
+          "आवासहीन ग्रामीण परिवार तथा कच्चे या जीर्ण-शीर्ण घरों में रहने वाले परिवार।"
+        ]
+      }
+    ]
+  },
+  "jh_abua_awas": {
+    "where_to_apply": {
+      "value": [
+        "Contact your Panchayat Mukhiya or block office.",
+        "अपने पंचायत मुखिया या प्रखंड कार्यालय से संपर्क करें।",
+        "ନିଜ ପଞ୍ଚାୟତର ମୁଖିଆ କିମ୍ବା ବ୍ଲକ୍ କାର୍ଯ୍ୟାଳୟ ସହ ଯୋଗାଯୋଗ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_jh_abua_awas",
+        4,
+        "To avail the benefits of the scheme, contact the Mukhiya of the Panchayat or the block office"
+      ]
+    }
+  },
+  "pm_janman_housing": {
+    "eligibility": [
+      {
+        "text_en": "The mission covers households and habitations of Particularly Vulnerable Tribal Groups.",
+        "evidence": [
+          "src_r2d_pm_janman_official_guide",
+          9,
+          "The mission's primary scope is to comprehensively enhance the living conditions of PVTG (Particularly Vulnerable Tribal Group) households and habitations"
+        ]
+      }
+    ],
+    "benefit_summary": {
+      "value": [
+        "PM-JANMAN aims to provide secure and habitable housing for Particularly Vulnerable Tribal Group households.",
+        "पीएम-जनमन का उद्देश्य विशेष रूप से कमजोर जनजातीय समूहों के परिवारों को सुरक्षित और रहने योग्य आवास उपलब्ध कराना है।",
+        "ପିଏମ୍-ଜନମନ୍‌ର ଲକ୍ଷ୍ୟ ବିଶେଷ ଭାବେ ଦୁର୍ବଳ ଜନଜାତି ଗୋଷ୍ଠୀର ପରିବାରଙ୍କୁ ନିରାପଦ ଓ ରହିବାଯୋଗ୍ୟ ଘର ଯୋଗାଇବା।"
+      ],
+      "evidence": [
+        "src_r2d_pm_janman_official_guide",
+        9,
+        "Ensuring that every PVTG household has access to secure and habitable housing"
+      ]
+    },
+    "department": {
+      "value": "Ministry of Tribal Affairs",
+      "evidence": [
+        "src_r2d_pm_janman_official_guide",
+        8,
+        "Ministry of Tribal Affairs will be the nodal Ministry"
+      ]
+    }
+  }
+}

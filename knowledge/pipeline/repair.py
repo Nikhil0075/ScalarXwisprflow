@@ -123,7 +123,7 @@ def corrected_text(page, target, record, body, ocr, tessdata, scripts, temp):
         candidate = logical_matra(raw) if target == "hi" else raw
         if candidate_ok(candidate, target, method):
             return method, candidate, False
-    if shutil.which("pdftotext"):
+    if temp is not None and shutil.which("pdftotext"):
         if not temp.exists():
             temp.write_bytes(body)
         for method, text in pdf_poppler(temp, record["page"]):
@@ -159,7 +159,7 @@ def corrected_text(page, target, record, body, ocr, tessdata, scripts, temp):
     return None
 
 
-def repair_pages(seed, meta, body, pages, fmt):
+def repair_pages(seed, meta, body, pages, fmt, *, cache=True, allow_repair=True):
     tessdata = os.environ.get("TESSDATA_PREFIX", str(RAW / "tooling" / "tessdata"))
     scripts = {"hi": "hin+eng", "or": "ori+eng"}
     if (Path(tessdata) / "script" / "Oriya.traineddata").is_file():
@@ -176,7 +176,7 @@ def repair_pages(seed, meta, body, pages, fmt):
         record.setdefault("extraction_method", original_method)
         score, failed = measure_page(base, lang, record["ocr"], record["extraction_method"])
         record.update(garble_before=score, garble_score=score, extraction_lang=lang)
-        if fmt.startswith("pdf") and lang in {"hi", "or"} and failed != ("too_short",) and score:
+        if allow_repair and fmt.startswith("pdf") and lang in {"hi", "or"} and failed != ("too_short",) and score:
             candidates.append((record, lang))
         elif score:
             record["unusable_reason"] = ", ".join(failed)
@@ -188,7 +188,7 @@ def repair_pages(seed, meta, body, pages, fmt):
     for record, lang in candidates:
         model_tag = "-oriya" if "script/Oriya" in scripts[lang] else ""
         key = cache_folder / f"{record['page']}-{lang}{model_tag}-r1.json"
-        cached = read_json(key)
+        cached = read_json(key) if cache else None
         if cached:
             record.update(cached)
         else:
@@ -198,7 +198,7 @@ def repair_pages(seed, meta, body, pages, fmt):
 
     with ExitStack() as stack:
         doc = stack.enter_context(pymupdf.open(stream=body, filetype="pdf"))
-        temp = Path(stack.enter_context(tempfile.TemporaryDirectory(dir=BUILD))) / "original.pdf"
+        temp = Path(stack.enter_context(tempfile.TemporaryDirectory(dir=BUILD))) / "original.pdf" if cache else None
         workers = make_ocr(stack, tessdata, scripts)
         for record, lang, key in pending:
             try:
@@ -213,6 +213,7 @@ def repair_pages(seed, meta, body, pages, fmt):
                 }
             else:
                 metadata = {"unusable_reason": "No source extraction passed the Indic quality gate"}
-            json_file(key, metadata)
+            if cache:
+                json_file(key, metadata)
             record.update(metadata)
     return pages

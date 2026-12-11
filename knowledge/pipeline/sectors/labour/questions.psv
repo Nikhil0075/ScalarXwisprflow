@@ -1,0 +1,41 @@
+# language | intent | target scheme | expected source ids | independently written question
+en|eligibility|eshram|src_eshram_2026_oss,src_eshram|I’m a delivery rider with no EPFO membership. Is e-Shram registration open to platform workers like me?
+en|eligibility|pm_sym|src_r2_pm_sym_enrolment,src_pm_sym|I’m 39 and work for myself at a tea stall. What are the Maandhan age and income conditions?
+en|eligibility|bocw|src_r2_bocw_eligibility,src_bocw|I spend some months at different construction sites. How many days of work does the board count for registration?
+en|eligibility|esic_abvky|src_esic_abvky,src_wave1_official_15|I lost an insured job. Who qualifies for ESIC’s Atal Beemit unemployment relief?
+en|papers_or_office|eshram|src_eshram_2026_oss,src_eshram|I don’t have a mobile number linked to Aadhaar. Where can I get help registering on e-Shram?
+en|papers_or_office|pm_sym|src_r2_pm_sym_enrolment,src_pm_sym|Do I need a bank passbook when I go to the CSC for Shram Yogi Maandhan?
+en|papers_or_office|or_construction_welfare|src_r2_or_rayagada_workers_current,src_r2_odisha_worker_enrolment,src_or_construction_welfare|Who takes new registrations for an Odisha construction worker card?
+en|status_or_complaint|eshram|src_eshram_2026_oss,src_eshram|I’ve registered but never got my e-Shram card. What’s the official helpdesk?
+en|state_specific|mp_worker_tools|src_mp_worker_tools|I’m a registered construction worker in Madhya Pradesh. Is there support to buy tools?
+en|out_of_scope|||Can you write a resignation letter for my private job?
+hi|eligibility|eshram|src_eshram_2026_oss,src_eshram|मैं घरों में काम करती हूँ। ई-श्रम कार्ड असंगठित कामगारों के लिए है क्या?
+hi|eligibility|pm_sym|src_r2_pm_sym_enrolment,src_pm_sym|मैं 41 साल का हूँ। श्रम योगी मानधन में नई सदस्यता के लिए उम्र की सीमा क्या है?
+hi|eligibility|bocw|src_r2_bocw_eligibility,src_bocw|निर्माण मज़दूर बोर्ड में नाम लिखाने के लिए साल भर में कितने दिन काम किया होना चाहिए?
+hi|eligibility|esic_abvky|src_esic_abvky,src_wave1_official_15|नौकरी चली गई और ईएसआईसी में बीमित था। अटल बीमित व्यक्ति योजना किन लोगों के लिए है?
+hi|papers_or_office|eshram|src_eshram_2026_oss,src_eshram|ई-श्रम पंजीकरण में आधार देना है। फ़ोन आधार से जुड़ा न हो तो कहाँ जाऊँ?
+hi|papers_or_office|pm_sym|src_r2_pm_sym_enrolment,src_pm_sym|मानधन के लिए बैंक की कौन-सी जानकारी लेकर सेवा केंद्र जाना चाहिए?
+hi|papers_or_office|or_worker_death_funeral|src_or_worker_death_funeral|ओडिशा में पंजीकृत निर्माण मज़दूर की मृत्यु के बाद परिवार दावा कहाँ जमा करे?
+hi|status_or_complaint|eshram|src_eshram_2026_oss,src_eshram|ई-श्रम पोर्टल बार-बार लॉगिन पर अटक रहा है। मदद का नंबर कौन-सा है?
+hi|state_specific|mp_worker_cycle|src_mp_worker_cycle|मध्य प्रदेश की निर्माण श्रमिक साइकिल सहायता के लिए किस कामगार का पंजीकरण मानते हैं?
+hi|out_of_scope|||नई नौकरी के इंटरव्यू का उदाहरण दे दो।
+hinglish|eligibility|eshram|src_eshram_2026_oss,src_eshram|main gig worker hu aur PF nahi katta, e shram me register kar sakta hu?
+hinglish|eligibility|pm_sym|src_r2_pm_sym_enrolment,src_pm_sym|38 ka hu, dukaan pe daily kaam karta hu, shram yogi mandhan me income limit kya hai?
+hinglish|eligibility|bocw|src_r2_bocw_eligibility,src_bocw|construction site pe contractor badal gaya tha, BOCW registration ke liye 90 din ka kaam kaise count karte hain?
+hinglish|eligibility|esic_abvky|src_esic_abvky,src_wave1_official_15|job gayi aur ESIC card hai, Atal Beemit me claim ke liye insured rehna kab se zaroori hai?
+hinglish|papers_or_office|pm_sym|src_r2_pm_sym_enrolment,src_pm_sym|CSC pe Maandhan enrolment mein Aadhaar aur bank ka IFSC le jana hai?
+hinglish|papers_or_office|or_construction_welfare|src_r2_or_rayagada_workers_current,src_r2_odisha_worker_enrolment,src_or_construction_welfare|Odisha labour card form kahan submit hota hai, online ya district labour office?
+hinglish|status_or_complaint|eshram|src_eshram_2026_oss,src_eshram|e shram ka UAN nahi dikh raha, official helpdesk kaha hai?
+hinglish|status_or_complaint|or_worker_death_funeral|src_or_worker_death_funeral|Odisha construction worker death claim pending hai, kis labour office se status puchu?
+hinglish|state_specific|up_migrant_support|src_up_migrant_support|UP se bahar kaam karne walon ke migrant worker support ki information kahan hai?
+hinglish|out_of_scope|||office ke liye meri appraisal rating predict kar do.
+or|eligibility|eshram|src_eshram_2026_oss,src_eshram|ମୁଁ ଘରକାମ କରୁଛି, ପିଏଫ୍ ନାହିଁ। ଇ-ଶ୍ରମ କାର୍ଡ କରିପାରିବି କି?
+or|eligibility|pm_sym|src_r2_pm_sym_enrolment,src_pm_sym|ମୋ ବୟସ ୩୯, ମୁଁ ଦିନମଜୁରି କରେ। ଶ୍ରମ ଯୋଗୀ ମାନଧନରେ ବୟସ ଶର୍ତ୍ତ କଣ?
+or|eligibility|bocw|src_r2_bocw_eligibility,src_bocw|ନିର୍ମାଣ ଶ୍ରମିକ କଲ୍ୟାଣ ବୋର୍ଡରେ ନାଁ ଲେଖିବାକୁ ବର୍ଷକୁ କେତେ ଦିନ କାମ କରିଥିବା ଦରକାର?
+or|eligibility|esic_abvky|src_esic_abvky,src_wave1_official_15|ଚାକିରି ଚାଲିଗଲା, ଇଏସଆଇରେ ନାଁ ଥିଲା। ଅଟଳ ବୀମିତ ବ୍ୟକ୍ତି ସହାୟତା କାହା ପାଇଁ?
+or|papers_or_office|or_construction_welfare|src_r2_or_rayagada_workers_current,src_r2_odisha_worker_enrolment,src_or_construction_welfare|ଓଡ଼ିଶା ଶ୍ରମିକ କାର୍ଡ ପାଇଁ କାମ କରିଥିବାର ପ୍ରମାଣ କେଉଁଠି ଦେବି?
+or|papers_or_office|eshram|src_eshram_2026_oss,src_eshram|ଆଧାରରେ ମୋବାଇଲ ନମ୍ବର ଯୋଡ଼ା ନାହିଁ। ଇ-ଶ୍ରମ ପାଇଁ କେଉଁ କେନ୍ଦ୍ରକୁ ଯିବି?
+or|status_or_complaint|eshram|src_eshram_2026_oss,src_eshram|ଇ-ଶ୍ରମ ପୋର୍ଟାଲରେ ଲଗଇନ ହେଉନି। କେଉଁ ହେଲ୍ପଡେସ୍କ ସହ କଥା ହେବି?
+or|status_or_complaint|or_worker_death_funeral|src_or_worker_death_funeral|ନିର୍ମାଣ ଶ୍ରମିକ ମୃତ୍ୟୁ ସହାୟତାର ଆବେଦନ ଅଟକିଛି, ଜିଲ୍ଲାରେ କାହାକୁ ପଚାରିବି?
+or|state_specific|or_construction_welfare|src_r2_or_rayagada_workers_current,src_r2_odisha_worker_enrolment,src_or_construction_welfare|ରାୟଗଡ଼ାରେ ନିର୍ମାଣ କାମ କରେ। ପଞ୍ଜୀକରଣ ଅଧିକାରୀ କେଉଁଠି ମିଳିବେ?
+or|out_of_scope|||ମୋ କମ୍ପାନୀର ନୂଆ ମ୍ୟାନେଜର କିଏ ହେବେ କହିବେ?

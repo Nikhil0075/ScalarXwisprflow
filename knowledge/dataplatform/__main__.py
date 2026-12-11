@@ -66,7 +66,8 @@ def run(args) -> int:
             previous = silver.previous_versions()
 
             stage = "extract"
-            counts[stage] = build(args.mode, args.tiers, args.sectors)
+            # --skip-extract: load the processed files already in the repo (reviewed and tested) as they are.
+            counts[stage] = {"skipped": True} if args.skip_extract else build(args.mode, args.tiers, args.sectors)
             _log(stage, counts[stage])
             sources = silver._read_jsonl("sources.jsonl")
 
@@ -157,6 +158,8 @@ def main() -> int:
     r.add_argument("--tiers", default="all", help="Priority tiers to re-check, e.g. P0 or P0,P1 (default all)")
     r.add_argument("--sectors", default="all", help="Sectors to re-check, e.g. agriculture (default all)")
     r.add_argument("--trigger", default="manual")
+    r.add_argument("--skip-extract", action="store_true",
+                   help="Load the committed processed files as they are (no re-extraction from the cache)")
     r.add_argument("--skip-publish", action="store_true", help="Do not update the Vertex AI RAG stores")
     r.add_argument("--skip-catalog", action="store_true", help="Do not sync Knowledge Catalog")
     r.add_argument("--local-workspace", action="store_true",

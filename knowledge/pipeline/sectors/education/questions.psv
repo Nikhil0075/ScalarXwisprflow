@@ -1,0 +1,41 @@
+# language | intent | target scheme | expected source ids | independently written question
+en|eligibility|nmms|src_r2_nmms_eligibility,src_r2_hi_nmmss_verify,src_nmmss_pib_extension|My son is in Class 8 at a government-aided school. Does he sit the NMMS test this year or next?
+en|eligibility|pm_yasasvi|src_yasasvi_pib,src_r2_nsp_current|Can an OBC student get PM YASASVI at school or is it only for college?
+en|eligibility|sc_pre_matric|src_sc_school_scholarships_pib|My daughter is in Class 9 and we have an SC certificate. What income rule applies to the pre-matric scholarship?
+en|eligibility|pm_usp_csss|src_r2_pm_usp_details,src_pm_usp_pib,src_r2_nsp_current|I finished Class 12 and started a regular degree. How do the Central Sector Scholarship merit rules work?
+en|papers_or_office|nsp|src_nsp,src_nsp_scholarships_current_135e2ee9f4,src_nsp_scholarships_current_26465be093|The National Scholarship Portal asks for OTR. What do I need before I can fill in the scholarship application?
+en|papers_or_office|or_state_scholarships|src_or_higher_ed_guidelines,src_or_higher_ed_guidelines_a423266488|Is there a single Odisha government portal for state scholarship applications?
+en|papers_or_office|pm_poshan|src_poshan_school_reply|My child is in Bal Vatika at a government school. Who do I ask about the PM POSHAN meal?
+en|status_or_complaint|nmms|src_r2_nmms_eligibility,src_r2_hi_nmmss_verify,src_nmmss_pib_extension|The NMMS application says pending verification. Who is supposed to verify it?
+en|state_specific|jh_guruji_credit_card|src_jh_guruji_credit_card,src_jh_guruji_press|In Jharkhand, what does the Guruji Student Credit Card cover for someone starting higher education?
+en|out_of_scope|||Can you sit tomorrow’s maths test for me?
+hi|eligibility|nmms|src_r2_nmms_eligibility,src_r2_hi_nmmss_verify,src_nmmss_pib_extension|आठवीं में सरकारी स्कूल में पढ़ता हूँ। एनएमएमएस की परीक्षा के लिए कौन पात्र है?
+hi|eligibility|sc_post_matric|src_sc_school_scholarships_pib|मैं एससी हूँ और बारहवीं के बाद डिप्लोमा कर रहा हूँ। पोस्ट मैट्रिक छात्रवृत्ति में यह कोर्स आता है?
+hi|eligibility|pm_yasasvi|src_yasasvi_pib,src_r2_nsp_current|मैं डीएनटी समुदाय से हूँ। पीएम यशस्वी में स्कूल के बच्चों को भी छात्रवृत्ति मिलती है?
+hi|eligibility|pm_poshan|src_poshan_school_reply|बच्ची बालवाटिका में है। पीएम पोषण वाला गरम खाना उसके लिए भी है?
+hi|papers_or_office|nsp|src_nsp,src_nsp_scholarships_current_135e2ee9f4,src_nsp_scholarships_current_26465be093|राष्ट्रीय छात्रवृत्ति पोर्टल पर पहला फ़ॉर्म भरने से पहले ओटीआर बनवाना ज़रूरी है?
+hi|papers_or_office|pm_usp_csss|src_r2_pm_usp_details,src_pm_usp_pib,src_r2_nsp_current|कॉलेज की केंद्रीय छात्रवृत्ति के आवेदन की जगह और पोर्टल कौन-सा है?
+hi|papers_or_office|sc_pre_matric|src_sc_school_scholarships_pib|एससी प्री मैट्रिक में परिवार की आमदनी का प्रमाण कहाँ देना है?
+hi|status_or_complaint|nmms|src_r2_nmms_eligibility,src_r2_hi_nmmss_verify,src_nmmss_pib_extension|एनएमएमएस का आवेदन जमा हो गया लेकिन स्कूल सत्यापन बाकी है। किस नोडल अधिकारी से पूछूँ?
+hi|state_specific|or_laptop_dbt|src_odisha_laptop_2025_call|ओडिशा में बारहवीं पास छात्रों की लैपटॉप सहायता की सरकारी सूचना कहाँ मिलेगी?
+hi|out_of_scope|||अगले हफ़्ते वाले पेपर के सवाल निकालकर दो।
+hinglish|eligibility|nmms|src_r2_nmms_eligibility,src_r2_hi_nmmss_verify,src_nmmss_pib_extension|class 8 ka govt student hu, NMMS exam ke liye family income bhi count hoti hai?
+hinglish|eligibility|pm_yasasvi|src_yasasvi_pib,src_r2_nsp_current|EBC school student ke liye Yasaswi scholarship me kaunsa component hai?
+hinglish|eligibility|sc_post_matric|src_sc_school_scholarships_pib|SC post matric scholarship me 11th wale bhi eligible hote hain?
+hinglish|eligibility|pm_usp_csss|src_r2_pm_usp_details,src_pm_usp_pib,src_r2_nsp_current|12th ke baad regular college join kiya, PM USP ke marks wala criterion kya hai?
+hinglish|papers_or_office|nsp|src_nsp,src_nsp_scholarships_current_135e2ee9f4,src_nsp_scholarships_current_26465be093|NSP scholarship form kholne se pehle OTR number kahan banana hai?
+hinglish|papers_or_office|or_state_scholarships|src_or_higher_ed_guidelines,src_or_higher_ed_guidelines_a423266488|Odisha state scholarship ka asli application link bhejo, college wale portal nahi bata rahe.
+hinglish|status_or_complaint|nmms|src_r2_nmms_eligibility,src_r2_hi_nmmss_verify,src_nmmss_pib_extension|nmms renewal submit kar diya, verification school ne ki ya district ne kahan dikhega?
+hinglish|status_or_complaint|pm_poshan|src_poshan_school_reply|school mein middle day meal nahi diya ja raha, PM POSHAN mein zimmedari kiski hai?
+hinglish|state_specific|jh_guruji_credit_card|src_jh_guruji_credit_card,src_jh_guruji_press|Jharkhand Guruji credit card me higher studies ke liye kaun apply kar sakta hai?
+hinglish|out_of_scope|||school ka app password tod ke marks dikha doge?
+or|eligibility|nmms|src_r2_nmms_eligibility,src_r2_hi_nmmss_verify,src_nmmss_pib_extension|ସରକାରୀ ସ୍କୁଲରେ ଅଷ୍ଟମ ଶ୍ରେଣୀରେ ପଢ଼ୁଛି। ଏନଏମଏମଏସ ପରୀକ୍ଷା ଦେଇପାରିବି କି?
+or|eligibility|sc_pre_matric|src_sc_school_scholarships_pib|ନବମ ଶ୍ରେଣୀର ଏସସି ଛାତ୍ର ପାଇଁ ପ୍ରାକ୍ ମାଟ୍ରିକ ବୃତ୍ତିର ଆୟ ସୀମା କେତେ?
+or|eligibility|pm_yasasvi|src_yasasvi_pib,src_r2_nsp_current|ଓବିସି ପିଲା ପାଇଁ ପିଏମ୍ ଯଶସ୍ୱୀ ବୃତ୍ତି ସ୍କୁଲରୁ ମିଳେ କି?
+or|eligibility|pm_poshan|src_poshan_school_reply|ବାଲବାଟିକା ପିଲାଙ୍କୁ ମଧ୍ୟ ପିଏମ ପୋଷଣରେ ଗରମ ଭୋଜନ ଦିଅନ୍ତି କି?
+or|papers_or_office|nsp|src_nsp,src_nsp_scholarships_current_135e2ee9f4,src_nsp_scholarships_current_26465be093|ଏନଏସପିରେ ବୃତ୍ତି ପାଇଁ ଆବେଦନ କରିବା ଆଗରୁ ଓଟିଆର କେଉଁଠି କରିବି?
+or|papers_or_office|sc_post_matric|src_sc_school_scholarships_pib|ମାଟ୍ରିକ ପରେ ଏସସି ବୃତ୍ତିର ଫର୍ମ ପାଇଁ ସରକାରୀ ପୋର୍ଟାଲ କେଉଁଟା?
+or|status_or_complaint|nmms|src_r2_nmms_eligibility,src_r2_hi_nmmss_verify,src_nmmss_pib_extension|ମୋର ଏନଏମଏମଏସ ଆବେଦନ ଯାଞ୍ଚ ହୋଇନି, ସ୍କୁଲ କି ଜିଲ୍ଲାରେ କାହାକୁ ପଚାରିବି?
+or|status_or_complaint|pm_poshan|src_poshan_school_reply|ସ୍କୁଲରେ ମଧ୍ୟାହ୍ନ ଭୋଜନ ମିଳୁନି। ପିଏମ୍ ପୋଷଣରେ ତା ଦାୟିତ୍ୱ କାହାର?
+or|state_specific|or_laptop_dbt|src_odisha_laptop_2025_call|ଓଡ଼ିଶାରେ ଯୁକ୍ତ ଦୁଇ ପାସ୍ କରିଛି। ଲାପଟପ୍ ସହାୟତାର ସରକାରୀ ବିଜ୍ଞପ୍ତି କେଉଁଠି ଦେଖିବି?
+or|out_of_scope|||ମୋ ଗଣିତ ହୋମୱର୍କର ସବୁ ଉତ୍ତର ଲେଖିଦେବେ କି?

@@ -2,7 +2,9 @@ from collections import defaultdict
 from pathlib import Path
 import re
 
-from .common import INPUT, cite, load_yaml, sha
+from .common import cite, load_yaml, sha
+from .retrieval_names import add_term_variants, variants
+from .sector import input_path, sector_data
 
 NUMBERS_OR = (
     "ଶୂନ ଏକ ଦୁଇ ତିନି ଚାରି ପାଞ୍ଚ ଛଅ ସାତ ଆଠ ନଅ ଦଶ ଏଗାର ବାର ତେର ଚଉଦ ପନ୍ଦର ଷୋଳ ସତର ଅଠର ଊଣେଇଶ "
@@ -51,7 +53,7 @@ def cards(sources, pages, disabilities):
     by_source = defaultdict(list)
     for page in pages:
         by_source[page["source_id"]].append(page)
-    files = sorted(INPUT.glob("terms*.tsv"))
+    files = [input_path("disability", "pinned_terms.tsv")]
     for file in files:
         for line in file.read_text(encoding="utf-8").splitlines():
             if not line or line.startswith("#"):
@@ -71,7 +73,7 @@ def cards(sources, pages, disabilities):
     seen_labels = {record["en"]["canonical"].casefold() for record in output.values()}
     searchable = {page["page_id"]: page["evidence"].casefold() for page in pages}
     category = None
-    for line in (INPUT / "concepts.psv").read_text(encoding="utf8").splitlines():
+    for line in input_path("disability", "terms.psv").read_text(encoding="utf8").splitlines():
         if not line or line.startswith("#"):
             continue
         if line.startswith("@"):
@@ -108,7 +110,7 @@ def cards(sources, pages, disabilities):
             (disability["id"], "disability", "legal_rights", disability["name"], disability["hi"], disability["hinglish"], disability["or"], ""),
             source, page,
         )
-    for scheme, spec in load_yaml("scheme_data.yaml")["schemes"].items():
+    for scheme, spec in sector_data("disability", "catalog.yaml")["schemes"].items():
         if scheme in output:
             continue
         source = next((sources[s] for s in spec.get("sources", []) if s in sources), None)
@@ -146,3 +148,51 @@ def taxonomy(sources, pages):
                 "machine_translated": {"hi": True, "or": True}, "reviewed": False,
             })
     return result
+
+def sector_cards(domain, sources, pages):
+    groups = {}
+    for page in pages:
+        source = sources[page["source_id"]]
+        if source["domain"] != domain or page.get("unusable_reason"):
+            continue
+        for category in source["categories"]:
+            groups.setdefault(category, []).append((page, source, page["evidence"].casefold()))
+        groups.setdefault("any", []).append((page, source, page["evidence"].casefold()))
+    result = {}
+    prefix = "ag" if domain == "agriculture" else domain
+    for list_path in (input_path(domain, "terms.psv"),):
+        category = "general"
+        for line in list_path.read_text(encoding="utf8").splitlines():
+            if not line or line.startswith("#"):
+                continue
+            if line.startswith("@"):
+                category = line[1:]
+                continue
+            en, hi, spoken, or_, *detail = line.split("|")
+            kind = detail[0] if detail else "concept"
+            identifier = re.sub(r"[^a-z0-9]+", "_", en.lower()).strip("_")
+            if identifier in result:
+                continue
+            phrase = r"[-\s]+".join(map(re.escape, en.replace("-", " ").split()))
+            expression = re.compile(r"(?<!\w)" + phrase + r"(?:s|es)?(?!\w)", re.I)
+            first = en.lower().split()[0].split("-")[0]
+            pool = groups.get(category, []) + groups.get("any", [])
+            for page, source, body in pool:
+                if first in body and expression.search(body):
+                    aliases = detail[1] if len(detail) > 1 else ""
+                    row = term_record((prefix + "_" + identifier, kind, category, en, hi, spoken, or_, aliases), source, page)
+                    row["domain"] = domain
+                    result[identifier] = row
+                    break
+    for key, spec in sector_data(domain, "catalog.yaml")["schemes"].items():
+        source = next((sources[s] for s in spec.get("sources", []) if s in sources), None)
+        if source and key not in result:
+            en, hi, or_ = spec["name"]
+            spoken = variants().get(key, {}).get("hinglish", [])
+            row = term_record((prefix + "_" + key, "scheme", source["categories"][0], en, hi,
+                               spec.get("spoken", spoken[0] if spoken else en), or_, spec.get("aliases", "")), source)
+            row["domain"] = domain
+            result[key] = row
+        if key in result:
+            add_term_variants(result[key], key)
+    return list(result.values())

@@ -9,10 +9,74 @@ Scores measure whether a cited source appears in the top five. They do not measu
 | agriculture | hi | — | 12/32 |
 | agriculture | hinglish | — | 17/32 |
 | agriculture | or | — | 14/32 |
+| banking_insurance | en | — | 9/9 |
+| banking_insurance | hi | — | 8/9 |
+| banking_insurance | hinglish | — | 9/9 |
+| banking_insurance | or | — | 9/9 |
+| business | en | — | 9/9 |
+| business | hi | — | 8/9 |
+| business | hinglish | — | 9/9 |
+| business | or | — | 8/9 |
 | disability | en | 16/26 | 16/26 |
 | disability | hi | 7/26 | 6/26 |
 | disability | hinglish | 16/26 | 16/26 |
 | disability | or | 18/26 | 16/26 |
+| education | en | — | 9/9 |
+| education | hi | — | 9/9 |
+| education | hinglish | — | 9/9 |
+| education | or | — | 9/9 |
+| food_security | en | — | 9/9 |
+| food_security | hi | — | 6/9 |
+| food_security | hinglish | — | 9/9 |
+| food_security | or | — | 8/9 |
+| health | en | — | 9/9 |
+| health | hi | — | 9/9 |
+| health | hinglish | — | 9/9 |
+| health | or | — | 9/9 |
+| housing | en | — | 9/9 |
+| housing | hi | — | 5/9 |
+| housing | hinglish | — | 8/8 |
+| housing | or | — | 5/8 |
+| labour | en | — | 9/9 |
+| labour | hi | — | 4/9 |
+| labour | hinglish | — | 9/9 |
+| labour | or | — | 7/9 |
+| public_safety_justice | en | — | 9/9 |
+| public_safety_justice | hi | — | 9/9 |
+| public_safety_justice | hinglish | — | 9/9 |
+| public_safety_justice | or | — | 8/9 |
+| science_it | en | — | 9/9 |
+| science_it | hi | — | 9/9 |
+| science_it | hinglish | — | 8/9 |
+| science_it | or | — | 8/9 |
+| skills_employment | en | — | 9/9 |
+| skills_employment | hi | — | 8/9 |
+| skills_employment | hinglish | — | 9/9 |
+| skills_employment | or | — | 8/9 |
+| social_welfare | en | — | 9/9 |
+| social_welfare | hi | — | 8/9 |
+| social_welfare | hinglish | — | 8/8 |
+| social_welfare | or | — | 8/9 |
+| sports_culture | en | — | 9/9 |
+| sports_culture | hi | — | 9/9 |
+| sports_culture | hinglish | — | 9/9 |
+| sports_culture | or | — | 9/9 |
+| tourism | en | — | 8/8 |
+| tourism | hi | — | 8/8 |
+| tourism | hinglish | — | 8/8 |
+| tourism | or | — | 9/9 |
+| transport | en | — | 8/8 |
+| transport | hi | — | 8/8 |
+| transport | hinglish | — | 9/9 |
+| transport | or | — | 9/9 |
+| utility_sanitation | en | — | 8/9 |
+| utility_sanitation | hi | — | 9/9 |
+| utility_sanitation | hinglish | — | 9/9 |
+| utility_sanitation | or | — | 7/9 |
+| women_child | en | — | 9/9 |
+| women_child | hi | — | 9/9 |
+| women_child | hinglish | — | 8/9 |
+| women_child | or | — | 8/9 |
 
 ## Answerable queries to improve
 
@@ -131,3 +195,51 @@ Scores measure whether a cited source appears in the top five. They do not measu
 - en · Flood ruined my field. Where can I read about relief?
 - hi · बाढ़ में खेत खराब हुआ। राहत की जानकारी कहाँ मिलेगी?
 - or · ବନ୍ୟାରେ ଫସଲ ନଷ୍ଟ। ରିଲିଫ ବିଷୟରେ କେଉଁଠି ଜାଣିବି?
+- hi · जिसकी कमाई से घर चलता था, उनका देहांत हो गया। परिवार लाभ योजना में किसे मदद मिलती है?
+- or · ମଧୁ ବାବୁ ଭତ୍ତା ପାଇଁ ବୟସ ପ୍ରମାଣ କେଉଁଟା ଦେବି?
+- hi · मुफ्त अनाज वाली गरीब कल्याण योजना क्या एनएफएसए कार्ड वालों के लिए है?
+- hi · दुकानदार कह रहा है अनाज उठा लिया है, हमें मिला नहीं। शिकायत का नंबर कहाँ है?
+- hi · भुवनेश्वर के आहार केंद्र में पका भोजन लेने के लिए कोई कार्ड दिखाना पड़ता है क्या?
+- or · ଦୋକାନୀ ଚାଉଳ ଦେଲେନି, ରାସନ ଅଭିଯୋଗ ପାଇଁ କାହାକୁ ଫୋନ କରିବି?
+- hi · शहर में किराये पर रहते हैं और परिवार के पास पक्का मकान नहीं है। शहरी आवास योजना में पात्र हो सकते हैं?
+- hi · पीएम जनमन का मकान सभी अनुसूचित जनजातियों को मिलता है या चिन्हित जनजातीय समूहों को?
+- hi · अपनी जमीन पर मकान बनाना है। पीएम आवास शहरी में जमीन का कागज़ किस घटक में चाहिए?
+- hi · पीएम आवास शहरी का आवेदन करने के लिए सरकारी पोर्टल कौन-सा है?
+- or · ସହରରେ ଭଡ଼ା ଘରେ ରହୁଛୁ ଆଉ ପକ୍କା ଘର ନାହିଁ। ପିଏମ୍ ଆବାସ ସହରୀ ପାଇଁ ଯୋଗ୍ୟ କି?
+- or · ନିଜ ଜମିରେ ଘର କରିବାକୁ ପିଏମ୍ ଆବାସ ସହରୀରେ ଜମି କାଗଜ ଦରକାର କି?
+- or · ସହରୀ ଆବାସର ଫର୍ମ ଦେଇଛି। ପିଏମ୍ ଆବାସ ପୋର୍ଟାଲରେ ତା ସ୍ଥିତି ଦେଖିପାରିବି କି?
+- hi · निर्माण मज़दूर बोर्ड में नाम लिखाने के लिए साल भर में कितने दिन काम किया होना चाहिए?
+- hi · ई-श्रम पंजीकरण में आधार देना है। फ़ोन आधार से जुड़ा न हो तो कहाँ जाऊँ?
+- hi · मानधन के लिए बैंक की कौन-सी जानकारी लेकर सेवा केंद्र जाना चाहिए?
+- hi · ओडिशा में पंजीकृत निर्माण मज़दूर की मृत्यु के बाद परिवार दावा कहाँ जमा करे?
+- hi · ई-श्रम पोर्टल बार-बार लॉगिन पर अटक रहा है। मदद का नंबर कौन-सा है?
+- or · ଆଧାରରେ ମୋବାଇଲ ନମ୍ବର ଯୋଡ଼ା ନାହିଁ। ଇ-ଶ୍ରମ ପାଇଁ କେଉଁ କେନ୍ଦ୍ରକୁ ଯିବି?
+- or · ଇ-ଶ୍ରମ ପୋର୍ଟାଲରେ ଲଗଇନ ହେଉନି। କେଉଁ ହେଲ୍ପଡେସ୍କ ସହ କଥା ହେବି?
+- hi · पहली बार खाता खोल रहा हूँ। जन धन खाते में न्यूनतम पैसे रखना अनिवार्य है?
+- hinglish · mera toddler anganwadi nahi gaya tha, Poshan 2 me chhote bachche ka nutrition cover hai?
+- or · ପିଲାର ପୋଷଣ ପାଇଁ ସକ୍ଷମ ଅଙ୍ଗନବାଡ଼ିରେ କାହାକୁ ପଚାରିବି?
+- hi · मैं ग्रामीण परिवार से हूँ। दीनदयाल ग्रामीण कौशल्य योजना की उम्र की शर्त क्या है?
+- or · କୋରାପୁଟରେ କାମ ମାଗିବାକୁ ପଞ୍ଚାୟତରେ ଦରଖାସ୍ତ ଦେବି କି?
+- hi · विश्वकर्मा के लिए आधार के अलावा राशन कार्ड या परिवार का विवरण भी चाहिए?
+- or · ସ୍ୱନିଧିର ଆବେଦନ ଅନଲାଇନରେ ନ ପାରିଲେ ପୌର କାର୍ଯ୍ୟାଳୟକୁ ଯିବି କି?
+- en · Where can a Ujjwala consumer in Madhya Pradesh find the state’s separate refill subsidy conditions?
+- or · ଗାଁର ଛୋଟ ପଡ଼ାର ଘରକୁ ମଧ୍ୟ ଜଳ ଜୀବନ ମିଶନରେ ନଳ ଆସିବ କି?
+- or · ହର ଘର ଜଳ ନଳରେ ପାଣି ଆସୁନି। କେଉଁଠି ଅଭିଯୋଗ କରିବି?
+- or · ନାଲସାରେ ଦରଖାସ୍ତ ଦେଇଛି, ଉତ୍ତର ଆସିନି। ସରକାରୀ ହେଲ୍ପଲାଇନ କେଉଁଟା?
+- hinglish · Odisha ke block me CSC location official tareeke se kaise check karu?
+- or · ପିଏମଜିଦିଶା ତାଲିମର ପ୍ରମାଣପତ୍ର ମିଳିନି। ସରକାରୀ ରେକର୍ଡଟା କେଉଁଠି ଦେଖିବି?
+
+## Unanswerable in-scope queries
+
+- disability · en · Where can I ask about my pension application?
+- disability · hi · पेंशन के आवेदन के बारे में कहाँ पूछूँ?
+- disability · hinglish · Pension ka application puchhne kahan jaun?
+- disability · or · ପେନସନ ଆବେଦନ ବିଷୟରେ କେଉଁଠି ପଚାରିବି?
+- social_welfare · hinglish · Bihar me vridhjan pension ke naye registration mein voter ID bhi verify karna padega?
+- housing · hinglish · Odisha me antyodaya gruha yojana ke original eligibility rules kahan milenge?
+- housing · or · ଓଡ଼ିଶାର ନିର୍ମାଣ ଶ୍ରମିକ ପକ୍କା ଘର ପାଇଁ ଶ୍ରମିକ କାର୍ଡ ଦରକାର କି?
+- transport · en · Is there a DTC student bus concession in Delhi and where do I find its rules?
+- transport · hi · दिल्ली में डीटीसी छात्र पास की शर्तें किस सरकारी साइट पर हैं?
+- tourism · en · What age condition applies to MP’s Mukhyamantri Tirth Darshan?
+- tourism · hi · मध्य प्रदेश मुख्यमंत्री तीर्थ दर्शन का आवेदन कहाँ मिलता है?
+- tourism · hinglish · MP tirth darshan mein Sehore ke resident ka form kahan jama hota hai?

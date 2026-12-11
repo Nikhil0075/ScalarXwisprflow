@@ -1,0 +1,104 @@
+[
+  {
+    "scheme": "pm_svanidhi",
+    "sources": [
+      "src_pm_svanidhi"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Credit support for eligible street vendors.",
+      "पात्र रेहड़ी-पटरी वालों के लिए ऋण सहायता।",
+      "ଯୋଗ୍ୟ ଉଠା ଦୋକାନୀଙ୍କ ପାଇଁ ଋଣ ସହାୟତା।"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "pmegp",
+    "sources": [
+      "src_pmegp_pib_eligibility"
+    ],
+    "evidence": "PMEGP",
+    "text": [
+      "If you are starting a new small non-farm business, PMEGP can help with part of the cost through a subsidy linked to a bank loan.",
+      "अगर आप खेती से अलग नया छोटा कारोबार शुरू कर रहे हैं, तो पीएमईजीपी बैंक ऋण से जुड़े अनुदान के ज़रिए खर्च का कुछ हिस्सा दे सकती है।",
+      "ଚାଷ ବାହାରେ ନୂଆ ଛୋଟ ବ୍ୟବସାୟ ଆରମ୍ଭ କଲେ, ପିଏମଇଜିପି ବ୍ୟାଙ୍କ ଋଣ ସହ ଯୋଡ଼ା ଅନୁଦାନ ମାଧ୍ୟମରେ ଖର୍ଚ୍ଚର କିଛି ଅଂଶ ଦେଇପାରେ।"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "mudra",
+    "sources": [
+      "src_mudra"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Pradhan Mantri Mudra Yojana",
+      "प्रधानमंत्री मुद्रा योजना",
+      "ପ୍ରଧାନମନ୍ତ୍ରୀ ମୁଦ୍ରା ଯୋଜନା"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "stand_up_india",
+    "sources": [
+      "src_stand_up_india"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Stand-Up India enterprise loans",
+      "स्टैंड अप इंडिया उद्यम ऋण",
+      "ଷ୍ଟାଣ୍ଡ ଅପ୍ ଇଣ୍ଡିଆ ଉଦ୍ୟୋଗ ଋଣ"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "pm_vishwakarma",
+    "sources": [
+      "src_pm_vishwakarma"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Skills, tools and credit support for eligible traditional artisans.",
+      "पात्र पारंपरिक कारीगरों के लिए कौशल, औज़ार और ऋण सहायता।",
+      "ଯୋଗ୍ୟ ପାରମ୍ପରିକ କାରିଗରଙ୍କ ପାଇଁ ତାଲିମ, ଯନ୍ତ୍ରପାତି ଓ ଋଣ ସହାୟତା।"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "or_mission_shakti_loan",
+    "sources": [
+      "src_or_mission_shakti_loan"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Odisha Mission Shakti Loan",
+      "ओडिशा मिशन शक्ति ऋण",
+      "ଓଡ଼ିଶା ମିଶନ ଶକ୍ତି ଋଣ"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  }
+]

@@ -1,0 +1,138 @@
+[
+  {
+    "scheme": "pmmvy",
+    "sources": [
+      "src_pmmvy"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Maternity benefit for eligible women.",
+      "पात्र महिलाओं के लिए मातृत्व सहायता।",
+      "ଯୋଗ୍ୟ ମହିଳାଙ୍କ ପାଇଁ ମାତୃତ୍ୱ ସହାୟତା।"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "mission_shakti",
+    "sources": [
+      "src_mission_shakti"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Mission Shakti women's support",
+      "मिशन शक्ति महिला सहायता",
+      "ମିଶନ ଶକ୍ତି ମହିଳା ସହାୟତା"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "one_stop_centre",
+    "sources": [
+      "src_mission_shakti_pib_centres"
+    ],
+    "evidence": "One Stop Centre",
+    "text": [
+      "Women affected by violence can get counselling, medical and legal help and short-term shelter at a One Stop Centre.",
+      "हिंसा से प्रभावित महिलाएँ वन स्टॉप सेंटर में परामर्श, इलाज, कानूनी मदद और कुछ समय के लिए रहने की जगह पा सकती हैं।",
+      "ହିଂସାର ଶିକାର ମହିଳାମାନେ ୱାନ୍ ଷ୍ଟପ୍ ସେଣ୍ଟରରେ ପରାମର୍ଶ, ଚିକିତ୍ସା, ଆଇନ ସହାୟତା ଓ ଅଳ୍ପ ସମୟ ପାଇଁ ଆଶ୍ରୟ ପାଇପାରିବେ।"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "mission_vatsalya",
+    "sources": [
+      "src_mission_vatsalya"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Mission Vatsalya child protection",
+      "मिशन वात्सल्य बाल संरक्षण",
+      "ମିଶନ ବାତ୍ସଲ୍ୟ ଶିଶୁ ସୁରକ୍ଷା"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "poshan_2",
+    "sources": [
+      "src_poshan_2"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Saksham Anganwadi and Poshan 2.0",
+      "सक्षम आंगनवाड़ी और पोषण 2.0",
+      "ସକ୍ଷମ ଅଙ୍ଗନବାଡ଼ି ଓ ପୋଷଣ ୨.୦"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "sukanya_samriddhi",
+    "sources": [
+      "src_sukanya_samriddhi"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "A small-savings account for a girl child under the scheme rules.",
+      "योजना के नियमों के तहत बालिका का छोटी बचत खाता।",
+      "ଯୋଜନା ନିୟମରେ ଝିଅଙ୍କ ପାଇଁ ଛୋଟ ସଞ୍ଚୟ ଖାତା।"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "or_subhadra",
+    "sources": [
+      "src_subhadra_department"
+    ],
+    "evidence": "SUBHADRA",
+    "text": [
+      "Subhadra gives direct financial support to eligible women in Odisha.",
+      "सुभद्रा योजना ओडिशा की पात्र महिलाओं को सीधे आर्थिक मदद देती है।",
+      "ସୁଭଦ୍ରା ଯୋଜନା ଓଡ଼ିଶାର ଯୋଗ୍ୟ ମହିଳାଙ୍କୁ ସିଧାସଳଖ ଆର୍ଥିକ ସହାୟତା ଦିଏ।"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "or_mamata_pmmvy",
+    "sources": [
+      "src_or_mamata_pmmvy"
+    ],
+    "evidence": "Duly filled Mother and Child Protection",
+    "text": [
+      "Submit the filled Mother and Child Protection card when registering for Odisha MAMATA-PMMVY or submitting a maternity benefit claim.",
+      "ओडिशा की ममता योजना में गर्भावस्था के लाभ के लिए पंजीकरण या दावा करते समय भरा हुआ माँ और बच्चे का स्वास्थ्य कार्ड जमा करें।",
+      "ଓଡ଼ିଶା ମମତା ଯୋଜନାରେ ମାତୃତ୍ୱ ସହାୟତା ପାଇଁ ପଞ୍ଜୀକରଣ କିମ୍ବା ଦାବି କରିବା ସମୟରେ ପୂରଣ ହୋଇଥିବା ମାଆ ଓ ଶିଶୁ ସ୍ୱାସ୍ଥ୍ୟ କାର୍ଡ ଦାଖଲ କରନ୍ତୁ।"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  }
+]

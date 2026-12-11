@@ -30,6 +30,104 @@ Review the generated language before using it for benefit guidance.
 - ch_2627ff98d07ea70b92 · or · [src_ag_kcc_hi](https://chdanimalhusbandry.gov.in/pdf/KCC%20guidelines.pdf#page=1)
 - ch_531e34f62387083fc2 · hi · [src_ag_kmy_rules](https://pmkisan.gov.in/Documents/PM-KMY%20-%20Operational%20Guidelines.pdf#page=1)
 - ch_072f8d07bb6ccf62a5 · or · [src_ag_kmy_rules](https://pmkisan.gov.in/Documents/PM-KMY%20-%20Operational%20Guidelines.pdf#page=1)
+- ch_25f028cdb84b6bedb3 · hi · [src_nsap_widow](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323264&lang=1&reg=3#Titleh2)
+- ch_6679a715b487740952 · or · [src_nsap_widow](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323264&lang=1&reg=3#Titleh2)
+- ch_dcdfc2d5a62a951c85 · hi · [src_nsap_family](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160529&lang=1&reg=3)
+- ch_6fe6854b1760c25ea1 · or · [src_nsap_family](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160529&lang=1&reg=3)
+- ch_a7f37860b96cce4aac · hi · [src_or_sweekruti](https://ssepd.odisha.gov.in/sites/default/files/2026-02/SWEEKRUTI%20GAZETTE%20NOTIFICATION_0.pdf#page=1)
+- ch_a8a43344da522ddec7 · or · [src_or_sweekruti](https://ssepd.odisha.gov.in/sites/default/files/2026-02/SWEEKRUTI%20GAZETTE%20NOTIFICATION_0.pdf#page=1)
+- ch_c74e55c7a92732368d · hi · [src_or_abadana](https://ssepd.odisha.gov.in/index.php/or/node/180550#block-swftwo-page-title)
+- ch_6505594ec4ae19d12d · or · [src_or_abadana](https://ssepd.odisha.gov.in/index.php/or/node/180550#block-swftwo-page-title)
+- ch_44eb8297794149ab4a · hi · [src_pmjay](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346163&lang=1&reg=48#Subtitleh3)
+- ch_24d896098532823822 · or · [src_pmjay](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346163&lang=1&reg=48#Subtitleh3)
+- ch_d3172a85cfb45243d3 · hi · [src_nfsa](https://nfsa.gov.in/acts-rules)
+- ch_92a231e04917e25242 · or · [src_nfsa](https://nfsa.gov.in/acts-rules)
+- ch_d6621b78010016194c · hi · [src_pmay_g](https://pmayg.dord.gov.in/netiayHome/Uploaded/Guidelines-English_Book_Final.pdf#page=2)
+- ch_65078ce1ce443d4dba · or · [src_pmay_g](https://pmayg.dord.gov.in/netiayHome/Uploaded/Guidelines-English_Book_Final.pdf#page=2)
+- ch_a32674e3f1a02df343 · hi · [src_pm_sym](https://www.labour.gov.in/static/uploads/2025/07/cdc13db52c1398b561576094a81b7b7d.pdf#page=1)
+- ch_d66d7320ebb139b6b7 · or · [src_pm_sym](https://www.labour.gov.in/static/uploads/2025/07/cdc13db52c1398b561576094a81b7b7d.pdf#page=1)
+- ch_564d9d1b87d5d34407 · hi · [src_esic_abvky](https://esic.gov.in/abvky)
+- ch_815388ad504b3303a1 · or · [src_esic_abvky](https://esic.gov.in/abvky)
+- ch_a78b1aded71f5ac4c5 · hi · [src_dbt](https://www.dbtbharat.gov.in/index.php/static-page-content/spagecont?id=1)
+- ch_e45a2c7e986d245c27 · or · [src_dbt](https://www.dbtbharat.gov.in/index.php/static-page-content/spagecont?id=1)
+- ch_746c4423e9e1c772d4 · hi · [src_pmmvy](https://wcd.gov.in/offerings/pradhan-mantri-matru-vandana-yojana)
+- ch_52dad40f1ec482a793 · or · [src_pmmvy](https://wcd.gov.in/offerings/pradhan-mantri-matru-vandana-yojana)
+- ch_eaf3668739ea154139 · hi · [src_mission_shakti_pib_centres](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296046&lang=1&reg=3#Subtitleh3)
+- ch_018ca242cd46b0ad33 · or · [src_mission_shakti_pib_centres](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296046&lang=1&reg=3#Subtitleh3)
+- ch_54c78cb6173b1846e3 · hi · [src_mission_vatsalya](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291037&lang=1&reg=3#Subtitleh3)
+- ch_cb605718673583deac · or · [src_mission_vatsalya](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291037&lang=1&reg=3#Subtitleh3)
+- ch_edf258457b59094b0b · hi · [src_sukanya_samriddhi](https://www.nsiindia.gov.in/writereaddata/SchemeRules/SukanyaSamriddhiAccountSchemeRule.pdf#page=1)
+- ch_0001b1da5ac770b180 · or · [src_sukanya_samriddhi](https://www.nsiindia.gov.in/writereaddata/SchemeRules/SukanyaSamriddhiAccountSchemeRule.pdf#page=1)
+- ch_692c9bfa94a6e99b16 · hi · [src_subhadra_department](https://wcd.odisha.gov.in/en/node/184943#block-swfthree-page-title)
+- ch_3a0e58995cfa9f8c72 · or · [src_subhadra_department](https://wcd.odisha.gov.in/en/node/184943#block-swfthree-page-title)
+- ch_627794eb2acaa4093b · hi · [src_or_mamata_pmmvy](https://wcd.odisha.gov.in/sites/default/files/2025-06/FAQs%20-English.pdf#page=2)
+- ch_4807d73774493ab161 · or · [src_or_mamata_pmmvy](https://wcd.odisha.gov.in/sites/default/files/2025-06/FAQs%20-English.pdf#page=2)
+- ch_87d12f90788b3cc219 · hi · [src_nsp](https://scholarships.gov.in/Students)
+- ch_a0d201d2303355ff88 · or · [src_nsp](https://scholarships.gov.in/Students)
+- ch_98a56d8f41dc6dd3d3 · hi · [src_yasasvi_pib](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287626&lang=1&reg=3#Subtitleh3)
+- ch_09d480630c31034fec · or · [src_yasasvi_pib](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287626&lang=1&reg=3#Subtitleh3)
+- ch_50af1e46e09f31e424 · hi · [src_sc_school_scholarships_pib](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346743&lang=1&reg=1#Subtitleh3)
+- ch_6cda8770925145d803 · or · [src_sc_school_scholarships_pib](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346743&lang=1&reg=1#Subtitleh3)
+- ch_7ae893b23a0c7f8de9 · hi · [src_sc_school_scholarships_pib](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346743&lang=1&reg=1#Subtitleh3)
+- ch_a0e0793209e2e01dcd · or · [src_sc_school_scholarships_pib](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346743&lang=1&reg=1#Subtitleh3)
+- ch_1bb5695c40825d3a6f · hi · [src_pm_usp_pib](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294003&lang=2&reg=48#Titleh2)
+- ch_51464668259c754c68 · or · [src_pm_usp_pib](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294003&lang=2&reg=48#Titleh2)
+- ch_af7ddca545d5fe1723 · hi · [src_vb_g_ram_g](https://www.pib.gov.in/FaqDetails.aspx?ModuleId=4&NoteId=158511&lang=1&reg=48)
+- ch_33a00ee5e09e41d08e · or · [src_vb_g_ram_g](https://www.pib.gov.in/FaqDetails.aspx?ModuleId=4&NoteId=158511&lang=1&reg=48)
+- ch_22423d8d76528ba44a · hi · [src_mgnrega](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259703&lang=1&reg=1#Subtitleh3)
+- ch_9d100e0c9b4e7cb16a · or · [src_mgnrega](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259703&lang=1&reg=1#Subtitleh3)
+- ch_65c6c7cd7fda707d2b · hi · [src_pmkvy](https://www.msde.gov.in/static/uploads/2025/09/20d9aac4ce972a765e83f28682536ee0.pdf#page=4)
+- ch_f1258e04220d91a95b · or · [src_pmkvy](https://www.msde.gov.in/static/uploads/2025/09/20d9aac4ce972a765e83f28682536ee0.pdf#page=4)
+- ch_fb2d2b9a374627bf78 · hi · [src_ddu_gky](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2314665&lang=1&reg=48#Subtitleh3)
+- ch_7109597b9d43ca48a1 · or · [src_ddu_gky](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2314665&lang=1&reg=48#Subtitleh3)
+- ch_a6a8636a6acf95bb9a · hi · [src_ncs](https://ncs.gov.in/)
+- ch_1e91a3528e1e22b070 · or · [src_ncs](https://ncs.gov.in/)
+- ch_d43263610a21ed48b8 · hi · [src_naps_pib_update](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2289894&lang=1&reg=48#Titleh2)
+- ch_c0f431e82dd2ffcf03 · or · [src_naps_pib_update](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2289894&lang=1&reg=48#Titleh2)
+- ch_2ff65ae00eec369866 · hi · [src_pm_svanidhi](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2338250&lang=1&reg=3#Titleh2)
+- ch_f8ff4c17bc075ceefa · or · [src_pm_svanidhi](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2338250&lang=1&reg=3#Titleh2)
+- ch_6c9bc16c234bb4c840 · hi · [src_pmegp_pib_eligibility](https://www.pib.gov.in/newsite/archiveContent.aspx?lang=2&reg=48&relid=286631)
+- ch_1c5be25be47eed2f2d · or · [src_pmegp_pib_eligibility](https://www.pib.gov.in/newsite/archiveContent.aspx?lang=2&reg=48&relid=286631)
+- ch_38d1be06b744e3cdf8 · hi · [src_mudra](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2240159&lang=2&reg=48#pibReleaseBody)
+- ch_96065acdb9d9288502 · or · [src_mudra](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2240159&lang=2&reg=48#pibReleaseBody)
+- ch_c452ef948ed1acb78c · hi · [src_stand_up_india](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/apr/doc202544534501.pdf#page=1)
+- ch_492b60c6c04843a3fe · or · [src_stand_up_india](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/apr/doc202544534501.pdf#page=1)
+- ch_109b3ec915fc2b9d4b · hi · [src_pm_vishwakarma](https://www.dcmsme.gov.in/PMV-Ebook/PMV.pdf#page=9)
+- ch_4096d0bd155ebd7e67 · or · [src_pm_vishwakarma](https://www.dcmsme.gov.in/PMV-Ebook/PMV.pdf#page=9)
+- ch_3a0ff459f5d7955509 · hi · [src_pmuy](https://pmuy.gov.in/faq.html#headingOne)
+- ch_42b41e5ed376255625 · or · [src_pmuy](https://pmuy.gov.in/faq.html#headingOne)
+- ch_f87650b2eb6c249c06 · hi · [src_pm_surya_ghar](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/mar/doc2025313520001.pdf#page=1)
+- ch_8ab925c506335ebc8f · or · [src_pm_surya_ghar](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/mar/doc2025313520001.pdf#page=1)
+- ch_31fcd39b78ec57a953 · hi · [src_sbm_g](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc202611750301.pdf#page=2)
+- ch_b94dc174abc5158958 · or · [src_sbm_g](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc202611750301.pdf#page=2)
+- ch_24fe3c80e5bb55ac73 · hi · [src_nalsa_legal_aid](https://nalsa.gov.in/legal-aid/)
+- ch_b29924b0096fc85363 · or · [src_nalsa_legal_aid](https://nalsa.gov.in/legal-aid/)
+- ch_03aaee0bd97b138efb · hi · [src_nalsa_victim_compensation](https://nalsa.gov.in/victim-compensation/)
+- ch_74a97b61d143b81989 · or · [src_nalsa_victim_compensation](https://nalsa.gov.in/victim-compensation/)
+- ch_80bd759119d903602c · hi · [src_hp_legal_aid](https://himachalpradesh.nalsa.gov.in/legal-aid/)
+- ch_6573ee4eb0158da5c0 · or · [src_hp_legal_aid](https://himachalpradesh.nalsa.gov.in/legal-aid/)
+- ch_36a316d09803e3e18c · hi · [src_rail_concession_pwd](https://scr.indianrailways.gov.in/ministry/our-division/preview/1655)
+- ch_895ee25ca9543b7d51 · or · [src_rail_concession_pwd](https://scr.indianrailways.gov.in/ministry/our-division/preview/1655)
+- ch_3d6a32ecc0dd4face1 · hi · [src_od_bus_concession](https://odishatransport.gov.in/Application/uploadDocuments/Notification/Rules_1794567848.pdf#page=2)
+- ch_abe05e369a523c7558 · or · [src_od_bus_concession](https://odishatransport.gov.in/Application/uploadDocuments/Notification/Rules_1794567848.pdf#page=2)
+- ch_0e3b0b06dfb2184516 · hi · [src_tn_student_bus_pass](https://mtcbus.tn.gov.in/Home/students/14)
+- ch_1ef29bd61aa4fefd14 · or · [src_tn_student_bus_pass](https://mtcbus.tn.gov.in/Home/students/14)
+- ch_b7ee3673c8a1fd00fc · hi · [src_khelo_india](https://www.sportsauthorityofindia.gov.in/sai_new/public/assets/uploads/news/68e6d141-a3b3-4ffd-aa6f-9f9def076d7d.pdf#page=8)
+- ch_16cfc18efdaa98341f · or · [src_khelo_india](https://www.sportsauthorityofindia.gov.in/sai_new/public/assets/uploads/news/68e6d141-a3b3-4ffd-aa6f-9f9def076d7d.pdf#page=8)
+- ch_6cf7569de0e0aa4287 · hi · [src_sportsperson_welfare](https://sports.yas.gov.in/public-file/guidelines/guidelines_20261030170534_e75e33d21978.pdf#page=1)
+- ch_2ac17b85bc43197e2d · or · [src_sportsperson_welfare](https://sports.yas.gov.in/public-file/guidelines/guidelines_20261030170534_e75e33d21978.pdf#page=1)
+- ch_cc5ef065cc47224259 · hi · [src_sportsperson_pension](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1840084&lang=2&reg=48)
+- ch_37c1fffcaddbbd6e1d · or · [src_sportsperson_pension](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1840084&lang=2&reg=48)
+- ch_b9ca0b97931696f79c · hi · [src_or_artist_pension](https://culture.odisha.gov.in/sites/default/files/2022-06/Mukhyamantri-kalakar-yojna.pdf#page=1)
+- ch_33a0bb314ae186b7c4 · or · [src_or_artist_pension](https://culture.odisha.gov.in/sites/default/files/2022-06/Mukhyamantri-kalakar-yojna.pdf#page=1)
+- ch_b1801eb39216fb22f9 · hi · [src_pmgdisha](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2037600&lang=2&reg=48)
+- ch_d7ad86c7c27e9d1ed7 · or · [src_pmgdisha](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2037600&lang=2&reg=48)
+- ch_fd48d7ed166f4addb4 · hi · [src_digilocker](https://wb.digilocker.gov.in/web/about/faq#a-10)
+- ch_0ea0692c0f3ae62a00 · or · [src_digilocker](https://wb.digilocker.gov.in/web/about/faq#a-10)
+- ch_05b416c01c4451a257 · hi · [src_common_service_centres](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2202905&lang=1&reg=1#Subtitleh3)
+- ch_b79dc7ef5e5873ee56 · or · [src_common_service_centres](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2202905&lang=1&reg=1#Subtitleh3)
+- ch_326bb97ccedae6619a · hi · [src_rj_senior_pilgrimage](https://janaadhaar.rajasthan.gov.in/content/dam/doitassets/janaadhaar/PDF/State_Schemes_Notified_under_Aadhaar/37.Devasthan%20varishath%20nagrik%20Tirth%20Yatra.pdf#page=1)
+- ch_7773e52f82a929cad9 · or · [src_rj_senior_pilgrimage](https://janaadhaar.rajasthan.gov.in/content/dam/doitassets/janaadhaar/PDF/State_Schemes_Notified_under_Aadhaar/37.Devasthan%20varishath%20nagrik%20Tirth%20Yatra.pdf#page=1)
 
 ## Glossary concepts
 
@@ -939,6 +1037,185 @@ Review the generated language before using it for benefit guidance.
 - t_ag_enam · hi, or · [src_ag_enam_farmers_faq](https://enam.gov.in/stakeholders-Involved/farmers)
 - t_ag_mh_disabled_farm_support · hi, or · [src_ag_yavatmal_disabled_farm](https://zpyavatmal.gov.in/en/scheme/social-welfare/)
 - t_ag_sdrf_crop_relief · hi, or · [src_ag_sdrf_rules](https://mha.gov.in/files/policies_guidelines_document/DMGuideline_20082024.pdf)
+- t_social_welfare_pension · hi, or · [src_nsap_widow](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323264&lang=1&reg=3#Titleh2)
+- t_social_welfare_social_security · hi, or · [src_or_sweekruti](https://ssepd.odisha.gov.in/sites/default/files/2026-02/SWEEKRUTI%20GAZETTE%20NOTIFICATION_0.pdf#page=1)
+- t_social_welfare_widow · hi, or · [src_nsap_widow](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323264&lang=1&reg=3#Titleh2)
+- t_social_welfare_old_age · hi, or · [src_nsap_widow](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323264&lang=1&reg=3#Titleh2)
+- t_social_welfare_family_benefit · hi, or · [src_nsap_widow](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323264&lang=1&reg=3#Titleh2)
+- t_social_welfare_nsap_old_age · hi, or · [src_nsap_welfare_manual](https://dsw.nagaland.gov.in/wp-content/uploads/2015/11/nsap_guidelines_oct2014.pdf)
+- t_social_welfare_nsap_widow · hi, or · [src_nsap_widow](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323264&lang=1&reg=3)
+- t_social_welfare_nsap_family · hi, or · [src_nsap_family](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160529&lang=1&reg=3)
+- t_social_welfare_avyay · hi, or · [src_wave1_official_08](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2327498&lang=1&reg=3)
+- t_social_welfare_smile · hi, or · [src_smile_pib_update](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2159470&lang=2&reg=48)
+- t_social_welfare_pm_ajay · hi, or · [src_wave1_official_10](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2312584&lang=1&reg=3)
+- t_social_welfare_or_mbp_pension · hi, or · [src_or_mbp_pension](https://ssepd.odisha.gov.in/index.php/en/schemes-programmes/schemes/madhu-babu-pension-yojna-mbpy)
+- t_social_welfare_or_sweekruti · hi, or · [src_or_sweekruti](https://ssepd.odisha.gov.in/sites/default/files/2026-02/SWEEKRUTI%20GAZETTE%20NOTIFICATION_0.pdf)
+- t_social_welfare_or_abadana · hi, or · [src_or_abadana](https://ssepd.odisha.gov.in/index.php/or/node/180550)
+- t_social_welfare_rj_old_age_pension · hi, or · [src_rj_old_age_pension](https://sje.rajasthan.gov.in/Schemes/pension_old_age.pdf)
+- t_social_welfare_mp_social_security_pension · hi, or · [src_mp_samagra_pension](https://www.cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=355)
+- t_social_welfare_jh_sarvajan_pension · hi, or · [src_jh_sarvajan_pension](https://cm.jharkhand.gov.in/sites/default/files/press-release/2026-02/Press_Release-2-03-02-2026%28Hindi%29.pdf)
+- t_social_welfare_mp_sc_relief · hi, or · [src_mp_sc_relief](https://www.cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=14)
+- t_social_welfare_mp_unmarried_pension · hi, or · [src_mp_unmarried_pension](https://www.cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=572)
+- t_health_hospital · hi, or · [src_pmjay](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346163&lang=1&reg=48#Subtitleh3)
+- t_health_ayushman_card · hi, or · [src_pmjay](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346163&lang=1&reg=48#Titleh2)
+- t_health_treatment · hi, or · [src_pmjay](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346163&lang=1&reg=48#Subtitleh3)
+- t_health_pregnancy · hi, or · [src_wave1_official_07](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc202666885701.pdf#page=8)
+- t_health_nutrition · hi, or · [src_or_niramaya_medicines](https://www.e-niramaya.odisha.gov.in/FAQ.html)
+- t_health_pmjay · hi, or · [src_pmjay](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346163&lang=1&reg=48)
+- t_health_pmjay_vay_vandana · hi, or · [src_wave1_official_04](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2330009&lang=1&reg=3)
+- t_health_jsy · hi, or · [src_wave1_official_07](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc202666885701.pdf)
+- t_health_jssk · hi, or · [src_wave1_official_07](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc202666885701.pdf)
+- t_health_pmsma · hi, or · [src_wave1_official_07](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc202666885701.pdf)
+- t_health_nikshay_poshan · hi, or · [src_nikshay_poshan](https://tbcindia.mohfw.gov.in/ni-kshay-poshan-yojana/)
+- t_health_rbsk · hi, or · [src_wave1_official_05](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2257617&lang=1&reg=3)
+- t_health_or_gjay · hi, or · [src_or_gjay_info](https://scbmch.odisha.gov.in/en/light/subpage/different-government-schemes)
+- t_health_or_niramaya_medicines · hi, or · [src_or_niramaya_medicines](https://www.e-niramaya.odisha.gov.in/FAQ.html)
+- t_health_ct_slum_health · hi, or · [src_ct_slum_health](https://mohla-manpur-ambagarhchowki.cg.gov.in/en/scheme/chief-minister-slum-health-scheme/)
+- t_food_security_ration_card · hi, or · [src_wave1_official_17](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/oct/doc20251015667601.pdf#page=3)
+- t_food_security_fair_price_shop · hi, or · [src_wave1_official_17](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/oct/doc20251015667601.pdf#page=3)
+- t_food_security_foodgrains · hi, or · [src_nfsa](https://nfsa.gov.in/acts-rules)
+- t_food_security_portability · hi, or · [src_wave1_official_17](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/oct/doc20251015667601.pdf#page=6)
+- t_food_security_priority_household · hi, or · [src_wave1_official_17](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/oct/doc20251015667601.pdf#page=2)
+- t_food_security_nfsa · hi, or · [src_nfsa](https://nfsa.gov.in/acts-rules)
+- t_food_security_pmgkay · hi, or · [src_wave1_official_16](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10448_20261112_11530101.pdf)
+- t_food_security_onorc · hi, or · [src_wave1_official_16](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10448_20261112_11530101.pdf)
+- t_food_security_aay · hi, or · [src_wave1_official_16](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10448_20261112_11530101.pdf)
+- t_food_security_or_sfss · hi, or · [src_or_sfss_rollout](https://food.odisha.gov.in/en/e-bitaran-odisha/archive-rollout-phase)
+- t_food_security_or_aahaar_overview · hi, or · [src_or_aahaar_overview](https://urban.odisha.gov.in/sites/default/files/2023-09/AAHAR.pdf)
+- t_food_security_rj_annapurna_rasoi · hi, or · [src_rj_annapurna_rasoi](https://shreeannapurnarasoi.rajasthan.gov.in/)
+- t_housing_housing · hi, or · [src_pmay_g](https://pmayg.dord.gov.in/netiayHome/Uploaded/Guidelines-English_Book_Final.pdf#page=2)
+- t_housing_pucca_house · hi, or · [src_pmay_g](https://pmayg.dord.gov.in/netiayHome/Uploaded/Guidelines-English_Book_Final.pdf#page=6)
+- t_housing_rural_housing · hi, or · [src_pmay_g](https://pmayg.dord.gov.in/netiayHome/Uploaded/Guidelines-English_Book_Final.pdf#page=2)
+- t_housing_urban_housing · hi, or · [src_wave1_official_21](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2289996&lang=1&reg=3#Titleh2)
+- t_housing_rent · hi, or · [src_pmay_urban_guidelines](https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf#page=15)
+- t_housing_pmay_g · hi, or · [src_pmay_g](https://pmayg.dord.gov.in/netiayHome/Uploaded/Guidelines-English_Book_Final.pdf)
+- t_housing_pmay_u · hi, or · [src_pmay_urban_guidelines](https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf)
+- t_housing_pm_janman_housing · hi, or · [src_wave1_official_12](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291620&lang=1&reg=3)
+- t_housing_jh_abua_awas · hi, or · [src_jh_abua_awas](https://seraikela.nic.in/scheme/abua-aawash-yojna/)
+- t_labour_worker · hi, or · [src_eshram](https://eshram.gov.in/faqs)
+- t_labour_unorganised_worker · hi, or · [src_eshram](https://eshram.gov.in/faqs)
+- t_labour_construction_worker · hi, or · [src_pm_sym](https://www.labour.gov.in/static/uploads/2025/07/cdc13db52c1398b561576094a81b7b7d.pdf#page=1)
+- t_labour_registration · hi, or · [src_eshram](https://eshram.gov.in/faqs)
+- t_labour_eshram · hi, or · [src_eshram](https://eshram.gov.in/faqs)
+- t_labour_pm_sym · hi, or · [src_pm_sym](https://www.labour.gov.in/static/uploads/2025/07/cdc13db52c1398b561576094a81b7b7d.pdf)
+- t_labour_bocw · hi, or · [src_bocw](https://apps.labour.gov.in/bocw/)
+- t_labour_esic_abvky · hi, or · [src_esic_abvky](https://esic.gov.in/abvky)
+- t_labour_or_construction_welfare · hi, or · [src_or_construction_welfare](https://nirmanshramik.odisha.gov.in/website/welcome)
+- t_labour_or_worker_death_funeral · hi, or · [src_or_worker_death_funeral](https://labourdirectorate.odisha.gov.in/sites/default/files/2022-03/OB%26OCWWB-Death%20%26%20Funeral%20Benefits%20Schemes.pdf)
+- t_labour_up_migrant_support · hi, or · [src_up_migrant_support](https://nri.up.gov.in/en/article/migrant-workers)
+- t_labour_mp_worker_tools · hi, or · [src_mp_worker_tools](https://www.cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=882)
+- t_labour_mp_worker_death · hi, or · [src_mp_worker_death](https://www.cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=336)
+- t_labour_mp_worker_cycle · hi, or · [src_mp_worker_cycle](https://www.cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=775)
+- t_labour_mp_labour_exgratia · hi, or · [src_mp_labour_exgratia](https://www.cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=903)
+- t_banking_insurance_bank_account · hi, or · [src_dbt_adhar_seeding](https://dbtbharat.gov.in/data/aadhaar-uidai/Aadhaar-seeding-process.pdf#page=1)
+- t_banking_insurance_life_insurance · hi, or · [src_wave1_official_02](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259251&lang=1&reg=3#Subtitleh3)
+- t_banking_insurance_accident_insurance · hi, or · [src_wave1_official_01](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2303643&lang=1&reg=3#Subtitleh3)
+- t_banking_insurance_direct_benefit_transfer · hi, or · [src_dbt](https://www.dbtbharat.gov.in/index.php/static-page-content/spagecont?id=1)
+- t_banking_insurance_pension · hi, or · [src_wave1_official_01](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2303643&lang=1&reg=3#Subtitleh3)
+- t_banking_insurance_pmjdy · hi, or · [src_wave1_official_01](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2303643&lang=1&reg=3)
+- t_banking_insurance_pmjjby · hi, or · [src_jansuraksha_rules](https://jansuraksha.gov.in/Rules.aspx)
+- t_banking_insurance_pmsby · hi, or · [src_pmsby](https://jansuraksha.gov.in/Forms-PMSBY.aspx?hl=en-IN)
+- t_banking_insurance_apy · hi, or · [src_wave1_official_02](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259251&lang=1&reg=3)
+- t_banking_insurance_dbt · hi, or · [src_dbt](https://www.dbtbharat.gov.in/index.php/static-page-content/spagecont?id=1)
+- t_women_child_maternity_benefit · hi, or · [src_pmmvy](https://wcd.gov.in/offerings/pradhan-mantri-matru-vandana-yojana)
+- t_women_child_anganwadi · hi, or · [src_pmmvy](https://wcd.gov.in/offerings/pradhan-mantri-matru-vandana-yojana#question_10)
+- t_women_child_child_protection · hi, or · [src_pmmvy](https://wcd.gov.in/offerings/pradhan-mantri-matru-vandana-yojana#question_31)
+- t_women_child_girl_child · hi, or · [src_pmmvy](https://wcd.gov.in/offerings/pradhan-mantri-matru-vandana-yojana#question_1)
+- t_women_child_women_helpline · hi, or · [src_mission_vatsalya](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291037&lang=1&reg=3#Subtitleh3)
+- t_women_child_pmmvy · hi, or · [src_pmmvy](https://wcd.gov.in/offerings/pradhan-mantri-matru-vandana-yojana)
+- t_women_child_mission_shakti · hi, or · [src_mission_shakti_pib_centres](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296046&lang=1&reg=3)
+- t_women_child_one_stop_centre · hi, or · [src_mission_shakti_pib_centres](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296046&lang=1&reg=3)
+- t_women_child_mission_vatsalya · hi, or · [src_mission_vatsalya](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291037&lang=1&reg=3)
+- t_women_child_poshan_2 · hi, or · [src_poshan_2](https://www.spniwcd.wcd.gov.in/uploads/pdf/Revision_in_Mission_Saksham_Anganwadi_Poshan2.0_Guidelines.pdf)
+- t_women_child_sukanya_samriddhi · hi, or · [src_sukanya_samriddhi](https://www.nsiindia.gov.in/writereaddata/SchemeRules/SukanyaSamriddhiAccountSchemeRule.pdf)
+- t_women_child_or_subhadra · hi, or · [src_subhadra_department](https://wcd.odisha.gov.in/en/node/184943)
+- t_women_child_or_mamata_pmmvy · hi, or · [src_or_mamata_pmmvy](https://wcd.odisha.gov.in/sites/default/files/2025-06/FAQs%20-English.pdf)
+- t_women_child_ct_kanya_marriage · hi, or · [src_ct_kanya_marriage](https://mohla-manpur-ambagarhchowki.cg.gov.in/en/scheme/chief-minister-kanya-marriage-scheme/)
+- t_education_scholarship · hi, or · [src_nsp](https://scholarships.gov.in/Students)
+- t_education_school_meal · hi, or · [src_r2_pm_usp_details](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=157680&id=157680&lang=1&reg=35)
+- t_education_student · hi, or · [src_nsp](https://scholarships.gov.in/Students)
+- t_education_renewal · hi, or · [src_nsp](https://scholarships.gov.in/Students)
+- t_education_hostel · hi, or · [src_pm_usp_pib](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294003&lang=2&reg=48#Titleh2)
+- t_education_nsp · hi, or · [src_nsp](https://scholarships.gov.in/Students)
+- t_education_pm_yasasvi · hi, or · [src_yasasvi_pib](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287626&lang=1&reg=3)
+- t_education_sc_pre_matric · hi, or · [src_sc_school_scholarships_pib](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346743&lang=1&reg=1)
+- t_education_sc_post_matric · hi, or · [src_sc_school_scholarships_pib](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346743&lang=1&reg=1)
+- t_education_pm_poshan · hi, or · [src_poshan_school_reply](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290055&lang=2&reg=48)
+- t_education_pm_usp_csss · hi, or · [src_pm_usp_pib](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294003&lang=2&reg=48)
+- t_education_nmms · hi, or · [src_nmmss_pib_extension](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2330936&lang=1&reg=3)
+- t_education_or_state_scholarships · hi, or · [src_or_higher_ed_guidelines](https://dhe.odisha.gov.in/en/dhe-schemes-scholarship/guidelines)
+- t_education_or_laptop_dbt · hi, or · [src_odisha_laptop_2025_call](https://dhe.odisha.gov.in/node/196452)
+- t_education_jh_guruji_credit_card · hi, or · [src_jh_guruji_credit_card](https://www.jharkhand.gov.in/PDepartment/ViewDoc?id=D013DO0058SD0013815092026122014192)
+- t_skills_employment_job_card · hi, or · [src_vb_g_ram_g](https://www.pib.gov.in/FaqDetails.aspx?ModuleId=4&NoteId=158511&lang=1&reg=48)
+- t_skills_employment_training · hi, or · [src_pmkvy](https://www.msde.gov.in/static/uploads/2025/09/20d9aac4ce972a765e83f28682536ee0.pdf#page=4)
+- t_skills_employment_apprenticeship · hi, or · [src_pmkvy](https://www.msde.gov.in/static/uploads/2025/09/20d9aac4ce972a765e83f28682536ee0.pdf#page=4)
+- t_skills_employment_employment · hi, or · [src_vb_g_ram_g](https://www.pib.gov.in/FaqDetails.aspx?ModuleId=4&NoteId=158511&lang=1&reg=48)
+- t_skills_employment_job_seeker · hi, or · [src_ncs](https://ncs.gov.in/)
+- t_skills_employment_vb_g_ram_g · hi, or · [src_vb_g_ram_g](https://www.pib.gov.in/FaqDetails.aspx?ModuleId=4&NoteId=158511&lang=1&reg=48)
+- t_skills_employment_mgnrega · hi, or · [src_mgnrega](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259703&lang=1&reg=1)
+- t_skills_employment_pmkvy · hi, or · [src_pmkvy](https://www.msde.gov.in/static/uploads/2025/09/20d9aac4ce972a765e83f28682536ee0.pdf)
+- t_skills_employment_ddu_gky · hi, or · [src_ddu_gky](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2314665&lang=1&reg=48)
+- t_skills_employment_ncs · hi, or · [src_ncs](https://ncs.gov.in/)
+- t_skills_employment_naps · hi, or · [src_naps_pib_update](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2289894&lang=1&reg=48)
+- t_business_street_vendor · hi, or · [src_pm_svanidhi](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2338250&lang=1&reg=3#Titleh2)
+- t_business_enterprise · hi, or · [src_pm_vishwakarma](https://www.dcmsme.gov.in/PMV-Ebook/PMV.pdf#page=9)
+- t_business_loan · hi, or · [src_pm_svanidhi](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2338250&lang=1&reg=3#Titleh2)
+- t_business_artisan · hi, or · [src_pm_vishwakarma](https://www.dcmsme.gov.in/PMV-Ebook/PMV.pdf#page=9)
+- t_business_working_capital · hi, or · [src_r2_svanidhi_faq](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=4&NoteId=158727&lang=1&reg=3)
+- t_business_pm_svanidhi · hi, or · [src_pm_svanidhi](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2338250&lang=1&reg=3)
+- t_business_pmegp · hi, or · [src_pmegp_pib_eligibility](https://www.pib.gov.in/newsite/archiveContent.aspx?lang=2&reg=48&relid=286631)
+- t_business_mudra · hi, or · [src_mudra](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2240159&lang=2&reg=48)
+- t_business_stand_up_india · hi, or · [src_stand_up_india](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/apr/doc202544534501.pdf)
+- t_business_pm_vishwakarma · hi, or · [src_pm_vishwakarma](https://www.dcmsme.gov.in/PMV-Ebook/PMV.pdf)
+- t_business_up_cm_yuva · hi, or · [src_up_cm_yuva](https://msme1connect.up.gov.in/scheme-list/-mukhyamantri-yuva-udyami-vikas-abhiyan-yojana-%28cm-yuva%29)
+- t_business_up_yuva_swarojgar · hi, or · [src_up_yuva_swarojgar](https://msme1connect.up.gov.in/scheme-list/mukhyamantri-yuva-swarojgar-yojana)
+- t_business_ct_saksham_suraksha · hi, or · [src_ct_saksham_suraksha](https://mohla-manpur-ambagarhchowki.cg.gov.in/en/scheme/chief-minister-saksham-suraksha-yojana/)
+- t_business_ct_pauni_pasari · hi, or · [src_ct_pauni_pasari](https://mohla-manpur-ambagarhchowki.cg.gov.in/en/scheme/chhattisgarh-pauni-pasari-scheme/)
+- t_utility_sanitation_lpg · hi, or · [src_pmuy](https://pmuy.gov.in/faq.html#headingOne)
+- t_utility_sanitation_toilet · hi, or · [src_sbm_g](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc202611750301.pdf#page=1)
+- t_utility_sanitation_tap_water · hi, or · [src_sbm_g](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc202611750301.pdf#page=26)
+- t_utility_sanitation_electricity · hi, or · [src_pm_surya_ghar](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/mar/doc2025313520001.pdf#page=2)
+- t_utility_sanitation_rooftop_solar · hi, or · [src_pm_surya_ghar](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/mar/doc2025313520001.pdf#page=1)
+- t_utility_sanitation_pmuy · hi, or · [src_pmuy](https://pmuy.gov.in/faq.html)
+- t_utility_sanitation_pm_surya_ghar · hi, or · [src_pm_surya_ghar](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/mar/doc2025313520001.pdf)
+- t_utility_sanitation_sbm_g · hi, or · [src_sbm_g](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc202611750301.pdf)
+- t_utility_sanitation_jal_jeevan_mission · hi, or · [src_jal_jeevan_mission](https://jaljeevanmission.gov.in/node/1445)
+- t_utility_sanitation_mp_lpg_refill · hi, or · [src_mp_lpg_refill](https://www.cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=965)
+- t_public_safety_justice_legal_aid · hi, or · [src_nalsa_legal_aid](https://nalsa.gov.in/legal-aid/)
+- t_public_safety_justice_victim_compensation · hi, or · [src_nalsa_victim_compensation](https://nalsa.gov.in/victim-compensation/)
+- t_public_safety_justice_mediation · hi, or · [src_nalsa_legal_aid](https://nalsa.gov.in/legal-aid/)
+- t_public_safety_justice_grievance · hi, or · [src_nalsa_legal_aid](https://nalsa.gov.in/legal-aid/)
+- t_public_safety_justice_legal_services · hi, or · [src_nalsa_legal_aid](https://nalsa.gov.in/legal-aid/)
+- t_public_safety_justice_nalsa_legal_aid · hi, or · [src_nalsa_legal_aid](https://nalsa.gov.in/legal-aid/)
+- t_public_safety_justice_nalsa_victim_compensation · hi, or · [src_nalsa_victim_compensation](https://nalsa.gov.in/victim-compensation/)
+- t_public_safety_justice_hp_legal_aid · hi, or · [src_hp_legal_aid](https://himachalpradesh.nalsa.gov.in/legal-aid/)
+- t_transport_bus_pass · hi, or · [src_tn_student_bus_pass](https://mtcbus.tn.gov.in/Home/students/14)
+- t_transport_fare · hi, or · [src_od_bus_concession](https://odishatransport.gov.in/Application/uploadDocuments/Notification/Rules_1794567848.pdf#page=1)
+- t_transport_transport · hi, or · [src_od_bus_concession](https://odishatransport.gov.in/Application/uploadDocuments/Notification/Rules_1794567848.pdf#page=1)
+- t_transport_rail_concession_pwd · hi, or · [src_rail_concession_pwd](https://scr.indianrailways.gov.in/ministry/our-division/preview/1655)
+- t_transport_rail_concession_forms · hi, or · [src_southern_rail_forms](https://sr.indianrailways.gov.in/offerings/schemes-and-services/preview/762)
+- t_transport_od_bus_concession · hi, or · [src_od_bus_concession](https://odishatransport.gov.in/Application/uploadDocuments/Notification/Rules_1794567848.pdf)
+- t_transport_tn_student_bus_pass · hi, or · [src_tn_student_bus_pass](https://mtcbus.tn.gov.in/Home/students/14)
+- t_sports_culture_sportsperson · hi, or · [src_khelo_india](https://www.sportsauthorityofindia.gov.in/sai_new/public/assets/uploads/news/68e6d141-a3b3-4ffd-aa6f-9f9def076d7d.pdf#page=40)
+- t_sports_culture_artist · hi, or · [src_or_artist_pension](https://culture.odisha.gov.in/sites/default/files/2022-06/Mukhyamantri-kalakar-yojna.pdf#page=4)
+- t_sports_culture_pension · hi, or · [src_sportsperson_welfare](https://sports.yas.gov.in/public-file/guidelines/guidelines_20261030170534_e75e33d21978.pdf#page=1)
+- t_sports_culture_culture · hi, or · [src_khelo_india](https://www.sportsauthorityofindia.gov.in/sai_new/public/assets/uploads/news/68e6d141-a3b3-4ffd-aa6f-9f9def076d7d.pdf#page=8)
+- t_sports_culture_khelo_india · hi, or · [src_khelo_india](https://www.sportsauthorityofindia.gov.in/sai_new/public/assets/uploads/news/68e6d141-a3b3-4ffd-aa6f-9f9def076d7d.pdf)
+- t_sports_culture_sportsperson_welfare · hi, or · [src_sportsperson_welfare](https://sports.yas.gov.in/public-file/guidelines/guidelines_20261030170534_e75e33d21978.pdf)
+- t_sports_culture_sportsperson_pension · hi, or · [src_sportsperson_pension](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1840084&lang=2&reg=48)
+- t_sports_culture_or_artist_pension · hi, or · [src_or_artist_pension](https://culture.odisha.gov.in/sites/default/files/2022-06/Mukhyamantri-kalakar-yojna.pdf)
+- t_science_it_digital_literacy · hi, or · [src_pmgdisha](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2037600&lang=2&reg=48)
+- t_science_it_common_service_centre · hi, or · [src_common_service_centres](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2202905&lang=1&reg=1#Subtitleh3)
+- t_science_it_digital_document · hi, or · [src_digilocker](https://wb.digilocker.gov.in/web/about/faq#a-1)
+- t_science_it_pmgdisha · hi, or · [src_pmgdisha](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2037600&lang=2&reg=48)
+- t_science_it_digilocker · hi, or · [src_digilocker](https://wb.digilocker.gov.in/web/about/faq)
+- t_science_it_common_service_centres · hi, or · [src_common_service_centres](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2202905&lang=1&reg=1)
+- t_tourism_tourist_guide · hi, or · [src_tourism_report_hsrt](https://data.tourism.gov.in/mrd/Uploads/annual-reports/Ministry%20of%20Tourism%20Annual%20Report_2024-25_ENGLISH_0_1.pdf#page=87)
+- t_tourism_pilgrimage · hi, or · [src_rj_senior_pilgrimage](https://janaadhaar.rajasthan.gov.in/content/dam/doitassets/janaadhaar/PDF/State_Schemes_Notified_under_Aadhaar/37.Devasthan%20varishath%20nagrik%20Tirth%20Yatra.pdf#page=1)
+- t_tourism_hospitality · hi, or · [src_tourism_report_hsrt](https://data.tourism.gov.in/mrd/Uploads/annual-reports/Ministry%20of%20Tourism%20Annual%20Report_2024-25_ENGLISH_0_1.pdf#page=83)
+- t_tourism_or_senior_pilgrimage · hi, or · [src_or_bntyy_revised](https://dot.odisha.gov.in/sites/default/files/2022-06/Baristha%20Nagarika%20Tirtha%20Yatra%20Yojana%20%28BNTYY%29%20Revised%20Guideline%202018.pdf)
+- t_tourism_rj_senior_pilgrimage · hi, or · [src_rj_senior_pilgrimage](https://janaadhaar.rajasthan.gov.in/content/dam/doitassets/janaadhaar/PDF/State_Schemes_Notified_under_Aadhaar/37.Devasthan%20varishath%20nagrik%20Tirth%20Yatra.pdf)
+- t_tourism_hsrt · hi, or · [src_tourism_report_hsrt](https://data.tourism.gov.in/mrd/Uploads/annual-reports/Ministry%20of%20Tourism%20Annual%20Report_2024-25_ENGLISH_0_1.pdf)
 
 ## Scheme catalog
 
@@ -977,5 +1254,112 @@ Review the generated language before using it for benefit guidance.
 - enam · Hindi and Odia draft labels
 - mh_disabled_farm_support · Hindi and Odia draft labels
 - sdrf_crop_relief · Hindi and Odia draft labels
+- nsap_old_age · Hindi and Odia draft labels
+- nsap_widow · Hindi and Odia draft labels
+- nsap_family · Hindi and Odia draft labels
+- avyay · Hindi and Odia draft labels
+- smile · Hindi and Odia draft labels
+- pm_ajay · Hindi and Odia draft labels
+- or_mbp_pension · Hindi and Odia draft labels
+- or_sweekruti · Hindi and Odia draft labels
+- or_abadana · Hindi and Odia draft labels
+- rj_old_age_pension · Hindi and Odia draft labels
+- mp_social_security_pension · Hindi and Odia draft labels
+- jh_sarvajan_pension · Hindi and Odia draft labels
+- mp_sc_relief · Hindi and Odia draft labels
+- mp_unmarried_pension · Hindi and Odia draft labels
+- pmjay · Hindi and Odia draft labels
+- pmjay_vay_vandana · Hindi and Odia draft labels
+- jsy · Hindi and Odia draft labels
+- jssk · Hindi and Odia draft labels
+- pmsma · Hindi and Odia draft labels
+- nikshay_poshan · Hindi and Odia draft labels
+- rbsk · Hindi and Odia draft labels
+- or_gjay · Hindi and Odia draft labels
+- or_niramaya_medicines · Hindi and Odia draft labels
+- ct_slum_health · Hindi and Odia draft labels
+- nfsa · Hindi and Odia draft labels
+- pmgkay · Hindi and Odia draft labels
+- onorc · Hindi and Odia draft labels
+- aay · Hindi and Odia draft labels
+- or_sfss · Hindi and Odia draft labels
+- or_aahaar_overview · Hindi and Odia draft labels
+- rj_annapurna_rasoi · Hindi and Odia draft labels
+- pmay_g · Hindi and Odia draft labels
+- pmay_u · Hindi and Odia draft labels
+- pm_janman_housing · Hindi and Odia draft labels
+- jh_abua_awas · Hindi and Odia draft labels
+- eshram · Hindi and Odia draft labels
+- pm_sym · Hindi and Odia draft labels
+- bocw · Hindi and Odia draft labels
+- esic_abvky · Hindi and Odia draft labels
+- or_construction_welfare · Hindi and Odia draft labels
+- or_worker_death_funeral · Hindi and Odia draft labels
+- up_migrant_support · Hindi and Odia draft labels
+- mp_worker_tools · Hindi and Odia draft labels
+- mp_worker_death · Hindi and Odia draft labels
+- mp_worker_cycle · Hindi and Odia draft labels
+- mp_labour_exgratia · Hindi and Odia draft labels
+- pmjdy · Hindi and Odia draft labels
+- pmjjby · Hindi and Odia draft labels
+- pmsby · Hindi and Odia draft labels
+- apy · Hindi and Odia draft labels
+- dbt · Hindi and Odia draft labels
+- pmmvy · Hindi and Odia draft labels
+- mission_shakti · Hindi and Odia draft labels
+- one_stop_centre · Hindi and Odia draft labels
+- mission_vatsalya · Hindi and Odia draft labels
+- poshan_2 · Hindi and Odia draft labels
+- sukanya_samriddhi · Hindi and Odia draft labels
+- or_subhadra · Hindi and Odia draft labels
+- or_mamata_pmmvy · Hindi and Odia draft labels
+- ct_kanya_marriage · Hindi and Odia draft labels
+- nsp · Hindi and Odia draft labels
+- pm_yasasvi · Hindi and Odia draft labels
+- sc_pre_matric · Hindi and Odia draft labels
+- sc_post_matric · Hindi and Odia draft labels
+- pm_poshan · Hindi and Odia draft labels
+- pm_usp_csss · Hindi and Odia draft labels
+- nmms · Hindi and Odia draft labels
+- or_state_scholarships · Hindi and Odia draft labels
+- or_laptop_dbt · Hindi and Odia draft labels
+- jh_guruji_credit_card · Hindi and Odia draft labels
+- vb_g_ram_g · Hindi and Odia draft labels
+- mgnrega · Hindi and Odia draft labels
+- pmkvy · Hindi and Odia draft labels
+- ddu_gky · Hindi and Odia draft labels
+- ncs · Hindi and Odia draft labels
+- naps · Hindi and Odia draft labels
+- pm_svanidhi · Hindi and Odia draft labels
+- pmegp · Hindi and Odia draft labels
+- mudra · Hindi and Odia draft labels
+- stand_up_india · Hindi and Odia draft labels
+- pm_vishwakarma · Hindi and Odia draft labels
+- up_cm_yuva · Hindi and Odia draft labels
+- up_yuva_swarojgar · Hindi and Odia draft labels
+- ct_saksham_suraksha · Hindi and Odia draft labels
+- ct_pauni_pasari · Hindi and Odia draft labels
+- pmuy · Hindi and Odia draft labels
+- pm_surya_ghar · Hindi and Odia draft labels
+- sbm_g · Hindi and Odia draft labels
+- jal_jeevan_mission · Hindi and Odia draft labels
+- mp_lpg_refill · Hindi and Odia draft labels
+- nalsa_legal_aid · Hindi and Odia draft labels
+- nalsa_victim_compensation · Hindi and Odia draft labels
+- hp_legal_aid · Hindi and Odia draft labels
+- rail_concession_pwd · Hindi and Odia draft labels
+- rail_concession_forms · Hindi and Odia draft labels
+- od_bus_concession · Hindi and Odia draft labels
+- tn_student_bus_pass · Hindi and Odia draft labels
+- khelo_india · Hindi and Odia draft labels
+- sportsperson_welfare · Hindi and Odia draft labels
+- sportsperson_pension · Hindi and Odia draft labels
+- or_artist_pension · Hindi and Odia draft labels
+- pmgdisha · Hindi and Odia draft labels
+- digilocker · Hindi and Odia draft labels
+- common_service_centres · Hindi and Odia draft labels
+- or_senior_pilgrimage · Hindi and Odia draft labels
+- rj_senior_pilgrimage · Hindi and Odia draft labels
+- hsrt · Hindi and Odia draft labels
 
 The separate Odia speech file and all question paraphrases are draft language assets.

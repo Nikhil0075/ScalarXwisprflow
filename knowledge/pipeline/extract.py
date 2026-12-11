@@ -30,8 +30,8 @@ class ExtractionError(Exception):
     pass
 
 
-def html_content(data, seed, url):
-    tree = html.fromstring(data)
+def html_content(data, seed, url, *, parser=None):
+    tree = html.fromstring(data, parser=parser)
     containers = tree.xpath(
         "//main|//*[@role='main']|//*[@id='main-content']|//*[@id='content']|"
         "//*[contains(concat(' ', normalize-space(@class), ' '), ' inner-content ')]|"
@@ -192,7 +192,19 @@ def pdf_content(data, seed, url):
                                 table.bbox[1] + row_index / max(1, len(extracted)),
                                 {"kind": "row", "text": " | ".join(cells)},
                             ))
-            for item in page.get_text("blocks", sort=True, textpage=textpage):
+            method = None
+            if seed.get("decode_kruti_dev_010"):
+                from .legacy_hindi import decoded_blocks
+
+                try:
+                    native_blocks, decoded = decoded_blocks(page)
+                except ImportError as exc:
+                    raise ExtractionError("Kruti Dev 010 decoder requires the optional repair dependencies") from exc
+                if decoded:
+                    method = "pdf_kruti_dev_010"
+            else:
+                native_blocks = page.get_text("blocks", sort=True, textpage=textpage)
+            for item in native_blocks:
                 box = pymupdf.Rect(item[:4])
                 if box.get_area() and any((box & bounds).get_area() / box.get_area() > 0.80 for bounds in table_boxes):
                     continue
@@ -220,6 +232,7 @@ def pdf_content(data, seed, url):
             pages.append({
                 "page": num, "url": loc, "title": section, "ocr": ocr, "warning": warning,
                 "blocks": blocks, "links": links, "media": pdf_images(page, seed, text),
+                **({"extraction_method": method} if method else {}),
             })
     margins = repeated_margins(pages)
     for p in pages:

@@ -1,0 +1,1137 @@
+[
+  {
+    "id": "src_pmmvy",
+    "domain": "women_child",
+    "schemes": [
+      "pmmvy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://wcd.gov.in/offerings/pradhan-mantri-matru-vandana-yojana",
+    "title": "Pradhan Mantri Matru Vandana Yojana",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "wcd.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_mission_shakti",
+    "domain": "women_child",
+    "schemes": [
+      "mission_shakti"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://missionshakti.wcd.gov.in/",
+    "title": "Mission Shakti women's support",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "missionshakti.wcd.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_one_stop_centre",
+    "domain": "women_child",
+    "schemes": [
+      "one_stop_centre"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.wcd.gov.in/women/one-stop-centre-header",
+    "title": "One Stop Centre for women",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "www.wcd.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_mission_vatsalya",
+    "domain": "women_child",
+    "schemes": [
+      "mission_vatsalya"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291037&lang=1&reg=3",
+    "publisher": "Ministry of Women and Child Development",
+    "title": "Mission Vatsalya child protection and Child Helpline",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_poshan_2",
+    "domain": "women_child",
+    "schemes": [
+      "poshan_2"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.spniwcd.wcd.gov.in/uploads/pdf/Revision_in_Mission_Saksham_Anganwadi_Poshan2.0_Guidelines.pdf",
+    "title": "Saksham Anganwadi and Poshan 2.0",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "www.spniwcd.wcd.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_sukanya_samriddhi",
+    "domain": "women_child",
+    "schemes": [
+      "sukanya_samriddhi"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.nsiindia.gov.in/writereaddata/SchemeRules/SukanyaSamriddhiAccountSchemeRule.pdf",
+    "title": "Sukanya Samriddhi Account",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "www.nsiindia.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_or_subhadra",
+    "domain": "women_child",
+    "schemes": [
+      "or_subhadra"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://wcd.odisha.gov.in/sites/default/files/2025-06/148.%20Lt.%20No.%2019188Dt.%2029.08.2024%20Circulation%20of%20Subhadra%20guideline%20English.pdf",
+    "title": "Odisha Subhadra Yojana",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "state",
+    "state": "IN-OR",
+    "publisher": "wcd.odisha.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_or_mamata_pmmvy",
+    "domain": "women_child",
+    "schemes": [
+      "or_mamata_pmmvy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://wcd.odisha.gov.in/sites/default/files/2025-06/FAQs%20-English.pdf",
+    "title": "Odisha Mamata PMMVY",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "state",
+    "state": "IN-OR",
+    "publisher": "wcd.odisha.gov.in",
+    "pdf": true
+  },
+  {
+    "domain": "women_child",
+    "schemes": [
+      "or_subhadra"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "guideline",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "publisher": "wcd.odisha.gov.in",
+    "id": "src_or_subhadra_sop",
+    "url": "https://wcd.odisha.gov.in/sites/default/files/2025-07/26139%20Dt.%2011.11.2024%20SOP%20Subhadra%20English.pdf",
+    "title": "Odisha Subhadra standard operating procedure",
+    "pdf": true,
+    "state": "IN-OR"
+  },
+  {
+    "domain": "women_child",
+    "schemes": [
+      "or_mamata_pmmvy",
+      "pmmvy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "guideline",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "publisher": "wcd.odisha.gov.in",
+    "id": "src_mamata_nutrition_help",
+    "url": "https://wcd.odisha.gov.in/sites/default/files/2025-06/Guidelines%20for%20AWW%20%28English%29%20%281%29.pdf",
+    "title": "Mamata PMMVY guidance for Anganwadi workers",
+    "pdf": true,
+    "state": "IN-OR"
+  },
+  {
+    "domain": "women_child",
+    "schemes": [
+      "or_mamata_pmmvy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "publisher": "wcd.odisha.gov.in",
+    "id": "src_mamata_odia",
+    "url": "https://wcd.odisha.gov.in/or/ICDS/mamataa",
+    "title": "Odia official Mamata overview",
+    "pdf": false,
+    "state": "IN-OR",
+    "alternate_of": "src_or_mamata_pmmvy"
+  },
+  {
+    "domain": "women_child",
+    "schemes": [
+      "pmmvy",
+      "mission_vatsalya",
+      "poshan_2",
+      "one_stop_centre",
+      "mission_shakti"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "www.pib.gov.in",
+    "id": "src_women_child_pib_overview",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=157054&id=157054&lang=1&reg=3",
+    "title": "Women and Child Development Ministry welfare portfolio",
+    "pdf": false
+  },
+  {
+    "domain": "women_child",
+    "schemes": [
+      "sukanya_samriddhi"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "guideline",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "www.indiapost.gov.in",
+    "id": "src_post_savings_ebook",
+    "url": "https://www.indiapost.gov.in/VAS/Pages/News/IP_24102024_Ebook_SB_English.pdf",
+    "title": "India Post small-savings guide to Sukanya Samriddhi",
+    "pdf": true,
+    "page_allowlist": [
+      21,
+      22,
+      23,
+      24
+    ]
+  },
+  {
+    "id": "src_rj_palanhar",
+    "domain": "women_child",
+    "state": "IN-RJ",
+    "jurisdiction": "state",
+    "schemes": [
+      "rj_palanhar"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "पालनहार",
+    "language": "hi",
+    "url": "https://sje.rajasthan.gov.in/Misc/GuidlineofPalanharScheme.pdf",
+    "title": "Rajasthan Palanhar Yojana",
+    "priority": "P1",
+    "publisher": "sje.rajasthan.gov.in",
+    "doc_type": "guideline",
+    "pdf": true
+  },
+  {
+    "id": "src_ct_mahtari_vandan",
+    "domain": "women_child",
+    "state": "IN-CT",
+    "jurisdiction": "state",
+    "schemes": [
+      "ct_mahtari_vandan"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "Mahtari",
+    "language": "en",
+    "url": "https://finance.cg.gov.in/budget_doc/2026-2027/key_Highlight/Key_Highlight-E.pdf",
+    "title": "Chhattisgarh Mahtari Vandan Yojana",
+    "priority": "P1",
+    "publisher": "finance.cg.gov.in",
+    "doc_type": "guideline",
+    "pdf": true,
+    "page_allowlist": [
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "policy_state": "dated_source"
+  },
+  {
+    "id": "src_ct_kanya_marriage",
+    "domain": "women_child",
+    "state": "IN-CT",
+    "jurisdiction": "state",
+    "schemes": [
+      "ct_kanya_marriage"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "financial assistance for girl marriage",
+    "language": "en",
+    "url": "https://mohla-manpur-ambagarhchowki.cg.gov.in/en/scheme/chief-minister-kanya-marriage-scheme/",
+    "title": "Chhattisgarh Chief Minister Kanya Marriage Scheme",
+    "priority": "P1",
+    "publisher": "mohla-manpur-ambagarhchowki.cg.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "policy_state": "dated_source"
+  },
+  {
+    "id": "src_mission_shakti_pib_centres",
+    "domain": "women_child",
+    "state": "IN",
+    "jurisdiction": "central",
+    "schemes": [
+      "mission_shakti",
+      "one_stop_centre"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "One Stop Centre",
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296046&lang=1&reg=3",
+    "title": "Mission Shakti guidelines and One Stop Centres official update",
+    "priority": "P1",
+    "publisher": "Press Information Bureau",
+    "doc_type": "press_release",
+    "pdf": false
+  },
+  {
+    "id": "src_subhadra_department",
+    "domain": "women_child",
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "schemes": [
+      "or_subhadra"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "SUBHADRA",
+    "language": "en",
+    "url": "https://wcd.odisha.gov.in/en/node/184943",
+    "title": "Odisha department Subhadra scheme guidance",
+    "priority": "P1",
+    "publisher": "wcd.odisha.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_r2_pmmvy_docs",
+    "domain": "women_child",
+    "schemes": [
+      "pmmvy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.wcd.gov.in/women/pradhan-mantri-matru-vandana-yojna",
+    "publisher": "Ministry of Women and Child Development",
+    "title": "PMMVY benefits, eligibility and registration documents",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2_or_mamata_service",
+    "domain": "women_child",
+    "schemes": [
+      "or_mamata_pmmvy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://mamata-pmmvy.odisha.gov.in/",
+    "publisher": "Odisha Department of Women and Child Development",
+    "title": "MAMATA–PMMVY public portal in Odia and English",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "alternate_of": "src_or_mamata_pmmvy"
+  },
+  {
+    "id": "src_r2c_poshan_hi_operational",
+    "domain": "women_child",
+    "schemes": [
+      "poshan_2"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1847666&lang=2&reg=48",
+    "publisher": "Ministry of Women and Child Development",
+    "title": "Saksham Anganwadi and Poshan operational guidance announcement in Hindi",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_women_services_hi",
+    "domain": "women_child",
+    "schemes": [
+      "poshan_2",
+      "pmmvy",
+      "mission_shakti",
+      "one_stop_centre"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=158750&id=158750&lang=2&reg=48",
+    "publisher": "Ministry of Women and Child Development",
+    "title": "Women's and children's welfare services in Hindi",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "sections": {
+      "2": [
+        [
+          "सक्षम आंगनवाड़ी और पोषण 2.0",
+          "इंद्रधनुष मिशन"
+        ],
+        [
+          "मिशन शक्ति: एक समन्वित ढांचा",
+          "स्वच्छ भारत मिशन (एसबीएम)"
+        ]
+      ]
+    },
+    "match_language": true
+  },
+  {
+    "id": "src_r2c_subhadra_guideline",
+    "domain": "women_child",
+    "schemes": [
+      "or_subhadra"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://wcd.odisha.gov.in/sites/default/files/2024-08/SUBHADRA%20Guideline-Eng_1.pdf",
+    "publisher": "Odisha Women and Child Development Department",
+    "title": "Subhadra qualifying conditions and filing guidelines",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true
+  },
+  {
+    "id": "src_r2c_vatsalya_or",
+    "domain": "women_child",
+    "schemes": [
+      "mission_vatsalya"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1839860&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Mission Vatsalya guidelines, official Odia release",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_poshan_services_or",
+    "domain": "women_child",
+    "schemes": [
+      "poshan_2"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2155338&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Saksham Anganwadi and Poshan 2.0 service delivery, official Odia release",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_shakti_note_or",
+    "domain": "women_child",
+    "schemes": [
+      "mission_shakti",
+      "pmmvy",
+      "one_stop_centre"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=155531&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Mission Shakti programme components and services, official Odia backgrounder",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_odisha_subhadra_cmo_or",
+    "domain": "women_child",
+    "schemes": [
+      "or_subhadra"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://cm.odisha.gov.in/or/latest-news/saubhadaraa-sahaayataa-raasai-paradaana-kalae-maanayabara-maukhayamanatarai",
+    "publisher": "Chief Minister's Office, Government of Odisha",
+    "title": "Subhadra disbursal and programme conditions, official Odia release",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true
+  },
+  {
+    "id": "src_r2c_nutrition_targets_or",
+    "domain": "women_child",
+    "schemes": [
+      "poshan_2"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2179691&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Anganwadi nutrition and eligibility, official Odia release",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_pmmvy_long_faq_hi",
+    "domain": "women_child",
+    "schemes": [
+      "pmmvy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=155086&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "PMMVY Hindi official backgrounder on maternal eligibility, documents and application",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_nutrition_rights_hi",
+    "domain": "women_child",
+    "schemes": [
+      "poshan_2"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=151866&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Hindi backgrounder on POSHAN 2.0 nutrition and community provision",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_or_subhadra_en_faq",
+    "domain": "women_child",
+    "schemes": [
+      "or_subhadra"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://subhadra.odisha.gov.in/faq",
+    "publisher": "Government of Odisha",
+    "title": "Subhadra public applicant help and FAQs",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true
+  },
+  {
+    "id": "src_r2c_cag_poshan_or",
+    "domain": "women_child",
+    "schemes": [
+      "poshan_2"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://cag.gov.in/uploads/download_audit_report/2025/Audit-Report-No.-9_POSHAN_ODIA-VERSION-069ccbe6a77ba12.90121263.pdf",
+    "publisher": "Comptroller and Auditor General of India",
+    "title": "Odisha POSHAN and ICDS historical implementation and notification of service requirements in Odia",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "page_allowlist": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      37,
+      38,
+      39,
+      40,
+      41
+    ],
+    "local_example": true
+  },
+  {
+    "id": "src_r2c_shakti_working_women_hi",
+    "domain": "women_child",
+    "schemes": [
+      "mission_shakti"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298431&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Sakhi Niwas under Mission Shakti, Hindi parliamentary reply on working women",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_shakti_activity_hostels_hi",
+    "domain": "women_child",
+    "schemes": [
+      "mission_shakti"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2205240&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Mission Shakti safe accommodation and services for working women in Hindi",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_shakti_current_hi",
+    "domain": "women_child",
+    "schemes": [
+      "mission_shakti",
+      "one_stop_centre"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2268296&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Current Mission Shakti citizen services in Hindi",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "sections": {
+      "1": [
+        [
+          "मिशन शक्ति: एक समन्वित ढांचा",
+          "स्वच्छ भारत मिशन (एसबीएम)"
+        ]
+      ]
+    },
+    "match_language": true
+  },
+  {
+    "id": "src_r2c_poshan_service_or_2",
+    "domain": "women_child",
+    "schemes": [
+      "poshan_2"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1953878&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Odia explanation of Poshan and Anganwadi services",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_poshan_anganwadi_or_3",
+    "domain": "women_child",
+    "schemes": [
+      "poshan_2"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2107163&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Anganwadi nutrition services and community participation, Odia",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_poshan_month_2026_or",
+    "domain": "women_child",
+    "schemes": [
+      "poshan_2"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2308624&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Latest official nutrition outreach campaign and Anganwadi entitlements in Odia",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_poshan_mothers_children_or",
+    "domain": "women_child",
+    "schemes": [
+      "poshan_2"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2050475&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Anganwadi nutrition for pregnant and lactating mothers, official Odia release",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_sukanya_docs_hindi",
+    "domain": "women_child",
+    "schemes": [
+      "sukanya_samriddhi"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=157020&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Hindi Sukanya Samriddhi account opening and document instructions",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "sections": {
+      "2": [
+        [
+          "लड़कियों का सुरक्षित भविष्य: सुकन्या समृद्धि योजना किस तरह",
+          "सुकन्या समृद्धि योजना बालिकाओं के लिए एक स्मार्ट विकल्प क्"
+        ]
+      ]
+    },
+    "match_language": true
+  },
+  {
+    "id": "src_r2c_sukanya_docs_odia",
+    "domain": "women_child",
+    "schemes": [
+      "sukanya_samriddhi"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2218110&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Sukanya Samriddhi account opening paperwork, official Odia release",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_sukanya_banks_hi",
+    "domain": "women_child",
+    "schemes": [
+      "sukanya_samriddhi"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2216754&lang=1&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Hindi official service information for Sukanya Samriddhi accounts",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_or_bhadrak_child_protection",
+    "domain": "women_child",
+    "schemes": [
+      "mission_vatsalya"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://bhadrak.odisha.gov.in/or/departments/jailalaa-saisau-saurakasaa-yaunaita",
+    "publisher": "Bhadrak District Child Protection Unit, Odisha",
+    "title": "Odia child protection services and Child Helpline 1098",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true
+  },
+  {
+    "id": "src_r2d_mamata_contact_or",
+    "domain": "women_child",
+    "schemes": [
+      "or_mamata_pmmvy",
+      "or_subhadra"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://mamata-pmmvy.odisha.gov.in/menuInternalPage/contactDtls",
+    "publisher": "Government of Odisha",
+    "title": "Odisha public MAMATA and SUBHADRA helplines",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "page_allowlist": [
+      1
+    ],
+    "index_only": true
+  },
+  {
+    "id": "src_r2d_sukanya_update_or",
+    "domain": "women_child",
+    "schemes": [
+      "sukanya_samriddhi"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2218110&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Odia official information on Sukanya Samriddhi account services",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2d_poshan_telecare_hi",
+    "domain": "women_child",
+    "schemes": [
+      "poshan_2"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2182173&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official POSHAN and PMMVY helpline change to 1515",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_only": true
+  },
+  {
+    "id": "src_r2d_maternal_claims_or",
+    "domain": "women_child",
+    "schemes": [
+      "pmmvy",
+      "poshan_2"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2301409&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Odia PMMVY maternal welfare and access information",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "sections": {
+      "1": [
+        [
+          "ପ୍ରଧାନମନ୍ତ୍ରୀ ମାତୃ ବନ୍ଦନା ଯୋଜନା (ପିଏମ୍‌ଏମ୍‌ଭିୱାଇ)",
+          "ପ୍ରଧାନମନ୍ତ୍ରୀ ସୁରକ୍ଷିତ ମାତୃତ୍ବ ଅଭିଯାନ (ପିଏମ୍‌ଏସ୍‌ଏମ୍‌ଏ)"
+        ],
+        [
+          "ସକ୍ଷମ ଅଙ୍ଗନୱାଡ଼ି ପୋଷଣ ୨.୦",
+          "ମିଶନ ଇନ୍ଦ୍ରଧନୁଷ"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "src_r2d_maternal_provisions_or",
+    "domain": "women_child",
+    "schemes": [
+      "pmmvy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2167905&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Odia PMMVY provisions and registrations",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2d_poshan_public_field_or",
+    "domain": "women_child",
+    "schemes": [
+      "poshan_2"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1910604&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Odia official explanation of revised Anganwadi and nutrition benefits",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2d_poshan_tracking_or",
+    "domain": "women_child",
+    "schemes": [
+      "poshan_2"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1923781&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Odia official information on Anganwadi enrolment and nutrition monitoring",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2d_maternity_benefits_feature_or",
+    "domain": "women_child",
+    "schemes": [
+      "pmmvy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/FeaturesDeatils.aspx?ModuleId=2&NoteId=154827&id=154827&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Odia official feature on maternity benefit access and support",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  }
+]

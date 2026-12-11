@@ -1,0 +1,1020 @@
+[
+  {
+    "id": "src_pmay_g",
+    "domain": "housing",
+    "schemes": [
+      "pmay_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://pmayg.dord.gov.in/netiayHome/Uploaded/Guidelines-English_Book_Final.pdf",
+    "title": "PMAY Gramin",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "pmayg.dord.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_pmay_u",
+    "domain": "housing",
+    "schemes": [
+      "pmay_u"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pmaymis.gov.in/PMAYMIS2_2024/faq.html",
+    "title": "PMAY Urban 2.0",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "www.pmaymis.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_pm_janman_housing",
+    "domain": "housing",
+    "schemes": [
+      "pm_janman_housing"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://tribal.gov.in/about/divisions/pm-janman",
+    "title": "PM JANMAN housing",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "tribal.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_or_antyodaya_gruha",
+    "domain": "housing",
+    "schemes": [
+      "or_antyodaya_gruha"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://rh.odisha.gov.in/guidelines/Antyodaya_Gruha_Jojana_Guideline.pdf",
+    "title": "Odisha Antyodaya Gruha Yojana",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "state",
+    "state": "IN-OR",
+    "publisher": "rh.odisha.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_or_nirman_pucca",
+    "domain": "housing",
+    "schemes": [
+      "or_nirman_pucca"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://rh.odisha.gov.in/aboutus.php",
+    "title": "Odisha Nirman Shramik Pucca Ghar",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "state",
+    "state": "IN-OR",
+    "publisher": "rh.odisha.gov.in",
+    "pdf": false
+  },
+  {
+    "domain": "housing",
+    "schemes": [
+      "pmay_u"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "guideline",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "pmay-urban.gov.in",
+    "id": "src_pmay_urban_guidelines",
+    "url": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+    "page_allowlist": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69
+    ],
+    "title": "PMAY Urban 2.0 operational guidelines",
+    "pdf": true
+  },
+  {
+    "domain": "housing",
+    "schemes": [
+      "pmay_u"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "pmay-urban.gov.in",
+    "id": "src_pmay_u_guidance",
+    "url": "https://pmay-urban.gov.in/index.php/guideline",
+    "discover": "PMAY-U 2\\.0 Scheme Guidelines|Affordable Housing in Partnership.*Standard Operating",
+    "limit": 5,
+    "title": "Ministry PMAY Urban operational guideline index",
+    "pdf": false
+  },
+  {
+    "domain": "housing",
+    "schemes": [
+      "pmay_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "www.pib.gov.in",
+    "id": "src_pmay_g_continuation",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2043921&lang=1&reg=3",
+    "title": "Cabinet approval for continuation of rural housing",
+    "pdf": false
+  },
+  {
+    "domain": "housing",
+    "schemes": [
+      "pm_janman_housing"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "guideline",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "adiprasaran.tribal.gov.in",
+    "id": "src_janman_rules",
+    "url": "https://adiprasaran.tribal.gov.in/pm-janman01/janman_Download/PM-JANMAN-Operational%20Guidelines.pdf",
+    "title": "Operational PM JANMAN guidelines",
+    "page_allowlist": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "pdf": true
+  },
+  {
+    "id": "src_wave1_official_12",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291620&lang=1&reg=3",
+    "title": "Ministry statement on status of PM JANMAN",
+    "domain": "housing",
+    "schemes": [
+      "pm_janman_housing"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "www.pib.gov.in",
+    "pdf": false,
+    "doc_type": "portal_page"
+  },
+  {
+    "id": "src_wave1_official_13",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298078&lang=1&reg=3",
+    "title": "Progress under PM JANMAN",
+    "domain": "housing",
+    "schemes": [
+      "pm_janman_housing"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "www.pib.gov.in",
+    "pdf": false,
+    "doc_type": "portal_page"
+  },
+  {
+    "id": "src_wave1_official_14",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2226301&lang=1&reg=3",
+    "title": "Parliamentary reply on housing for vulnerable tribal households",
+    "domain": "housing",
+    "schemes": [
+      "pm_janman_housing"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "www.pib.gov.in",
+    "pdf": false,
+    "doc_type": "portal_page"
+  },
+  {
+    "id": "src_wave1_official_20",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=157973&lang=2&reg=3",
+    "title": "Hindi official guide to rural housing",
+    "domain": "housing",
+    "schemes": [
+      "pmay_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "www.pib.gov.in",
+    "pdf": false,
+    "doc_type": "portal_page"
+  },
+  {
+    "id": "src_wave1_official_21",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2289996&lang=1&reg=3",
+    "title": "Ministry Urban 2.0 implementation update",
+    "domain": "housing",
+    "schemes": [
+      "pmay_u"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "www.pib.gov.in",
+    "pdf": false,
+    "doc_type": "portal_page"
+  },
+  {
+    "id": "src_or_antyodaya_department",
+    "domain": "housing",
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "schemes": [
+      "or_antyodaya_gruha"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "Antyodaya",
+    "language": "en",
+    "url": "https://panchayat.odisha.gov.in/en/schemes/rural-housing",
+    "title": "Odisha Antyodaya Gruha Yojana departmental guidance",
+    "priority": "P1",
+    "publisher": "panchayat.odisha.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_or_nirman_guidelines",
+    "domain": "housing",
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "schemes": [
+      "or_nirman_pucca"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "(?:Nirman|Nirmanashramik|NSPGY)",
+    "language": "en",
+    "url": "https://bocboard.labdirodisha.gov.in/Building/homecontent/NSPGY/Guidelines%20%20of%20NSPGY%20for%20Rural%20%20%20Areas.pdf",
+    "title": "Odisha Nirman Shramik Pucca Ghar Yojana rural guidelines",
+    "priority": "P1",
+    "publisher": "bocboard.labdirodisha.gov.in",
+    "doc_type": "guideline",
+    "pdf": true
+  },
+  {
+    "id": "src_jh_abua_awas",
+    "domain": "housing",
+    "state": "IN-JH",
+    "jurisdiction": "state",
+    "schemes": [
+      "jh_abua_awas"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "Abu(?:a|wa)",
+    "language": "en",
+    "url": "https://seraikela.nic.in/scheme/abua-aawash-yojna/",
+    "title": "Jharkhand Abua Awas Yojana",
+    "priority": "P1",
+    "publisher": "seraikela.nic.in",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_r2_pmayg_awaa_sop",
+    "domain": "housing",
+    "schemes": [
+      "pmay_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://pmayg.dord.gov.in/netiay/writereaddata/Circulars/SOP_AwaasPlus2024.pdf",
+    "publisher": "Department of Rural Development",
+    "title": "PMAY-G Awaas Plus survey procedure",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "page_allowlist": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "id": "src_r2_pmayu_faq",
+    "domain": "housing",
+    "schemes": [
+      "pmay_u"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://pmaymis.gov.in/pmaymis2_2024/faq.html",
+    "publisher": "Ministry of Housing and Urban Affairs",
+    "title": "PMAY-U 2.0 eligibility and application FAQ",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2_antyodaya_rules",
+    "domain": "housing",
+    "schemes": [
+      "or_antyodaya_gruha"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://rh.odisha.gov.in/guidelines/Antyodaya_Gruha_Jojana_Guideline.pdf",
+    "publisher": "Odisha Panchayati Raj and Drinking Water Department",
+    "title": "Antyodaya Gruha Jojana guidelines",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "page_allowlist": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "id": "src_r2_pmayg_mp",
+    "domain": "housing",
+    "schemes": [
+      "pmay_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.cmhelpline.mp.gov.in/KnowYourEntitleDetail.aspx?Schemeid=556&pointvalue=1&status=BySchemeFor",
+    "publisher": "Madhya Pradesh Department of Public Service Management",
+    "title": "PMAY-G Madhya Pradesh applicant information",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-MP",
+    "jurisdiction": "state",
+    "native_only": true
+  },
+  {
+    "id": "src_r2c_pmay_u_hindi",
+    "domain": "housing",
+    "schemes": [
+      "pmay_u"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://pmaymis.gov.in/PMAYMIS2_2024/Operational-Guidelines-of-PMAY-U-2-Hindi.pdf",
+    "publisher": "Ministry of Housing and Urban Affairs",
+    "title": "PMAY-U 2.0 operational guidelines in Hindi",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "match_language": true,
+    "decode_kruti_dev_010": true,
+    "page_allowlist": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      23,
+      24,
+      28,
+      30,
+      31,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      57,
+      58
+    ],
+    "alternate_of": "src_pmay_urban_guidelines"
+  },
+  {
+    "id": "src_r2c_pmay_g_hindi",
+    "domain": "housing",
+    "schemes": [
+      "pmay_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://pmayg.nic.in/netiayHome/Uploaded/Guidelines-Hindi_book_final.pdf",
+    "publisher": "Ministry of Rural Development",
+    "title": "Pradhan Mantri Awaas Yojana Gramin operational guidelines in Hindi",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2c_pmay_u_access_hi",
+    "domain": "housing",
+    "schemes": [
+      "pmay_u"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290109&lang=2&reg=48",
+    "publisher": "Ministry of Housing and Urban Affairs",
+    "title": "Current PMAY-U 2.0 eligibility and application process in Hindi",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_pmay_g_or",
+    "domain": "housing",
+    "schemes": [
+      "pmay_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2054777&lang=2&reg=3",
+    "publisher": "Ministry of Rural Development",
+    "title": "PMAY-Gramin rollout and household services in Odia",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_pmay_g_selection",
+    "domain": "housing",
+    "schemes": [
+      "pmay_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2101871&lang=2&reg=48",
+    "publisher": "Ministry of Rural Development",
+    "title": "PMAY-Gramin housing deprivation and Awaas+ enrolment",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_pmay_g_revised_rules",
+    "domain": "housing",
+    "schemes": [
+      "pmay_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2080091&lang=2&reg=48",
+    "publisher": "Ministry of Rural Development",
+    "title": "PMAY-Gramin revised exclusion criteria",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_pmay_odia_land",
+    "domain": "housing",
+    "schemes": [
+      "pmay_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2279225&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Rural housing and landless applicants, official Odia release",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_uk_pmayg_hi",
+    "domain": "housing",
+    "schemes": [
+      "pmay_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://ukrd.uk.gov.in/hi/scheme/प्रधानमंत्री-आवास-योजना/",
+    "publisher": "Government of Uttarakhand, Rural Development",
+    "title": "Uttarakhand PMAY-G information for applicants",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-UK",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true
+  },
+  {
+    "id": "src_r2c_pmayg_survey_hi",
+    "domain": "housing",
+    "schemes": [
+      "pmay_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2102113&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Rural housing beneficiaries and AwaasPlus survey, official Hindi release",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_jharsuguda_rural_od",
+    "domain": "housing",
+    "schemes": [
+      "pmay_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://jharsuguda.odisha.gov.in/or/departments/garaamaina-abaasa",
+    "publisher": "Jharsuguda District, Government of Odisha",
+    "title": "Rural housing public guidance in Jharsuguda, Odia",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true
+  },
+  {
+    "id": "src_r2c_adivaani_janman",
+    "domain": "housing",
+    "schemes": [
+      "pm_janman_housing"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.adivaani.tribal.gov.in/access/housing/pmjanman",
+    "publisher": "Ministry of Tribal Affairs",
+    "title": "PM JANMAN tribal housing applicant guide",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2c_pmay_u_public_elig_hi",
+    "domain": "housing",
+    "schemes": [
+      "pmay_u"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=155223&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "PMAY-U 2.0 public Hindi eligibility and application guide",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "sections": {
+      "3": [
+        [
+          "आवास की पहुंच का विस्तार",
+          "नीचे राज्य और केंद्र शासित प्रदेशवार एक झलक दी गई है कि पीएम"
+        ]
+      ]
+    },
+    "match_language": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_pmay_u_variants_hi",
+    "domain": "housing",
+    "schemes": [
+      "pmay_u"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160002&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "PMAY-U 2.0 eligible housing options, official Hindi backgrounder",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "sections": {
+      "2": [
+        [
+          "पीएमएवाइ-यू : शहरी आवास जरूरतों का राष्ट्रीय समाधान",
+          "लाभार्थियों के जीवन पर प्रभाव"
+        ]
+      ]
+    },
+    "match_language": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_pmay_u_official_conditions_hi",
+    "domain": "housing",
+    "schemes": [
+      "pmay_u"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2137468&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "PMAY-U 2.0 households and housing support in Hindi",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_janman_od_tribal",
+    "domain": "housing",
+    "schemes": [
+      "pm_janman_housing"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1980861&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Cabinet introduction to PM JANMAN housing and tribal coverage, official Odia",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2d_pm_janman_official_guide",
+    "domain": "housing",
+    "schemes": [
+      "pm_janman_housing"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://tribal.nic.in/downloads/PM-JANMAN/PM-JANMAN-OperationalGuidelines2024.pdf",
+    "publisher": "Ministry of Tribal Affairs, Government of India",
+    "title": "PM-JANMAN operational guidelines for housing and eligibility",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "page_allowlist": [
+      1,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      16,
+      17
+    ]
+  },
+  {
+    "id": "src_r2d_janman_action_hi",
+    "domain": "housing",
+    "schemes": [
+      "pm_janman_housing"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244134&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Hindi parliamentary response on PM-JANMAN coverage",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "sections": {
+      "1": [
+        [
+          "प्रधानमंत्री जनजाति आदिवासी न्याय महा अभियान (पीएम-जनमन): सरकार ने 15 नवम्",
+          "प्रधानमंत्री जनजातीय विकास मिशन (पीएमजेवीएम): जनजातीय कार्य मंत्रालय जनजात"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "src_r2d_janman_action_or",
+    "domain": "housing",
+    "schemes": [
+      "pm_janman_housing"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2223503&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Odia parliamentary response on PM-JANMAN coverage in Odisha",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "article_layout": true,
+    "sections": {
+      "1": [
+        [
+          "ପ୍ରଧାନମନ୍ତ୍ରୀ ଜନଜାତି ଆଦିବାସୀ ନ୍ୟାୟ ମହା ଅଭିଯାନ (ପିଏମ୍- ଜନମନ): ସରକାର ୧୫ ନଭେମ",
+          "ପ୍ରଧାନମନ୍ତ୍ରୀ ଜନଜାତି ବିକାଶ ମିଶନ (ପିଏମଜେଭିଏମ୍): ଜନଜାତି ବ୍ୟାପାର ମନ୍ତ୍ରଣାଳୟ ପ"
+        ]
+      ]
+    },
+    "local_example": true
+  },
+  {
+    "id": "src_r2d_pmayg_survey_latest_or",
+    "domain": "housing",
+    "schemes": [
+      "pmay_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2336288&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Odia release on housing survey follow-up in Odisha",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "article_layout": true,
+    "sections": {
+      "2": [
+        [
+          "ନୂଆଦିଲ୍ଲୀ: କେନ୍ଦ୍ର କୃଷି ଓ କୃଷକ କଲ୍ୟାଣ ତଥା ଗ୍ରାମ୍ୟ ଉନ୍ନୟନ ମନ୍ତ୍ରୀ ଶ୍ରୀ ଶିବର",
+          "ଓଡ଼ିଶାରେ ୨୯ ଲକ୍ଷ ଲକ୍ଷପତି ଦିଦି, ଏବେ ୧୦ ଲକ୍ଷ କୋଟିର ଋଣ ଅଭିଯାନ"
+        ]
+      ]
+    },
+    "local_example": true
+  },
+  {
+    "id": "src_r2d_pmayg_application_odisha_or",
+    "domain": "housing",
+    "schemes": [
+      "pmay_u"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2086797&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Odia explanation of the PMAY-U 2.0 rental housing component",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "sections": {
+      "2": [
+        [
+          "ପ୍ରଧାନମନ୍ତ୍ରୀ ଆବାସ ଯୋଜନା (ପିଏମଏୱାଇ) ୨.୦ ଅଧୀନରେ ଏକ ନୂତନ ରେଣ୍ଟାଲ ହାଉସିଂ ଭର୍ଟ",
+          "ଶିଳ୍ପ କେନ୍ଦ୍ର ଓ ପ୍ରବାସୀ କେନ୍ଦ୍ର ସମେତ ୨୫ଟି ସହରରେ ବର୍ତ୍ତମାନ ଚାଲିଥିବା ଏକ ପାଇଲ"
+        ]
+      ]
+    }
+  }
+]

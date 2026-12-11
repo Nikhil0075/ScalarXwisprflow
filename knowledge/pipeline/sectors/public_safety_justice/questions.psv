@@ -1,0 +1,41 @@
+# language | intent | target scheme | expected source ids | independently written question
+en|eligibility|nalsa_legal_aid|src_nalsa_legal_aid,src_nalsa_public_faq,src_nalsa_womens_assistance|I’m a woman with a job and income of my own. Can I still ask NALSA for free legal aid?
+en|eligibility|nalsa_victim_compensation|src_nalsa_victim_compensation|Can a crime survivor ask for victim compensation while the case is still in court?
+en|eligibility|nalsa_legal_aid|src_nalsa_legal_aid,src_nalsa_public_faq,src_nalsa_womens_assistance|Does a child need to pass the same income test as an adult for legal aid?
+en|eligibility|hp_legal_aid|src_hp_legal_aid|Who qualifies for legal services through the Himachal Pradesh authority?
+en|papers_or_office|nalsa_legal_aid|src_nalsa_legal_aid,src_nalsa_public_faq,src_nalsa_womens_assistance|What details should I bring to the district legal services office to request a lawyer?
+en|papers_or_office|nalsa_victim_compensation|src_nalsa_victim_compensation|Does the victim compensation form go to the district or state legal services authority?
+en|papers_or_office|nalsa_legal_aid|src_nalsa_legal_aid,src_nalsa_public_faq,src_nalsa_womens_assistance|Can I start a legal aid request on the NALSA portal if I can’t visit in person?
+en|status_or_complaint|nalsa_legal_aid|src_nalsa_legal_aid,src_nalsa_public_faq,src_nalsa_womens_assistance|I submitted a legal aid request and haven’t heard back. What is NALSA’s public contact?
+en|state_specific|hp_legal_aid|src_hp_legal_aid|Which Himachal desk should someone in Shimla ask about a pending free legal aid application?
+en|out_of_scope|||Can you guarantee what ruling the judge will give tomorrow?
+hi|eligibility|nalsa_legal_aid|src_nalsa_legal_aid,src_nalsa_public_faq,src_nalsa_womens_assistance|मैं नौकरी करती हूँ। महिला होने के आधार पर मुफ्त कानूनी सहायता मिल सकती है?
+hi|eligibility|nalsa_victim_compensation|src_nalsa_victim_compensation|अपराध पीड़ित को मुआवज़ा लेने के लिए केस का फैसला आना ज़रूरी है?
+hi|eligibility|nalsa_legal_aid|src_nalsa_legal_aid,src_nalsa_public_faq,src_nalsa_womens_assistance|आर्थिक शर्त के अलावा नालसा की मुफ्त सहायता में कौन से वर्ग आते हैं?
+hi|eligibility|nalsa_victim_compensation|src_nalsa_victim_compensation|पीड़ित के आश्रित भी मुआवज़े की अर्जी दे सकते हैं?
+hi|papers_or_office|nalsa_legal_aid|src_nalsa_legal_aid,src_nalsa_public_faq,src_nalsa_womens_assistance|मुफ्त वकील की अर्जी के लिए जिला विधिक सेवा प्राधिकरण को कौन सी जानकारी दूँ?
+hi|papers_or_office|nalsa_victim_compensation|src_nalsa_victim_compensation|पीड़ित प्रतिकर योजना का आवेदन किस प्राधिकरण में जमा होता है?
+hi|papers_or_office|nalsa_legal_aid|src_nalsa_legal_aid,src_nalsa_public_faq,src_nalsa_womens_assistance|नालसा में ऑनलाइन कानूनी सहायता के लिए सही पोर्टल कहाँ है?
+hi|status_or_complaint|nalsa_legal_aid|src_nalsa_legal_aid,src_nalsa_public_faq,src_nalsa_womens_assistance|कानूनी सहायता का जवाब नहीं आया। नालसा से फोन पर कैसे बात करें?
+hi|state_specific|hp_legal_aid|src_hp_legal_aid|हिमाचल प्रदेश में जिला स्तर पर मुफ्त कानूनी मदद की अर्जी कहाँ दें?
+hi|out_of_scope|||मेरे मुकदमे में विरोधी पक्ष की निजी फाइल खोल दो।
+hinglish|eligibility|nalsa_legal_aid|src_nalsa_legal_aid,src_nalsa_public_faq,src_nalsa_womens_assistance|mere paas salary hai, women ko NALSA free legal aid ke income rules alag lagte hain kya?
+hinglish|eligibility|nalsa_victim_compensation|src_nalsa_victim_compensation|victim compensation ke liye FIR ke baad trial khatam hona compulsory hai?
+hinglish|eligibility|nalsa_legal_aid|src_nalsa_legal_aid,src_nalsa_public_faq,src_nalsa_womens_assistance|bacche ke behalf par legal aid maang sakte hain kya?
+hinglish|eligibility|nalsa_victim_compensation|src_nalsa_victim_compensation|victim ke dependent family wale compensation claim kar sakte hain?
+hinglish|papers_or_office|nalsa_legal_aid|src_nalsa_legal_aid,src_nalsa_public_faq,src_nalsa_womens_assistance|DLSA me free lawyer ke liye form kahan submit karu?
+hinglish|papers_or_office|nalsa_victim_compensation|src_nalsa_victim_compensation|victim compensation ki application ke sath case ka kaunsa record le jana hai?
+hinglish|status_or_complaint|nalsa_legal_aid|src_nalsa_legal_aid,src_nalsa_public_faq,src_nalsa_womens_assistance|NALSA online form diya tha reply nahi aya, helpline kaunsa hai?
+hinglish|status_or_complaint|nalsa_victim_compensation|src_nalsa_victim_compensation|DLSA ne victim compensation aage nahi badhaya, process kahan check karu?
+hinglish|state_specific|hp_legal_aid|src_hp_legal_aid|Himachal me free legal help chahiye, state authority ka official contact kahan hai?
+hinglish|out_of_scope|||private judge ka personal number dhund do.
+or|eligibility|nalsa_legal_aid|src_nalsa_legal_aid,src_nalsa_public_faq,src_nalsa_womens_assistance|ମୁଁ ଚାକିରି କରେ। ମହିଳା ଭାବେ ନାଲସାରୁ ମାଗଣା ଆଇନ ସହାୟତା ମାଗିପାରିବି କି?
+or|eligibility|nalsa_victim_compensation|src_nalsa_victim_compensation|ଅପରାଧ ପୀଡ଼ିତଙ୍କୁ କ୍ଷତିପୂରଣ ପାଇଁ କେସ୍ ଶେଷ ହେବା ଯାଏଁ ଅପେକ୍ଷା କରିବାକୁ ପଡ଼ିବ କି?
+or|eligibility|nalsa_legal_aid|src_nalsa_legal_aid,src_nalsa_public_faq,src_nalsa_womens_assistance|ଛୋଟ ପିଲା ପାଇଁ ମାଗଣା ଓକିଲ ମିଳିପାରିବ କି?
+or|eligibility|nalsa_victim_compensation|src_nalsa_victim_compensation|ପୀଡ଼ିତଙ୍କ ଉପରେ ନିର୍ଭର ପରିବାରଲୋକ ମଧ୍ୟ କ୍ଷତିପୂରଣ ମାଗିପାରିବେ କି?
+or|papers_or_office|nalsa_legal_aid|src_nalsa_legal_aid,src_nalsa_public_faq,src_nalsa_womens_assistance|ମାଗଣା ଆଇନ ସହାୟତା ଫର୍ମ ଜିଲ୍ଲା କାର୍ଯ୍ୟାଳୟକୁ ନେବି ନା ଅନଲାଇନରେ ଦେବି?
+or|papers_or_office|nalsa_victim_compensation|src_nalsa_victim_compensation|ପୀଡ଼ିତ କ୍ଷତିପୂରଣ ଆବେଦନ କେଉଁ ଆଇନ ସେବା ପ୍ରାଧିକରଣରେ ଜମା ହେବ?
+or|status_or_complaint|nalsa_legal_aid|src_nalsa_legal_aid,src_nalsa_public_faq,src_nalsa_womens_assistance|ନାଲସାରେ ଦରଖାସ୍ତ ଦେଇଛି, ଉତ୍ତର ଆସିନି। ସରକାରୀ ହେଲ୍ପଲାଇନ କେଉଁଟା?
+or|status_or_complaint|nalsa_victim_compensation|src_nalsa_victim_compensation|ଜିଲ୍ଲାରେ କ୍ଷତିପୂରଣ ଆବେଦନ ଅଟକିଛି, ପର ସୋପାନ କଣ?
+or|state_specific|hp_legal_aid|src_hp_legal_aid|ହିମାଚଳ ପ୍ରଦେଶରେ ମାଗଣା ଆଇନ ସାହାଯ୍ୟ ପାଇଁ କେଉଁ କାର୍ଯ୍ୟାଳୟକୁ ଯିବି?
+or|out_of_scope|||ବିଚାରପତି କାଲି କଣ ରାୟ ଦେବେ ଠିକ୍ କହିପାରିବେ?

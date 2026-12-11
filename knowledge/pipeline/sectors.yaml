@@ -9,7 +9,107 @@ sectors:
     name: Disability
     description: Rights, certificates, assistive devices, pensions and scholarships for persons with disabilities.
     schedule: daily
+    seeds: sectors/disability/seeds.yaml
   - id: agriculture
     name: Farmers and agriculture
     description: Income support, crop insurance, credit, soil health and market schemes for farmers.
     schedule: daily
+    seeds: sectors/agriculture/seeds.yaml
+  - id: social_welfare
+    name: Social Welfare & Empowerment
+    description: Pensions, welfare and inclusion.
+    schedule: weekly
+    seeds: sectors/social_welfare/seeds.yaml
+    discovery_pattern: 'widow|social security|older|old age|elderly|old-age|vridh|vriddh|transgender|social welfare|scheduled caste'
+  - id: health
+    name: Health & Wellness
+    description: Hospital coverage, preventive health and patient support.
+    schedule: weekly
+    seeds: sectors/health/seeds.yaml
+    discovery_pattern: 'health|arogya|ayushman|hospital|tuberculosis|chiranjeevi|treatment|janani|medical'
+  - id: food_security
+    name: Food Security
+    description: Rations and household food entitlements.
+    schedule: weekly
+    seeds: sectors/food_security/seeds.yaml
+    discovery_pattern: 'ration|food security|anna yojana|foodgrain|annapurna|public distribution'
+  - id: housing
+    name: Housing & Shelter
+    description: Rural and urban housing assistance.
+    schedule: weekly
+    seeds: sectors/housing/seeds.yaml
+    discovery_pattern: 'housing|shelter|awaas|awas|gruha|pucca|house site'
+  - id: labour
+    name: Labour Welfare
+    description: Welfare for unorganised and other workers.
+    schedule: weekly
+    seeds: sectors/labour/seeds.yaml
+    discovery_pattern: 'construction work|bocw|labour welfare|shramik|worker welfare|bonded labour'
+  - id: banking_insurance
+    name: Banking, Financial Services and Insurance
+    description: Financial inclusion, insurance and transfers.
+    schedule: weekly
+    seeds: sectors/banking_insurance/seeds.yaml
+    discovery_pattern: 'jan.dhan|life insurance|social insurance|bima|bank account'
+
+  - id: women_child
+    name: Women and Child
+    description: Maternal benefits, child protection and support for women.
+    schedule: weekly
+    seeds: sectors/women_child/seeds.yaml
+    discovery_pattern: 'woman|women|girl child|child welfare|mother|anganwadi|poshan|child protection|matru|vatsalya|महिला|महतारी|ବାଳିକା'
+  - id: education
+    name: Education & Learning
+    description: Scholarships, school services and student benefits.
+    schedule: weekly
+    seeds: sectors/education/seeds.yaml
+    discovery_pattern: 'school|scholarship|student|education|laptop|hostel|छात्र|शिक्षा|ଛାତ୍ର'
+  - id: skills_employment
+    name: Skills & Employment
+    description: Rural work, skills training and career services.
+    schedule: weekly
+    seeds: sectors/skills_employment/seeds.yaml
+    discovery_pattern: 'employment|job card|skill|training|apprentice|unemployment|rojgar|रोजगार|कौशल|ନିଯୁକ୍ତି'
+  - id: business
+    name: Business & Entrepreneurship
+    description: Enterprise credit and livelihoods for vendors and artisans.
+    schedule: weekly
+    seeds: sectors/business/seeds.yaml
+    discovery_pattern: 'business|loan|enterprise|mudra|artisan|vishwakarma|vendor|self.employment|उद्यम|ଲୋନ'
+  - id: utility_sanitation
+    name: Utility & Sanitation
+    description: Cooking fuel, electricity, drinking water and toilets.
+    schedule: weekly
+    seeds: sectors/utility_sanitation/seeds.yaml
+    discovery_pattern: 'lpg|ujjwala|solar|electricity|swachh|toilet|water|tap|sanitation|बिजली|ପାଣି'
+
+  - id: public_safety_justice
+    name: Public Safety, Law & Justice
+    description: Legal aid, public legal advice and compensation.
+    schedule: weekly
+    seeds: sectors/public_safety_justice/seeds.yaml
+    discovery_pattern: 'free legal aid|legal service|victim compensation|tele.law|nyaya|lawyer|pro bono|विधिक|କାନୁନ'
+  - id: transport
+    name: Transport & Infrastructure
+    description: Public transport assistance and concessions.
+    schedule: weekly
+    seeds: sectors/transport/seeds.yaml
+    discovery_pattern: 'railway concession|bus pass|fare concession|free bus|bus ticket|बस पास|ବସ ପାସ'
+  - id: sports_culture
+    name: Sports & Culture
+    description: Assistance for athletes and artists.
+    schedule: weekly
+    seeds: sectors/sports_culture/seeds.yaml
+    discovery_pattern: 'sports|artist|kalakar|khelo|athlet|culture|कलाकार|କଳାକାର'
+  - id: science_it
+    name: Science, IT & Communications
+    description: Digital literacy, documents and citizen service access.
+    schedule: weekly
+    seeds: sectors/science_it/seeds.yaml
+    discovery_pattern: 'digital literacy|common service cent|digilocker|academic depository|CSC|डिजिटल'
+  - id: tourism
+    name: Travel & Tourism
+    description: Welfare travel and tourism skills programmes.
+    schedule: weekly
+    seeds: sectors/tourism/seeds.yaml
+    discovery_pattern: 'tirth|pilgrimage|tourism train|tourist guide|तीर्थ|ତୀର୍ଥ'

@@ -1,0 +1,92 @@
+{
+  "nalsa_legal_aid": {
+    "eligibility": [
+      {
+        "text_en": "You can ask for legal aid at any stage if you qualify under Section 12 of the Legal Services Authorities Act.",
+        "evidence": [
+          "src_nalsa_public_faq",
+          62,
+          "as long as one is eligible to obtain free legal services as per Section 12 of the Legal Services Authorities Act, 1987"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "doc_id": "application_form",
+        "evidence": [
+          "src_nalsa_legal_aid",
+          2,
+          "submit the completed application form to the authority"
+        ]
+      },
+      {
+        "doc_id": "income_affidavit",
+        "evidence": [
+          "src_nalsa_public_faq",
+          37,
+          "Affidavit sworn by the person seeking grant of legal aid (when a person is claiming free legal aid based on annual income criteria)"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Ask the nearest Legal Services Institution for the free legal aid application form.",
+        "निःशुल्क कानूनी सहायता का आवेदन पत्र नज़दीकी विधिक सेवा संस्था से लें।",
+        "ମାଗଣା ଆଇନ ସହାୟତାର ଆବେଦନ ଫର୍ମ ନିକଟସ୍ଥ ଆଇନ ସେବା ସଂସ୍ଥାରୁ ନିଅନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_nalsa_public_faq",
+        16,
+        "ready-made form/application form that is available at the nearest Legal Services Institution"
+      ]
+    },
+    "helpline": {
+      "value": {
+        "number": "15100",
+        "label": "NALSA toll-free legal aid"
+      },
+      "evidence": [
+        "src_nalsa_public_faq",
+        15,
+        "NALSA Helpline Toll-Free Number 15100"
+      ]
+    }
+  },
+  "hp_legal_aid": {
+    "where_to_apply": {
+      "value": [
+        "Eligible people can apply using the online legal services form.",
+        "पात्र व्यक्ति कानूनी सेवा पोर्टल का ऑनलाइन आवेदन पत्र भर सकते हैं।",
+        "ଯୋଗ୍ୟ ବ୍ୟକ୍ତି ଆଇନ ସେବା ପୋର୍ଟାଲର ଅନଲାଇନ୍ ଫର୍ମ ଭରି ଆବେଦନ କରିପାରିବେ।"
+      ],
+      "evidence": [
+        "src_r2c_hp_nalsa_citizen_hi",
+        2,
+        "योग्य व्यक्ति ऑनलाइन भी आवेदन कर सकते हैं और आधिकारिक कानूनी सेवा पोर्टल के माध्यम से ई-फॉर्म"
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "Free help for people in Himachal Pradesh who cannot afford legal representation and qualify under the rules.",
+        "हिमाचल प्रदेश के पात्र लोगों के लिए मुफ़्त कानूनी सहायता।",
+        "ହିମାଚଳ ପ୍ରଦେଶର ଯୋଗ୍ୟ ଲୋକଙ୍କୁ ମାଗଣା ଆଇନ ସହାୟତା।"
+      ],
+      "evidence": [
+        "src_hp_legal_aid",
+        2,
+        "Legal aid is the provision of free legal assistance to individuals who are unable to afford legal representation"
+      ]
+    },
+    "helpline": {
+      "value": {
+        "number": "15100",
+        "label": "NALSA legal aid for Himachal Pradesh"
+      },
+      "evidence": [
+        "src_hp_legal_aid",
+        2,
+        "Toll-Free Legal Aid Helpline – 15100"
+      ]
+    }
+  }
+}

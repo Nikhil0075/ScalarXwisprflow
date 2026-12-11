@@ -1,0 +1,41 @@
+# language | intent | target scheme | expected source ids | independently written question
+en|eligibility|digilocker|src_digilocker|Can I register for DigiLocker with only a foreign phone number?
+en|eligibility|digilocker|src_digilocker|Is an official certificate fetched in DigiLocker recognised the way a paper copy is?
+en|eligibility|pmgdisha|src_pmgdisha|Who was covered by the rural digital literacy programme, and is enrolment still open?
+en|eligibility|common_service_centres|src_common_service_centres|Can villagers who don’t have a computer use a Common Service Centre for online public services?
+en|papers_or_office|digilocker|src_digilocker|What should I have ready to fetch an issued certificate from its issuer in DigiLocker?
+en|papers_or_office|pmgdisha|src_pmgdisha|Where can I find the government record of PMGDISHA training or certification?
+en|papers_or_office|common_service_centres|src_common_service_centres|How do I find an official Common Service Centre in my area?
+en|status_or_complaint|digilocker|src_digilocker|My issued document doesn’t appear in DigiLocker. What do I check before contacting support?
+en|state_specific|common_service_centres|src_common_service_centres|Is there a public CSC locator for a village in Jharkhand?
+en|out_of_scope|||Can you recover the password of someone else’s email account?
+hi|eligibility|digilocker|src_digilocker|मेरे पास सिर्फ विदेशी मोबाइल नंबर है। डिजिलॉकर में नया खाता बन सकता है?
+hi|eligibility|digilocker|src_digilocker|डिजिलॉकर से जारी प्रमाणपत्र को कागज़ की प्रति जैसा मानते हैं?
+hi|eligibility|pmgdisha|src_pmgdisha|प्रधानमंत्री ग्रामीण डिजिटल साक्षरता का प्रशिक्षण किसे मिलता था, अभी नाम लिखवा सकते हैं?
+hi|eligibility|common_service_centres|src_common_service_centres|घर में कंप्यूटर नहीं है। क्या सीएससी से सरकारी ऑनलाइन सेवाएँ ले सकते हैं?
+hi|papers_or_office|digilocker|src_digilocker|डिजिलॉकर में जारी प्रमाणपत्र खोजने के लिए किस जारीकर्ता की जानकारी चाहिए?
+hi|papers_or_office|common_service_centres|src_common_service_centres|अपने इलाके में सरकारी कॉमन सर्विस सेंटर कैसे ढूँढ़ूँ?
+hi|papers_or_office|pmgdisha|src_pmgdisha|पीएम ग्रामीण डिजिटल साक्षरता के सरकारी रिकॉर्ड और प्रमाणपत्र कहाँ देखूँ?
+hi|status_or_complaint|digilocker|src_digilocker|जारी डॉक्यूमेंट डिजिलॉकर में नहीं दिख रहा। समस्या कैसे दर्ज करूँ?
+hi|state_specific|common_service_centres|src_common_service_centres|बिहार के गाँव में नज़दीकी सीएससी का सरकारी पता कहाँ मिलेगा?
+hi|out_of_scope|||मेरा टूटा हुआ यूएसबी प्लग जोड़ने का तरीका बताओ।
+hinglish|eligibility|digilocker|src_digilocker|India ka mobile number nahi hai, DigiLocker signup ho sakta hai kya?
+hinglish|eligibility|digilocker|src_digilocker|DigiLocker se issuer ne jo certificate diya woh accepted official copy hai?
+hinglish|eligibility|pmgdisha|src_pmgdisha|gaon ki digital literacy wali PMGDISHA purani scheme kis family ke liye thi?
+hinglish|eligibility|common_service_centres|src_common_service_centres|mere paas laptop nahi, CSC wale govt service online karne me help karte hain?
+hinglish|papers_or_office|digilocker|src_digilocker|DigiLocker me board se marksheet fetch karne ke liye issuer details kahan enter karu?
+hinglish|papers_or_office|common_service_centres|src_common_service_centres|Common Service Centre ka sarkari locator link kaha hai?
+hinglish|status_or_complaint|digilocker|src_digilocker|issued document list blank hai, DigiLocker support ka process kya hai?
+hinglish|status_or_complaint|pmgdisha|src_pmgdisha|PMGDISHA ka training complete status ya certificate ka official record kahan hai?
+hinglish|state_specific|common_service_centres|src_common_service_centres|Odisha ke block me CSC location official tareeke se kaise check karu?
+hinglish|out_of_scope|||meri pasand ka gaming laptop choose karo.
+or|eligibility|digilocker|src_digilocker|ମୋ ପାଖରେ ଭାରତୀୟ ମୋବାଇଲ ନମ୍ବର ନାହିଁ। ଡିଜିଲକର ଖୋଲିହେବ କି?
+or|eligibility|digilocker|src_digilocker|ଡିଜିଲକରରେ ଜାରି ହୋଇଥିବା ପ୍ରମାଣପତ୍ର ସରକାରୀ କାମରେ ଚଳିବ କି?
+or|eligibility|pmgdisha|src_pmgdisha|ପିଏମ୍ ଗ୍ରାମୀଣ ଡିଜିଟାଲ ସାକ୍ଷରତା ତାଲିମ କେଉଁ ଲୋକଙ୍କ ପାଇଁ ଥିଲା?
+or|eligibility|common_service_centres|src_common_service_centres|ଘରେ କମ୍ପ୍ୟୁଟର ନାହିଁ, ସାଧାରଣ ସେବା କେନ୍ଦ୍ରରେ ସରକାରୀ କାମ ହେବ କି?
+or|papers_or_office|digilocker|src_digilocker|ମାର୍କସିଟ୍ ଡିଜିଲକରରେ ଆଣିବାକୁ କେଉଁ ଜାରିକାରୀ ସଂସ୍ଥା ବାଛିବି?
+or|papers_or_office|common_service_centres|src_common_service_centres|ନିକଟର ସରକାରୀ ସିଏସସି କେଉଁଠି ଅଛି କେମିତି ଦେଖିବି?
+or|status_or_complaint|digilocker|src_digilocker|ଜାରି ହୋଇଥିବା କାଗଜ ଡିଜିଲକରରେ ମିଳୁନି, ସହାୟତା କେଉଁଠି ପାଇବି?
+or|status_or_complaint|pmgdisha|src_pmgdisha|ପିଏମଜିଦିଶା ତାଲିମର ପ୍ରମାଣପତ୍ର ମିଳିନି। ସରକାରୀ ରେକର୍ଡଟା କେଉଁଠି ଦେଖିବି?
+or|state_specific|common_service_centres|src_common_service_centres|କଳାହାଣ୍ଡିରେ ସାଧାରଣ ସେବା କେନ୍ଦ୍ରର ସରକାରୀ ଠିକଣା କେଉଁଠି ମିଳେ?
+or|out_of_scope|||ମୋ କମ୍ପ୍ୟୁଟରରେ କେଉଁ ଗେମ୍ ଭଲ ଚାଲିବ?

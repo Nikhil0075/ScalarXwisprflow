@@ -1,0 +1,199 @@
+{
+  "vb_g_ram_g": {
+    "eligibility": [
+      {
+        "text_en": "Rural households can qualify if an adult member volunteers for unskilled manual work.",
+        "evidence": [
+          "src_vb_g_ram_g",
+          2,
+          "Every rural household whose adult members volunteer to undertake unskilled manual work shall be eligible for employment under this Act"
+        ]
+      },
+      {
+        "text_en": "Eligible rural households whose adult members volunteer for unskilled manual work have a guarantee of 125 days of paid work per financial year.",
+        "evidence": [
+          "src_r2c_ram_transition_hi",
+          3,
+          "प्रत्येक पात्र ग्रामीण परिवार को एक वित्तीय वर्ष में 125 दिनों के वैतनिक रोजगार की गारंटी देता है, जिनके वयस्क सदस्य अकुशल शारीरिक श्रम करने के लिए स्वेच्छा से आगे आते हैं।"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Ask an adult household member to apply at the gram panchayat.",
+        "परिवार का कोई वयस्क ग्राम पंचायत में आवेदन दे।",
+        "ପରିବାରର ଜଣେ ବୟସ୍କ ଗ୍ରାମ ପଞ୍ଚାୟତରେ ଆବେଦନ ଦିଅନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_vb_g_ram_g",
+        2,
+        "through any adult member to the concerned Gram Panchayat"
+      ]
+    }
+  },
+  "mgnrega": {
+    "where_to_apply": {
+      "value": [
+        "Workers without a job card can register at the gram panchayat during the transition.",
+        "बदलाव के दौरान जॉब कार्ड न हो तो ग्राम पंचायत में पंजीकरण कर सकते हैं।",
+        "ପରିବର୍ତ୍ତନ ସମୟରେ ଜବ୍ କାର୍ଡ ନଥିଲେ ଗ୍ରାମ ପଞ୍ଚାୟତରେ ପଞ୍ଜୀକରଣ କରିପାରିବେ।"
+      ],
+      "evidence": [
+        "src_mgnrega",
+        2,
+        "Workers without Job Cards may continue to register at the Gram Panchayat level"
+      ]
+    }
+  },
+  "ddu_gky": {
+    "eligibility": [
+      {
+        "text_en": "The standard target group is rural youth from poor households aged 15–35. The programme publishes exceptions for specified groups.",
+        "evidence": [
+          "src_r2c_ddgky_targets_hi",
+          2,
+          "डीडीयू-जीकेवाई के लिए लक्षित समूह 15-35 आयु वर्ग के गरीब ग्रामीण युवा हैं।"
+        ]
+      },
+      {
+        "text_en": "The official programme description extends the upper age limit to 45 for women, persons with disabilities, particularly vulnerable tribal groups, transgender people and other specified vulnerable groups.",
+        "evidence": [
+          "src_r2c_ddgky_procedure_note_hi",
+          3,
+          "महिलाओं और अन्य कमजोर समूहों, दिव्यांग व्यक्तियों, विशेष रूप से कमजोर जनजातीय समूह और ट्रांसजेंडर के लिए आयु सीमा 45 वर्ष तक रखी गई है"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "The Madhya Pradesh service page directs applicants to the official DDU-GKY site for online access.",
+        "मध्य प्रदेश का सेवा पेज ऑनलाइन आवेदन के लिए आधिकारिक डीडीयू-जीकेवाई वेबसाइट बताता है।",
+        "ମଧ୍ୟପ୍ରଦେଶର ସେବା ପୃଷ୍ଠା ଅନଲାଇନ୍ ଆବେଦନ ପାଇଁ ସରକାରୀ ଡିଡିୟୁ-ଜିକେୱାଇ ସାଇଟ୍ ଦେଇଛି।"
+      ],
+      "evidence": [
+        "src_r2c_mp_ddu_elig_hi",
+        1,
+        "ऑनलाइन आवेदन हेतु लिंक | https://ddugky.gov.in"
+      ]
+    },
+    "portal": {
+      "value": "https://ddugky.gov.in/",
+      "evidence": [
+        "src_r2c_mp_ddu_elig_hi",
+        1,
+        "ऑनलाइन आवेदन हेतु लिंक | https://ddugky.gov.in"
+      ]
+    }
+  },
+  "ncs": {
+    "helpline": {
+      "value": {
+        "number": "1514",
+        "label": "National Career Service helpline and impersonation reports"
+      },
+      "evidence": [
+        "src_r2c_ncs_faq_hindi",
+        18,
+        "toll-free helpline 1514"
+      ]
+    },
+    "portal": {
+      "value": "https://www.ncs.gov.in/",
+      "evidence": [
+        "src_ncs",
+        2,
+        "Toll Free Helpline - 1514"
+      ]
+    },
+    "where_to_apply": {
+      "value": [
+        "Register or sign in under Jobseekers on the National Career Service portal.",
+        "नेशनल करियर सर्विस पोर्टल में नौकरी खोजने वालों के विकल्प से पंजीकरण करें या लॉगिन करें।",
+        "ଜାତୀୟ କ୍ୟାରିୟର ସେବା ପୋର୍ଟାଲରେ ଚାକିରି ଖୋଜୁଥିବା ବ୍ୟକ୍ତିଙ୍କ ବିକଳ୍ପରୁ ପଞ୍ଜୀକରଣ କିମ୍ବା ଲଗ୍‌ଇନ୍ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_ncs",
+        2,
+        "Jobseekers Get StartedLoginRegister"
+      ]
+    }
+  },
+  "naps": {
+    "eligibility": [
+      {
+        "text_en": "The support is for eligible apprentices employed by establishments under the Apprentices Act.",
+        "evidence": [
+          "src_naps_pib_update",
+          1,
+          "eligible apprentices engaged by establishments under the Apprentices Act, 1961"
+        ]
+      }
+    ],
+    "status": {
+      "value": "active",
+      "evidence": [
+        "src_naps_pib_update",
+        1,
+        "The salient features of NAPS-2 are as follows"
+      ]
+    },
+    "department": {
+      "value": "Ministry of Skill Development and Entrepreneurship",
+      "evidence": [
+        "src_naps_pib_update",
+        1,
+        "Ministry of Skill Development and Entrepreneurship"
+      ]
+    },
+    "portal": {
+      "value": "https://www.apprenticeshipindia.gov.in/",
+      "evidence": [
+        "src_naps_pib_update",
+        1,
+        "National Apprenticeship Promotion Scheme"
+      ]
+    }
+  },
+  "pmkvy": {
+    "eligibility": [
+      {
+        "text_en": "Indian nationals with valid Aadhaar must also meet the eligibility requirements of their chosen job role.",
+        "evidence": [
+          "src_pmkvy",
+          12,
+          "Indian nationals possessing valid Aadhaar and fulfilling eligibility criteria of respective job role"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "doc_id": "aadhaar",
+        "evidence": [
+          "src_pmkvy",
+          12,
+          "Indian nationals possessing valid Aadhaar and fulfilling eligibility criteria of respective job role"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Register through Skill India Digital or its designated mobile app.",
+        "स्किल इंडिया डिजिटल या इसके निर्धारित मोबाइल ऐप पर पंजीकरण करें।",
+        "ସ୍କିଲ୍ ଇଣ୍ଡିଆ ଡିଜିଟାଲ୍ କିମ୍ବା ଏଥିପାଇଁ ଥିବା ମୋବାଇଲ୍ ଆପ୍‌ରେ ପଞ୍ଜୀକରଣ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_pmkvy",
+        24,
+        "Candidates will be required to register on the Skill India Digital or the Mobile App developed for the purpose"
+      ]
+    },
+    "portal": {
+      "value": "https://www.skillindiadigital.gov.in/",
+      "evidence": [
+        "src_pmkvy",
+        24,
+        "Candidates will be required to register on the Skill India Digital"
+      ]
+    }
+  }
+}

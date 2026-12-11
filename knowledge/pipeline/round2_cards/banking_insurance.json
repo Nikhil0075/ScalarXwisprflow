@@ -1,0 +1,228 @@
+{
+  "pmjdy": {
+    "eligibility": [
+      {
+        "text_en": "People without a bank account can open a basic savings bank account.",
+        "evidence": [
+          "src_r2_pmjdy_faq",
+          2,
+          "One basic savings bank account is opened for unbanked person"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "doc_id": "application_form",
+        "evidence": [
+          "src_r2_pmjdy_faq",
+          2,
+          "The account opening form along with the required KYC documents has to be submitted"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Visit a bank branch or a Bank Mitra outlet.",
+        "बैंक शाखा या बैंक मित्र केंद्र जाएँ।",
+        "ବ୍ୟାଙ୍କ ଶାଖା ବା ବ୍ୟାଙ୍କ ମିତ୍ର କେନ୍ଦ୍ରକୁ ଯାଆନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r2_pmjdy_faq",
+        2,
+        "visiting a bank branch or Business Correspondent/ Bank Mitra outlet"
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "A basic savings account for people who do not have a bank account.",
+        "बिना बैंक खाते वाले लोगों के लिए बुनियादी बचत खाता।",
+        "ବ୍ୟାଙ୍କ ଖାତା ନଥିବା ଲୋକଙ୍କ ପାଇଁ ସାଧାରଣ ସଞ୍ଚୟ ଖାତା।"
+      ],
+      "evidence": [
+        "src_r2_pmjdy_faq",
+        2,
+        "One basic savings bank account is opened for unbanked person"
+      ]
+    },
+    "portal": {
+      "value": "https://pmjdy.gov.in/",
+      "evidence": [
+        "src_r2_pmjdy_faq",
+        2,
+        "Under PM-JDY, individuals can open an account"
+      ]
+    }
+  },
+  "dbt": {
+    "documents": [
+      {
+        "doc_id": "consent_form",
+        "evidence": [
+          "src_dbt_adhar_seeding",
+          1,
+          "submit the duly filled consent form"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "For Aadhaar seeding, visit the branch where you have your account.",
+        "आधार जोड़ने के लिए अपनी बैंक शाखा जाएँ।",
+        "ଆଧାର ଯୋଡ଼ିବା ପାଇଁ ନିଜ ବ୍ୟାଙ୍କ ଶାଖାକୁ ଯାଆନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_dbt_adhar_seeding",
+        1,
+        "Customer to visit the bank branch where he / she is holding an account"
+      ]
+    }
+  },
+  "apy": {
+    "eligibility": [
+      {
+        "text_en": "Bank account holders aged 18 to 40 can join if they are not income taxpayers.",
+        "evidence": [
+          "src_wave1_official_02",
+          2,
+          "APY is open to all bank account holders in the age group of 18 to 40 years who are not income tax payers"
+        ]
+      }
+    ],
+    "benefit_summary": {
+      "value": [
+        "Subscribers pay contributions for a fixed monthly pension when they reach the pension age.",
+        "अंशदान करने वाले सदस्य तय उम्र पर हर महीने तय पेंशन पाते हैं।",
+        "ଅଂଶଦାନ କରୁଥିବା ସଦସ୍ୟ ନିର୍ଦ୍ଧାରିତ ବୟସରେ ମାସିକ ପେନସନ ପାଆନ୍ତି।"
+      ],
+      "evidence": [
+        "src_wave1_official_19",
+        2,
+        "Provides subscribers with a fixed monthly pension at the age of 60 years, based on their contributions"
+      ]
+    }
+  },
+  "pmjjby": {
+    "eligibility": [
+      {
+        "text_en": "Applicants aged 18 to 50 must consent to joining and paying by auto-debit.",
+        "evidence": [
+          "src_wave1_official_02",
+          2,
+          "in the age group of 18 to 50 years, who give their consent to join / enable auto-debit"
+        ]
+      },
+      {
+        "text_en": "Account holders aged 18 to 50 can join through participating banks or post offices with consent to enrol and enable auto-debit.",
+        "evidence": [
+          "src_r2_jansuraksha_2026",
+          2,
+          "All Individual bank/ Post office account holders of the participating banks/ Post office in the age group of 18 to 50 years, who give their consent to join / enable auto-debit, are entitled to join the scheme"
+        ]
+      }
+    ],
+    "portal": {
+      "value": "https://jansuraksha.gov.in/",
+      "evidence": [
+        "src_wave1_official_02",
+        2,
+        "Pradhan Mantri Jeevan Jyoti Bima Yojana"
+      ]
+    },
+    "department": {
+      "value": "Ministry of Finance, Department of Financial Services",
+      "evidence": [
+        "src_wave1_official_02",
+        2,
+        "Ministry of Finance"
+      ]
+    },
+    "where_to_apply": {
+      "value": [
+        "Enrol on the Jan Suraksha portal or through a participating bank or post office.",
+        "जन सुरक्षा पोर्टल या भाग लेने वाले बैंक या डाकघर से नामांकन करें।",
+        "ଜନ ସୁରକ୍ଷା ପୋର୍ଟାଲ କିମ୍ବା ଅଂଶଗ୍ରହଣକାରୀ ବ୍ୟାଙ୍କ ବା ଡାକଘରରେ ନାମ ଲେଖାନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r2_jansuraksha_2026",
+        2,
+        "The launch of the online Jan Suraksha Portal has made it possible for citizens to enrol conveniently without visiting bank branches or post offices"
+      ]
+    },
+    "status": {
+      "value": "active",
+      "evidence": [
+        "src_r2_jansuraksha_2026",
+        2,
+        "three-social security (Jan Suraksha) schemes"
+      ]
+    },
+    "documents": [
+      {
+        "doc_id": "consent_form",
+        "evidence": [
+          "src_r2_jansuraksha_2026",
+          2,
+          "from the designated individual bank / Post office account on the prescribed forms will be required"
+        ]
+      }
+    ]
+  },
+  "pmsby": {
+    "portal": {
+      "value": "https://jansuraksha.gov.in/",
+      "evidence": [
+        "src_wave1_official_02",
+        2,
+        "Pradhan Mantri Suraksha Bima Yojana"
+      ]
+    },
+    "department": {
+      "value": "Ministry of Finance, Department of Financial Services",
+      "evidence": [
+        "src_wave1_official_02",
+        2,
+        "Ministry of Finance"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "Savings account holders aged 18 to 70 can join through participating banks.",
+        "evidence": [
+          "src_r2_pmsby_india_post",
+          3,
+          "All savings bank account holders in the age 18 to 70 years in participating banks will be entitled to join"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "doc_id": "aadhaar",
+        "evidence": [
+          "src_r2_pmsby_india_post",
+          3,
+          "Aadhar would be the primary KYC for the bank account"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Enrol on the Jan Suraksha portal or through a participating bank or post office.",
+        "जन सुरक्षा पोर्टल या भाग लेने वाले बैंक या डाकघर से नामांकन करें।",
+        "ଜନ ସୁରକ୍ଷା ପୋର୍ଟାଲ କିମ୍ବା ଅଂଶଗ୍ରହଣକାରୀ ବ୍ୟାଙ୍କ ବା ଡାକଘରରେ ନାମ ଲେଖାନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r2_jansuraksha_2026",
+        2,
+        "The launch of the online Jan Suraksha Portal has made it possible for citizens to enrol conveniently without visiting bank branches or post offices"
+      ]
+    },
+    "status": {
+      "value": "active",
+      "evidence": [
+        "src_r2_jansuraksha_2026",
+        2,
+        "three-social security (Jan Suraksha) schemes"
+      ]
+    }
+  }
+}

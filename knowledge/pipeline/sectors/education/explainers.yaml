@@ -1,0 +1,155 @@
+[
+  {
+    "scheme": "nsp",
+    "sources": [
+      "src_nsp"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "National Scholarship Portal",
+      "राष्ट्रीय छात्रवृत्ति पोर्टल",
+      "ଜାତୀୟ ଛାତ୍ରବୃତ୍ତି ପୋର୍ଟାଲ୍"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "pm_yasasvi",
+    "sources": [
+      "src_yasasvi_pib"
+    ],
+    "evidence": "YASASVI",
+    "text": [
+      "This programme helps eligible OBC, EBC and DNT students pay for school or college. It has separate scholarships before and after matriculation.",
+      "यह योजना पात्र ओबीसी, ईबीसी और डीएनटी छात्रों की स्कूल या कॉलेज की पढ़ाई में मदद करती है। मैट्रिक से पहले और बाद के लिए अलग छात्रवृत्तियाँ हैं।",
+      "ଏହି ଯୋଜନା ଯୋଗ୍ୟ ଓବିସି, ଇବିସି ଓ ଡିଏନଟି ଛାତ୍ରଛାତ୍ରୀଙ୍କ ସ୍କୁଲ କିମ୍ବା କଲେଜ ପଢ଼ା ପାଇଁ ସହାୟତା କରେ। ମାଟ୍ରିକ୍ ପୂର୍ବ ଓ ପରେ ଅଲଗା ଛାତ୍ରବୃତ୍ତି ରହିଛି।"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "sc_pre_matric",
+    "sources": [
+      "src_sc_school_scholarships_pib"
+    ],
+    "evidence": "Pre.Matric",
+    "text": [
+      "This scholarship helps eligible Scheduled Caste students continue their school studies before matriculation.",
+      "यह छात्रवृत्ति पात्र अनुसूचित जाति के बच्चों को मैट्रिक से पहले स्कूल की पढ़ाई जारी रखने में मदद करती है।",
+      "ଏହି ଛାତ୍ରବୃତ୍ତି ଯୋଗ୍ୟ ଅନୁସୂଚିତ ଜାତି ଛାତ୍ରଛାତ୍ରୀଙ୍କୁ ମାଟ୍ରିକ୍ ପୂର୍ବରୁ ସ୍କୁଲ ପଢ଼ା ଜାରି ରଖିବାରେ ସାହାଯ୍ୟ କରେ।"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "sc_post_matric",
+    "sources": [
+      "src_sc_school_scholarships_pib"
+    ],
+    "evidence": "Post.Matric",
+    "text": [
+      "This scholarship helps eligible Scheduled Caste students from economically weaker families continue studying after Class 10.",
+      "यह छात्रवृत्ति कम आय वाले पात्र अनुसूचित जाति परिवारों के छात्रों को दसवीं के बाद पढ़ाई जारी रखने में मदद करती है।",
+      "ଏହି ଛାତ୍ରବୃତ୍ତି ଯୋଗ୍ୟ କମ୍ ଆୟର ଅନୁସୂଚିତ ଜାତି ପରିବାରର ଛାତ୍ରଛାତ୍ରୀଙ୍କୁ ଦଶମ ଶ୍ରେଣୀ ପରେ ପଢ଼ା ଜାରି ରଖିବାକୁ ସାହାଯ୍ୟ କରେ।"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "pm_poshan",
+    "sources": [
+      "src_pm_poshan"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "School meals for eligible children under the programme.",
+      "योजना के तहत पात्र बच्चों के लिए स्कूल में भोजन।",
+      "ଯୋଜନା ଅଧୀନରେ ଯୋଗ୍ୟ ପିଲାଙ୍କ ପାଇଁ ସ୍କୁଲରେ ଭୋଜନ।"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "pm_usp_csss",
+    "sources": [
+      "src_pm_usp_pib"
+    ],
+    "evidence": "PM-USP",
+    "text": [
+      "PM-USP includes a college and university scholarship for eligible students from economically weaker families.",
+      "पीएम-यूएसपी में कम आय वाले परिवारों के पात्र छात्रों के लिए कॉलेज और विश्वविद्यालय की छात्रवृत्ति है।",
+      "ପିଏମ ୟୁଏସପିରେ କମ୍ ଆୟର ପରିବାରର ଯୋଗ୍ୟ ଛାତ୍ରଛାତ୍ରୀଙ୍କ ପାଇଁ କଲେଜ ଓ ବିଶ୍ୱବିଦ୍ୟାଳୟ ଛାତ୍ରବୃତ୍ତି ରହିଛି।"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "nmms",
+    "sources": [
+      "src_nmms"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "National Means-cum-Merit Scholarship",
+      "राष्ट्रीय साधन सह मेधा छात्रवृत्ति",
+      "ଜାତୀୟ ଆର୍ଥିକ ସ୍ଥିତି ଓ ମେଧା ଛାତ୍ରବୃତ୍ତି"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "or_state_scholarships",
+    "sources": [
+      "src_or_state_scholarships"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Odisha State Scholarship Portal",
+      "ओडिशा राज्य छात्रवृत्ति पोर्टल",
+      "ଓଡ଼ିଶା ରାଜ୍ୟ ଛାତ୍ରବୃତ୍ତି ପୋର୍ଟାଲ୍"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "or_laptop_dbt",
+    "sources": [
+      "src_or_laptop_dbt"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Odisha laptop assistance for students",
+      "ओडिशा छात्र लैपटॉप सहायता",
+      "ଓଡ଼ିଶା ଛାତ୍ରଛାତ୍ରୀ ଲାପଟପ୍ ସହାୟତା"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  }
+]

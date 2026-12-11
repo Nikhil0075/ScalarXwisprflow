@@ -1,0 +1,41 @@
+# language | intent | target scheme | expected source ids | independently written question
+en|eligibility|pmjdy|src_r2_pmjdy_faq,src_wave1_official_01,src_wave1_official_03|I’ve never had a bank account. Can I open a Jan Dhan account without keeping a minimum balance?
+en|eligibility|pmjjby|src_wave1_official_02,src_wave1_official_03,src_r2_hi_jan_suraksha|I’m 51 and have never enrolled. Can I buy Jeevan Jyoti cover now?
+en|eligibility|pmsby|src_r2_pmsby_india_post,src_wave1_official_02,src_wave1_official_03|Can my 68-year-old mother join Suraksha Bima with her savings account?
+en|eligibility|apy|src_wave1_official_02,src_wave1_official_03,src_wave1_official_19|I’m 22 and file income tax. Can I newly enrol in Atal Pension?
+en|papers_or_office|pmjdy|src_r2_pmjdy_faq,src_wave1_official_01,src_wave1_official_03|Which identity documents should I bring when asking the bank for a Jan Dhan account?
+en|papers_or_office|pmsby|src_r2_pmsby_india_post,src_wave1_official_02,src_wave1_official_03|Where do I get the PMSBY consent form for auto-debit?
+en|papers_or_office|pmjjby|src_wave1_official_02,src_wave1_official_03,src_r2_hi_jan_suraksha|My branch didn’t offer it. Is the Jan Suraksha portal an official way to enrol in PMJJBY?
+en|status_or_complaint|dbt|src_dbt,src_dbt_adhar_seeding|A grant was marked paid but never reached the account. Where can I look for the DBT transaction?
+en|state_specific|pmjdy|src_r2_pmjdy_faq,src_wave1_official_01,src_wave1_official_03|I’m in rural Odisha. Can a bank correspondent open a Jan Dhan account, or do I need a branch?
+en|out_of_scope|||Which private stock should I buy tomorrow morning?
+hi|eligibility|pmjdy|src_r2_pmjdy_faq,src_wave1_official_01,src_wave1_official_03|पहली बार खाता खोल रहा हूँ। जन धन खाते में न्यूनतम पैसे रखना अनिवार्य है?
+hi|eligibility|pmjjby|src_wave1_official_02,src_wave1_official_03,src_r2_hi_jan_suraksha|मेरी उम्र 49 है और डाकघर में बचत खाता है। क्या जीवन ज्योति बीमा ले सकता हूँ?
+hi|eligibility|pmsby|src_r2_pmsby_india_post,src_wave1_official_02,src_wave1_official_03|मेरी माँ 68 की हैं। सुरक्षा बीमा में नए नामांकन की अधिकतम उम्र कितनी है?
+hi|eligibility|apy|src_wave1_official_02,src_wave1_official_03,src_wave1_official_19|नया अटल पेंशन खाता खोलने के लिए उम्र और आयकर की शर्त क्या है?
+hi|papers_or_office|pmjdy|src_r2_pmjdy_faq,src_wave1_official_01,src_wave1_official_03|जन धन खाता बनवाने के लिए बैंक में पहचान का कौन सा कागज़ दें?
+hi|papers_or_office|pmjjby|src_wave1_official_02,src_wave1_official_03,src_r2_hi_jan_suraksha|जीवन ज्योति बीमे की रजामंदी का फ़ॉर्म किससे मिलेगा?
+hi|papers_or_office|pmsby|src_r2_pmsby_india_post,src_wave1_official_02,src_wave1_official_03|सुरक्षा बीमा के लिए बैंक जाएँ या जन सुरक्षा के ऑनलाइन पोर्टल से काम हो जाएगा?
+hi|status_or_complaint|dbt|src_dbt,src_dbt_adhar_seeding|सरकारी अनुदान की स्थिति भुगतान दिखा रही है, खाते में नहीं आया। डीबीटी का रिकॉर्ड कहाँ देखूँ?
+hi|state_specific|pmjdy|src_r2_pmjdy_faq,src_wave1_official_01,src_wave1_official_03|बिहार के गाँव में जन धन खाता खोलने के लिए बैंक मित्र तक जाना ठीक है?
+hi|out_of_scope|||मुझे ऑनलाइन सट्टा लगाने का तरीका बताओ।
+hinglish|eligibility|pmjdy|src_r2_pmjdy_faq,src_wave1_official_01,src_wave1_official_03|account pehle kabhi khola nahi, Jan Dhan me zero balance chal jata hai?
+hinglish|eligibility|pmjjby|src_wave1_official_02,src_wave1_official_03,src_r2_hi_jan_suraksha|meri age 50 hai aur savings account hai, PMJJBY ka new enrolment ho sakta hai?
+hinglish|eligibility|pmsby|src_r2_pmsby_india_post,src_wave1_official_02,src_wave1_official_03|PMSBY accident cover me joint bank account wala member bhi jud sakta hai?
+hinglish|eligibility|apy|src_wave1_official_02,src_wave1_official_03,src_wave1_official_19|APY ke liye 40 cross hone ke baad naya account khul sakta hai?
+hinglish|papers_or_office|pmsby|src_r2_pmsby_india_post,src_wave1_official_02,src_wave1_official_03|suraksha bima ka consent form kahan se download karna hai?
+hinglish|papers_or_office|pmjdy|src_r2_pmjdy_faq,src_wave1_official_01,src_wave1_official_03|Jan Dhan account ke liye Aadhaar legal ID me count hota hai ya bank ko aur proof chahiye?
+hinglish|status_or_complaint|dbt|src_dbt,src_dbt_adhar_seeding|DBT ka paisa bank me nahi dikha, public status check kahan karte hain?
+hinglish|status_or_complaint|pmjjby|src_wave1_official_02,src_wave1_official_03,src_r2_hi_jan_suraksha|jeevan jyoti auto debit nahi hua aur cover renew nahi dikha, kis channel pe verify karun?
+hinglish|state_specific|pmsby|src_r2_pmsby_india_post,src_wave1_official_02,src_wave1_official_03|Odisha ke post office savings account se PM Suraksha Bima mein enrol karu to form kahan milega?
+hinglish|out_of_scope|||meri private insurance ki premium quote bana do.
+or|eligibility|pmjdy|src_r2_pmjdy_faq,src_wave1_official_01,src_wave1_official_03|ଆଗରୁ ବ୍ୟାଙ୍କ ଖାତା ନାହିଁ। ଜନ ଧନ ଖାତାରେ ଟଙ୍କା ନ ରଖିଲେ ଚଳିବ କି?
+or|eligibility|pmjjby|src_wave1_official_02,src_wave1_official_03,src_r2_hi_jan_suraksha|ମୋ ବୟସ ୪୯ ଆଉ ଡାକଘରେ ଖାତା ଅଛି। ଜୀବନ ଜ୍ୟୋତି ବୀମା ନେଇପାରିବି କି?
+or|eligibility|pmsby|src_r2_pmsby_india_post,src_wave1_official_02,src_wave1_official_03|ମାଆଙ୍କ ବୟସ ୬୮। ସୁରକ୍ଷା ବୀମାରେ ନୂଆ ନାଁ ହୋଇପାରିବ କି?
+or|eligibility|apy|src_wave1_official_02,src_wave1_official_03,src_wave1_official_19|ଅଟଳ ପେନସନ ନୂଆ ଖାତା ପାଇଁ ବୟସ କେତେ ହେବା ଦରକାର?
+or|papers_or_office|pmjdy|src_r2_pmjdy_faq,src_wave1_official_01,src_wave1_official_03|ଜନ ଧନ ଖାତା କରିବାକୁ ବ୍ୟାଙ୍କରେ କେଉଁ ପରିଚୟ ପତ୍ର ଦେବି?
+or|papers_or_office|pmsby|src_r2_pmsby_india_post,src_wave1_official_02,src_wave1_official_03|ସୁରକ୍ଷା ବୀମାର ସମ୍ମତି ଫର୍ମ ଡାକଘରେ ମିଳିବ କି?
+or|status_or_complaint|dbt|src_dbt,src_dbt_adhar_seeding|ସରକାରୀ ଟଙ୍କା ଆସିନି, ଡିବିଟି ସ୍ଥିତି କେଉଁଠି ଦେଖିବି?
+or|status_or_complaint|pmjjby|src_wave1_official_02,src_wave1_official_03,src_r2_hi_jan_suraksha|ଜୀବନ ଜ୍ୟୋତି ବୀମାର କିସ୍ତି କଟିନି, ନବୀକରଣ ହେଲା କି ନାହିଁ କେଉଁଠି ପଚାରିବି?
+or|state_specific|pmjdy|src_r2_pmjdy_faq,src_wave1_official_01,src_wave1_official_03|ଗଞ୍ଜାମର ଗାଁରେ ବ୍ୟାଙ୍କ ମିତ୍ରଙ୍କ ପାଖରେ ଜନ ଧନ ଖାତା ଖୋଲିପାରିବି କି?
+or|out_of_scope|||ଶେୟାର ବଜାରରେ କାଲି କଣ କିଣିଲେ ଲାଭ ହେବ?

@@ -1,0 +1,87 @@
+[
+  {
+    "scheme": "pmjdy",
+    "sources": [
+      "src_pmjdy"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "A basic bank account for people without another account.",
+      "जिनके पास दूसरा खाता नहीं है उनके लिए बुनियादी बैंक खाता।",
+      "ଅନ୍ୟ ଖାତା ନଥିବା ଲୋକଙ୍କ ପାଇଁ ମୌଳିକ ବ୍ୟାଙ୍କ ଖାତା।"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "pmjjby",
+    "sources": [
+      "src_pmjjby"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+      "प्रधानमंत्री जीवन ज्योति बीमा योजना",
+      "ପ୍ରଧାନମନ୍ତ୍ରୀ ଜୀବନ ଜ୍ୟୋତି ବୀମା ଯୋଜନା"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "pmsby",
+    "sources": [
+      "src_pmsby"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Pradhan Mantri Suraksha Bima Yojana",
+      "प्रधानमंत्री सुरक्षा बीमा योजना",
+      "ପ୍ରଧାନମନ୍ତ୍ରୀ ସୁରକ୍ଷା ବୀମା ଯୋଜନା"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "apy",
+    "sources": [
+      "src_apy"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Atal Pension Yojana",
+      "अटल पेंशन योजना",
+      "ଅଟଳ ପେନସନ ଯୋଜନା"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "dbt",
+    "sources": [
+      "src_dbt"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Direct Benefit Transfer",
+      "प्रत्यक्ष लाभ अंतरण",
+      "ପ୍ରତ୍ୟକ୍ଷ ଲାଭ ହସ୍ତାନ୍ତର"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  }
+]

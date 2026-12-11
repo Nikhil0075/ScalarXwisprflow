@@ -1,0 +1,861 @@
+[
+  {
+    "id": "src_pmuy",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "pmuy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://pmuy.gov.in/faq.html",
+    "title": "Pradhan Mantri Ujjwala Yojana",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "pmuy.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_pm_surya_ghar",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "pm_surya_ghar"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/mar/doc2025313520001.pdf",
+    "title": "PM Surya Ghar Muft Bijli Yojana",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "static.pib.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_sbm_g",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "sbm_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc202611750301.pdf",
+    "title": "Swachh Bharat Mission Gramin",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "static.pib.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_jal_jeevan_mission",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "jal_jeevan_mission"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://jaljeevanmission.gov.in/node/1445",
+    "title": "Jal Jeevan Mission 2.0",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "jaljeevanmission.gov.in",
+    "pdf": false
+  },
+  {
+    "domain": "utility_sanitation",
+    "schemes": [
+      "pmuy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "www.pib.gov.in",
+    "id": "src_ujjwala_2026_pib",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294378&lang=1&reg=3",
+    "title": "Official LPG access programme parliamentary reply",
+    "pdf": false
+  },
+  {
+    "domain": "utility_sanitation",
+    "schemes": [
+      "jal_jeevan_mission"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "jaljeevanmission.gov.in",
+    "id": "src_jjm_hindi_rules",
+    "url": "https://jaljeevanmission.gov.in/node/1448",
+    "title": "Hindi Jal Jeevan Mission 2.0 guidelines",
+    "pdf": false,
+    "alternate_of": "src_jal_jeevan_mission",
+    "discover": "operational|guideline",
+    "limit": 4
+  },
+  {
+    "domain": "utility_sanitation",
+    "schemes": [
+      "pm_surya_ghar"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "guideline",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "static.pib.gov.in",
+    "id": "src_solar_2026_factsheet",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10462_20261113_13064301.pdf",
+    "title": "November 2026 official rooftop solar factsheet",
+    "pdf": true
+  },
+  {
+    "id": "src_mp_lpg_refill",
+    "domain": "utility_sanitation",
+    "state": "IN-MP",
+    "jurisdiction": "state",
+    "schemes": [
+      "mp_lpg_refill"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "रिफिल",
+    "language": "hi",
+    "url": "https://www.cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=965",
+    "title": "Madhya Pradesh LPG refill subsidy",
+    "priority": "P1",
+    "publisher": "www.cmhelpline.mp.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_r2_pmuy_apply",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "pmuy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pmuy.gov.in/ujjwala2.html",
+    "publisher": "Ministry of Petroleum and Natural Gas",
+    "title": "Ujjwala new LPG connection eligibility and documents",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2_solar_eligibility",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "pm_surya_ghar"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290402&lang=1&reg=3",
+    "publisher": "Press Information Bureau",
+    "title": "PM Surya Ghar residential eligibility and portal",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2_jjm_services",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "jal_jeevan_mission"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://jaljeevanmission.gov.in/sites/default/files/2026-05/Jal-Jeevan-Samvad-march-2026.pdf",
+    "publisher": "Department of Drinking Water and Sanitation",
+    "title": "Jal Jeevan Mission 2.0 eligibility and rural household service",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "page_allowlist": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "alternate_of": "src_jal_jeevan_mission"
+  },
+  {
+    "id": "src_r2c_surya_resco_hi",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "pm_surya_ghar"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2092753&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "PM Surya Ghar third-party installation and financial assistance, official Hindi release",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_surya_digital_or",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "pm_surya_ghar"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294727&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "PM Surya Ghar digital application and assistance in Odia",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_surya_progress_or",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "pm_surya_ghar"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2036082&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "PM Surya Ghar household applications, official Odia release",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "sections": {
+      "2": [
+        [
+          "ଅର୍ଥମନ୍ତ୍ରୀ କହିଛନ୍ତି ଯେ ଅନ୍ତରୀଣ ବଜେଟରେ ଘୋଷଣା ଅନୁଯାୟୀ, ୧ କୋ",
+          "ଆଣବିକ ଶକ୍ତି ବିକଶିତ ଭାରତ ପାଇଁ ଶକ୍ତି ମିଶ୍ରଣର ଏକ ଗୁରୁତ୍ୱପୂର୍ଣ"
+        ]
+      ]
+    },
+    "match_language": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_ujjwala_odia_expansion",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "pmuy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1959167&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Odia release on new PM Ujjwala connections for eligible households",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_nimi_solar_hi",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "pm_surya_ghar"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://nimi.gov.in/web/Hindi/pmsuryaghar.html",
+    "publisher": "National Instructional Media Institute, Ministry of Skill Development and Entrepreneurship",
+    "title": "PM Surya Ghar Hindi applicant information",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2c_solar_official_aug_hi",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "pm_surya_ghar"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/aug/doc2025819616401.pdf",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Hindi backgrounder, selected residential rooftop-solar pages",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "page_allowlist": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "match_language": true
+  },
+  {
+    "id": "src_r2c_jal_quality_or",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "jal_jeevan_mission"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2173462&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Odia guidance on rural water testing and service quality",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_jal_rural_water_or",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "jal_jeevan_mission"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2220601&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Jal Jeevan Mission purpose and rural household water access, Odia",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_sbm_rural_phase_or",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "sbm_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1885830&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Odia rural sanitation and waste-management guidance for villages",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_sbm_odf_quality_or",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "sbm_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1923167&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Odia explanation of Swachh Bharat Gramin Phase II and village sanitation",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_sbm_services_or",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "sbm_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1853206&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Rural sanitation programme services and participation, official Odia release",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_jal_rural_referrals_or",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "jal_jeevan_mission"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1829070&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Har Ghar Jal household service implementation, official Odia release",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_ujjwala_migrant_documents_hi",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "pmuy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=154363&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Hindi backgrounder on Ujjwala access, including migrant documentation",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_ujjwala_citizen_process_hi",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "pmuy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=155001&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Ujjwala connection procedure, household eligibility and application in Hindi",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_ujjwala_kyc_hi",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "pmuy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2082483&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Hindi official reply on Ujjwala beneficiary verification and access",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "sections": {
+      "1": [
+        [
+          "1 नवम्‍बर, 2024 तक, देश भर में 10.33 करोड़ प्रधानमंत्री उज",
+          "केंद्रीय पेट्रोलियम और प्राकृतिक गैस राज्य मंत्री श्री सुर"
+        ]
+      ]
+    },
+    "match_language": true
+  },
+  {
+    "id": "src_r2c_ujjwala_self_declaration_hi",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "pmuy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2043207&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Ujjwala self-declaration provision for migrants, Hindi parliamentary reply",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_pmuy_official_faq",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "pmuy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pmuy.gov.in/faq.html",
+    "publisher": "Ministry of Petroleum and Natural Gas",
+    "title": "Official PMUY applicant and LPG helpline FAQs",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2c_pmuy_mota_helpline",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "pmuy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://stcmis.gov.in/Documents/DAPSTBooklet.pdf",
+    "publisher": "Ministry of Tribal Affairs",
+    "title": "Ujjwala welfare access and published public helpline",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "page_allowlist": [
+      16
+    ]
+  },
+  {
+    "id": "src_r2d_sbm_hindi_ddws",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "sbm_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.swachhbharatmission.ddws.gov.in/sites/default/files/Swachhata-Samachar-Hindi/Swachhata_Samachar_Hindi_August_2023_0.pdf",
+    "publisher": "Department of Drinking Water and Sanitation, Government of India",
+    "title": "Hindi household and village sanitation public guidance",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "page_allowlist": [
+      10,
+      11,
+      12
+    ]
+  },
+  {
+    "id": "src_r2d_sbm_delivery_hi",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "sbm_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2089481&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Hindi rural household toilet eligibility and sanitation services",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "sections": {
+      "2": [
+        [
+          "स्वच्छ भारत मिशन-ग्रामीण का परिचय",
+          "ओडीएफ स्थिरता"
+        ],
+        [
+          "एसबीएम (जी) चरण- II के तहत कार्यक्रम वित्त पोषण",
+          "केंद्र और राज्यों के बीच निधि साझाकरण अनुपात इस प्रकार है:"
+        ],
+        [
+          "एसबीएम(जी) चरण-II घटक:",
+          "मुख्य विशेषताएं 2024"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "src_r2d_solar_payment_update_or",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "pm_surya_ghar"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294727&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Odia official note on PM Surya Ghar delivery and payment arrangements",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2d_odia_jal_magazine_core",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "jal_jeevan_mission"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://newindiasamachar.pib.gov.in/archive/pdf/NIS%20Odia%20November1-15.pdf",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Odia Jal Jeevan Mission overview and local participation",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "page_allowlist": [
+      12,
+      13,
+      14,
+      15
+    ]
+  },
+  {
+    "id": "src_r2d_jal_village_public_or",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "jal_jeevan_mission"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1760476&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Odia note on local drinking-water planning and committees",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2d_pmuy_ekyc",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "pmuy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pmuy.gov.in/e-kyc.html",
+    "publisher": "Ministry of Petroleum and Natural Gas",
+    "title": "Ujjwala public e-KYC instructions and support",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2d_sbm_public_faq",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "sbm_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://swachhbharatmission.ddws.gov.in/index.php/faq",
+    "publisher": "Department of Drinking Water and Sanitation, Government of India",
+    "title": "Official Gramin Swachh Bharat Mission eligibility and application FAQ",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "page_allowlist": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      40,
+      41,
+      42,
+      43
+    ]
+  },
+  {
+    "id": "src_r2d_sbm_hindi_household",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "sbm_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=158750&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Hindi article on household toilets and rural sanitation",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "sections": {
+      "2": [
+        [
+          "स्वच्छ भारत मिशन (एसबीएम)",
+          "• 5 लाख से अधिक गांवों को ओडीएफ प्लस (मॉडल) घोषित किया गया। एक ओडीएफ प्लस "
+        ]
+      ]
+    }
+  },
+  {
+    "id": "src_r2d_sbm_odia_services",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "sbm_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1853206&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Odia information on Swachh Bharat Gramin services",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  }
+]

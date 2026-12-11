@@ -27,7 +27,7 @@
  {
   "check": "Chunk word limits and documented short clauses",
   "passed": true,
-  "detail": "1,762 short page/section exceptions"
+  "detail": "3,007 short page/section exceptions"
  },
  {
   "check": "Duplicate and near-duplicate chunks",
@@ -45,8 +45,108 @@
   "detail": ""
  },
  {
-  "check": "Plain-language parent and translation flags",
+  "check": "Verbatim scheme card field and document quotes",
   "passed": true,
+  "detail": ""
+ },
+ {
+  "check": "scheme card completeness · social_welfare",
+  "passed": false,
+  "detail": "eligibility 11/14 (79%), documents 5/14 (36%), where_to_apply 9/14 (64%), portal 11/14 (79%), helpline 1/14 (7%), department 8/14 (57%), benefit_summary 10/14 (71%)"
+ },
+ {
+  "check": "scheme card completeness",
+  "passed": false,
+  "detail": "eligibility 75/107 (70%), documents 45/107 (42%), where_to_apply 71/107 (66%), portal 89/107 (83%), helpline 21/107 (20%), department 37/107 (35%), benefit_summary 64/107 (60%)"
+ },
+ {
+  "check": "scheme card completeness · health",
+  "passed": false,
+  "detail": "eligibility 8/10 (80%), documents 3/10 (30%), where_to_apply 6/10 (60%), portal 10/10 (100%), helpline 3/10 (30%), department 1/10 (10%), benefit_summary 7/10 (70%)"
+ },
+ {
+  "check": "scheme card completeness · food_security",
+  "passed": false,
+  "detail": "eligibility 5/7 (71%), documents 2/7 (29%), where_to_apply 6/7 (86%), portal 6/7 (86%), helpline 0/7 (0%), department 1/7 (14%), benefit_summary 5/7 (71%)"
+ },
+ {
+  "check": "scheme card completeness · housing",
+  "passed": false,
+  "detail": "eligibility 3/4 (75%), documents 2/4 (50%), where_to_apply 3/4 (75%), portal 4/4 (100%), helpline 0/4 (0%), department 3/4 (75%), benefit_summary 4/4 (100%)"
+ },
+ {
+  "check": "scheme card completeness · labour",
+  "passed": false,
+  "detail": "eligibility 9/11 (82%), documents 8/11 (73%), where_to_apply 10/11 (91%), portal 10/11 (91%), helpline 4/11 (36%), department 6/11 (55%), benefit_summary 6/11 (55%)"
+ },
+ {
+  "check": "scheme card completeness · banking_insurance",
+  "passed": false,
+  "detail": "eligibility 4/5 (80%), documents 4/5 (80%), where_to_apply 4/5 (80%), portal 5/5 (100%), helpline 0/5 (0%), department 2/5 (40%), benefit_summary 2/5 (40%)"
+ },
+ {
+  "check": "scheme card completeness · women_child",
+  "passed": false,
+  "detail": "eligibility 8/9 (89%), documents 4/9 (44%), where_to_apply 5/9 (56%), portal 7/9 (78%), helpline 7/9 (78%), department 4/9 (44%), benefit_summary 6/9 (67%)"
+ },
+ {
+  "check": "scheme card completeness · education",
+  "passed": false,
+  "detail": "eligibility 6/10 (60%), documents 4/10 (40%), where_to_apply 4/10 (40%), portal 9/10 (90%), helpline 1/10 (10%), department 6/10 (60%), benefit_summary 5/10 (50%)"
+ },
+ {
+  "check": "scheme card completeness · skills_employment",
+  "passed": false,
+  "detail": "eligibility 4/6 (67%), documents 1/6 (17%), where_to_apply 5/6 (83%), portal 5/6 (83%), helpline 1/6 (17%), department 1/6 (17%), benefit_summary 2/6 (33%)"
+ },
+ {
+  "check": "scheme card completeness · business",
+  "passed": false,
+  "detail": "eligibility 5/9 (56%), documents 4/9 (44%), where_to_apply 5/9 (56%), portal 7/9 (78%), helpline 1/9 (11%), department 2/9 (22%), benefit_summary 4/9 (44%)"
+ },
+ {
+  "check": "scheme card completeness · utility_sanitation",
+  "passed": false,
+  "detail": "eligibility 4/5 (80%), documents 1/5 (20%), where_to_apply 3/5 (60%), portal 4/5 (80%), helpline 1/5 (20%), department 1/5 (20%), benefit_summary 4/5 (80%)"
+ },
+ {
+  "check": "scheme card completeness · public_safety_justice",
+  "passed": false,
+  "detail": "eligibility 1/3 (33%), documents 1/3 (33%), where_to_apply 2/3 (67%), portal 3/3 (100%), helpline 2/3 (67%), department 0/3 (0%), benefit_summary 3/3 (100%)"
+ },
+ {
+  "check": "scheme card completeness · transport",
+  "passed": false,
+  "detail": "eligibility 2/4 (50%), documents 2/4 (50%), where_to_apply 2/4 (50%), portal 3/4 (75%), helpline 0/4 (0%), department 0/4 (0%), benefit_summary 0/4 (0%)"
+ },
+ {
+  "check": "scheme card completeness · sports_culture",
+  "passed": false,
+  "detail": "eligibility 3/4 (75%), documents 3/4 (75%), where_to_apply 4/4 (100%), portal 3/4 (75%), helpline 0/4 (0%), department 2/4 (50%), benefit_summary 3/4 (75%)"
+ },
+ {
+  "check": "scheme card completeness · science_it",
+  "passed": false,
+  "detail": "eligibility 1/3 (33%), documents 0/3 (0%), where_to_apply 2/3 (67%), portal 1/3 (33%), helpline 0/3 (0%), department 0/3 (0%), benefit_summary 2/3 (67%)"
+ },
+ {
+  "check": "scheme card completeness · tourism",
+  "passed": false,
+  "detail": "eligibility 1/3 (33%), documents 1/3 (33%), where_to_apply 1/3 (33%), portal 1/3 (33%), helpline 0/3 (0%), department 0/3 (0%), benefit_summary 1/3 (33%)"
+ },
+ {
+  "check": "Round 2 native passage growth · hi",
+  "passed": false,
+  "detail": "+369 net native additions of 600 required; 633 in expanded sectors"
+ },
+ {
+  "check": "Round 2 native passage growth · or",
+  "passed": false,
+  "detail": "+246 net native additions of 300 required; 251 in expanded sectors"
+ },
+ {
+  "check": "Plain-language parent and translation flags",
+  "passed": false,
   "detail": ""
  },
  {
@@ -56,6 +156,16 @@
  },
  {
   "check": "Chunk usability gate and domain",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "check": "Routing state and jurisdiction",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "check": "Audience and child routing",
   "passed": true,
   "detail": ""
  },
@@ -190,6 +300,406 @@
   "detail": ""
  },
  {
+  "check": "Welfare evaluation fixtures · banking_insurance",
+  "passed": true,
+  "detail": "40 questions with independent language rows"
+ },
+ {
+  "check": "Top-five source coverage · banking_insurance · en",
+  "passed": true,
+  "detail": "9/9"
+ },
+ {
+  "check": "Top-five source coverage · banking_insurance · hi",
+  "passed": true,
+  "detail": "8/9"
+ },
+ {
+  "check": "Top-five source coverage · banking_insurance · hinglish",
+  "passed": true,
+  "detail": "9/9"
+ },
+ {
+  "check": "Top-five source coverage · banking_insurance · or",
+  "passed": true,
+  "detail": "9/9"
+ },
+ {
+  "check": "Welfare evaluation fixtures · business",
+  "passed": true,
+  "detail": "40 questions with independent language rows"
+ },
+ {
+  "check": "Top-five source coverage · business · en",
+  "passed": true,
+  "detail": "9/9"
+ },
+ {
+  "check": "Top-five source coverage · business · hi",
+  "passed": true,
+  "detail": "8/9"
+ },
+ {
+  "check": "Top-five source coverage · business · hinglish",
+  "passed": true,
+  "detail": "9/9"
+ },
+ {
+  "check": "Top-five source coverage · business · or",
+  "passed": true,
+  "detail": "8/9"
+ },
+ {
+  "check": "Welfare evaluation fixtures · education",
+  "passed": true,
+  "detail": "40 questions with independent language rows"
+ },
+ {
+  "check": "Top-five source coverage · education · en",
+  "passed": true,
+  "detail": "9/9"
+ },
+ {
+  "check": "Top-five source coverage · education · hi",
+  "passed": true,
+  "detail": "9/9"
+ },
+ {
+  "check": "Top-five source coverage · education · hinglish",
+  "passed": true,
+  "detail": "9/9"
+ },
+ {
+  "check": "Top-five source coverage · education · or",
+  "passed": true,
+  "detail": "9/9"
+ },
+ {
+  "check": "Welfare evaluation fixtures · food_security",
+  "passed": true,
+  "detail": "40 questions with independent language rows"
+ },
+ {
+  "check": "Top-five source coverage · food_security · en",
+  "passed": true,
+  "detail": "9/9"
+ },
+ {
+  "check": "Top-five source coverage · food_security · hi",
+  "passed": false,
+  "detail": "6/9"
+ },
+ {
+  "check": "Top-five source coverage · food_security · hinglish",
+  "passed": true,
+  "detail": "9/9"
+ },
+ {
+  "check": "Top-five source coverage · food_security · or",
+  "passed": true,
+  "detail": "8/9"
+ },
+ {
+  "check": "Welfare evaluation fixtures · health",
+  "passed": true,
+  "detail": "40 questions with independent language rows"
+ },
+ {
+  "check": "Top-five source coverage · health · en",
+  "passed": true,
+  "detail": "9/9"
+ },
+ {
+  "check": "Top-five source coverage · health · hi",
+  "passed": true,
+  "detail": "9/9"
+ },
+ {
+  "check": "Top-five source coverage · health · hinglish",
+  "passed": true,
+  "detail": "9/9"
+ },
+ {
+  "check": "Top-five source coverage · health · or",
+  "passed": true,
+  "detail": "9/9"
+ },
+ {
+  "check": "Welfare evaluation fixtures · housing",
+  "passed": true,
+  "detail": "40 questions with independent language rows"
+ },
+ {
+  "check": "Top-five source coverage · housing · en",
+  "passed": true,
+  "detail": "9/9"
+ },
+ {
+  "check": "Top-five source coverage · housing · hi",
+  "passed": false,
+  "detail": "5/9"
+ },
+ {
+  "check": "Top-five source coverage · housing · hinglish",
+  "passed": true,
+  "detail": "8/9"
+ },
+ {
+  "check": "Top-five source coverage · housing · or",
+  "passed": false,
+  "detail": "5/9"
+ },
+ {
+  "check": "Welfare evaluation fixtures · labour",
+  "passed": true,
+  "detail": "40 questions with independent language rows"
+ },
+ {
+  "check": "Top-five source coverage · labour · en",
+  "passed": true,
+  "detail": "9/9"
+ },
+ {
+  "check": "Top-five source coverage · labour · hi",
+  "passed": false,
+  "detail": "4/9"
+ },
+ {
+  "check": "Top-five source coverage · labour · hinglish",
+  "passed": true,
+  "detail": "9/9"
+ },
+ {
+  "check": "Top-five source coverage · labour · or",
+  "passed": false,
+  "detail": "7/9"
+ },
+ {
+  "check": "Welfare evaluation fixtures · public_safety_justice",
+  "passed": true,
+  "detail": "40 questions with independent language rows"
+ },
+ {
+  "check": "Top-five source coverage · public_safety_justice · en",
+  "passed": true,
+  "detail": "9/9"
+ },
+ {
+  "check": "Top-five source coverage · public_safety_justice · hi",
+  "passed": true,
+  "detail": "9/9"
+ },
+ {
+  "check": "Top-five source coverage · public_safety_justice · hinglish",
+  "passed": true,
+  "detail": "9/9"
+ },
+ {
+  "check": "Top-five source coverage · public_safety_justice · or",
+  "passed": true,
+  "detail": "8/9"
+ },
+ {
+  "check": "Welfare evaluation fixtures · science_it",
+  "passed": true,
+  "detail": "40 questions with independent language rows"
+ },
+ {
+  "check": "Top-five source coverage · science_it · en",
+  "passed": true,
+  "detail": "9/9"
+ },
+ {
+  "check": "Top-five source coverage · science_it · hi",
+  "passed": true,
+  "detail": "9/9"
+ },
+ {
+  "check": "Top-five source coverage · science_it · hinglish",
+  "passed": true,
+  "detail": "8/9"
+ },
+ {
+  "check": "Top-five source coverage · science_it · or",
+  "passed": true,
+  "detail": "8/9"
+ },
+ {
+  "check": "Welfare evaluation fixtures · skills_employment",
+  "passed": true,
+  "detail": "40 questions with independent language rows"
+ },
+ {
+  "check": "Top-five source coverage · skills_employment · en",
+  "passed": true,
+  "detail": "9/9"
+ },
+ {
+  "check": "Top-five source coverage · skills_employment · hi",
+  "passed": true,
+  "detail": "8/9"
+ },
+ {
+  "check": "Top-five source coverage · skills_employment · hinglish",
+  "passed": true,
+  "detail": "9/9"
+ },
+ {
+  "check": "Top-five source coverage · skills_employment · or",
+  "passed": true,
+  "detail": "8/9"
+ },
+ {
+  "check": "Welfare evaluation fixtures · social_welfare",
+  "passed": true,
+  "detail": "40 questions with independent language rows"
+ },
+ {
+  "check": "Top-five source coverage · social_welfare · en",
+  "passed": true,
+  "detail": "9/9"
+ },
+ {
+  "check": "Top-five source coverage · social_welfare · hi",
+  "passed": true,
+  "detail": "8/9"
+ },
+ {
+  "check": "Top-five source coverage · social_welfare · hinglish",
+  "passed": true,
+  "detail": "8/9"
+ },
+ {
+  "check": "Top-five source coverage · social_welfare · or",
+  "passed": true,
+  "detail": "8/9"
+ },
+ {
+  "check": "Welfare evaluation fixtures · sports_culture",
+  "passed": true,
+  "detail": "40 questions with independent language rows"
+ },
+ {
+  "check": "Top-five source coverage · sports_culture · en",
+  "passed": true,
+  "detail": "9/9"
+ },
+ {
+  "check": "Top-five source coverage · sports_culture · hi",
+  "passed": true,
+  "detail": "9/9"
+ },
+ {
+  "check": "Top-five source coverage · sports_culture · hinglish",
+  "passed": true,
+  "detail": "9/9"
+ },
+ {
+  "check": "Top-five source coverage · sports_culture · or",
+  "passed": true,
+  "detail": "9/9"
+ },
+ {
+  "check": "Welfare evaluation fixtures · tourism",
+  "passed": true,
+  "detail": "40 questions with independent language rows"
+ },
+ {
+  "check": "Top-five source coverage · tourism · en",
+  "passed": true,
+  "detail": "8/9"
+ },
+ {
+  "check": "Top-five source coverage · tourism · hi",
+  "passed": true,
+  "detail": "8/9"
+ },
+ {
+  "check": "Top-five source coverage · tourism · hinglish",
+  "passed": true,
+  "detail": "8/9"
+ },
+ {
+  "check": "Top-five source coverage · tourism · or",
+  "passed": true,
+  "detail": "9/9"
+ },
+ {
+  "check": "Welfare evaluation fixtures · transport",
+  "passed": true,
+  "detail": "40 questions with independent language rows"
+ },
+ {
+  "check": "Top-five source coverage · transport · en",
+  "passed": true,
+  "detail": "8/9"
+ },
+ {
+  "check": "Top-five source coverage · transport · hi",
+  "passed": true,
+  "detail": "8/9"
+ },
+ {
+  "check": "Top-five source coverage · transport · hinglish",
+  "passed": true,
+  "detail": "9/9"
+ },
+ {
+  "check": "Top-five source coverage · transport · or",
+  "passed": true,
+  "detail": "9/9"
+ },
+ {
+  "check": "Welfare evaluation fixtures · utility_sanitation",
+  "passed": true,
+  "detail": "40 questions with independent language rows"
+ },
+ {
+  "check": "Top-five source coverage · utility_sanitation · en",
+  "passed": true,
+  "detail": "8/9"
+ },
+ {
+  "check": "Top-five source coverage · utility_sanitation · hi",
+  "passed": true,
+  "detail": "9/9"
+ },
+ {
+  "check": "Top-five source coverage · utility_sanitation · hinglish",
+  "passed": true,
+  "detail": "9/9"
+ },
+ {
+  "check": "Top-five source coverage · utility_sanitation · or",
+  "passed": false,
+  "detail": "7/9"
+ },
+ {
+  "check": "Welfare evaluation fixtures · women_child",
+  "passed": true,
+  "detail": "40 questions with independent language rows"
+ },
+ {
+  "check": "Top-five source coverage · women_child · en",
+  "passed": true,
+  "detail": "9/9"
+ },
+ {
+  "check": "Top-five source coverage · women_child · hi",
+  "passed": true,
+  "detail": "9/9"
+ },
+ {
+  "check": "Top-five source coverage · women_child · hinglish",
+  "passed": true,
+  "detail": "8/9"
+ },
+ {
+  "check": "Top-five source coverage · women_child · or",
+  "passed": true,
+  "detail": "8/9"
+ },
+ {
   "check": "21 Schedule disability types",
   "passed": true,
   "detail": "21 verified labels"
@@ -210,18 +720,8 @@
   "detail": ""
  },
  {
-  "check": "Retrieval file below 40 MB",
-  "passed": true,
-  "detail": ""
- },
- {
   "check": "Unpacked package size recorded",
   "passed": true,
-  "detail": "278.94 MB"
- },
- {
-  "check": "Unpacked package reaches 100 MB target",
-  "passed": true,
-  "detail": "Coverage target, no filler files"
+  "detail": "351.61 MB"
  }
 ]

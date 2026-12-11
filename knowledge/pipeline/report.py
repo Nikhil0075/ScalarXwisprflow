@@ -1,7 +1,7 @@
 from collections import Counter
 from html import escape
 
-from .common import MB, ROOT, write
+from .common import MB, ROOT, sectors, write
 
 CSS = """
 :root{font-family:system-ui,sans-serif;color:#1d2729;background:#f8faf9;line-height:1.55}
@@ -75,19 +75,20 @@ def viewer(sources, pages, media, schemes):
         body += "<script>const p=document.getElementById(location.hash.slice(1)); if(p) p.open=true;</script>"
         write(f'viewer/{source["source_id"]}.html', shell(source["title"], body))
     body = """<h1>Sahayak Setu knowledge base</h1>
-<p>Browse government disability benefits by scheme, source, and page or section.</p>
+<p>Browse government welfare benefits by sector, scheme, and source page.</p>
 <label for="source-search">Find a scheme or source</label><br>
 <input id="source-search" type="search" placeholder="For example, UDID or Banishree">
 """
     names = {s["scheme_id"]: s["name"]["en"] for s in schemes}
-    body += '<nav><a href="#disability">Disability benefits</a><a href="#agriculture">Farmer schemes</a></nav>'
+    headings = {sector["id"]: sector["name"] for sector in sectors()}
+    body += "<nav>" + "".join(a("#" + key, label) for key, label in headings.items()) + "</nav>"
     current_domain = None
-    for (domain, key), references in sorted(per_scheme.items(), key=lambda kv: (kv[0][0] != "disability", kv[0][1] == "other", names.get(kv[0][1], kv[0][1]))):
+    for (domain, key), references in sorted(per_scheme.items(), key=lambda kv: (list(headings).index(kv[0][0]), kv[0][1] == "other", names.get(kv[0][1], kv[0][1]))):
         if current_domain != domain:
             current_domain = domain
-            heading = "Disability benefits" if domain == "disability" else "Farmer schemes"
+            heading = h(headings[domain])
             body += f'<h2 id="{h(domain)}">{heading}</h2>'
-        title = ("Rights, grievance routes and other sources" if domain == "disability" else "Land records and other farm sources") if key == "other" else names.get(key, key.replace("_", " ").title())
+        title = "Other official sources" if key == "other" else names.get(key, key.replace("_", " ").title())
         rows = "".join(
             f'<li>{a("viewer/" + source["source_id"] + ".html", source["title"])} '
             f'<small>· {h(source["language"])} · {source["pages"]} {"pages" if source["format"] in {"pdf", "pdf_excerpt"} else "sections"}</small></li>'

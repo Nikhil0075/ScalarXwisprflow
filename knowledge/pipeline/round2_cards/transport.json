@@ -1,0 +1,80 @@
+{
+  "rail_concession_pwd": {
+    "where_to_apply": {
+      "value": [
+        "Apply online on the Indian Railways Divyangjan ID Card portal.",
+        "भारतीय रेल के दिव्यांगजन आईडी कार्ड पोर्टल पर ऑनलाइन आवेदन करें।",
+        "ଭାରତୀୟ ରେଳର ଦିବ୍ୟାଙ୍ଗଜନ ଆଇଡି କାର୍ଡ ପୋର୍ଟାଲରେ ଅନଲାଇନ୍ ଆବେଦନ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_rail_concession_pwd",
+        1,
+        "Apply Online for Divyangjan ID Card Submit your application, upload documents and track status"
+      ]
+    },
+    "portal": {
+      "value": "https://divyangjanid.indianrail.gov.in/",
+      "evidence": [
+        "src_rail_concession_pwd",
+        1,
+        "Apply online at divyangjanid.indianrail.gov.in"
+      ]
+    },
+    "documents": [
+      {
+        "doc_id": "udid_or_railway_certificate",
+        "evidence": [
+          "src_rail_concession_pwd",
+          1,
+          "UDID also accepted in place of Railway certificate"
+        ]
+      }
+    ]
+  },
+  "tn_student_bus_pass": {
+    "eligibility": [
+      {
+        "text_en": "The Chennai MTC free pass covers classes 1–12 in government-recognised schools and students in the listed government ITIs, colleges and polytechnics.",
+        "evidence": [
+          "src_tn_student_bus_pass",
+          2,
+          "Students studying in Classes I to XII in Government-recognized schools, and students enrolled in Government ITIs, Government Arts and Science Colleges, and Government Polytechnics are eligible to avail this free bus pass facility"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Ask your school for the free MTC pass. The school distributes the passes.",
+        "मुफ्त एमटीसी पास के लिए अपने स्कूल से बात करें। पास स्कूल में दिए जाते हैं।",
+        "ମାଗଣା ଏମ୍‌ଟିସି ପାସ୍ ପାଇଁ ନିଜ ସ୍କୁଲରେ ପଚାରନ୍ତୁ। ସ୍କୁଲରେ ପାସ୍ ଦିଆଯାଏ।"
+      ],
+      "evidence": [
+        "src_tn_student_bus_pass",
+        2,
+        "Passes after lamination are given to students in the schools themselves"
+      ]
+    },
+    "documents": [
+      {
+        "doc_id": "application_form",
+        "evidence": [
+          "src_tn_student_bus_pass",
+          2,
+          "School authorities to get the required application forms from the Head Office of MTC"
+        ]
+      }
+    ]
+  },
+  "od_bus_concession": {
+    "eligibility": [
+      {
+        "text_en": "The Odisha transport order lists people who are totally blind and a concession for their accompanying escort.",
+        "evidence": [
+          "src_od_bus_concession",
+          2,
+          "Total Blind Person lOOo/o 50o/o"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+[
+  {
+    "scheme": "or_senior_pilgrimage",
+    "sources": [
+      "src_or_senior_pilgrimage"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Pilgrimage assistance for eligible older Odisha residents.",
+      "ओडिशा के पात्र बुज़ुर्ग निवासियों के लिए तीर्थयात्रा सहायता।",
+      "ଓଡ଼ିଶାର ଯୋଗ୍ୟ ବରିଷ୍ଠ ବାସିନ୍ଦାଙ୍କ ପାଇଁ ତୀର୍ଥଯାତ୍ରା ସହାୟତା।"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "mp_senior_pilgrimage",
+    "sources": [
+      "src_mp_senior_pilgrimage"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Madhya Pradesh Mukhyamantri Tirth Darshan",
+      "मध्य प्रदेश मुख्यमंत्री तीर्थ दर्शन",
+      "ମଧ୍ୟପ୍ରଦେଶ ମୁଖ୍ୟମନ୍ତ୍ରୀ ତୀର୍ଥ ଦର୍ଶନ"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "rj_senior_pilgrimage",
+    "sources": [
+      "src_rj_senior_pilgrimage"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Rajasthan senior citizen pilgrimage",
+      "राजस्थान वरिष्ठ नागरिक तीर्थ यात्रा",
+      "ରାଜସ୍ଥାନ ବରିଷ୍ଠ ନାଗରିକ ତୀର୍ଥଯାତ୍ରା"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "hsrt",
+    "sources": [
+      "src_hsrt"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Hunar Se Rozgar Tak tourism training",
+      "हुनर से रोज़गार तक पर्यटन प्रशिक्षण",
+      "ହୁନର ସେ ରୋଜଗାର ତକ୍ ପର୍ଯ୍ୟଟନ ତାଲିମ"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  }
+]

@@ -33,7 +33,8 @@ def candidate_sql() -> dict[str, str]:
         "passages": f"""
 SELECT c.chunk_id AS passage_id, c.domain, c.source_id, COALESCE(s.title, c.title) AS title, c.url AS source_url,
        s.publisher, c.lang, c.scheme_ids, c.text, c.level, c.page_id, c.policy_state, c.effective_date,
-       c.ocr, c.reviewed, c.sha256, s.fetched_at
+       c.ocr, c.reviewed, c.sha256, s.fetched_at,
+       c.jurisdiction, COALESCE(c.state, s.state, 'IN') AS state, c.audience, c.minor_likely
 FROM {SV}.chunks` c
 JOIN {cur_sources} s ON c.source_id = s.source_id AND c.sha256 = s.sha256 AND c.last_seen_run = s.last_seen_run
 WHERE c.serving_quality""",
@@ -43,7 +44,10 @@ SELECT h.scheme_id, h.domain, h.name_en,
        h.status, h.portal, JSON_VALUE(h.record, '$.benefit_summary.en') AS benefit_en,
        JSON_VALUE(h.record, '$.where_to_apply.en') AS where_to_apply_en,
        JSON_VALUE_ARRAY(h.record, '$.documents') AS documents, h.last_verified, h.url AS source_url,
-       (SELECT COUNT(*) FROM {SV}.schemes_history` v WHERE v.scheme_id = h.scheme_id) AS version_count, h.valid_from
+       (SELECT COUNT(*) FROM {SV}.schemes_history` v WHERE v.scheme_id = h.scheme_id) AS version_count, h.valid_from,
+       h.jurisdiction, COALESCE(h.state, 'IN') AS state, h.states_applicable, h.audience, h.life_events, h.minor_likely,
+       ARRAY_LENGTH(JSON_QUERY_ARRAY(h.record, '$.eligibility')) AS eligibility_rules,
+       JSON_VALUE(h.record, '$.helpline.number') AS helpline
 FROM {SV}.schemes_history` h WHERE h.is_current""",
         "glossary": " UNION ALL ".join(f"""
 SELECT term_id, domain, concept, category, '{lang}' AS lang,

@@ -1,0 +1,60 @@
+{
+  "digilocker": {
+    "eligibility": [
+      {
+        "text_en": "You need an Indian mobile number to register on DigiLocker.",
+        "evidence": [
+          "src_digilocker",
+          33,
+          "You can register in DigiLocker using Indian mobile number only"
+        ]
+      }
+    ],
+    "benefit_summary": {
+      "value": [
+        "DigiLocker lets you access, store, share and verify official documents online.",
+        "डिजिलॉकर से सरकारी दस्तावेज़ ऑनलाइन देख, रख, साझा और सत्यापित कर सकते हैं।",
+        "ଡିଜିଲକରରେ ସରକାରୀ ଦଲିଲ ଅନଲାଇନରେ ଦେଖି, ରଖି, ବାଣ୍ଟି ଓ ଯାଞ୍ଚ କରିପାରିବେ।"
+      ],
+      "evidence": [
+        "src_digilocker",
+        4,
+        "DigiLocker is a secure digital document wallet provided by the Government of India that allows users to access, store, share, and verify official documents and certificates online"
+      ]
+    },
+    "where_to_apply": {
+      "value": [
+        "Register on the official DigiLocker website.",
+        "डिजिलॉकर की सरकारी वेबसाइट पर पंजीकरण करें।",
+        "ଡିଜିଲକରର ସରକାରୀ ୱେବସାଇଟ୍‌ରେ ପଞ୍ଜୀକରଣ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_digilocker",
+        5,
+        "register and access DigiLocker through the official website: https://www.digilocker.gov.in/"
+      ]
+    },
+    "portal": {
+      "value": "https://www.digilocker.gov.in/",
+      "evidence": [
+        "src_digilocker",
+        5,
+        "official website: https://www.digilocker.gov.in/"
+      ]
+    }
+  },
+  "common_service_centres": {
+    "where_to_apply": {
+      "value": [
+        "Ask for the Common Service Centre serving your Gram Panchayat.",
+        "अपनी ग्राम पंचायत की सेवा करने वाले कॉमन सर्विस सेंटर में पूछें।",
+        "ନିଜ ଗ୍ରାମ ପଞ୍ଚାୟତକୁ ସେବା ଦେଉଥିବା ସାଧାରଣ ସେବା କେନ୍ଦ୍ରରେ ପଚାରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_common_service_centres",
+        2,
+        "Common Service Centres have been established up to the Gram Panchayat level in all the States"
+      ]
+    }
+  }
+}

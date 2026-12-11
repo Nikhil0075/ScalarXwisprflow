@@ -1,0 +1,880 @@
+[
+  {
+    "id": "src_pm_svanidhi",
+    "domain": "business",
+    "schemes": [
+      "pm_svanidhi"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2338250&lang=1&reg=3",
+    "title": "PM SVANidhi street vendor credit",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "www.pib.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_pmegp",
+    "domain": "business",
+    "schemes": [
+      "pmegp"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.common-pmegp.msme.gov.in/Home/FAQ",
+    "title": "Prime Minister Employment Generation Programme",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "www.common-pmegp.msme.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_mudra",
+    "domain": "business",
+    "schemes": [
+      "mudra"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2240159&lang=2&reg=48",
+    "publisher": "Ministry of Micro, Small and Medium Enterprises",
+    "title": "Pradhan Mantri MUDRA Yojana eligibility and loan categories",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_stand_up_india",
+    "domain": "business",
+    "schemes": [
+      "stand_up_india"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/apr/doc202544534501.pdf",
+    "title": "Stand-Up India enterprise loans",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "static.pib.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_pm_vishwakarma",
+    "domain": "business",
+    "schemes": [
+      "pm_vishwakarma"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.dcmsme.gov.in/PMV-Ebook/PMV.pdf",
+    "title": "PM Vishwakarma artisan support",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "www.dcmsme.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_or_mission_shakti_loan",
+    "domain": "business",
+    "schemes": [
+      "or_mission_shakti_loan"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://missionshakti.odisha.gov.in/en/programme/mission-shakti-loan-state-interest-subvention",
+    "title": "Odisha Mission Shakti Loan",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "state",
+    "state": "IN-OR",
+    "publisher": "missionshakti.odisha.gov.in",
+    "pdf": false
+  },
+  {
+    "domain": "business",
+    "schemes": [
+      "pm_vishwakarma"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "www.pib.gov.in",
+    "id": "src_vishwakarma_features",
+    "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1959098&lang=2&reg=48",
+    "title": "PIB PM Vishwakarma guidelines and scope",
+    "pdf": false
+  },
+  {
+    "domain": "business",
+    "schemes": [
+      "pm_svanidhi"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "www.mohua.gov.in",
+    "id": "src_svanidhi_guidelines",
+    "url": "https://www.mohua.gov.in/documents/guidelines/guidelines-pradhan-mantri-street-vendor-atmanirbhar-nidhi-pm-svanidhi-scheme-UTM0EDNtQWa",
+    "title": "Housing and Urban Affairs street vendor programme guidelines",
+    "pdf": false
+  },
+  {
+    "id": "src_up_cm_yuva",
+    "domain": "business",
+    "state": "IN-UP",
+    "jurisdiction": "state",
+    "schemes": [
+      "up_cm_yuva"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "Yuva",
+    "language": "en",
+    "url": "https://msme1connect.up.gov.in/scheme-list/-mukhyamantri-yuva-udyami-vikas-abhiyan-yojana-%28cm-yuva%29",
+    "title": "Uttar Pradesh CM Yuva enterprise programme",
+    "priority": "P1",
+    "publisher": "msme1connect.up.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_up_yuva_swarojgar",
+    "domain": "business",
+    "state": "IN-UP",
+    "jurisdiction": "state",
+    "schemes": [
+      "up_yuva_swarojgar"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "Swarojgar",
+    "language": "en",
+    "url": "https://msme1connect.up.gov.in/scheme-list/mukhyamantri-yuva-swarojgar-yojana",
+    "title": "Uttar Pradesh Yuva Swarojgar Yojana",
+    "priority": "P1",
+    "publisher": "msme1connect.up.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_ct_saksham_suraksha",
+    "domain": "business",
+    "state": "IN-CT",
+    "jurisdiction": "state",
+    "schemes": [
+      "ct_saksham_suraksha"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "loan facilities",
+    "language": "en",
+    "url": "https://mohla-manpur-ambagarhchowki.cg.gov.in/en/scheme/chief-minister-saksham-suraksha-yojana/",
+    "title": "Chhattisgarh Saksham Suraksha Yojana",
+    "priority": "P1",
+    "publisher": "mohla-manpur-ambagarhchowki.cg.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "policy_state": "dated_source"
+  },
+  {
+    "id": "src_ct_pauni_pasari",
+    "domain": "business",
+    "state": "IN-CT",
+    "jurisdiction": "state",
+    "schemes": [
+      "ct_pauni_pasari"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "Pauni Pasari",
+    "language": "en",
+    "url": "https://mohla-manpur-ambagarhchowki.cg.gov.in/en/scheme/chhattisgarh-pauni-pasari-scheme/",
+    "title": "Chhattisgarh Pauni Pasari Scheme",
+    "priority": "P1",
+    "publisher": "mohla-manpur-ambagarhchowki.cg.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "policy_state": "dated_source"
+  },
+  {
+    "id": "src_pmegp_pib_eligibility",
+    "domain": "business",
+    "state": "IN",
+    "jurisdiction": "central",
+    "schemes": [
+      "pmegp"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "PMEGP",
+    "language": "en",
+    "url": "https://www.pib.gov.in/newsite/archiveContent.aspx?lang=2&reg=48&relid=286631",
+    "title": "Prime Minister Employment Generation Programme eligibility and subsidy",
+    "priority": "P1",
+    "publisher": "Press Information Bureau",
+    "doc_type": "press_release",
+    "pdf": false
+  },
+  {
+    "id": "src_r2_svanidhi_faq",
+    "domain": "business",
+    "schemes": [
+      "pm_svanidhi"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=4&NoteId=158727&lang=1&reg=3",
+    "publisher": "Press Information Bureau",
+    "title": "PM SVANidhi revised scheme eligibility and application FAQ",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2_svanidhi_forms",
+    "domain": "business",
+    "schemes": [
+      "pm_svanidhi"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.mohua.gov.in/static/uploads/2026/12/73a15f595f9353a9bb686ae29243b627.pdf",
+    "publisher": "Ministry of Housing and Urban Affairs",
+    "title": "PM SVANidhi application flyer and checklist",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "page_allowlist": [
+      9
+    ]
+  },
+  {
+    "id": "src_r2_vishwakarma_documents",
+    "domain": "business",
+    "schemes": [
+      "pm_vishwakarma"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://s3fd5a3f16c2001a93d9d64a1ec1d6196e.s3waas.gov.in/scheme/pm-vishwakarma/",
+    "publisher": "Maharashtra Commissionerate of MSME",
+    "title": "PM Vishwakarma official implementation guidance",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2_vishwakarma_guidelines",
+    "domain": "business",
+    "schemes": [
+      "pm_vishwakarma"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.dcmsme.gov.in/PMV-Ebook/PMV.pdf",
+    "publisher": "Ministry of Micro, Small and Medium Enterprises",
+    "title": "PM Vishwakarma primary registration and documents",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "page_allowlist": [
+      27,
+      28,
+      29,
+      30
+    ]
+  },
+  {
+    "id": "src_r2_pauni_programme",
+    "domain": "business",
+    "schemes": [
+      "ct_pauni_pasari"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://jansampark.cg.gov.in/dprnewsportal/NewsPopup.aspx?param=a2lU8Kk94ls%3D&type=TQwAi5bC7eg%3D",
+    "publisher": "Chhattisgarh Directorate of Public Relations",
+    "title": "Chhattisgarh Pauni Pasari market implementation",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-CT",
+    "jurisdiction": "state",
+    "native_only": true
+  },
+  {
+    "id": "src_r2c_vishwakarma_hi",
+    "domain": "business",
+    "schemes": [
+      "pm_vishwakarma"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=155221&lang=2&reg=48",
+    "publisher": "Ministry of Micro, Small and Medium Enterprises",
+    "title": "PM Vishwakarma eligibility and registration in Hindi",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "sections": {
+      "3": [
+        [
+          "अभ्यर्थी कौन हो सकता है? विश्वकर्मा योजना की पात्रता की व्",
+          "कौशल को सफलता में बदलना: विश्वकर्मा का प्रभाव"
+        ]
+      ]
+    },
+    "match_language": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_kvic_pmegp",
+    "domain": "business",
+    "schemes": [
+      "pmegp"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://kviconline.gov.in/pmegpeportal/dashboard/notification/Revised_PMEGP_Scheme_Guidelines_07122023_compressed.pdf",
+    "publisher": "Khadi and Village Industries Commission",
+    "title": "PMEGP eligibility and application checklist in revised guidelines",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "page_allowlist": [
+      5,
+      6,
+      7,
+      10,
+      11,
+      12,
+      13
+    ]
+  },
+  {
+    "id": "src_r2c_dfs_mudra",
+    "domain": "business",
+    "schemes": [
+      "mudra"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.financialservices.gov.in/node/3467",
+    "publisher": "Department of Financial Services",
+    "title": "PM MUDRA Yojana member lenders, application scope and current categories",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2c_vishwakarma_help",
+    "domain": "business",
+    "schemes": [
+      "pm_vishwakarma"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://champions.gov.in/Ministry-of-MSME/skills%2Cloan%2Ccredit_guarantee%2CPM-atmnirbhar-Economic-Package%2Celigibility_criteria%2Cguidelines_Schemes/query_questions_FAQs.htm",
+    "publisher": "Ministry of Micro, Small and Medium Enterprises",
+    "title": "Official MSME scheme FAQs and PM Vishwakarma support",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_only": true
+  },
+  {
+    "id": "src_r2c_dkvib_pmegp",
+    "domain": "business",
+    "schemes": [
+      "pmegp"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://dkvib.delhi.gov.in/dkvib/revised-scheme-guidelines-prime-minister-employeement-generation-programmepmegp",
+    "publisher": "Delhi Khadi and Village Industries Board",
+    "title": "PMEGP official eligibility and document requirements",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-DL",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true
+  },
+  {
+    "id": "src_r2c_goa_pmegp",
+    "domain": "business",
+    "schemes": [
+      "pmegp"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://msme.goa.gov.in/home/Scheme-Details/Prime-Minister%27s-Employment-Generation-Programme-%28PMEGP%29",
+    "publisher": "Directorate of Industries, Trade and Commerce, Goa",
+    "title": "PMEGP public application steps, eligibility and documents",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-GA",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true
+  },
+  {
+    "id": "src_r2c_svanidhi_odia_credit",
+    "domain": "business",
+    "schemes": [
+      "pm_svanidhi"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2268006&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "PM SVANidhi collateral-free credit, official Odia release",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_new_svanidhi_hi",
+    "domain": "business",
+    "schemes": [
+      "pm_svanidhi"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=156608&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Restructured PM SVANidhi 2025, official Hindi backgrounder",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_mp_svanidhi_application_hi",
+    "domain": "business",
+    "schemes": [
+      "pm_svanidhi"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.cmhelpline.mp.gov.in/KnowYourEntitleDetail.aspx?Schemeid=601&pointvalue=1&status=BySchemeBenifits",
+    "publisher": "Government of Madhya Pradesh",
+    "title": "MP PM SVANidhi application channels and lending procedure",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-MP",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true
+  },
+  {
+    "id": "src_r2c_mudra_parliament_or",
+    "domain": "business",
+    "schemes": [
+      "mudra"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2250285&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "MUDRA enterprise credit and categories, parliamentary reply in Odia",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "sections": {
+      "1": [
+        [
+          "୮ ଏପ୍ରିଲ୍‌ ୨୦୧୫ରେ ପ୍ରଧାନମନ୍ତ୍ରୀ ନରେନ୍ଦ୍ର ମୋଦୀଙ୍କ ଦ୍ୱାରା ଆର",
+          "ଭାରତରେ ସୂକ୍ଷ୍ମ, କ୍ଷୁଦ୍ର ଓ ମଧ୍ୟମ ଉଦ୍ୟୋଗ (ଏମଏସଏମଇ)ଗୁଡ଼ିକ ଶିଳ"
+        ],
+        [
+          "ମୁଦ୍ରା ଯୋଜନାରେ ମୁଖ୍ୟତଃ ୪ଟି ବର୍ଗରେ ଋଣ ପ୍ରଦାନ କରାଯାଉଛି । ଶିଶ",
+          "ମହିଳା ହିତାଧିକାରୀଙ୍କୁ ଶିଶୁ ବର୍ଗରେ ମୋଟ ୯.୦୨ ଲକ୍ଷ କୋଟି ଟଙ୍କା,"
+        ]
+      ]
+    },
+    "match_language": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_mudra_coverage_or",
+    "domain": "business",
+    "schemes": [
+      "mudra"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2120229&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "MUDRA credit coverage and objectives, official Odia release",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "sections": {
+      "2": [
+        [
+          "ପିଏମଏମଓ୍ବାଇ ର ପ୍ରମୁଖ ବୈଶିଷ୍ଟ୍ୟ:",
+          "ପ୍ରଧାନମନ୍ତ୍ରୀ ମୁଦ୍ରା ଯୋଜନା (ପିଏମଏମଓ୍ବାଇ) ଅଧୀନରେ ୨୧.୩.୨୦୨୫ "
+        ]
+      ]
+    },
+    "match_language": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_pmegp_find_credit_hi",
+    "domain": "business",
+    "schemes": [
+      "pmegp"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2278140&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "PMEGP applicant conditions and margin subsidy in Hindi",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "sections": {
+      "2": [
+        [
+          "प्रधानमंत्री रोजगार सृजन कार्यक्रम (पीएमईजीपी)",
+          "एमएसएमई चैंपियन स्कीम"
+        ]
+      ]
+    },
+    "match_language": true
+  },
+  {
+    "id": "src_r2c_mudra_categories_hi",
+    "domain": "business",
+    "schemes": [
+      "mudra"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2249946&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Hindi official backgrounder on MUDRA loans and borrower categories",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "sections": {
+      "2": [
+        [
+          "अंतिम छोर तक ऋण उपलब्ध कराना: ढांचा",
+          "पीएमएमवाई: समावेशी वृद्धि & विकास का उत्प्रेरक"
+        ],
+        [
+          "जनसमर्थ एक राष्ट्रीय पोर्टल है, जो 14 क्रेडिट-लिंक्ड सरकार",
+          "छोटे लोन, बड़े सपने: पीएमएमवाई से बदलीं जिंदगियां"
+        ]
+      ]
+    },
+    "match_language": true
+  },
+  {
+    "id": "src_r2c_pmegp_mudra_reply_hi",
+    "domain": "business",
+    "schemes": [
+      "pmegp",
+      "mudra"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2159016&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "PMEGP and MUDRA scheme benefits and conditions, official Hindi reply",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_up_yuva_online_hi",
+    "domain": "business",
+    "schemes": [
+      "up_cm_yuva"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://invest.up.gov.in/wp-content/uploads/2025/03/4-%E0%A4%B8%E0%A5%80%E0%A4%8F%E0%A4%AE_130325.pdf",
+    "publisher": "Invest UP, Government of Uttar Pradesh",
+    "title": "CM YUVA official Hindi feature on age and online application",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN-UP",
+    "jurisdiction": "state",
+    "native_only": true,
+    "page_allowlist": [
+      1
+    ],
+    "local_example": true
+  },
+  {
+    "id": "src_r2c_vishwakarma_odia_launch",
+    "domain": "business",
+    "schemes": [
+      "pm_vishwakarma"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1940316&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "PM Vishwakarma support and beneficiary coverage, official Odia release",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_vishwakarma_odia_progress",
+    "domain": "business",
+    "schemes": [
+      "pm_vishwakarma"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1989108&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "PM Vishwakarma craft support and applications, official Odia release",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_pmegp_pub_footprint_hi",
+    "domain": "business",
+    "schemes": [
+      "pmegp"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160753&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Hindi source on PMEGP new non-farm microenterprise support",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_pmegp_uk_guide_hi",
+    "domain": "business",
+    "schemes": [
+      "pmegp"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e9412ee564384b987d086df32d4ce6b7/uploads/2025/01/202501301792739511.pdf",
+    "publisher": "Uttarakhand Khadi and Village Industries Board",
+    "title": "PMEGP Hindi official procedure and checklist",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN-UK",
+    "jurisdiction": "state",
+    "native_only": true,
+    "page_allowlist": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "local_example": true,
+    "match_language": true,
+    "decode_kruti_dev_010": true,
+    "content_pattern": "पीएमईजीपी|रोजगार सृजन कार्यक्रम"
+  },
+  {
+    "id": "src_r2d_svanidhi_latest_cabinet_or",
+    "domain": "business",
+    "schemes": [
+      "pm_svanidhi"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2161324&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Odia official Cabinet release on the restructured PM SVANidhi scheme",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2d_mudra_access_hi",
+    "domain": "business",
+    "schemes": [
+      "mudra"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2240225&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Hindi update on MUDRA loan access",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  }
+]

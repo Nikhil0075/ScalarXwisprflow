@@ -7,6 +7,8 @@ import type { Passage } from "./search";
 export interface CorpusChunk {
   chunk_id: string;
   domain?: string;
+  /** ISO 3166-2 state, or "IN" for central passages. */
+  state?: string;
   source_id: string;
   url: string;
   title?: string;

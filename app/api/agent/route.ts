@@ -1,6 +1,9 @@
-import { agentKey, agentSkips, runAgentTurn, summarizeForSpeech, warmAgent } from "@/lib/agent/agent.server";
+import { agentKey, agentSkips, runAgentTurn, summarizeForSpeech, topicSkips, warmAgent } from "@/lib/agent/agent.server";
 import { applyInput, nextStep } from "@/lib/core/session";
 import type { Session } from "@/lib/core/session";
+
+import { isOpenSector, REGIONS } from "@/lib/core/open";
+import { openScheme } from "@/lib/knowledge/open-catalog.server";
 
 export const runtime = "nodejs";
 export const maxDuration = 30;
@@ -11,7 +14,15 @@ const LANGS = new Set(["hi", "en", "or"]);
 function validSession(s: unknown): s is Session {
   if (!s || typeof s !== "object") return false;
   const x = s as Record<string, unknown>;
-  return LANGS.has(String(x.lang)) && Array.isArray(x.needs) && Array.isArray(x.asked) && typeof x.facts === "object" && x.facts !== null;
+  if (!(LANGS.has(String(x.lang)) && Array.isArray(x.needs) && Array.isArray(x.asked) && typeof x.facts === "object" && x.facts !== null)) return false;
+  // Scheme screen and state come from the browser: keep only known values.
+  if (x.topic !== undefined) {
+    const t = x.topic as { sector?: unknown; scheme?: unknown } | null;
+    if (!t || typeof t !== "object" || !isOpenSector(String(t.sector))) delete x.topic;
+    else if (t.scheme !== undefined && !(typeof t.scheme === "string" && openScheme(t.scheme))) x.topic = { sector: t.sector };
+  }
+  if (x.region !== undefined && !REGIONS.some((r) => r.id === x.region)) delete x.region;
+  return true;
 }
 
 /** Warm-up ping (no input, nothing returned but timing). */
@@ -46,7 +57,9 @@ export async function POST(req: Request) {
   const text = typeof body.text === "string" ? body.text.trim().slice(0, 500) : "";
   if (!text || !validSession(body.session)) return Response.json({ error: "bad_request" }, { status: 400 });
   // Student (scholarship) journeys stay on the deterministic path — see agentSkippedNeeds().
-  if (agentSkips(applyInput(body.session, { type: "text", text }).session.needs)) return Response.json({ error: "agent_skipped" }, { status: 409 });
+  // …and so do scholarship and child-scheme screens of the open sectors.
+  const after = applyInput(body.session, { type: "text", text }).session;
+  if (agentSkips(after.needs) || topicSkips(after) || topicSkips(body.session)) return Response.json({ error: "agent_skipped" }, { status: 409 });
   const history = Array.isArray(body.history)
     ? body.history
         .filter((h): h is { role: "user" | "assistant"; text: string } => !!h && typeof h === "object" && (h.role === "user" || h.role === "assistant") && typeof h.text === "string")

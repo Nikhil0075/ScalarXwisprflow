@@ -17,7 +17,8 @@
     "odia:apply": "node ./node_modules/jiti/lib/jiti-cli.mjs scripts/odia-apply.ts",
     "live:check": "node --env-file=.env ./node_modules/jiti/lib/jiti-cli.mjs scripts/live-check.ts",
     "rag:setup": "node --env-file=.env ./node_modules/jiti/lib/jiti-cli.mjs scripts/rag-setup.ts",
-    "sample:qr": "node ./node_modules/jiti/lib/jiti-cli.mjs scripts/sample-qr.ts"
+    "sample:qr": "node ./node_modules/jiti/lib/jiti-cli.mjs scripts/sample-qr.ts",
+    "catalog:build": "python scripts/build_open_catalog.py"
   },
   "dependencies": {
     "@google/adk": "^2.5.0",

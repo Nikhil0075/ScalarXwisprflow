@@ -1,0 +1,423 @@
+{
+  "pmmvy": {
+    "documents": [
+      {
+        "doc_id": "aadhaar",
+        "evidence": [
+          "src_pmmvy",
+          47,
+          "Beneficiaries only need their Aadhar number, MCP/RCHI card"
+        ]
+      },
+      {
+        "doc_id": "maternal_health_card",
+        "evidence": [
+          "src_pmmvy",
+          47,
+          "Beneficiaries only need their Aadhar number, MCP/RCHI card"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Ask an Anganwadi or ASHA worker to help you apply online.",
+        "ऑनलाइन आवेदन के लिए आंगनवाड़ी या आशा कार्यकर्ता से मदद लें।",
+        "ଅନଲାଇନ୍ ଆବେଦନ ପାଇଁ ଅଙ୍ଗନବାଡ଼ି ବା ଆଶା କର୍ମୀଙ୍କ ସହାୟତା ନିଅନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_pmmvy",
+        19,
+        "The nearest Anganwadi worker/ASHA worker can fill the form online for an eligible woman"
+      ]
+    },
+    "portal": {
+      "value": "https://pmmvy.wcd.gov.in/",
+      "evidence": [
+        "src_pmmvy",
+        19,
+        "The URL is https://pmmvy.wcd.gov.in"
+      ]
+    },
+    "helpline": {
+      "value": {
+        "number": "14408",
+        "label": "PMMVY multilingual helpline"
+      },
+      "evidence": [
+        "src_r2c_pmmvy_long_faq_hi",
+        3,
+        "बहुभाषी हेल्पलाइन (14408)"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "A woman with an MGNREGA job card is in one of the listed qualifying groups.",
+        "evidence": [
+          "src_pmmvy",
+          47,
+          "Women holding MGNREGA Job Card"
+        ]
+      },
+      {
+        "text_en": "A woman with a BPL ration card is in one of the listed qualifying groups.",
+        "evidence": [
+          "src_pmmvy",
+          47,
+          "Women holding BPL ration card"
+        ]
+      }
+    ]
+  },
+  "or_subhadra": {
+    "eligibility": [
+      {
+        "text_en": "The scheme is aimed at eligible adult women in the age band stated on the department page. Check the detailed rules for cutoff dates.",
+        "evidence": [
+          "src_subhadra_department",
+          1,
+          "eligible women in the age group of 21 to 60 years"
+        ]
+      }
+    ],
+    "benefit_summary": {
+      "value": [
+        "Direct financial support for eligible women in Odisha.",
+        "ओडिशा की पात्र महिलाओं को सीधे आर्थिक मदद।",
+        "ଓଡ଼ିଶାର ଯୋଗ୍ୟ ମହିଳାଙ୍କୁ ସିଧା ଆର୍ଥିକ ସହାୟତା।"
+      ],
+      "evidence": [
+        "src_subhadra_department",
+        1,
+        "designed to empower women through direct financial support"
+      ]
+    },
+    "portal": {
+      "value": "https://subhadra.odisha.gov.in/",
+      "evidence": [
+        "src_subhadra_department",
+        1,
+        "SUBHADRA is the flagship scheme"
+      ]
+    },
+    "documents": [
+      {
+        "doc_id": "aadhaar_linked_bank",
+        "evidence": [
+          "src_subhadra_department",
+          1,
+          "beneficiaries’ Aadhaar-seeded and DBT-enabled bank accounts"
+        ]
+      }
+    ],
+    "helpline": {
+      "value": {
+        "number": "14678",
+        "label": "Odisha SUBHADRA helpline"
+      },
+      "evidence": [
+        "src_r2d_mamata_contact_or",
+        1,
+        "Subhadra- 14678"
+      ]
+    }
+  },
+  "sukanya_samriddhi": {
+    "documents": [
+      {
+        "doc_id": "birth_certificate",
+        "evidence": [
+          "src_sukanya_samriddhi",
+          1,
+          "accompanied by birth certificate of the girl child"
+        ]
+      },
+      {
+        "doc_id": "aadhaar",
+        "evidence": [
+          "src_r2c_sukanya_docs_hindi",
+          2,
+          "भारतीय विशिष्ट पहचान प्राधिकरण द्वारा जारी आधार संख्या"
+        ]
+      },
+      {
+        "doc_id": "pan_or_form_60",
+        "evidence": [
+          "src_r2c_sukanya_docs_hindi",
+          2,
+          "स्थायी खाता संख्या या आयकर नियमों में परिभाषित फॉर्म 60"
+        ]
+      }
+    ],
+    "eligibility": [
+      {
+        "text_en": "A guardian can open an account in the name of a girl who is under ten.",
+        "evidence": [
+          "src_sukanya_samriddhi",
+          1,
+          "opened by one of the guardian in the name of a girl child, who has not attained the age of ten years"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Get the Sukanya Samriddhi account-opening form at a bank or post office that offers the scheme.",
+        "सुकन्या समृद्धि खाता खोलने का फॉर्म योजना चलाने वाले बैंक या डाकघर से लें।",
+        "ସୁକନ୍ୟା ସମୃଦ୍ଧି ଖାତା ଖୋଲିବା ଫର୍ମ ଯୋଜନା ଦେଉଥିବା ବ୍ୟାଙ୍କ କିମ୍ବା ଡାକଘରରୁ ନିଅନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r2c_sukanya_docs_hindi",
+        2,
+        "सुकन्या समृद्धि खाता खोलने का फॉर्म, जो बैंकों/डाकघरों में उपलब्ध है"
+      ]
+    }
+  },
+  "mission_vatsalya": {
+    "eligibility": [
+      {
+        "text_en": "The scheme provides services for children in difficult circumstances, including children who have lost their parents.",
+        "evidence": [
+          "src_mission_vatsalya",
+          2,
+          "to deliver various services for children in difficult circumstances including orphan children"
+        ]
+      }
+    ],
+    "helpline": {
+      "value": {
+        "number": "1098",
+        "label": "Child Helpline"
+      },
+      "evidence": [
+        "src_mission_vatsalya",
+        2,
+        "Toll-free Child Helpline (#1098)"
+      ]
+    },
+    "portal": {
+      "value": "https://missionvatsalya.wcd.gov.in/",
+      "evidence": [
+        "src_mission_vatsalya",
+        2,
+        "unified Mission Vatsalya Portal"
+      ]
+    },
+    "where_to_apply": {
+      "value": [
+        "Call Child Helpline 1098 for a child who needs care or protection.",
+        "देखभाल या सुरक्षा की ज़रूरत वाले बच्चे के लिए चाइल्ड हेल्पलाइन 1098 पर कॉल करें।",
+        "ଯତ୍ନ କିମ୍ବା ସୁରକ୍ଷା ଦରକାର ଥିବା ଶିଶୁ ପାଇଁ ଶିଶୁ ହେଲ୍ପଲାଇନ୍ 1098କୁ ଫୋନ୍ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_mission_vatsalya",
+        2,
+        "Toll-free Child Helpline (#1098) which is a 24x7x365 service for children in difficult circumstances"
+      ]
+    },
+    "department": {
+      "value": "Ministry of Women and Child Development",
+      "evidence": [
+        "src_mission_vatsalya",
+        2,
+        "The Ministry of Women and Child Development"
+      ]
+    }
+  },
+  "or_mamata_pmmvy": {
+    "eligibility": [
+      {
+        "text_en": "The scheme generally covers up to two live births for pregnant women from households with annual family income below ₹8 lakh.",
+        "evidence": [
+          "src_r2_or_mamata_service",
+          1,
+          "The scheme covers up to two live births for pregnant women from households with an annual family income below ₹8 lakh"
+        ]
+      },
+      {
+        "text_en": "Applicants younger than 18 years and 7 months or older than 55 years are excluded.",
+        "evidence": [
+          "src_or_mamata_pmmvy",
+          2,
+          "Women below the age of 18 years and 7 months and those above the age of 55 years shall be ineligible to avail benefits under this Scheme."
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Ask your Anganwadi worker to help submit the application online.",
+        "आवेदन ऑनलाइन जमा कराने के लिए अपनी आंगनवाड़ी कार्यकर्ता से मदद लें।",
+        "ଅନଲାଇନ୍‌ରେ ଆବେଦନ ଦେବା ପାଇଁ ନିଜ ଅଙ୍ଗନୱାଡ଼ି କର୍ମୀଙ୍କ ସାହାଯ୍ୟ ନିଅନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_or_mamata_pmmvy",
+        8,
+        "field functionaries like Anganwadi Workers have been empowered to submit applications online"
+      ]
+    },
+    "portal": {
+      "value": "https://mamata-pmmvy.odisha.gov.in/",
+      "evidence": [
+        "src_r2_or_mamata_service",
+        1,
+        "The MAMATA–PMMVY Scheme is a conditional cash transfer maternity benefit programme of the Government of Odisha"
+      ]
+    },
+    "department": {
+      "value": "Women and Child Development Department, Government of Odisha",
+      "evidence": [
+        "src_r2_or_mamata_service",
+        1,
+        "implemented by the Women & Child Development Department"
+      ]
+    },
+    "documents": [
+      {
+        "doc_id": "aadhaar",
+        "evidence": [
+          "src_or_mamata_pmmvy",
+          2,
+          "Copy of Aadhar Card"
+        ]
+      },
+      {
+        "doc_id": "aadhaar_linked_bank_account",
+        "evidence": [
+          "src_or_mamata_pmmvy",
+          2,
+          "Aadhar-seeded bank/post office account details"
+        ]
+      },
+      {
+        "doc_id": "maternal_health_card",
+        "evidence": [
+          "src_or_mamata_pmmvy",
+          2,
+          "Duly filled Mother and Child Protection (MCP) Card"
+        ]
+      }
+    ],
+    "helpline": {
+      "value": {
+        "number": "181",
+        "label": "Odisha MAMATA helpline"
+      },
+      "evidence": [
+        "src_r2d_mamata_contact_or",
+        1,
+        "Mamata- 181"
+      ]
+    }
+  },
+  "poshan_2": {
+    "eligibility": [
+      {
+        "text_en": "The programme serves young children, adolescent girls, pregnant women and breastfeeding mothers. Separate age and location rules apply to individual services.",
+        "evidence": [
+          "src_r2c_women_services_hi",
+          2,
+          "0-6 वर्ष के बच्चों, किशोरियों, गर्भवती महिलाओं और स्तनपान कराने वाली माताओं के लिए एकीकृत पोषण, स्वास्थ्य और प्रारंभिक बाल्यावस्था देखभाल सेवाओं"
+        ]
+      }
+    ],
+    "benefit_summary": {
+      "value": [
+        "The programme brings together nutrition, health and early childhood care services.",
+        "कार्यक्रम पोषण, स्वास्थ्य और प्रारंभिक बचपन की देखभाल की सेवाएँ साथ लाता है।",
+        "ଏହି କାର୍ଯ୍ୟକ୍ରମରେ ପୋଷଣ, ସ୍ୱାସ୍ଥ୍ୟ ଓ ଶିଶୁର ପ୍ରାରମ୍ଭିକ ଯତ୍ନ ସେବା ମିଳେ।"
+      ],
+      "evidence": [
+        "src_r2c_women_services_hi",
+        2,
+        "एकीकृत पोषण, स्वास्थ्य और प्रारंभिक बाल्यावस्था देखभाल सेवाओं"
+      ]
+    },
+    "helpline": {
+      "value": {
+        "number": "1515",
+        "label": "POSHAN helpline"
+      },
+      "evidence": [
+        "src_r2d_poshan_telecare_hi",
+        2,
+        "New helpline number 1515 will be live from 1st November 2025"
+      ]
+    }
+  },
+  "mission_shakti": {
+    "helpline": {
+      "value": {
+        "number": "181",
+        "label": "Women Helpline under Mission Shakti"
+      },
+      "evidence": [
+        "src_r2c_women_services_hi",
+        2,
+        "महिला हेल्पलाइन (181)"
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "Mission Shakti includes Sakhi Niwas safe accommodation for working women and women in higher education or training.",
+        "मिशन शक्ति के सखी निवास में कामकाजी महिलाओं और उच्च शिक्षा या प्रशिक्षण ले रही महिलाओं के लिए सुरक्षित आवास की सुविधा है।",
+        "ମିଶନ ଶକ୍ତିର ସଖୀ ନିବାସରେ କାର୍ଯ୍ୟରତ ମହିଳା ଏବଂ ଉଚ୍ଚଶିକ୍ଷା କିମ୍ବା ତାଲିମ ନେଉଥିବା ମହିଳାଙ୍କ ପାଇଁ ସୁରକ୍ଷିତ ବାସସ୍ଥାନ ରହିଛି।"
+      ],
+      "evidence": [
+        "src_r2c_shakti_working_women_hi",
+        1,
+        "मिशन शक्ति के अंतर्गत सखी निवास योजना (कार्यरत महिला छात्रावास) का उद्देश्य शहरी, अर्ध-शहरी और ग्रामीण क्षेत्रों में कामकाजी महिलाओं और उच्च शिक्षा एवं प्रशिक्षण प्राप्त कर रही महिलाओं के लिए सुरक्षित और सुविधाजनक आवास"
+      ]
+    },
+    "status": {
+      "value": "active",
+      "evidence": [
+        "src_r2c_women_services_hi",
+        2,
+        "देशभर में 973 से अधिक वन स्टॉप सेंटर कार्यरत हैं"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "The programme’s Sakhi Niwas component is intended for working women and women in higher education or training. Its accommodation rules are specific to that component.",
+        "evidence": [
+          "src_r2c_shakti_working_women_hi",
+          1,
+          "कामकाजी महिलाओं और उच्च शिक्षा एवं प्रशिक्षण प्राप्त कर रही महिलाओं के लिए सुरक्षित और सुविधाजनक आवास"
+        ]
+      }
+    ]
+  },
+  "one_stop_centre": {
+    "helpline": {
+      "value": {
+        "number": "181",
+        "label": "Women Helpline for One Stop Centre assistance"
+      },
+      "evidence": [
+        "src_r2c_women_services_hi",
+        2,
+        "महिला हेल्पलाइन (181)"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "One Stop Centres are for women affected by violence or experiencing distress in public or private settings.",
+        "evidence": [
+          "src_mission_shakti_pib_centres",
+          2,
+          "women affected by violence and those in distress, both in private and public spaces"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Contact a One Stop Centre for immediate support if you are facing violence or distress.",
+        "हिंसा या संकट की स्थिति में तुरंत सहायता के लिए वन स्टॉप सेंटर से संपर्क करें।",
+        "ହିଂସା କିମ୍ବା ସଙ୍କଟରେ ତତ୍କାଳ ସହାୟତା ପାଇଁ ୱାନ୍ ଷ୍ଟପ୍ ସେଣ୍ଟରକୁ ଯୋଗାଯୋଗ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_mission_shakti_pib_centres",
+        2,
+        "One Stop Centre (OSC) provides integrated and immediate support and assistance under one roof to women affected by violence and those in distress"
+      ]
+    }
+  }
+}

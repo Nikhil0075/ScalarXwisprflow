@@ -1,0 +1,231 @@
+{
+  "schemes": {
+    "nsp": {
+      "name": [
+        "National Scholarship Portal",
+        "राष्ट्रीय छात्रवृत्ति पोर्टल",
+        "ଜାତୀୟ ଛାତ୍ରବୃତ୍ତି ପୋର୍ଟାଲ୍"
+      ],
+      "sources": [
+        "src_nsp",
+        "src_nsp_scholarships_current"
+      ],
+      "portal": "https://scholarships.gov.in/Students",
+      "status": "active",
+      "audience": [
+        "student",
+        "child"
+      ],
+      "life_events": [
+        "school"
+      ]
+    },
+    "pm_yasasvi": {
+      "name": [
+        "PM YASASVI scholarships",
+        "पीएम यशस्वी छात्रवृत्ति",
+        "ପିଏମ ଯଶସ୍ୱୀ ଛାତ୍ରବୃତ୍ତି"
+      ],
+      "sources": [
+        "src_pm_yasasvi",
+        "src_yasasvi_pib"
+      ],
+      "portal": "https://scstwelfare.delhi.gov.in/sites/default/files/scstwelfare/circulars-orders/guidelines_scholarship_2024-25.pdf",
+      "status": "unverified",
+      "audience": [
+        "obc",
+        "student",
+        "child"
+      ],
+      "life_events": [
+        "school"
+      ],
+      "summary": [
+        "This programme helps eligible OBC, EBC and DNT students pay for school or college. It has separate scholarships before and after matriculation.",
+        "यह योजना पात्र ओबीसी, ईबीसी और डीएनटी छात्रों की स्कूल या कॉलेज की पढ़ाई में मदद करती है। मैट्रिक से पहले और बाद के लिए अलग छात्रवृत्तियाँ हैं।",
+        "ଏହି ଯୋଜନା ଯୋଗ୍ୟ ଓବିସି, ଇବିସି ଓ ଡିଏନଟି ଛାତ୍ରଛାତ୍ରୀଙ୍କ ସ୍କୁଲ କିମ୍ବା କଲେଜ ପଢ଼ା ପାଇଁ ସହାୟତା କରେ। ମାଟ୍ରିକ୍ ପୂର୍ବ ଓ ପରେ ଅଲଗା ଛାତ୍ରବୃତ୍ତି ରହିଛି।"
+      ]
+    },
+    "sc_pre_matric": {
+      "name": [
+        "SC Pre-Matric Scholarship",
+        "अनुसूचित जाति प्री मैट्रिक छात्रवृत्ति",
+        "ଅନୁସୂଚିତ ଜାତି ପ୍ରାକ୍-ମାଟ୍ରିକ ଛାତ୍ରବୃତ୍ତି"
+      ],
+      "sources": [
+        "src_sc_pre_matric",
+        "src_sc_school_scholarships_pib"
+      ],
+      "portal": "https://socialjustice.gov.in/schemes/25",
+      "status": "unverified",
+      "audience": [
+        "sc",
+        "student",
+        "child"
+      ],
+      "life_events": [
+        "school"
+      ],
+      "summary": [
+        "This scholarship helps eligible Scheduled Caste students continue their school studies before matriculation.",
+        "यह छात्रवृत्ति पात्र अनुसूचित जाति के बच्चों को मैट्रिक से पहले स्कूल की पढ़ाई जारी रखने में मदद करती है।",
+        "ଏହି ଛାତ୍ରବୃତ୍ତି ଯୋଗ୍ୟ ଅନୁସୂଚିତ ଜାତି ଛାତ୍ରଛାତ୍ରୀଙ୍କୁ ମାଟ୍ରିକ୍ ପୂର୍ବରୁ ସ୍କୁଲ ପଢ଼ା ଜାରି ରଖିବାରେ ସାହାଯ୍ୟ କରେ।"
+      ]
+    },
+    "sc_post_matric": {
+      "name": [
+        "SC Post-Matric Scholarship",
+        "अनुसूचित जाति पोस्ट मैट्रिक छात्रवृत्ति",
+        "ଅନୁସୂଚିତ ଜାତି ପୋଷ୍ଟ-ମାଟ୍ରିକ ଛାତ୍ରବୃତ୍ତି"
+      ],
+      "sources": [
+        "src_sc_post_matric",
+        "src_sc_school_scholarships_pib"
+      ],
+      "portal": "https://socialjustice.gov.in/schemes/27",
+      "status": "unverified",
+      "audience": [
+        "sc",
+        "student"
+      ],
+      "life_events": [
+        "school"
+      ],
+      "summary": [
+        "This scholarship helps eligible Scheduled Caste students from economically weaker families continue studying after Class 10.",
+        "यह छात्रवृत्ति कम आय वाले पात्र अनुसूचित जाति परिवारों के छात्रों को दसवीं के बाद पढ़ाई जारी रखने में मदद करती है।",
+        "ଏହି ଛାତ୍ରବୃତ୍ତି ଯୋଗ୍ୟ କମ୍ ଆୟର ଅନୁସୂଚିତ ଜାତି ପରିବାରର ଛାତ୍ରଛାତ୍ରୀଙ୍କୁ ଦଶମ ଶ୍ରେଣୀ ପରେ ପଢ଼ା ଜାରି ରଖିବାକୁ ସାହାଯ୍ୟ କରେ।"
+      ]
+    },
+    "pm_poshan": {
+      "name": [
+        "PM POSHAN school meals",
+        "पीएम पोषण स्कूल भोजन",
+        "ପିଏମ ପୋଷଣ ସ୍କୁଲ ଭୋଜନ"
+      ],
+      "sources": [
+        "src_pm_poshan",
+        "src_poshan_school_reply"
+      ],
+      "portal": "https://pmposhan.education.gov.in/PAB_PM_POSHAN.html",
+      "status": "active",
+      "audience": [
+        "student",
+        "child"
+      ],
+      "life_events": [
+        "school"
+      ],
+      "summary": [
+        "School meals for eligible children under the programme.",
+        "योजना के तहत पात्र बच्चों के लिए स्कूल में भोजन।",
+        "ଯୋଜନା ଅଧୀନରେ ଯୋଗ୍ୟ ପିଲାଙ୍କ ପାଇଁ ସ୍କୁଲରେ ଭୋଜନ।"
+      ]
+    },
+    "pm_usp_csss": {
+      "name": [
+        "PM-USP College Scholarship",
+        "पीएम-यूएसपी कॉलेज छात्रवृत्ति",
+        "ପିଏମ-ୟୁଏସପି କଲେଜ ଛାତ୍ରବୃତ୍ତି"
+      ],
+      "sources": [
+        "src_pm_usp_csss",
+        "src_pm_usp_pib"
+      ],
+      "portal": "https://www.education.gov.in/sites/upload_files/mhrd/files/upload_document/FAQs_PM_USP2526.pdf",
+      "status": "unverified",
+      "audience": [
+        "student"
+      ],
+      "life_events": [
+        "school"
+      ],
+      "summary": [
+        "PM-USP includes a college and university scholarship for eligible students from economically weaker families.",
+        "पीएम-यूएसपी में कम आय वाले परिवारों के पात्र छात्रों के लिए कॉलेज और विश्वविद्यालय की छात्रवृत्ति है।",
+        "ପିଏମ ୟୁଏସପିରେ କମ୍ ଆୟର ପରିବାରର ଯୋଗ୍ୟ ଛାତ୍ରଛାତ୍ରୀଙ୍କ ପାଇଁ କଲେଜ ଓ ବିଶ୍ୱବିଦ୍ୟାଳୟ ଛାତ୍ରବୃତ୍ତି ରହିଛି।"
+      ]
+    },
+    "nmms": {
+      "name": [
+        "National Means-cum-Merit Scholarship",
+        "राष्ट्रीय साधन सह मेधा छात्रवृत्ति",
+        "ଜାତୀୟ ଆର୍ଥିକ ସ୍ଥିତି ଓ ମେଧା ଛାତ୍ରବୃତ୍ତି"
+      ],
+      "sources": [
+        "src_nmms",
+        "src_nmmss_pib_extension"
+      ],
+      "portal": "https://dsel.education.gov.in/scheme/nmmss",
+      "status": "unverified",
+      "audience": [
+        "student",
+        "child"
+      ],
+      "life_events": [
+        "school"
+      ]
+    },
+    "or_state_scholarships": {
+      "name": [
+        "Odisha State Scholarship Portal",
+        "ओडिशा राज्य छात्रवृत्ति पोर्टल",
+        "ଓଡ଼ିଶା ରାଜ୍ୟ ଛାତ୍ରବୃତ୍ତି ପୋର୍ଟାଲ୍"
+      ],
+      "sources": [
+        "src_or_state_scholarships",
+        "src_or_higher_ed_guidelines"
+      ],
+      "portal": "https://scholarship.odisha.gov.in/",
+      "status": "unverified",
+      "audience": [
+        "student",
+        "child"
+      ],
+      "life_events": [
+        "school"
+      ]
+    },
+    "or_laptop_dbt": {
+      "name": [
+        "Odisha laptop assistance for students",
+        "ओडिशा छात्र लैपटॉप सहायता",
+        "ଓଡ଼ିଶା ଛାତ୍ରଛାତ୍ରୀ ଲାପଟପ୍ ସହାୟତା"
+      ],
+      "sources": [
+        "src_or_laptop_dbt",
+        "src_odisha_laptop_2025_call"
+      ],
+      "portal": "https://dhe.odisha.gov.in/sites/default/files/2026-01/Laptop%20Guideline_0.pdf",
+      "status": "unverified",
+      "audience": [
+        "student",
+        "child"
+      ],
+      "life_events": [
+        "school"
+      ]
+    },
+    "jh_guruji_credit_card": {
+      "name": [
+        "Jharkhand Guruji Student Credit Card scheme amendment",
+        "झारखंड गुरुजी स्टूडेंट क्रेडिट कार्ड योजना",
+        "ଝାଡ଼ଖଣ୍ଡ ଗୁରୁଜୀ ଛାତ୍ର କ୍ରେଡିଟ୍ କାର୍ଡ ଯୋଜନା"
+      ],
+      "sources": [
+        "src_jh_guruji_credit_card",
+        "src_jh_guruji_press"
+      ],
+      "portal": "https://www.jharkhand.gov.in/PDepartment/ViewDoc?id=D013DO0058SD0013815092026122014192",
+      "status": "unverified",
+      "audience": [
+        "student"
+      ],
+      "life_events": [
+        "school"
+      ]
+    }
+  },
+  "rules": [],
+  "conflicts": []
+}

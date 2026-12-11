@@ -1,0 +1,105 @@
+{
+  "schemes": {
+    "rail_concession_pwd": {
+      "name": [
+        "Railway Divyangjan concession card",
+        "रेलवे दिव्यांगजन रियायत कार्ड",
+        "ରେଳ ଦିବ୍ୟାଙ୍ଗଜନ ରିହାତି କାର୍ଡ"
+      ],
+      "sources": [
+        "src_rail_concession_pwd",
+        "src_railway_train_booking",
+        "src_rail_pwd_2025_report"
+      ],
+      "portal": "https://scr.indianrailways.gov.in/ministry/our-division/preview/1655",
+      "status": "active",
+      "audience": [
+        "pwd"
+      ],
+      "life_events": [
+        "disability"
+      ]
+    },
+    "rail_concession_forms": {
+      "name": [
+        "Indian Railways concession forms",
+        "भारतीय रेल रियायत फॉर्म",
+        "ଭାରତୀୟ ରେଳ ରିହାତି ଫର୍ମ"
+      ],
+      "sources": [
+        "src_rail_concession_forms",
+        "src_southern_rail_forms"
+      ],
+      "portal": "https://indianrail.gov.in/enquiry/StaticPages/StaticEnquiry.jsp?StaticPage=concession_Forms.html&locale=en",
+      "status": "unverified",
+      "audience": [
+        "student",
+        "pwd"
+      ],
+      "life_events": []
+    },
+    "od_bus_concession": {
+      "name": [
+        "Odisha bus fare concessions",
+        "ओडिशा बस किराया रियायत",
+        "ଓଡ଼ିଶା ବସ୍ ଭଡ଼ା ରିହାତି"
+      ],
+      "sources": [
+        "src_od_bus_concession"
+      ],
+      "portal": "https://odishatransport.gov.in/Application/uploadDocuments/Notification/Rules_1794567848.pdf",
+      "status": "unverified",
+      "audience": [
+        "pwd",
+        "senior",
+        "student"
+      ],
+      "life_events": []
+    },
+    "dl_dtc_pass": {
+      "name": [
+        "Delhi DTC bus pass",
+        "दिल्ली डीटीसी बस पास",
+        "ଦିଲ୍ଲୀ ଡିଟିସି ବସ୍ ପାସ୍"
+      ],
+      "sources": [
+        "src_dl_dtc_pass"
+      ],
+      "portal": "https://dtc.delhi.gov.in/dtc/get-dtc-pass",
+      "status": "active",
+      "audience": [
+        "student",
+        "senior",
+        "pwd"
+      ],
+      "life_events": [],
+      "summary": [
+        "Transport pass options under the Delhi Transport Corporation’s published rules.",
+        "दिल्ली परिवहन निगम के नियमों में बताए गए बस पास विकल्प।",
+        "ଦିଲ୍ଲୀ ପରିବହନ ନିଗମ ନିୟମରେ ଥିବା ବସ୍ ପାସ୍ ବିକଳ୍ପ।"
+      ]
+    },
+    "tn_student_bus_pass": {
+      "name": [
+        "Chennai student bus pass",
+        "चेन्नई छात्र बस पास",
+        "ଚେନ୍ନାଇ ଛାତ୍ର ବସ୍ ପାସ୍"
+      ],
+      "sources": [
+        "src_tn_student_bus_pass"
+      ],
+      "portal": "https://mtcbus.tn.gov.in/Home/students/14",
+      "status": "unverified",
+      "audience": [
+        "student",
+        "child"
+      ],
+      "life_events": [
+        "school"
+      ],
+      "minor_likely": true
+    }
+  },
+  "rules": [],
+  "conflicts": []
+}

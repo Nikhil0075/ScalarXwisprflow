@@ -1,0 +1,271 @@
+{
+  "schemes": {
+    "eshram": {
+      "name": [
+        "e-Shram card",
+        "ई-श्रम कार्ड",
+        "ଇ-ଶ୍ରମ କାର୍ଡ"
+      ],
+      "sources": [
+        "src_eshram",
+        "src_eshram_2026_oss"
+      ],
+      "portal": "https://eshram.gov.in/faqs",
+      "status": "active",
+      "audience": [
+        "worker"
+      ],
+      "life_events": [
+        "employment"
+      ],
+      "summary": [
+        "Registration and service access for unorganised workers.",
+        "असंगठित कामगारों के लिए पंजीकरण और सेवाओं तक पहुँच।",
+        "ଅସଂଗଠିତ ଶ୍ରମିକଙ୍କ ପାଇଁ ପଞ୍ଜୀକରଣ ଓ ସେବା।"
+      ],
+      "where": [
+        "The e-Shram portal or a Common Service Centre.",
+        "ई-श्रम पोर्टल या जन सेवा केंद्र।",
+        "ଇ-ଶ୍ରମ ପୋର୍ଟାଲ୍ ବା ସାଧାରଣ ସେବା କେନ୍ଦ୍ର।"
+      ],
+      "docs": [
+        "labour_aadhaar"
+      ],
+      "minor_likely": true
+    },
+    "pm_sym": {
+      "name": [
+        "Pradhan Mantri Shram Yogi Maandhan",
+        "प्रधानमंत्री श्रम योगी मानधन",
+        "ପ୍ରଧାନମନ୍ତ୍ରୀ ଶ୍ରମ ଯୋଗୀ ମାନଧନ"
+      ],
+      "sources": [
+        "src_pm_sym",
+        "src_pmsym_rules"
+      ],
+      "portal": "https://www.labour.gov.in/static/uploads/2025/07/cdc13db52c1398b561576094a81b7b7d.pdf",
+      "status": "unverified",
+      "audience": [
+        "worker"
+      ],
+      "life_events": [
+        "old_age"
+      ]
+    },
+    "bocw": {
+      "name": [
+        "Construction Workers Welfare Boards",
+        "निर्माण श्रमिक कल्याण बोर्ड",
+        "ନିର୍ମାଣ ଶ୍ରମିକ କଲ୍ୟାଣ ବୋର୍ଡ"
+      ],
+      "sources": [
+        "src_bocw"
+      ],
+      "portal": "https://apps.labour.gov.in/bocw/",
+      "status": "unverified",
+      "audience": [
+        "worker"
+      ],
+      "life_events": [
+        "employment"
+      ]
+    },
+    "bonded_labour_rehab": {
+      "name": [
+        "Bonded labour rehabilitation",
+        "बंधुआ मज़दूर पुनर्वास",
+        "ବନ୍ଧୁଆ ଶ୍ରମିକ ପୁନର୍ବାସ"
+      ],
+      "sources": [
+        "src_bonded_labour_rehab"
+      ],
+      "portal": "https://www.labour.gov.in/ministry/our-division/details/child-bonded-and-women-labour-child-labour-kzN2QjMtQWa",
+      "status": "unverified",
+      "audience": [
+        "worker"
+      ],
+      "life_events": [
+        "employment"
+      ]
+    },
+    "esic_abvky": {
+      "name": [
+        "Atal Beemit Vyakti Kalyan Yojana",
+        "अटल बीमित व्यक्ति कल्याण योजना",
+        "ଅଟଳ ବୀମିତ ବ୍ୟକ୍ତି କଲ୍ୟାଣ ଯୋଜନା"
+      ],
+      "sources": [
+        "src_esic_abvky",
+        "src_wave1_official_15"
+      ],
+      "portal": "https://www.esic.gov.in/abvky",
+      "status": "unverified",
+      "audience": [
+        "worker"
+      ],
+      "life_events": [
+        "job_loss"
+      ]
+    },
+    "or_construction_welfare": {
+      "name": [
+        "Odisha construction worker registration",
+        "ओडिशा निर्माण श्रमिक पंजीकरण",
+        "ଓଡ଼ିଶା ନିର୍ମାଣ ଶ୍ରମିକ ପଞ୍ଜୀକରଣ"
+      ],
+      "sources": [
+        "src_or_construction_welfare"
+      ],
+      "portal": "https://nirmanshramik.odisha.gov.in/website/welcome",
+      "status": "unverified",
+      "audience": [
+        "worker"
+      ],
+      "life_events": [
+        "employment"
+      ]
+    },
+    "or_worker_death_funeral": {
+      "name": [
+        "Odisha construction worker death and funeral assistance",
+        "ओडिशा निर्माण श्रमिक मृत्यु और अंतिम संस्कार सहायता",
+        "ଓଡ଼ିଶା ନିର୍ମାଣ ଶ୍ରମିକ ମୃତ୍ୟୁ ଓ ଅନ୍ତ୍ୟେଷ୍ଟି ସହାୟତା"
+      ],
+      "sources": [
+        "src_or_worker_death_funeral"
+      ],
+      "portal": "https://labourdirectorate.odisha.gov.in/sites/default/files/2022-03/OB%26OCWWB-Death%20%26%20Funeral%20Benefits%20Schemes.pdf",
+      "status": "unverified",
+      "audience": [
+        "worker"
+      ],
+      "life_events": [
+        "death_in_family"
+      ]
+    },
+    "up_migrant_support": {
+      "name": [
+        "Uttar Pradesh migrant worker support",
+        "उत्तर प्रदेश प्रवासी मज़दूर सहायता",
+        "ଉତ୍ତରପ୍ରଦେଶ ପ୍ରବାସୀ ଶ୍ରମିକ ସହାୟତା"
+      ],
+      "sources": [
+        "src_up_migrant_support"
+      ],
+      "portal": "https://nri.up.gov.in/en/article/migrant-workers",
+      "status": "unverified",
+      "audience": [
+        "worker"
+      ],
+      "life_events": [
+        "migration"
+      ]
+    },
+    "mp_worker_tools": {
+      "name": [
+        "Madhya Pradesh construction worker tools grant",
+        "मध्य प्रदेश निर्माण श्रमिक औजार अनुदान",
+        "ମଧ୍ୟପ୍ରଦେଶ ନିର୍ମାଣ ଶ୍ରମିକ ଉପକରଣ ସହାୟତା"
+      ],
+      "sources": [
+        "src_mp_worker_tools"
+      ],
+      "portal": "https://www.cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=882",
+      "status": "unverified",
+      "audience": [
+        "worker"
+      ],
+      "life_events": [
+        "employment"
+      ]
+    },
+    "mp_worker_death": {
+      "name": [
+        "Madhya Pradesh construction worker death and funeral assistance",
+        "मध्य प्रदेश निर्माण श्रमिक मृत्यु और अंत्येष्टि सहायता",
+        "ମଧ୍ୟପ୍ରଦେଶ ନିର୍ମାଣ ଶ୍ରମିକ ମୃତ୍ୟୁ ଏବଂ ଅନ୍ତ୍ୟେଷ୍ଟି ସହାୟତା"
+      ],
+      "sources": [
+        "src_mp_worker_death"
+      ],
+      "portal": "https://www.cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=336",
+      "status": "unverified",
+      "audience": [
+        "worker"
+      ],
+      "life_events": [
+        "death_in_family"
+      ]
+    },
+    "mp_worker_cycle": {
+      "name": [
+        "Madhya Pradesh construction worker cycle grant",
+        "मध्य प्रदेश निर्माण श्रमिक साइकिल अनुदान",
+        "ମଧ୍ୟପ୍ରଦେଶ ନିର୍ମାଣ ଶ୍ରମିକ ସାଇକେଲ ସହାୟତା"
+      ],
+      "sources": [
+        "src_mp_worker_cycle"
+      ],
+      "portal": "https://www.cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=775",
+      "status": "unverified",
+      "audience": [
+        "worker"
+      ],
+      "life_events": [
+        "employment"
+      ]
+    },
+    "mp_labour_exgratia": {
+      "name": [
+        "Madhya Pradesh Labour Welfare Board ex gratia assistance",
+        "मध्य प्रदेश श्रम कल्याण मंडल अनुग्रह सहायता",
+        "ମଧ୍ୟପ୍ରଦେଶ ଶ୍ରମ କଲ୍ୟାଣ ବୋର୍ଡ ସହାୟତା"
+      ],
+      "sources": [
+        "src_mp_labour_exgratia"
+      ],
+      "portal": "https://www.cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=903",
+      "status": "unverified",
+      "audience": [
+        "worker"
+      ],
+      "life_events": [
+        "death_in_family"
+      ]
+    },
+    "rj_vishwakarma_pension": {
+      "name": [
+        "Rajasthan Vishwakarma unorganised worker pension",
+        "राजस्थान मुख्यमंत्री विश्वकर्मा पेंशन",
+        "ରାଜସ୍ଥାନ ବିଶ୍ୱକର୍ମା ଶ୍ରମିକ ପେନସନ"
+      ],
+      "sources": [
+        "src_rj_vishwakarma_pension"
+      ],
+      "portal": "https://vishwakarmapension.rajasthan.gov.in/Home/About",
+      "status": "unverified",
+      "audience": [
+        "worker",
+        "street_vendor",
+        "artisan"
+      ],
+      "life_events": [
+        "old_age"
+      ]
+    }
+  },
+  "rules": [
+    [
+      "eshram",
+      "age",
+      ">=",
+      16,
+      [
+        "src_eshram"
+      ],
+      "aged 16 years and above",
+      "operational"
+    ]
+  ],
+  "conflicts": []
+}

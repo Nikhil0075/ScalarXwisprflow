@@ -1,0 +1,146 @@
+{
+  "schemes": {
+    "nfsa": {
+      "name": [
+        "National Food Security Act ration",
+        "राष्ट्रीय खाद्य सुरक्षा राशन",
+        "ଜାତୀୟ ଖାଦ୍ୟ ସୁରକ୍ଷା ରାସନ"
+      ],
+      "sources": [
+        "src_nfsa",
+        "src_food_nfsa_faq",
+        "src_wave1_official_16",
+        "src_wave1_official_17"
+      ],
+      "portal": "https://nfsa.gov.in/acts-rules",
+      "status": "active",
+      "audience": [
+        "bpl"
+      ],
+      "life_events": []
+    },
+    "pmgkay": {
+      "name": [
+        "Pradhan Mantri Garib Kalyan Anna Yojana",
+        "प्रधानमंत्री गरीब कल्याण अन्न योजना",
+        "ପ୍ରଧାନମନ୍ତ୍ରୀ ଗରିବ କଲ୍ୟାଣ ଅନ୍ନ ଯୋଜନା"
+      ],
+      "sources": [
+        "src_pmgkay",
+        "src_wave1_official_16",
+        "src_wave1_official_17"
+      ],
+      "portal": "https://dfpd.gov.in/pradhan-mantri-garib-kalyan-anna-yojana/en",
+      "status": "active",
+      "audience": [
+        "bpl"
+      ],
+      "life_events": [],
+      "summary": [
+        "Free foodgrains for covered NFSA ration households.",
+        "एनएफएसए में शामिल परिवारों को मुफ्त अनाज।",
+        "ଏନଏଫଏସଏ ରାସନ ପରିବାରଙ୍କୁ ମାଗଣା ଶସ୍ୟ।"
+      ]
+    },
+    "onorc": {
+      "name": [
+        "One Nation One Ration Card",
+        "एक देश एक राशन कार्ड",
+        "ଏକ ଦେଶ ଏକ ରାସନ କାର୍ଡ"
+      ],
+      "sources": [
+        "src_onorc",
+        "src_wave1_official_16",
+        "src_wave1_official_17"
+      ],
+      "portal": "https://dfpd.gov.in/faqs/en",
+      "status": "active",
+      "audience": [
+        "worker",
+        "bpl"
+      ],
+      "life_events": [
+        "migration"
+      ],
+      "summary": [
+        "Use an eligible existing ration card at a participating ration shop away from home.",
+        "घर से दूर भाग लेने वाली राशन दुकान में अपना पात्र राशन कार्ड इस्तेमाल करें।",
+        "ଘରଠୁ ଦୂରେ ଅଂଶଗ୍ରହଣକାରୀ ରାସନ ଦୋକାନରେ ନିଜ ଯୋଗ୍ୟ ରାସନ କାର୍ଡ ବ୍ୟବହାର କରନ୍ତୁ।"
+      ]
+    },
+    "aay": {
+      "name": [
+        "Antyodaya Anna Yojana",
+        "अंत्योदय अन्न योजना",
+        "ଅନ୍ତ୍ୟୋଦୟ ଅନ୍ନ ଯୋଜନା"
+      ],
+      "sources": [
+        "src_aay",
+        "src_wave1_official_16",
+        "src_wave1_official_17"
+      ],
+      "portal": "https://dfpd.gov.in/food-subsidy/en",
+      "status": "active",
+      "audience": [
+        "bpl"
+      ],
+      "life_events": []
+    },
+    "or_sfss": {
+      "name": [
+        "Odisha State Food Security Scheme",
+        "ओडिशा राज्य खाद्य सुरक्षा योजना",
+        "ଓଡ଼ିଶା ରାଜ୍ୟ ଖାଦ୍ୟ ସୁରକ୍ଷା ଯୋଜନା"
+      ],
+      "sources": [
+        "src_or_sfss",
+        "src_or_sfss_rollout",
+        "src_or_sfss_manual"
+      ],
+      "portal": "https://foodcommission.odisha.gov.in/faq/",
+      "status": "unverified",
+      "audience": [
+        "bpl"
+      ],
+      "life_events": []
+    },
+    "or_aahaar_overview": {
+      "name": [
+        "Odisha Aahaar programme",
+        "ओडिशा आहार कार्यक्रम",
+        "ଓଡ଼ିଶା ଆହାର କାର୍ଯ୍ୟକ୍ରମ"
+      ],
+      "sources": [
+        "src_or_aahaar_overview"
+      ],
+      "portal": "https://urban.odisha.gov.in/sites/default/files/2023-09/AAHAR.pdf",
+      "status": "unverified",
+      "audience": [
+        "bpl"
+      ],
+      "life_events": [
+        "food_insecurity"
+      ]
+    },
+    "rj_annapurna_rasoi": {
+      "name": [
+        "Rajasthan Shree Annapurna Rasoi Yojana",
+        "राजस्थान श्री अन्नपूर्णा रसोई योजना",
+        "ରାଜସ୍ଥାନ ଶ୍ରୀ ଅନ୍ନପୂର୍ଣ୍ଣା ରୋଷେଇ ଯୋଜନା"
+      ],
+      "sources": [
+        "src_rj_annapurna_rasoi"
+      ],
+      "portal": "https://shreeannapurnarasoi.rajasthan.gov.in/",
+      "status": "unverified",
+      "audience": [
+        "bpl"
+      ],
+      "life_events": [
+        "food_insecurity"
+      ]
+    }
+  },
+  "rules": [],
+  "conflicts": []
+}

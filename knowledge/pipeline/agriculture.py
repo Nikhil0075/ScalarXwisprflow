@@ -1,54 +1,7 @@
 from collections import Counter
-import re
 
 from .catalog import find_quote
-from .common import INPUT, cite, json_file, load_yaml, write
-from .glossary import term_record
-
-
-def terms(sources, pages):
-    groups = {}
-    for page in pages:
-        source = sources[page["source_id"]]
-        if source["domain"] != "agriculture" or page.get("unusable_reason"):
-            continue
-        for category in source["categories"]:
-            groups.setdefault(category, []).append((page, source, page["evidence"].casefold()))
-        groups.setdefault("any", []).append((page, source, page["evidence"].casefold()))
-    result = {}
-    for list_path in sorted(INPUT.glob("farm_terms*.psv")):
-        category = "general"
-        for line in list_path.read_text(encoding="utf8").splitlines():
-            if not line or line.startswith("#"):
-                continue
-            if line.startswith("@"):
-                category = line[1:]
-                continue
-            en, hi, spoken, or_, *detail = line.split("|")
-            kind = detail[0] if detail else "concept"
-            identifier = re.sub(r"[^a-z0-9]+", "_", en.lower()).strip("_")
-            if identifier in result:
-                continue
-            phrase = r"[-\s]+".join(map(re.escape, en.replace("-", " ").split()))
-            expression = re.compile(r"(?<!\w)" + phrase + r"(?:s|es)?(?!\w)", re.I)
-            first = en.lower().split()[0].split("-")[0]
-            pool = groups.get(category, []) + groups.get("any", [])
-            for page, source, body in pool:
-                if first in body and expression.search(body):
-                    aliases = detail[1] if len(detail) > 1 else ""
-                    row = term_record(("ag_" + identifier, kind, category, en, hi, spoken, or_, aliases), source, page)
-                    row["domain"] = "agriculture"
-                    result[identifier] = row
-                    break
-    for key, spec in load_yaml("agriculture_catalog.yaml")["schemes"].items():
-        source = next((sources[s] for s in spec["sources"] if s in sources), None)
-        if source and key not in result:
-            en, hi, or_ = spec["name"]
-            row = term_record(("ag_" + key, "scheme", source["categories"][0], en, hi,
-                               spec.get("spoken", en), or_, spec.get("aliases", "")), source)
-            row["domain"] = "agriculture"
-            result[key] = row
-    return list(result.values())
+from .common import json_file, load_yaml, write
 
 
 def land_units(sources, pages):

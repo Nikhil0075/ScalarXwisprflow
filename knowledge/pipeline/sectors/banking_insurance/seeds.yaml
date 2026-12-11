@@ -1,0 +1,720 @@
+[
+  {
+    "id": "src_pmjdy",
+    "domain": "banking_insurance",
+    "schemes": [
+      "pmjdy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pmjdy.gov.in/scheme-detail.aspx",
+    "title": "Jan Dhan bank account",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "www.pmjdy.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_pmjjby",
+    "domain": "banking_insurance",
+    "schemes": [
+      "pmjjby"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.jansuraksha.gov.in/hi-FORMS-PMJJBY.aspx",
+    "title": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "www.jansuraksha.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_pmsby",
+    "domain": "banking_insurance",
+    "schemes": [
+      "pmsby"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://jansuraksha.gov.in/Forms-PMSBY.aspx?hl=en-IN",
+    "title": "Pradhan Mantri Suraksha Bima Yojana",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "jansuraksha.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_apy",
+    "domain": "banking_insurance",
+    "schemes": [
+      "apy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://pfrda.org.in/w/faqs/atal-pension-yojana",
+    "title": "Atal Pension Yojana",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "pfrda.org.in",
+    "pdf": false
+  },
+  {
+    "id": "src_dbt",
+    "domain": "banking_insurance",
+    "schemes": [
+      "dbt"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.dbtbharat.gov.in/index.php/static-page-content/spagecont?id=1",
+    "title": "Direct Benefit Transfer",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "www.dbtbharat.gov.in",
+    "pdf": false
+  },
+  {
+    "domain": "banking_insurance",
+    "schemes": [
+      "pmjjby",
+      "pmsby"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "jansuraksha.gov.in",
+    "id": "src_jansuraksha_rules",
+    "url": "https://jansuraksha.gov.in/Rules.aspx",
+    "discover": "PMJJBY|PMSBY|life insurance|accident insurance",
+    "limit": 9,
+    "title": "Jan Suraksha public rules and forms",
+    "pdf": false
+  },
+  {
+    "domain": "banking_insurance",
+    "schemes": [
+      "dbt"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "guideline",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "dbtbharat.gov.in",
+    "id": "src_dbt_adhar_seeding",
+    "url": "https://dbtbharat.gov.in/data/aadhaar-uidai/Aadhaar-seeding-process.pdf",
+    "page_allowlist": [
+      1,
+      2
+    ],
+    "title": "DBT Mission bank seeding process",
+    "pdf": true
+  },
+  {
+    "id": "src_wave1_official_01",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2303643&lang=1&reg=3",
+    "title": "Jan Dhan twelve-year programme update",
+    "domain": "banking_insurance",
+    "schemes": [
+      "pmjdy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "www.pib.gov.in",
+    "pdf": false,
+    "doc_type": "portal_page"
+  },
+  {
+    "id": "src_wave1_official_02",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259251&lang=1&reg=3",
+    "title": "Jan Suraksha insurance and pension official summary",
+    "domain": "banking_insurance",
+    "schemes": [
+      "pmjjby",
+      "pmsby",
+      "apy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "www.pib.gov.in",
+    "pdf": false,
+    "doc_type": "portal_page"
+  },
+  {
+    "id": "src_wave1_official_03",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287200&lang=1&reg=3",
+    "title": "Financial services ministry inclusion update",
+    "domain": "banking_insurance",
+    "schemes": [
+      "pmjdy",
+      "pmjjby",
+      "pmsby",
+      "apy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "www.pib.gov.in",
+    "pdf": false,
+    "doc_type": "portal_page"
+  },
+  {
+    "id": "src_wave1_official_19",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/may/doc202558551701.pdf",
+    "title": "Atal Pension Yojana features and access",
+    "domain": "banking_insurance",
+    "schemes": [
+      "apy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "static.pib.gov.in",
+    "pdf": true,
+    "doc_type": "guideline"
+  },
+  {
+    "id": "src_r2_pmjdy_faq",
+    "domain": "banking_insurance",
+    "schemes": [
+      "pmjdy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2303702&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "PM Jan Dhan application and KYC guidance",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2_dfs_pmsby",
+    "domain": "banking_insurance",
+    "schemes": [
+      "pmsby"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.financialservices.gov.in/pmsby",
+    "publisher": "Ministry of Finance, Department of Financial Services",
+    "title": "PMSBY official eligibility, consent and application FAQ",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2_dfs_pmjjby",
+    "domain": "banking_insurance",
+    "schemes": [
+      "pmjjby"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.financialservices.gov.in/pmjjby",
+    "publisher": "Ministry of Finance, Department of Financial Services",
+    "title": "PMJJBY eligibility, consent and official forms",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2_jansuraksha_2026",
+    "domain": "banking_insurance",
+    "schemes": [
+      "pmsby",
+      "pmjjby",
+      "apy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259251&lang=1&reg=3",
+    "publisher": "Ministry of Finance",
+    "title": "Jan Suraksha insurance and pension scheme conditions",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2_pmsby_india_post",
+    "domain": "banking_insurance",
+    "schemes": [
+      "pmsby"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.indiapost.gov.in/insurance-services/pmsby",
+    "publisher": "Department of Posts",
+    "title": "PMSBY enrolment and insurance forms",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2_hi_jan_suraksha",
+    "domain": "banking_insurance",
+    "schemes": [
+      "pmsby",
+      "pmjjby"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2267143&lang=2&reg=48",
+    "publisher": "Ministry of Finance",
+    "title": "Insurance eligibility and renewal in Hindi",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "alternate_of": "src_r2_jansuraksha_2026"
+  },
+  {
+    "id": "src_r2c_pmjdy_helpline",
+    "domain": "banking_insurance",
+    "schemes": [
+      "pmjdy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pmjdy.gov.in/scheme",
+    "publisher": "Department of Financial Services",
+    "title": "Jan-Dhan account eligibility and national toll-free service",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2c_jansuraksha_contact",
+    "domain": "banking_insurance",
+    "schemes": [
+      "pmjjby",
+      "pmsby",
+      "apy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.jansuraksha.gov.in/ContactUs.aspx",
+    "publisher": "Department of Financial Services",
+    "title": "Jan Suraksha nationwide public helpline",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2c_jan_suraksha_rollout_or",
+    "domain": "banking_insurance",
+    "schemes": [
+      "pmjdy",
+      "pmjjby",
+      "pmsby",
+      "apy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2145053&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Jan Dhan and Jan Suraksha enrolment outreach, official Odia release",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_apy_official_or",
+    "domain": "banking_insurance",
+    "schemes": [
+      "apy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259485&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Atal Pension Yojana purpose and pension coverage, Odia",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_pmjdy_bank_or",
+    "domain": "banking_insurance",
+    "schemes": [
+      "pmjdy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2303942&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Affordable bank account access through Jan Dhan, Odia",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_jan_suraksha_pricing_or",
+    "domain": "banking_insurance",
+    "schemes": [
+      "pmjjby",
+      "pmsby"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1829927&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Odia revision to Jan Suraksha insurance terms",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_apy_contributions_hi",
+    "domain": "banking_insurance",
+    "schemes": [
+      "apy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=158870&id=158870&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Atal Pension Yojana enrolment and contributions, official Hindi guide",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_apy_death_exit_hi",
+    "domain": "banking_insurance",
+    "schemes": [
+      "apy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1823756&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Atal Pension Yojana continuity for a spouse after the contributor’s death, Hindi",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_jan_dhan_awareness_hi",
+    "domain": "banking_insurance",
+    "schemes": [
+      "pmjdy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2327546&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Jan Dhan account opening, reactivation and outreach, Hindi",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_jan_suraksha_finance_hi",
+    "domain": "banking_insurance",
+    "schemes": [
+      "pmsby",
+      "pmjjby",
+      "apy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259346&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Jan Suraksha insurance coverage and enrolment information in Hindi",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_pmsby_claim_procedure_hi",
+    "domain": "banking_insurance",
+    "schemes": [
+      "pmsby"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=154429&lang=1&reg=37",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "PM Suraksha Bima Yojana Hindi application and claim procedures",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_jan_suraksha_latest_hindi",
+    "domain": "banking_insurance",
+    "schemes": [
+      "pmjjby",
+      "pmsby",
+      "apy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/may/doc2026530879801.pdf",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Hindi service terms for household insurance and pensions",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "page_allowlist": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "src_r2c_pmsby_odia_age_account",
+    "domain": "banking_insurance",
+    "schemes": [
+      "pmsby"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1922927&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "PM Suraksha Bima Yojana age and account eligibility in Odia",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_jan_suraksha_odia_official",
+    "domain": "banking_insurance",
+    "schemes": [
+      "pmsby",
+      "pmjjby"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1823870&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Jan Suraksha insurance enrolment conditions and claims in Odia",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_dbt_payment_system_hi",
+    "domain": "banking_insurance",
+    "schemes": [
+      "dbt"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2088532&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Hindi public funds system and direct benefit payments",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "sections": {
+      "1": [
+        [
+          "I. सार्वजनिक वित्तीय प्रबंधन प्रणाली (पीएफएमएस) के माध्यम ",
+          "प्रत्यक्ष लाभ अंतरण [डीबीटी] की उपलब्धियां (31 नवंबर 2024 "
+        ]
+      ]
+    },
+    "match_language": true
+  },
+  {
+    "id": "src_r2c_dbt_identity_hi",
+    "domain": "banking_insurance",
+    "schemes": [
+      "dbt"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2330416&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Hindi guidance on direct benefit transfer and linked accounts",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2d_jandhan_annual_or",
+    "domain": "banking_insurance",
+    "schemes": [
+      "pmjdy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2161510&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Odia Jan Dhan account access and features",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  }
+]

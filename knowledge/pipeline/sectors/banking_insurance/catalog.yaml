@@ -1,0 +1,111 @@
+{
+  "schemes": {
+    "pmjdy": {
+      "name": [
+        "Jan Dhan bank account",
+        "जन धन बैंक खाता",
+        "ଜନ ଧନ ବ୍ୟାଙ୍କ ଖାତା"
+      ],
+      "sources": [
+        "src_pmjdy",
+        "src_wave1_official_01",
+        "src_wave1_official_03"
+      ],
+      "portal": "https://www.pmjdy.gov.in/scheme-detail.aspx",
+      "status": "active",
+      "audience": [
+        "any"
+      ],
+      "life_events": [],
+      "summary": [
+        "A basic bank account for people without another account.",
+        "जिनके पास दूसरा खाता नहीं है उनके लिए बुनियादी बैंक खाता।",
+        "ଅନ୍ୟ ଖାତା ନଥିବା ଲୋକଙ୍କ ପାଇଁ ମୌଳିକ ବ୍ୟାଙ୍କ ଖାତା।"
+      ]
+    },
+    "pmjjby": {
+      "name": [
+        "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+        "प्रधानमंत्री जीवन ज्योति बीमा योजना",
+        "ପ୍ରଧାନମନ୍ତ୍ରୀ ଜୀବନ ଜ୍ୟୋତି ବୀମା ଯୋଜନା"
+      ],
+      "sources": [
+        "src_pmjjby",
+        "src_jansuraksha_rules",
+        "src_wave1_official_02",
+        "src_wave1_official_03"
+      ],
+      "portal": "https://www.jansuraksha.gov.in/hi-FORMS-PMJJBY.aspx",
+      "status": "active",
+      "audience": [
+        "any"
+      ],
+      "life_events": [
+        "death_in_family"
+      ]
+    },
+    "pmsby": {
+      "name": [
+        "Pradhan Mantri Suraksha Bima Yojana",
+        "प्रधानमंत्री सुरक्षा बीमा योजना",
+        "ପ୍ରଧାନମନ୍ତ୍ରୀ ସୁରକ୍ଷା ବୀମା ଯୋଜନା"
+      ],
+      "sources": [
+        "src_pmsby",
+        "src_wave1_official_02",
+        "src_wave1_official_03"
+      ],
+      "portal": "https://jansuraksha.gov.in/Forms-PMSBY.aspx?hl=en-IN",
+      "status": "active",
+      "audience": [
+        "any"
+      ],
+      "life_events": [
+        "disability",
+        "death_in_family"
+      ]
+    },
+    "apy": {
+      "name": [
+        "Atal Pension Yojana",
+        "अटल पेंशन योजना",
+        "ଅଟଳ ପେନସନ ଯୋଜନା"
+      ],
+      "sources": [
+        "src_apy",
+        "src_wave1_official_02",
+        "src_wave1_official_03",
+        "src_wave1_official_19"
+      ],
+      "portal": "https://pfrda.org.in/w/faqs/atal-pension-yojana",
+      "status": "active",
+      "audience": [
+        "any"
+      ],
+      "life_events": [
+        "old_age"
+      ]
+    },
+    "dbt": {
+      "name": [
+        "Direct Benefit Transfer",
+        "प्रत्यक्ष लाभ अंतरण",
+        "ପ୍ରତ୍ୟକ୍ଷ ଲାଭ ହସ୍ତାନ୍ତର"
+      ],
+      "sources": [
+        "src_dbt",
+        "src_dbt_adhar_seeding"
+      ],
+      "portal": "https://www.dbtbharat.gov.in/index.php/static-page-content/spagecont?id=1",
+      "status": "active",
+      "audience": [
+        "any"
+      ],
+      "life_events": [
+        "payment"
+      ]
+    }
+  },
+  "rules": [],
+  "conflicts": []
+}

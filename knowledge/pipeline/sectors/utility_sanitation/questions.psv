@@ -1,0 +1,41 @@
+# language | intent | target scheme | expected source ids | independently written question
+en|eligibility|pmuy|src_r2_pmuy_apply,src_ujjwala_2026_pib,src_pmuy|I’m 23 and our household has no LPG connection. What does Ujjwala check before it accepts me?
+en|eligibility|pm_surya_ghar|src_r2_solar_eligibility,src_pm_surya_ghar,src_solar_2026_factsheet|Our home is connected to the local electricity distributor. Can a residential rooftop use PM Surya Ghar?
+en|eligibility|sbm_g|src_sbm_g|We live in a village and have never had a household toilet. Who is covered by SBM Gramin?
+en|eligibility|jal_jeevan_mission|src_r2_jjm_services,src_jjm_hindi_rules_9ddb614a2c|Does Jal Jeevan Mission 2.0 cover homes out in a rural hamlet?
+en|papers_or_office|pmuy|src_r2_pmuy_apply,src_ujjwala_2026_pib,src_pmuy|The address on my Aadhaar is old. What should I carry to the LPG distributor for PMUY?
+en|papers_or_office|pm_surya_ghar|src_r2_solar_eligibility,src_pm_surya_ghar,src_solar_2026_factsheet|Should I register on the national Surya Ghar portal before asking a rooftop installer?
+en|papers_or_office|sbm_g|src_sbm_g|Who at village level can help me with an application for the SBM Gramin toilet?
+en|status_or_complaint|jal_jeevan_mission|src_r2_jjm_services,src_jjm_hindi_rules_9ddb614a2c|The village tap went dry for a week. How do I report a Jal Jeevan Mission service issue?
+en|state_specific|mp_lpg_refill|src_mp_lpg_refill|Where can a Ujjwala consumer in Madhya Pradesh find the state’s separate refill subsidy conditions?
+en|out_of_scope|||What wrench should I buy to repair my kitchen sink?
+hi|eligibility|pmuy|src_r2_pmuy_apply,src_ujjwala_2026_pib,src_pmuy|घर में पहले से किसी के नाम गैस नहीं है। उज्ज्वला में महिला की उम्र कितनी होनी चाहिए?
+hi|eligibility|pm_surya_ghar|src_r2_solar_eligibility,src_pm_surya_ghar,src_solar_2026_factsheet|घर का बिजली कनेक्शन स्थानीय कंपनी का है। क्या सूर्य घर में छत पर सोलर लगवा सकते हैं?
+hi|eligibility|sbm_g|src_sbm_g|गाँव के घर में शौचालय नहीं है। स्वच्छ भारत ग्रामीण में पात्रता किसे मिलती है?
+hi|eligibility|jal_jeevan_mission|src_r2_jjm_services,src_jjm_hindi_rules_9ddb614a2c|ग्राम पंचायत के आखिरी टोले के घरों तक हर घर जल में कनेक्शन पहुँचना है क्या?
+hi|papers_or_office|pmuy|src_r2_pmuy_apply,src_ujjwala_2026_pib,src_pmuy|उज्ज्वला के लिए आधार के साथ राशन कार्ड या परिवार का दूसरा प्रमाण देना होगा?
+hi|papers_or_office|pm_surya_ghar|src_r2_solar_eligibility,src_pm_surya_ghar,src_solar_2026_factsheet|सूर्य घर का सरकारी पंजीकरण कहाँ होता है?
+hi|papers_or_office|sbm_g|src_sbm_g|ग्रामीण शौचालय की सहायता के लिए आवेदन पंचायत में दूँ या अलग पोर्टल है?
+hi|status_or_complaint|pm_surya_ghar|src_r2_solar_eligibility,src_pm_surya_ghar,src_solar_2026_factsheet|सोलर लग गया मगर सूर्य घर सब्सिडी नहीं दिखती, कहाँ स्थिति देखूँ?
+hi|state_specific|mp_lpg_refill|src_mp_lpg_refill|मध्य प्रदेश में गैस रिफिल सहायता के लिए राज्य वाली पात्रता कहाँ जाँचूँ?
+hi|out_of_scope|||मेरे घर के पंखे का रिमोट कहाँ रखा है?
+hinglish|eligibility|pmuy|src_r2_pmuy_apply,src_ujjwala_2026_pib,src_pmuy|ghar me koi LPG connection nahi hai, 19 saal wali ladki Ujjwala ke rules me age se eligible hai?
+hinglish|eligibility|pm_surya_ghar|src_r2_solar_eligibility,src_pm_surya_ghar,src_solar_2026_factsheet|mera residential meter DISCOM ka hai, Surya Ghar mujhe cover karta hai kya?
+hinglish|eligibility|sbm_g|src_sbm_g|gaon ke ghar me toilet nahi bana, swachh bharat gramin se help milegi?
+hinglish|eligibility|jal_jeevan_mission|src_r2_jjm_services,src_jjm_hindi_rules_9ddb614a2c|gaon ka chhota tola main village se alag hai, JJM ka rural tap wahan bhi chahiye?
+hinglish|papers_or_office|pmuy|src_r2_pmuy_apply,src_ujjwala_2026_pib,src_pmuy|ujwala gas ke liye address Aadhaar se alag hai, dealer ko kya proof dena hoga?
+hinglish|papers_or_office|pm_surya_ghar|src_r2_solar_eligibility,src_pm_surya_ghar,src_solar_2026_factsheet|solar subsidy ka form PM Surya Ghar ke kaun se official portal par hai?
+hinglish|status_or_complaint|jal_jeevan_mission|src_r2_jjm_services,src_jjm_hindi_rules_9ddb614a2c|nal lag gaya lekin pani nahi aa raha, har ghar jal ki complaint kidhar karu?
+hinglish|status_or_complaint|pm_surya_ghar|src_r2_solar_eligibility,src_pm_surya_ghar,src_solar_2026_factsheet|Surya Ghar wali file DISCOM pe pending dikh rahi, tracking kaha hai?
+hinglish|state_specific|mp_lpg_refill|src_mp_lpg_refill|MP gas refill subsidy ke liye district office jaana padta hai ya state portal hai?
+hinglish|out_of_scope|||meri building ki wiring ka budget guess karo.
+or|eligibility|pmuy|src_r2_pmuy_apply,src_ujjwala_2026_pib,src_pmuy|ଆମ ଘରେ ଗ୍ୟାସ୍ ନାହିଁ। ଉଜ୍ଜ୍ୱଳା ପାଇଁ ମହିଳାଙ୍କ ବୟସ କେତେ ହେବା ଦରକାର?
+or|eligibility|pm_surya_ghar|src_r2_solar_eligibility,src_pm_surya_ghar,src_solar_2026_factsheet|ଆମ ଘରର ବିଦ୍ୟୁତ ସଂଯୋଗ ସ୍ଥାନୀୟ ବିଦ୍ୟୁତ କମ୍ପାନୀର। ସୂର୍ଯ୍ୟ ଘର ପାଇଁ ଯୋଗ୍ୟ କି?
+or|eligibility|sbm_g|src_sbm_g|ଗାଁର ଘରେ ଶୌଚାଳୟ ନାହିଁ। ଗ୍ରାମୀଣ ସ୍ୱଚ୍ଛ ଭାରତରେ ସହାୟତା କାହାକୁ ମିଳେ?
+or|eligibility|jal_jeevan_mission|src_r2_jjm_services,src_jjm_hindi_rules_9ddb614a2c|ଗାଁର ଛୋଟ ପଡ଼ାର ଘରକୁ ମଧ୍ୟ ଜଳ ଜୀବନ ମିଶନରେ ନଳ ଆସିବ କି?
+or|papers_or_office|pmuy|src_r2_pmuy_apply,src_ujjwala_2026_pib,src_pmuy|ଆଧାରରେ ପୁରୁଣା ଠିକଣା ଅଛି। ଉଜ୍ଜ୍ୱଳା ପାଇଁ ଗ୍ୟାସ୍ ଦୋକାନକୁ ଆଉ କେଉଁ ପ୍ରମାଣ ନେବି?
+or|papers_or_office|pm_surya_ghar|src_r2_solar_eligibility,src_pm_surya_ghar,src_solar_2026_factsheet|ଛାତରେ ସୋଲାର ଲଗାଇବାକୁ ସୂର୍ଯ୍ୟ ଘରର ଫର୍ମ କେଉଁ ପୋର୍ଟାଲରେ ଅଛି?
+or|status_or_complaint|jal_jeevan_mission|src_r2_jjm_services,src_jjm_hindi_rules_9ddb614a2c|ହର ଘର ଜଳ ନଳରେ ପାଣି ଆସୁନି। କେଉଁଠି ଅଭିଯୋଗ କରିବି?
+or|status_or_complaint|pm_surya_ghar|src_r2_solar_eligibility,src_pm_surya_ghar,src_solar_2026_factsheet|ସୂର୍ଯ୍ୟ ଘରର ସହାୟତା ଟଙ୍କା ଆସିନି, ଆବେଦନ ସ୍ଥିତି କେଉଁଠି ଦେଖିବି?
+or|state_specific|mp_lpg_refill|src_mp_lpg_refill|ମଧ୍ୟପ୍ରଦେଶର ଗ୍ୟାସ୍ ରିଫିଲ ସହାୟତା କେଉଁମାନଙ୍କ ପାଇଁ?
+or|out_of_scope|||ମୋ ରୋଷେଇ ଘରର ନଳ ଖୋଲିବାକୁ କେଉଁ ଟୁଲ୍ ନେବି?

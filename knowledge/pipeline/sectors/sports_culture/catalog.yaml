@@ -1,0 +1,78 @@
+{
+  "schemes": {
+    "khelo_india": {
+      "name": [
+        "Khelo India sports development",
+        "खेलो इंडिया खेल विकास",
+        "ଖେଲୋ ଇଣ୍ଡିଆ କ୍ରୀଡ଼ା ବିକାଶ"
+      ],
+      "sources": [
+        "src_khelo_india",
+        "src_khelo_india_guidelines_index"
+      ],
+      "portal": "https://www.sportsauthorityofindia.gov.in/sai_new/public/assets/uploads/news/68e6d141-a3b3-4ffd-aa6f-9f9def076d7d.pdf",
+      "status": "active",
+      "audience": [
+        "student",
+        "child"
+      ],
+      "life_events": [],
+      "minor_likely": true
+    },
+    "sportsperson_welfare": {
+      "name": [
+        "National welfare for sportspersons",
+        "राष्ट्रीय खिलाड़ी कल्याण",
+        "ଜାତୀୟ ଖେଳାଳି କଲ୍ୟାଣ"
+      ],
+      "sources": [
+        "src_sportsperson_welfare",
+        "src_sports_welfare_assistance"
+      ],
+      "portal": "https://sports.yas.gov.in/public-file/guidelines/guidelines_20261030170534_e75e33d21978.pdf",
+      "status": "active",
+      "audience": [
+        "any"
+      ],
+      "life_events": []
+    },
+    "sportsperson_pension": {
+      "name": [
+        "Pension to meritorious sportspersons",
+        "मेधावी खिलाड़ियों की पेंशन",
+        "ମେଧାବୀ ଖେଳାଳିଙ୍କ ପେନସନ"
+      ],
+      "sources": [
+        "src_sportsperson_pension"
+      ],
+      "portal": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1840084&lang=2&reg=48",
+      "status": "unverified",
+      "audience": [
+        "any"
+      ],
+      "life_events": [
+        "old_age"
+      ]
+    },
+    "or_artist_pension": {
+      "name": [
+        "Odisha Mukhyamantri Kalakar Sahayata",
+        "ओडिशा मुख्यमंत्री कलाकार सहायता",
+        "ଓଡ଼ିଶା ମୁଖ୍ୟମନ୍ତ୍ରୀ କଳାକାର ସହାୟତା"
+      ],
+      "sources": [
+        "src_or_artist_pension"
+      ],
+      "portal": "https://culture.odisha.gov.in/sites/default/files/2022-06/Mukhyamantri-kalakar-yojna.pdf",
+      "status": "unverified",
+      "audience": [
+        "artisan"
+      ],
+      "life_events": [
+        "old_age"
+      ]
+    }
+  },
+  "rules": [],
+  "conflicts": []
+}

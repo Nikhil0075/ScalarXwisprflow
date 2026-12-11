@@ -1,0 +1,242 @@
+{
+  "nfsa": {
+    "where_to_apply": {
+      "value": [
+        "Use the ration-card application channel for your state or union territory.",
+        "अपने राज्य या केंद्र शासित प्रदेश के राशन कार्ड आवेदन केंद्र पर जाएँ।",
+        "ନିଜ ରାଜ୍ୟ ବା କେନ୍ଦ୍ରଶାସିତ ଅଞ୍ଚଳର ରାସନ କାର୍ଡ ଆବେଦନ ମାର୍ଗ ବ୍ୟବହାର କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r2_nfsa_apply",
+        2,
+        "issuance of Antodaya Anna Yojana (AAY) and Priority Household (PHH) ration cards is dealt by the respective State Government / UT Administration"
+      ]
+    },
+    "portal": {
+      "value": "https://nfsa.gov.in/portal/appl/",
+      "evidence": [
+        "src_r2_nfsa_apply",
+        2,
+        "Apply for new ration card under NFSA"
+      ]
+    }
+  },
+  "aay": {
+    "where_to_apply": {
+      "value": [
+        "Use the ration-card application channel for your state or union territory.",
+        "अपने राज्य या केंद्र शासित प्रदेश के राशन कार्ड आवेदन केंद्र पर जाएँ।",
+        "ନିଜ ରାଜ୍ୟ ବା କେନ୍ଦ୍ରଶାସିତ ଅଞ୍ଚଳର ରାସନ କାର୍ଡ ଆବେଦନ ମାର୍ଗ ବ୍ୟବହାର କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r2_nfsa_apply",
+        2,
+        "issuance of Antodaya Anna Yojana (AAY) and Priority Household (PHH) ration cards is dealt by the respective State Government / UT Administration"
+      ]
+    },
+    "portal": {
+      "value": "https://nfsa.gov.in/portal/appl/",
+      "evidence": [
+        "src_r2_nfsa_apply",
+        2,
+        "Apply for new ration card under NFSA"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "Antyodaya covers households classified among the poorest of the poor.",
+        "evidence": [
+          "src_r2_aay_nfsa",
+          2,
+          "AAY households, which constitute poorest of the poor"
+        ]
+      }
+    ]
+  },
+  "onorc": {
+    "documents": [
+      {
+        "doc_id": "ration_card",
+        "evidence": [
+          "src_r2_onorc_factsheet",
+          2,
+          "from any Fair Price Shop across the country without needing a new ration card"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Take your existing ration card to an enabled Fair Price Shop.",
+        "अपना मौजूदा राशन कार्ड लेकर सुविधा वाली राशन दुकान जाएँ।",
+        "ନିଜ ରାସନ କାର୍ଡ ନେଇ ସୁବିଧା ଥିବା ରାସନ ଦୋକାନକୁ ଯାଆନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r2_onorc_factsheet",
+        2,
+        "from any Fair Price Shop across the country without needing a new ration card"
+      ]
+    },
+    "status": {
+      "value": "active",
+      "evidence": [
+        "src_r2_onorc_factsheet",
+        2,
+        "ONORC uses technology to enable beneficiaries to access their entitled foodgrains anywhere in the country"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "The portability facility is for people who already have a foodgrain entitlement.",
+        "evidence": [
+          "src_r2_onorc_factsheet",
+          2,
+          "ONORC uses technology to enable beneficiaries to access their entitled foodgrains anywhere in the country"
+        ]
+      }
+    ]
+  },
+  "or_sfss": {
+    "where_to_apply": {
+      "value": [
+        "Register on the Odisha One portal to use the SFSS service.",
+        "एसएफएसएस सेवा के लिए ओडिशा वन पोर्टल पर पंजीकरण करें।",
+        "ଏସ୍ଏଫ୍ଏସ୍ଏସ୍ ସେବା ପାଇଁ ଓଡ଼ିଶା ୱାନ୍ ପୋର୍ଟାଲ୍‌ରେ ପଞ୍ଜୀକରଣ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r2_odisha_sfss",
+        6,
+        "individuals must first register on the Odisha One Portal"
+      ]
+    },
+    "portal": {
+      "value": "https://www.odishaone.gov.in/",
+      "evidence": [
+        "src_r2_odisha_sfss",
+        6,
+        "register on the Odisha One Portal"
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "Odisha's state food security service provides a way to apply for a ration card.",
+        "ओडिशा की राज्य खाद्य सुरक्षा सेवा से राशन कार्ड के लिए आवेदन कर सकते हैं।",
+        "ଓଡ଼ିଶାର ରାଜ୍ୟ ଖାଦ୍ୟ ସୁରକ୍ଷା ସେବାରେ ରାସନ କାର୍ଡ ପାଇଁ ଆବେଦନ କରିପାରିବେ।"
+      ],
+      "evidence": [
+        "src_r2_odisha_sfss",
+        3,
+        "streamline the process of applying for various services, including the vital ration card issuance"
+      ]
+    },
+    "documents": [
+      {
+        "doc_id": "address",
+        "evidence": [
+          "src_r2_odisha_sfss",
+          9,
+          "This typically includes proof of identity, address, and income, among others"
+        ]
+      },
+      {
+        "doc_id": "income",
+        "evidence": [
+          "src_r2_odisha_sfss",
+          9,
+          "This typically includes proof of identity, address, and income, among others"
+        ]
+      }
+    ],
+    "eligibility": [
+      {
+        "text_en": "Ganjam district’s guidance lists Odisha residency and being in a household below the poverty line among the criteria.",
+        "evidence": [
+          "src_r2c_or_food_security_ganjam",
+          11,
+          "ହିତାଧିକାରୀ ଓଡିଶା ରାଜ୍ୟର ଅଧିବାସୀ ହୋଇଥିବେ ଦାରିଦ୍ର୍ୟର ସୀମାରେଖା ତଳେ ଅବସ୍ଥାନ କରୁଥିବା ପରିବାରର ହୋଇଥିବେ"
+        ]
+      }
+    ]
+  },
+  "rj_annapurna_rasoi": {
+    "benefit_summary": {
+      "value": [
+        "Rasoi centres offer fresh cooked meals with a place to sit and eat.",
+        "रसोई केंद्रों पर ताज़ा पका भोजन बैठकर खाने की व्यवस्था है।",
+        "ରୋଷେଇ କେନ୍ଦ୍ରରେ ବସି ସଜ ରନ୍ଧା ଖାଦ୍ୟ ଖାଇବାର ବ୍ୟବସ୍ଥା ଅଛି।"
+      ],
+      "evidence": [
+        "src_rj_annapurna_rasoi",
+        2,
+        "शुद्ध, ताजा एवं पौष्टिक भोजन। सम्मानपूर्वक एक स्थान पर बैठाकर भोजन व्यवस्था"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "Anyone can have a meal at the Rasoi.",
+        "evidence": [
+          "src_r2d_rj_annapurna_public_faq",
+          1,
+          "रसोई में कोई भी व्यक्ति बिना किसी भेदभाव के भोजन ग्रहण कर सकता है।"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Go to a Shree Annapurna Rasoi for a meal. The official FAQ says you can come without documents.",
+        "भोजन के लिए श्री अन्नपूर्णा रसोई जाएँ। आधिकारिक प्रश्नोत्तर के अनुसार भोजन के लिए कोई दस्तावेज़ ज़रूरी नहीं है।",
+        "ଭୋଜନ ପାଇଁ ଶ୍ରୀ ଅନ୍ନପୂର୍ଣ୍ଣା ରସୋଇକୁ ଯାଆନ୍ତୁ। ଅଧିକାରିକ ପ୍ରଶ୍ନୋତ୍ତର ଅନୁସାରେ କୌଣସି କାଗଜପତ୍ର ଦରକାର ନାହିଁ।"
+      ],
+      "evidence": [
+        "src_r2d_rj_annapurna_public_faq",
+        1,
+        "रसोई में कोई भी व्यक्ति बिना किसी भेदभाव के भोजन ग्रहण कर सकता है। नहीं, भोजन के समय कोई दस्तावेज लाना आवश्यक नहीं है।"
+      ]
+    }
+  },
+  "pmgkay": {
+    "eligibility": [
+      {
+        "text_en": "The free-grain scheme covers eligible Antyodaya Anna Yojana households and Priority Households.",
+        "evidence": [
+          "src_r2c_pmgkay_categories_hi",
+          1,
+          "अंत्योदय अन्न योजना (एएवाई) परिवारों और प्राथमिक परिवारों (पीएचएच) लाभार्थियों को मुफ्त खाद्यान्न"
+        ]
+      }
+    ]
+  },
+  "or_aahaar_overview": {
+    "where_to_apply": {
+      "value": [
+        "Visit an Aahaar outlet. The municipality lists hospitals and areas near bus stands, railway stations, courts and collectorates as common locations.",
+        "आहार केंद्र जाएँ। नगर पालिका के अनुसार ये केंद्र अक्सर अस्पतालों, बस अड्डों, रेलवे स्टेशनों, अदालतों और कलेक्ट्रेट के पास होते हैं।",
+        "ଆହାର କେନ୍ଦ୍ରକୁ ଯାଆନ୍ତୁ। ପୌରପାଳିକା ଅନୁସାରେ ଏହି କେନ୍ଦ୍ରଗୁଡ଼ିକ ପ୍ରାୟତଃ ଡାକ୍ତରଖାନା, ବସ୍ ଷ୍ଟାଣ୍ଡ, ରେଳ ଷ୍ଟେସନ୍, ଅଦାଲତ ଓ ଜିଲ୍ଲାପାଳ କାର୍ଯ୍ୟାଳୟ ନିକଟରେ ଥାଏ।"
+      ],
+      "evidence": [
+        "src_r2d_puri_aahar_services",
+        4,
+        "Aahaar outlets are mostly opened at hospitals and near bus- stands, railway stations, Courts, Collectorates"
+      ]
+    },
+    "department": {
+      "value": "Housing and Urban Development Department, Government of Odisha",
+      "evidence": [
+        "src_r2d_puri_aahar_services",
+        4,
+        "Housing and Urban Development Department is the nodal department to implement the Aahaar program in the State."
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "Odisha Aahaar offers cooked meals to people in need.",
+        "ओडिशा की आहार योजना जरूरतमंद लोगों को पका हुआ भोजन देती है।",
+        "ଓଡ଼ିଶାର ଆହାର ଯୋଜନା ଆବଶ୍ୟକତାରେ ଥିବା ଲୋକଙ୍କୁ ରନ୍ଧା ଖାଦ୍ୟ ପ୍ରଦାନ କରେ।"
+      ],
+      "evidence": [
+        "src_r2d_puri_aahar_services",
+        4,
+        "The objective of the program is to provide cooked hot meals - steamed rice and dalma- to the poor and needy people"
+      ]
+    }
+  }
+}

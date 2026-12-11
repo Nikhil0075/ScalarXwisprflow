@@ -8,7 +8,7 @@ from pathlib import Path
 import re
 from zipfile import ZIP_DEFLATED, ZipFile
 
-from pipeline import agriculture, catalog, glossary, media, report, validate
+from pipeline import agriculture, catalog, expansion, glossary, media, report, retrieval_names, validate
 from pipeline.repair import repair_pages
 from pipeline.quality import OCR_REPAIRS, usable
 from pipeline.repair_report import report as report_repairs
@@ -19,6 +19,7 @@ from pipeline.eval_set import questions
 from pipeline.extract import ExtractionError, extract
 from pipeline.fetch import Fetcher, collect
 from pipeline.retrieval_eval import report_retrieval
+from pipeline.sector import LEGACY, apply_routing, routing, sector_data, slug
 
 os.environ.setdefault("OMP_THREAD_LIMIT", "1")
 
@@ -30,6 +31,8 @@ def unpack(entry):
     try:
         if meta.get("excerpt_format"):
             excerpt = json.loads(body)["pages"]
+            if seed.get("domain", "disability") not in LEGACY:
+                return excerpt, meta["excerpt_format"], None
             return repair_pages(seed, meta, None, excerpt, "excerpt"), meta["excerpt_format"], None
         pages, fmt = extract(seed, meta, body, is_pdf)
         if seed.get("only_matching_blocks"):
@@ -49,8 +52,8 @@ def unpack(entry):
 def stable_sources(entries):
     sources, pages, seed_by_id, missing, aliases = {}, [], {}, [], []
     seen, manifest = {}, {}
-    budget = 0
-    entries = sorted(entries, key=lambda item: (item[0].get("domain", "disability") != "disability", item[0]["priority"]))
+    order = {domain: i for i, domain in enumerate(sector_ids())}
+    entries = sorted(entries, key=lambda item: (order[item[0].get("domain", "disability")], item[0]["priority"]))
     with ProcessPoolExecutor(max_workers=4) as workers:
         unpacked = workers.map(unpack, entries, chunksize=1)
         for entry, result in zip(entries, unpacked):
@@ -61,7 +64,9 @@ def stable_sources(entries):
                 continue
             sid = seed["id"]
             digest = meta["sha256"]
-            version = (seed.get("domain", "disability"), digest)
+            domain = seed.get("domain", "disability")
+            region = routing(seed, meta["url"])
+            version = (domain, None if domain in LEGACY else region["state"], digest)
             if version in seen:
                 aliases.append((sid, seen[version], meta["url"]))
                 retained = sources[seen[version]]
@@ -72,7 +77,9 @@ def stable_sources(entries):
                     }
                 continue
             path = None
-            if fmt in {"pdf_excerpt", "directory"}:
+            if domain not in LEGACY and meta.get("excerpt_format"):
+                pass  # The intake worker wrote the cleared snapshot with fetch validators.
+            elif fmt in {"pdf_excerpt", "directory"}:
                 snapshot_meta = {key: value for key, value in meta.items() if key != "excerpt_format"}
                 clean_fragments = [
                     {**page, "blocks": [{**block, "text": remove_contacts(block["text"])} for block in page["blocks"]]}
@@ -88,14 +95,13 @@ def stable_sources(entries):
                 if not dest.exists() or sha(dest.read_bytes()) != digest:
                     dest.write_bytes(body)
                 path = dest.relative_to(ROOT.parent).as_posix()
-                budget += len(body)
                 manifest[seed["url"]] = {"fetch": meta, "path": dest.relative_to(RAW).as_posix()}
             seen[version] = sid
             evidence = "\n".join(clean_text(b["text"]) for p in fragments for b in p["blocks"])
             latest = seed.get("effective_date")
             source = {
                 "source_id": sid, "url": meta["url"], "title": seed["title"], "publisher": seed["publisher"],
-                "jurisdiction": seed["jurisdiction"], "doc_type": seed["doc_type"],
+                **region, "doc_type": seed["doc_type"],
                 "priority": seed["priority"], "scheme_ids": list(seed["schemes"]),
                 "categories": seed["categories"],
                 "language": language(evidence, seed["language"]), "trust": "official",
@@ -104,8 +110,9 @@ def stable_sources(entries):
                 "fetched_at": meta["fetched_at"], "sha256": digest, "bytes": meta["bytes"],
                 "district_office": seed.get("district_office"),
                 "domain": seed.get("domain", "disability"),
-                **{k: seed[k] for k in ("alternate_of",) if k in seed},
+                **{k: seed[k] for k in ("alternate_of", "local_example") if k in seed},
                 **{k: meta[k] for k in ("fetched_via", "robots_note") if k in meta},
+                **({"excluded_pages": meta["excluded_pages"]} if meta.get("excluded_pages") else {}),
                 "pages": len(fragments), "ocr": any(p["ocr"] for p in fragments),
                 "local_path": path, "format": fmt,
                 "license_note": seed.get("license_note", "Public government document; publisher attribution retained"),
@@ -157,7 +164,7 @@ def explain(chunks, duplicates):
     for chunk in chunks:
         by_source.setdefault(chunk["source_id"], []).append(chunk)
     outputs = []
-    for group in load_yaml("explainers.yaml") + load_yaml("agriculture_explainers.yaml"):
+    for group in (group for domain in sector_ids() for group in sector_data(domain, "explainers.yaml")):
         parent = next((
             ch for sid in group["sources"] for ch in by_source.get(sid, [])
             if re.search(group["evidence"], ch["text"], re.I | re.S)
@@ -166,7 +173,9 @@ def explain(chunks, duplicates):
         if parent is None:
             continue
         for lang, text in zip(("en", "hi", "or"), group["text"]):
-            if len(text.split()) <= 80 and duplicates.accept(text):
+            domain = parent["domain"]
+            checker = duplicates["disability" if domain in LEGACY else domain]
+            if text and len(text.split()) <= 80 and checker.accept(text):
                 outputs.append({
                     **{k: v for k, v in parent.items() if k != "length_exception"},
                     "chunk_id": "ch_" + sha((parent["chunk_id"] + text).encode())[:18],
@@ -174,6 +183,7 @@ def explain(chunks, duplicates):
                     "lang": lang, "machine_translated": lang != "en",
                     "derived_from": parent["chunk_id"], "reviewed": False,
                     "scheme_ids": [group["scheme"]] if group.get("scheme") else parent["scheme_ids"],
+                    **({"draft": True, "review": group.get("review", {})} if group.get("draft") else {}),
                 })
     return outputs
 
@@ -206,7 +216,7 @@ def package_files(sources, media_records):
     paths.extend(ROOT / "viewer" / f"{sid}.html" for sid in sources)
     paths.append(RAW / "fetch_manifest.json")
     paths.extend(ROOT.parent / source["local_path"] for source in sources.values() if source["local_path"])
-    paths.extend(RAW / "evidence" / (sid + ".json") for sid, source in sources.items() if source["format"] in {"pdf_excerpt", "directory"})
+    paths.extend(RAW / "evidence" / (sid + ".json") for sid, source in sources.items() if source["format"] in {"pdf_excerpt", "directory", "html_excerpt"})
     paths.extend(p for p in (RAW / "tooling" / "tessdata").rglob("*") if p.is_file())
     paths.extend(ROOT.parent / m["local_path"] for m in media_records if m["local_path"])
     if any(m.get("local_path") for m in media_records):
@@ -215,7 +225,8 @@ def package_files(sources, media_records):
 
 
 def archive(paths, complete):
-    target = ROOT / "out" / ("sahayak-setu-multisector.zip" if complete else "sahayak-setu-multisector-preview.zip")
+    package_name = "sahayak-setu-welfare-expansion" if len(sector_ids()) > 2 else "sahayak-setu-multisector"
+    target = ROOT / "out" / (package_name + (".zip" if complete else "-preview.zip"))
     target.parent.mkdir(parents=True, exist_ok=True)
     tmp = target.with_suffix(".tmp")
     with ZipFile(tmp, "w", compression=ZIP_DEFLATED, compresslevel=5) as bundle:
@@ -230,6 +241,9 @@ def run(args):
         from pipeline.ocr_setup import setup
         setup()
     fetcher = Fetcher(refresh=args.refresh, offline=args.offline, recover=args.recover_missing)
+    if args.sectors and not args.offline:
+        collect(fetcher, expand=True, only=args.sectors)
+        fetcher = Fetcher(offline=True)
     sources, pages, seed_by_id, missing, aliases = stable_sources(collect(fetcher, expand=True))
     disability_sources = {sid: src for sid, src in sources.items() if src["domain"] == "disability"}
     disability_pages = [p for p in pages if p["domain"] == "disability"]
@@ -238,19 +252,25 @@ def run(args):
     duplicates = duplicate_by_domain["disability"]
     chunks = []
     page_by_id = {p["page_id"]: p for p in pages}
+    pages_by_source = {}
+    for page in pages:
+        pages_by_source.setdefault(page["source_id"], []).append(page)
     for sid, source in sources.items():
         seed = {**seed_by_id[sid], "schemes": source["scheme_ids"]}
-        chunks.extend(build_chunks(seed, source, (p for p in pages if p["source_id"] == sid), disabilities, duplicate_by_domain[source["domain"]]))
+        chunks.extend(build_chunks(seed, source, pages_by_source.get(sid, []), disabilities, duplicate_by_domain[source["domain"]]))
     chunks = [row for row in chunks if usable({**row, "extraction_method": page_by_id[row["page_id"]]["extraction_method"]})]
     # Build the authored view before adding glossary short definitions.
-    terms = glossary.cards(disability_sources, disability_pages, disabilities) + agriculture.terms(sources, pages)
+    terms = glossary.cards(disability_sources, disability_pages, disabilities)
+    for domain in sector_ids():
+        if domain != "disability":
+            terms.extend(glossary.sector_cards(domain, sources, pages))
     baseline = BUILD / "repair-baseline" / "chunks.jsonl"
     previous = ROOT / "processed" / "chunks.jsonl"
     prior = read_jsonl(previous) if previous.exists() else []
     if baseline.exists():
         prior.extend(read_jsonl(baseline))
     restore_unchanged_ids(chunks, prior)
-    chunks.extend(explain(chunks, duplicates))
+    chunks.extend(explain(chunks, duplicate_by_domain))
     chunks.extend(small_definitions(terms, sources, pages, duplicates))
     for chunk in chunks:
         chunk.setdefault("domain", sources[chunk["source_id"]]["domain"])
@@ -262,13 +282,24 @@ def run(args):
     restore_unchanged_ids(chunks, prior)
     for term in terms:
         term.setdefault("domain", sources[term["source_id"]]["domain"])
-    schemes, documents, offices, conflicts, warnings = catalog.build_catalog(sources, pages, chunks, terms)
+    discovered = expansion.discovered_catalog(sources, seed_by_id, chunks)
+    schemes, documents, offices, conflicts, warnings = catalog.build_catalog(sources, pages, chunks, terms, discovered)
+    first_page = {p["source_id"]: p for p in reversed(pages)}
+    for sid, seed in seed_by_id.items():
+        if not seed.get("office_type"):
+            continue
+        source = sources[sid]
+        offices.append({"office_id": "office_" + slug(sid), "type": seed["office_type"], "name": source["title"],
+                        "state": source["state"], "district": source["district"], "address": None, "phone": None,
+                        "office_url": source["url"], **cite(source, first_page[sid])})
     scheme_ids = {row["scheme_id"] for row in schemes}
     for chunk in chunks:
         chunk["scheme_ids"] = [sid for sid in chunk["scheme_ids"] if sid in scheme_ids]
+    retrieval_names.add_labels(chunks, schemes)
     for item in [*documents, *offices]:
         item["domain"] = sources[item["source_id"]]["domain"]
-    eval_questions = questions(scheme_ids, sources) + questions(scheme_ids, sources, domain="agriculture")
+    apply_routing(sources, pages, schemes, chunks, offices)
+    eval_questions = [item for domain in sector_ids() for item in questions(scheme_ids, sources, domain)]
     links, seen = [], set()
     for page in pages:
         for link in page["links"]:
@@ -276,10 +307,12 @@ def run(args):
             if key not in seen:
                 seen.add(key)
                 links.append({
-                    **cite(sources[page["source_id"]], page), "page_id": page["page_id"],
+                    **cite(sources[page["source_id"]], page), "page_id": page["page_id"], "domain": page["domain"],
                     "target_url": link["url"], "label": link["text"], "kind": link["kind"],
                 })
     media_rows, _ = media.collect_media(sources, pages, fetcher)
+    for item in media_rows:
+        item["domain"] = sources[item["source_id"]]["domain"]
     jsonl("sources.jsonl", sources.values())
     jsonl("processed/chunks.jsonl", chunks)
     jsonl("processed/pages.jsonl", ({k: v for k, v in page.items() if k not in {"blocks", "links", "media", "display"}} for page in pages))
@@ -291,14 +324,21 @@ def run(args):
     jsonl("catalog/schemes.jsonl", schemes)
     jsonl("catalog/documents.jsonl", documents)
     jsonl("catalog/offices.jsonl", offices)
-    jsonl("eval/questions.jsonl", ({k: v for k, v in q.items() if k != "intent"} for q in eval_questions))
+    jsonl("eval/questions.jsonl", (
+        {k: v for k, v in q.items() if k != "intent" or q["domain"] not in LEGACY} for q in eval_questions
+    ))
     jsonl("reports/conflicts.jsonl", conflicts)
+    jsonl("reports/duplicates.jsonl", (
+        row for checker in duplicate_by_domain.values() for row in checker.removed
+    ))
+    expansion.write_exports(schemes, chunks, terms)
     report_repairs(sources, pages, chunks)
     agriculture.report(schemes, sources, pages, chunks, terms, eval_questions, missing, conflicts)
-    report_retrieval(chunks, terms, eval_questions)
+    retrieval = report_retrieval(chunks, terms, eval_questions, schemes)
+    expansion.report(sources, seed_by_id, chunks, schemes, terms, eval_questions, missing, retrieval)
     report.viewer(sources, pages, media_rows, schemes)
     report.write_reports(sources, pages, chunks, terms, schemes, offices, links, media_rows, missing, conflicts, warnings, aliases)
-    checks = validate.validate(sources, pages, chunks, terms, schemes, documents, offices, disabilities, eval_questions, conflicts, links, media_rows)
+    checks = validate.validate(sources, pages, chunks, terms, schemes, documents, offices, disabilities, eval_questions, conflicts, links, media_rows, retrieval)
     write("reports/validation.md", "")
     size = sum(p.stat().st_size for p in package_files(sources, media_rows))
     complete = validate.save(checks, size)
@@ -320,4 +360,8 @@ if __name__ == "__main__":
     parser.add_argument("--recover-missing", action="store_true", help="Retry missing public originals with OS trust fallback")
     parser.add_argument("--archive", action="store_true", help="Write a portable ZIP to knowledge/out")
     parser.add_argument("--allow-partial", action="store_true", help="Return success while reporting coverage gaps")
-    raise SystemExit(run(parser.parse_args()))
+    parser.add_argument("--sectors", type=lambda value: set(value.split(",")), help="Refresh selected sectors, then rebuild combined files from the cache")
+    args = parser.parse_args()
+    if args.sectors and args.sectors - set(sector_ids()):
+        parser.error("Unknown sectors: " + ", ".join(sorted(args.sectors - set(sector_ids()))))
+    raise SystemExit(run(args))

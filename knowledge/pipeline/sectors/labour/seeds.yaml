@@ -1,0 +1,933 @@
+[
+  {
+    "id": "src_eshram",
+    "domain": "labour",
+    "schemes": [
+      "eshram"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://eshram.gov.in/faqs",
+    "title": "e-Shram card",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "eshram.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_pm_sym",
+    "domain": "labour",
+    "schemes": [
+      "pm_sym"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.labour.gov.in/static/uploads/2025/07/cdc13db52c1398b561576094a81b7b7d.pdf",
+    "title": "Pradhan Mantri Shram Yogi Maandhan",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "www.labour.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_bocw",
+    "domain": "labour",
+    "schemes": [
+      "bocw"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://apps.labour.gov.in/bocw/",
+    "title": "Construction Workers Welfare Boards",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "apps.labour.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_bonded_labour_rehab",
+    "domain": "labour",
+    "schemes": [
+      "bonded_labour_rehab"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.labour.gov.in/ministry/our-division/details/child-bonded-and-women-labour-child-labour-kzN2QjMtQWa",
+    "title": "Bonded labour rehabilitation",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "www.labour.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_esic_abvky",
+    "domain": "labour",
+    "schemes": [
+      "esic_abvky"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.esic.gov.in/abvky",
+    "title": "Atal Beemit Vyakti Kalyan Yojana",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "www.esic.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_or_construction_welfare",
+    "domain": "labour",
+    "schemes": [
+      "or_construction_welfare"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://nirmanshramik.odisha.gov.in/website/welcome",
+    "title": "Odisha construction worker registration",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "state",
+    "state": "IN-OR",
+    "publisher": "nirmanshramik.odisha.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_or_worker_death_funeral",
+    "domain": "labour",
+    "schemes": [
+      "or_worker_death_funeral"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://labourdirectorate.odisha.gov.in/sites/default/files/2022-03/OB%26OCWWB-Death%20%26%20Funeral%20Benefits%20Schemes.pdf",
+    "title": "Odisha construction worker death and funeral assistance",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "state",
+    "state": "IN-OR",
+    "publisher": "labourdirectorate.odisha.gov.in",
+    "pdf": true
+  },
+  {
+    "domain": "labour",
+    "schemes": [
+      "eshram"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "www.pib.gov.in",
+    "id": "src_eshram_2026_oss",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2303053&lang=1&reg=48",
+    "title": "Ministry update on e-Shram one-stop services",
+    "pdf": false
+  },
+  {
+    "domain": "labour",
+    "schemes": [
+      "pm_sym"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "guideline",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "labour.gov.in",
+    "id": "src_pmsym_rules",
+    "url": "https://labour.gov.in/sites/default/files/pmsym.pdf",
+    "title": "Official Shram Yogi Maandhan scheme notes",
+    "pdf": true
+  },
+  {
+    "domain": "labour",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "publisher": "bhadrak.odisha.gov.in",
+    "id": "src_or_bhadrak_labour_office",
+    "url": "https://bhadrak.odisha.gov.in/en/departments/district-labour-office",
+    "state": "IN-OR",
+    "district": "Bhadrak",
+    "office_type": "district_labour_office",
+    "title": "Bhadrak District Labour Office",
+    "pdf": false
+  },
+  {
+    "domain": "labour",
+    "schemes": [],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "publisher": "koraput.odisha.gov.in",
+    "id": "src_or_koraput_labour_office",
+    "url": "https://koraput.odisha.gov.in/departments/sarama-o-karamacaarai-raajaya-baimaa",
+    "state": "IN-OR",
+    "district": "Koraput",
+    "office_type": "district_labour_office",
+    "title": "Koraput public labour and ESI office guide",
+    "pdf": false
+  },
+  {
+    "id": "src_wave1_official_15",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2289944&lang=1&reg=3",
+    "title": "Labour ministry reply on insured worker unemployment support",
+    "domain": "labour",
+    "schemes": [
+      "esic_abvky"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "www.pib.gov.in",
+    "pdf": false,
+    "doc_type": "portal_page"
+  },
+  {
+    "id": "src_up_migrant_support",
+    "domain": "labour",
+    "state": "IN-UP",
+    "jurisdiction": "state",
+    "schemes": [
+      "up_migrant_support"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "Migrant Workers",
+    "language": "en",
+    "url": "https://nri.up.gov.in/en/article/migrant-workers",
+    "title": "Uttar Pradesh migrant worker support",
+    "priority": "P1",
+    "publisher": "nri.up.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_mp_worker_tools",
+    "domain": "labour",
+    "state": "IN-MP",
+    "jurisdiction": "state",
+    "schemes": [
+      "mp_worker_tools"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "औजार",
+    "language": "hi",
+    "url": "https://www.cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=882",
+    "title": "Madhya Pradesh construction worker tools grant",
+    "priority": "P1",
+    "publisher": "www.cmhelpline.mp.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_mp_worker_death",
+    "domain": "labour",
+    "state": "IN-MP",
+    "jurisdiction": "state",
+    "schemes": [
+      "mp_worker_death"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "अनुग्रह सहायता",
+    "language": "hi",
+    "url": "https://www.cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=336",
+    "title": "Madhya Pradesh construction worker death and funeral assistance",
+    "priority": "P1",
+    "publisher": "www.cmhelpline.mp.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_mp_worker_cycle",
+    "domain": "labour",
+    "state": "IN-MP",
+    "jurisdiction": "state",
+    "schemes": [
+      "mp_worker_cycle"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "(?:सायकल|साइकिल)",
+    "language": "hi",
+    "url": "https://www.cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=775",
+    "title": "Madhya Pradesh construction worker cycle grant",
+    "priority": "P1",
+    "publisher": "www.cmhelpline.mp.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_mp_labour_exgratia",
+    "domain": "labour",
+    "state": "IN-MP",
+    "jurisdiction": "state",
+    "schemes": [
+      "mp_labour_exgratia"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "अनुग्रह सहायता",
+    "language": "hi",
+    "url": "https://www.cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=903",
+    "title": "Madhya Pradesh Labour Welfare Board ex gratia assistance",
+    "priority": "P1",
+    "publisher": "www.cmhelpline.mp.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_rj_vishwakarma_pension",
+    "domain": "labour",
+    "state": "IN-RJ",
+    "jurisdiction": "state",
+    "schemes": [
+      "rj_vishwakarma_pension"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "विश्वकर्मा",
+    "language": "hi",
+    "url": "https://vishwakarmapension.rajasthan.gov.in/Home/About",
+    "title": "Rajasthan Vishwakarma unorganised worker pension",
+    "priority": "P1",
+    "publisher": "vishwakarmapension.rajasthan.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_r2_eshram_faq",
+    "domain": "labour",
+    "schemes": [
+      "eshram"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://beta.eshram.gov.in/faqs",
+    "publisher": "Ministry of Labour and Employment",
+    "title": "e-Shram eligibility, registration and helpdesk FAQ",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2_pm_sym_enrolment",
+    "domain": "labour",
+    "schemes": [
+      "pm_sym"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2108082&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "PM-SYM official eligibility and enrolment documents",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2_or_rayagada_workers",
+    "domain": "labour",
+    "schemes": [
+      "or_construction_welfare",
+      "bocw"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://rayagada.odisha.gov.in/or/departments/sarama-o-karamacaarai-raajaya-baimaa",
+    "publisher": "Rayagada District Labour Office",
+    "title": "Odisha construction worker registration in Odia",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "alternate_of": "src_or_construction_welfare"
+  },
+  {
+    "id": "src_r2_odisha_worker_enrolment",
+    "domain": "labour",
+    "schemes": [
+      "or_construction_welfare"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://blogodishaone.odisha.gov.in/registration-of-construction-worker/",
+    "publisher": "Odisha One, Government of Odisha",
+    "title": "Eligibility and registration of Odisha construction workers",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true
+  },
+  {
+    "id": "src_r2_or_rayagada_workers_current",
+    "domain": "labour",
+    "schemes": [
+      "or_construction_welfare"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://rayagada.odisha.gov.in/departments/sarama-o-karamacaarai-raajaya-baimaa",
+    "publisher": "Rayagada District Labour Office",
+    "title": "Odisha construction worker registration in Odia",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "alternate_of": "src_r2_odisha_worker_enrolment"
+  },
+  {
+    "id": "src_r2_bocw_eligibility",
+    "domain": "labour",
+    "schemes": [
+      "bocw"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1947415&lang=2&reg=48",
+    "publisher": "Ministry of Labour and Employment",
+    "title": "Construction worker welfare board registration criteria",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2c_labour_code_hi_explainer",
+    "domain": "labour",
+    "schemes": [
+      "bocw",
+      "eshram"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251121701601.pdf",
+    "publisher": "Ministry of Labour and Employment",
+    "title": "Social Security Code access and safeguards in Hindi",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "page_allowlist": [
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  {
+    "id": "src_r2c_pmsym_faq",
+    "domain": "labour",
+    "schemes": [
+      "pm_sym"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/jan/doc20221185201.pdf",
+    "publisher": "Ministry of Labour and Employment",
+    "title": "Pradhan Mantri Shram Yogi Maandhan public FAQ",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "page_allowlist": [
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "id": "src_r2c_eshram_or_launch",
+    "domain": "labour",
+    "schemes": [
+      "eshram"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1749383&lang=2&reg=48",
+    "publisher": "Ministry of Labour and Employment",
+    "title": "e-Shram registration and intended workers in Odia",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_labour_rollout_hi",
+    "domain": "labour",
+    "schemes": [
+      "bocw",
+      "eshram"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2195766&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Worker coverage and labour-code implementation in Hindi",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_maandhan_manual_or",
+    "domain": "labour",
+    "schemes": [
+      "pm_sym"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://newindiasamachar.pib.gov.in/WriteReadData/Magazine/2023/Mar/M2023030118.pdf",
+    "publisher": "New India Samachar, Ministry of Information and Broadcasting",
+    "title": "PM Shram Yogi Maandhan, Odia enrolment and process pages",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "page_allowlist": [
+      28,
+      29
+    ]
+  },
+  {
+    "id": "src_r2c_eshram_nic_hi",
+    "domain": "labour",
+    "schemes": [
+      "eshram"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.nic.gov.in/project/e-shram/",
+    "publisher": "National Informatics Centre",
+    "title": "Hindi e-Shram portal objectives and registration support",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2c_pmsym_backgr_hi",
+    "domain": "labour",
+    "schemes": [
+      "pm_sym"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=153852&lang=2&reg=48",
+    "publisher": "Ministry of Labour and Employment",
+    "title": "Hindi overview of Shram Yogi Maandhan contributions and eligibility",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_bocw_vvgnli_hi",
+    "domain": "labour",
+    "schemes": [
+      "bocw"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://vvgnli.gov.in/hi/code-social-security-2020",
+    "publisher": "V. V. Giri National Labour Institute",
+    "title": "Building worker registration and Hindi Social Security Code overview",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2c_maandhan_labour_portal",
+    "domain": "labour",
+    "schemes": [
+      "pm_sym"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://labour.gov.in/pm-sym",
+    "publisher": "Ministry of Labour and Employment",
+    "title": "Ministry service page for PM Shram Yogi Maandhan",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2c_esic_abvky_update_en",
+    "domain": "labour",
+    "schemes": [
+      "esic_abvky"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2289944&lang=1&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "ESIC unemployment relief coverage and claim settlement, official reply",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_esic_abvky_service_guide",
+    "domain": "labour",
+    "schemes": [
+      "esic_abvky"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://esic.gov.in/attachments/circularfile/ESIC_1771842739.pdf",
+    "publisher": "Employees' State Insurance Corporation",
+    "title": "Official ESIC service guide and ABVKY eligibility and claim procedures",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "page_allowlist": [
+      15,
+      16,
+      17
+    ]
+  },
+  {
+    "id": "src_r2c_pm_sym_official_portal",
+    "domain": "labour",
+    "schemes": [
+      "pm_sym"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.labour.gov.in/offerings/schemes-and-services/details/pm-sym-QTOzATMtQWa",
+    "publisher": "Ministry of Labour and Employment",
+    "title": "Ministry PM Shram Yogi Maandhan scheme home page",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2c_pm_sym_current_procedure",
+    "domain": "labour",
+    "schemes": [
+      "pm_sym"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.labour.gov.in/static/uploads/2025/07/cdc13db52c1398b561576094a81b7b7d.pdf",
+    "publisher": "Ministry of Labour and Employment",
+    "title": "Official PM-SYM eligibility and enrolment guidance",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "page_allowlist": [
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "id": "src_r2c_abvky_forms_apply_public",
+    "domain": "labour",
+    "schemes": [
+      "esic_abvky"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1671209&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Hindi ESIC guidance on virtual claim and identity/bank paperwork",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_e_shram_integration_hi",
+    "domain": "labour",
+    "schemes": [
+      "pm_sym",
+      "eshram"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=159705&lang=1&reg=6",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official labour-benefit continuity and e-Shram-related services",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2d_eshram_id_or",
+    "domain": "labour",
+    "schemes": [
+      "eshram"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2098683&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Odia official release on worker registration and cards",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "sections": {
+      "2": [
+        [
+          "ବଜେଟରେ ଘୋଷଣା କରାଯାଇଛି ଯେ ସରକାର ପ୍ରଧାନମନ୍ତ୍ରୀ ଜନ ଆରୋଗ୍ୟ ଯୋଜନା ଅଧୀନରେ ଅସଂଗଠି",
+          "ଅର୍ଥବ୍ୟବସ୍ଥାରେ ପୁଞ୍ଜିନିବେଶ ଅଧୀନରେ, ଭିତ୍ତିଭୂମି ସମ୍ବନ୍ଧୀୟ ମନ୍ତ୍ରଣାଳୟଗୁଡ଼ିକ ପ"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "src_r2d_maandhan_official_scheme_hi",
+    "domain": "labour",
+    "schemes": [
+      "pm_sym"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2108189&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Hindi extract on Shram Yogi Maandhan eligibility and benefits",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "alternate_of": "src_r2d_maandhan_official_scheme_or",
+    "article_layout": true
+  },
+  {
+    "id": "src_r2d_od_labor_public_helpline",
+    "domain": "labour",
+    "schemes": [
+      "or_construction_welfare",
+      "or_worker_death_funeral"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://labourdirectorate.odisha.gov.in/or/node/295",
+    "publisher": "Labour Directorate, Odisha",
+    "title": "Odisha Shramik Sahayata helpline and grievance categories",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "page_allowlist": [
+      2
+    ],
+    "index_only": true
+  },
+  {
+    "id": "src_r2d_odisha_bocw_gazette",
+    "domain": "labour",
+    "schemes": [
+      "or_construction_welfare",
+      "or_worker_death_funeral"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://labourdirectorate.odisha.gov.in/sites/default/files/2022-04/W.pdf",
+    "publisher": "Labour Directorate, Odisha",
+    "title": "Odisha construction worker welfare board rules and eligible benefits",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "page_allowlist": [
+      1,
+      2,
+      4,
+      5,
+      9
+    ],
+    "issue_date": "2019-05-30",
+    "index_only": true
+  },
+  {
+    "id": "src_r2d_abvky_odisha_brochure",
+    "domain": "labour",
+    "schemes": [
+      "esic_abvky"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://roodisha.esic.gov.in/attachments/publicationfile/d6e14f86c51e3210aaa3b3eb4cd086e5.pdf",
+    "publisher": "Employees State Insurance Corporation, Government of India",
+    "title": "Official ESIC ABVKY claim and applicant requirements",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_only": true
+  }
+]

@@ -13,6 +13,12 @@ from google.api_core.exceptions import NotFound
 from . import config
 from .gcp import bq, gcs, project_number, query, rest, wait_operation
 
+try:  # state names for the search documents' header (the pipeline is importable when run from knowledge/)
+    from pipeline.sector import STATES as _STATES
+    STATE_NAMES = {"IN-" + k: v for k, v in _STATES.items()}
+except ImportError:
+    STATE_NAMES = {}
+
 P = config.PROJECT
 VERTEX = f"https://{config.REGION}-aiplatform.googleapis.com/v1"
 PARENT = f"projects/{P}/locations/{config.REGION}"
@@ -27,7 +33,7 @@ def rag_documents() -> dict[str, dict[str, str]]:
       WITH sch AS (SELECT domain, source_id, STRING_AGG(DISTINCT s, ', ' ORDER BY s) schemes
                    FROM {G}, UNNEST(scheme_ids) s GROUP BY domain, source_id),
       doc AS (SELECT domain, source_id, ANY_VALUE(title) title, ANY_VALUE(publisher) publisher,
-                     ANY_VALUE(REGEXP_REPLACE(source_url, r'#.*$', '')) url,
+                     ANY_VALUE(REGEXP_REPLACE(source_url, r'#.*$', '')) url, ANY_VALUE(state) state,
                      STRING_AGG(TRIM(text), @sep ORDER BY page_id, passage_id) body
               FROM {G} GROUP BY domain, source_id)
       SELECT doc.*, sch.schemes FROM doc LEFT JOIN sch USING (domain, source_id)""", {"sep": "\n\n"})
@@ -36,6 +42,10 @@ def rag_documents() -> dict[str, dict[str, str]]:
         header = [f"Title: {r['title'] or r['source_id']}", f"Official source: {r['url']}"]
         if r["publisher"]:
             header.append(f"Publisher: {r['publisher']}")
+        if r.get("state") and r["state"] != "IN":
+            header.append(f"State: {STATE_NAMES.get(r['state'], r['state'])} ({r['state']})")
+        else:
+            header.append("Applies: all of India (central)")
         if r["schemes"]:
             header.append(f"Schemes: {r['schemes']}")
         docs[r["domain"]][r["source_id"]] = "\n".join(header) + "\n\n" + r["body"] + "\n"

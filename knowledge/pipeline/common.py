@@ -2,7 +2,9 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import re
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -14,6 +16,9 @@ INPUT = ROOT / "pipeline"
 RAW = ROOT / "raw"
 BUILD = ROOT / ".build"
 MB = 1_000_000
+FINANCE_HOSTS = {"rbi.org.in", "www.rbi.org.in", "nabard.org", "www.nabard.org", "licindia.in", "www.licindia.in",
+                 "sbi.co.in", "www.sbi.co.in", "bank.sbi", "www.bankofbaroda.in", "pnbindia.in", "www.pnbindia.in",
+                 "pfrda.org.in", "www.pfrda.org.in"}
 
 CATEGORIES = set("certificate devices pension education employment travel health housing financial_aid legal_rights grievance accessibility general".split())
 STAGES = set("eligibility documents apply track_status receive_benefit renew grievance appeal".split())
@@ -33,9 +38,10 @@ def official(url: str) -> bool:
         host = parts.hostname or ""
         return (
             parts.scheme in {"https", "http"}
+            and host != "myscheme.gov.in" and not host.endswith(".myscheme.gov.in")
             and not parts.username and not parts.password
             and parts.port in {None, 80, 443}
-            and (host.endswith((".gov.in", ".nic.in", ".alimco.in")) or host == "alimco.in")
+            and (host.endswith((".gov.in", ".nic.in", ".alimco.in")) or host == "alimco.in" or host in FINANCE_HOSTS)
         )
     except ValueError:
         return False
@@ -68,12 +74,28 @@ def read_json(path, default=None):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def replace_output(temp, destination):
+    if os.name == "nt":
+        for delay in (0.05, 0.1, 0.2, 0.4, 0.8, 1.6):
+            try:
+                temp.replace(destination)
+                return
+            except PermissionError as exc:
+                if exc.winerror not in {5, 32}:
+                    raise
+                # File viewers and Windows scanning can briefly hold the destination.
+                time.sleep(delay)
+    temp.replace(destination)
+
+
 def write(path, content):
     path = ROOT / path
+    if path.is_file() and path.read_text(encoding="utf-8") == content:
+        return
     path.parent.mkdir(parents=True, exist_ok=True)
     temp = path.with_name(path.name + ".tmp")
     temp.write_text(content, encoding="utf-8", newline="\n")
-    temp.replace(path)
+    replace_output(temp, path)
 
 
 def json_file(path, data):
@@ -81,7 +103,13 @@ def json_file(path, data):
 
 
 def jsonl(path, rows):
-    write(path, "".join(json.dumps(row, ensure_ascii=False, separators=(",", ":")) + "\n" for row in rows))
+    destination = ROOT / path
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    temp = destination.with_name(destination.name + ".tmp")
+    with temp.open("w", encoding="utf-8", newline="\n") as stream:
+        for row in rows:
+            stream.write(json.dumps(row, ensure_ascii=False, separators=(",", ":")) + "\n")
+    replace_output(temp, destination)
 
 
 def read_jsonl(path):

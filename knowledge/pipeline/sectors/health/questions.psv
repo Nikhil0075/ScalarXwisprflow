@@ -1,0 +1,41 @@
+# language | intent | target scheme | expected source ids | independently written question
+en|eligibility|pmjay_vay_vandana|src_wave1_official_04,src_wave1_official_06,src_r2_or_gjay_launch|Grandad turns 70 next week and we’re above the poverty line. Should he still check Ayushman Vay Vandana?
+en|eligibility|jssk|src_wave1_official_07,src_r2_hi_health_services,src_r2_hi_maternal_care|If I deliver at a government facility, does Janani Shishu Suraksha cover the tests and medicines?
+en|eligibility|rbsk|src_wave1_official_05,src_r2_hi_nhm_care|My child is still in Anganwadi. Can the RBSK team screen children that young?
+en|eligibility|nikshay_poshan|src_tb_poshan_guideline|I’m being treated for TB at a private clinic. Is Ni-kshay nutrition support limited to public hospitals?
+en|papers_or_office|pmjay|src_pmjay,src_r2_hi_health_services,src_r2_or_gjay_launch|What should I take to the hospital’s Ayushman help desk to get my PM-JAY eligibility checked?
+en|papers_or_office|pmsma|src_wave1_official_07,src_r2_hi_health_services,src_r2_hi_maternal_care|Which kind of health centre runs the free Surakshit Matritva check-up?
+en|papers_or_office|jsy|src_wave1_official_07,src_r2_hi_health_services,src_r2_hi_maternal_care|Who should I speak to about JSY when I’m planning where to deliver?
+en|status_or_complaint|pmjay|src_pmjay,src_r2_hi_health_services,src_r2_or_gjay_launch|The hospital says the Ayushman cashless request didn’t go through. Who handles a PM-JAY complaint?
+en|state_specific|or_gjay|src_or_gjay_pib,src_r2_or_gjay_launch,src_or_gjay_info|For Gopabandhu Jan Arogya in Odisha, does the co-branded card work in a hospital outside the state?
+en|out_of_scope|||Can you diagnose a rash from a photo?
+hi|eligibility|pmjay|src_pmjay,src_r2_hi_health_services,src_r2_or_gjay_launch|आयुष्मान भारत में मेरा नाम परिवार की पात्रता सूची से जुड़ेगा या नया आवेदन देना पड़ता है?
+hi|eligibility|jsy|src_wave1_official_07,src_r2_hi_health_services,src_r2_hi_maternal_care|जननी सुरक्षा योजना में सरकारी अस्पताल में प्रसव कराने वाली सभी महिलाओं को मदद मिलती है क्या?
+hi|eligibility|pmsma|src_wave1_official_07,src_r2_hi_health_services,src_r2_hi_maternal_care|मेरा पाँचवाँ महीना चल रहा है। सुरक्षित मातृत्व अभियान की मुफ्त जाँच में जा सकती हूँ?
+hi|eligibility|nikshay_poshan|src_tb_poshan_guideline|टीबी की दवा शुरू हुई है, निक्षय पोषण का लाभ किसे मिलता है?
+hi|papers_or_office|pmjay_vay_vandana|src_wave1_official_04,src_wave1_official_06,src_r2_or_gjay_launch|दादी की उम्र आधार में दर्ज है। वय वंदना कार्ड बनवाने के लिए और कौन सा कागज़ ले जाएँ?
+hi|papers_or_office|rbsk|src_wave1_official_05,src_r2_hi_nhm_care|बच्चे की आरबीएसके जाँच के लिए स्कूल में पूछें या स्वास्थ्य केंद्र में?
+hi|papers_or_office|jssk|src_wave1_official_07,src_r2_hi_health_services,src_r2_hi_maternal_care|नवजात के लिए जननी शिशु सुरक्षा वाली सेवाएँ कहाँ मिलेंगी?
+hi|status_or_complaint|nikshay_poshan|src_tb_poshan_guideline|निक्षय में नाम है लेकिन पोषण की रकम नहीं आई। अपनी एंट्री किससे जँचवाऊँ?
+hi|state_specific|ct_slum_health|src_ct_slum_health,src_r2_hi_cg_slum_health|रायपुर की बस्ती में मुख्यमंत्री स्लम स्वास्थ्य योजना की मोबाइल यूनिट किन लोगों के लिए है?
+hi|out_of_scope|||मेरे दोस्त की ब्लड रिपोर्ट देखकर बीमारी पक्की बता सकते हो?
+hinglish|eligibility|pmjay_vay_vandana|src_wave1_official_04,src_wave1_official_06,src_r2_or_gjay_launch|nana 72 ke hain par koi BPL card nahi, vay vandana me age se hi entry ho sakti hai?
+hinglish|eligibility|jssk|src_wave1_official_07,src_r2_hi_health_services,src_r2_hi_maternal_care|sarkari hospital me delivery hai, JSSK me dawa aur ghar se ambulance bhi cover hai?
+hinglish|eligibility|pmsma|src_wave1_official_07,src_r2_hi_health_services,src_r2_hi_maternal_care|mera second trimester hai, PMSMA wale camp me high risk na ho tab bhi ja sakti hoon?
+hinglish|eligibility|rbsk|src_wave1_official_05,src_r2_hi_nhm_care|bachcha abhi school nahi jata, anganwadi me RBSK checkup milta hai kya?
+hinglish|papers_or_office|jsy|src_wave1_official_07,src_r2_hi_health_services,src_r2_hi_maternal_care|janani suraksha ki arji ke liye ASHA ke paas kaunsa proof le jana hota hai?
+hinglish|papers_or_office|pmjay|src_pmjay,src_r2_hi_health_services,src_r2_or_gjay_launch|ayushmaan card verify karane ke liye hospital wala counter hai ya CSC jaun?
+hinglish|status_or_complaint|pmjay|src_pmjay,src_r2_hi_health_services,src_r2_or_gjay_launch|PMJAY ka hospital treatment se pehle cash mang raha hai, complaint number kidhar milega?
+hinglish|status_or_complaint|nikshay_poshan|src_tb_poshan_guideline|TB ki dawa chal rahi par nikshay poshan ka first payment pending hai, kahan status pata chalega?
+hinglish|state_specific|or_niramaya_medicines|src_or_niramaya_medicines|Odisha me Niramaya counter pe doctor ki likhi medicine free milti hai kya?
+hinglish|out_of_scope|||meri prescription apne hisaab se badal doge?
+or|eligibility|or_gjay|src_or_gjay_pib,src_r2_or_gjay_launch,src_or_gjay_info|ଗୋପବନ୍ଧୁ କାର୍ଡ ଥିଲେ ଓଡ଼ିଶା ବାହାରେ ତାଲିକାଭୁକ୍ତ ଡାକ୍ତରଖାନାରେ ଚିକିତ୍ସା ହେବ କି?
+or|eligibility|pmjay_vay_vandana|src_wave1_official_04,src_wave1_official_06,src_r2_or_gjay_launch|ଜେଜେଙ୍କୁ ସତୁରି ବର୍ଷ ହେଲା। ବୟୋ ବନ୍ଦନା ପାଇଁ ପରିବାର ଆୟ ଦେଖନ୍ତି କି?
+or|eligibility|jssk|src_wave1_official_07,src_r2_hi_health_services,src_r2_hi_maternal_care|ସରକାରୀ ଡାକ୍ତରଖାନାରେ ପ୍ରସବ ହେବ। ଜନନୀ ଶିଶୁ ସୁରକ୍ଷାରେ ଔଷଧ ମାଗଣା କି?
+or|eligibility|rbsk|src_wave1_official_05,src_r2_hi_nhm_care|ମୋ ପିଲା ଅଙ୍ଗନବାଡ଼ି ଯାଉଛି। ଆରବିଏସକେ ସ୍ୱାସ୍ଥ୍ୟ ପରୀକ୍ଷା ତା ପାଇଁ ମଧ୍ୟ ଅଛି କି?
+or|papers_or_office|pmjay|src_pmjay,src_r2_hi_health_services,src_r2_or_gjay_launch|ଆୟୁଷ୍ମାନ କାର୍ଡ ପାଇଁ ହସ୍ପିଟାଲ୍ ସହାୟତା କାଉଣ୍ଟରକୁ କେଉଁ କାଗଜ ନେବି?
+or|papers_or_office|pmsma|src_wave1_official_07,src_r2_hi_health_services,src_r2_hi_maternal_care|ଗର୍ଭ ଯାଞ୍ଚ ପାଇଁ ସୁରକ୍ଷିତ ମାତୃତ୍ୱ ଶିବିର କେଉଁ ସରକାରୀ କେନ୍ଦ୍ରରେ ହୁଏ?
+or|status_or_complaint|pmjay|src_pmjay,src_r2_hi_health_services,src_r2_or_gjay_launch|ଆୟୁଷ୍ମାନ ଥାଇ ମଧ୍ୟ ଡାକ୍ତରଖାନା ଟଙ୍କା ମାଗୁଛି। ଅଭିଯୋଗ କାହାକୁ ଦେବି?
+or|status_or_complaint|nikshay_poshan|src_tb_poshan_guideline|ଟିବି ଔଷଧ ଚାଲିଛି, ନିକ୍ଷୟ ପୋଷଣ ଟଙ୍କା ଆସିନି। ସ୍ଥିତି କେଉଁଠି ପଚାରିବି?
+or|state_specific|or_gjay|src_or_gjay_pib,src_r2_or_gjay_launch,src_or_gjay_info|ଓଡ଼ିଶାରେ ଗୋପବନ୍ଧୁ ଆଉ ଆୟୁଷ୍ମାନ ଦୁଇଟା ଅଲଗା କାର୍ଡ ନେବାକୁ ପଡ଼ିବ କି?
+or|out_of_scope|||ମୋ ହାତର ଦାଗ ଦେଖି ଔଷଧ ବାଛି ଦେବେ କି?

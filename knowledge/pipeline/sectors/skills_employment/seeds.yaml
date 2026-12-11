@@ -1,0 +1,812 @@
+[
+  {
+    "id": "src_vb_g_ram_g",
+    "domain": "skills_employment",
+    "schemes": [
+      "vb_g_ram_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/FaqDetails.aspx?ModuleId=4&NoteId=158511&lang=1&reg=48",
+    "title": "VB-G RAM G rural employment guarantee",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "www.pib.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_mgnrega",
+    "domain": "skills_employment",
+    "schemes": [
+      "mgnrega"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259703&lang=1&reg=1",
+    "title": "MGNREGA job card and transition",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "www.pib.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_pmkvy",
+    "domain": "skills_employment",
+    "schemes": [
+      "pmkvy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.msde.gov.in/static/uploads/2025/09/20d9aac4ce972a765e83f28682536ee0.pdf",
+    "title": "Pradhan Mantri Kaushal Vikas Yojana 4.0",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "www.msde.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_ddu_gky",
+    "domain": "skills_employment",
+    "schemes": [
+      "ddu_gky"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2314665&lang=1&reg=48",
+    "title": "Deen Dayal Upadhyaya Grameen Kaushalya Yojana",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "www.pib.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_ncs",
+    "domain": "skills_employment",
+    "schemes": [
+      "ncs"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://ncs.gov.in/",
+    "title": "National Career Service",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "ncs.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_naps",
+    "domain": "skills_employment",
+    "schemes": [
+      "naps"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.msde.gov.in/offerings/schemes-and-services/apprenticeship",
+    "title": "National Apprenticeship Promotion Scheme",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "www.msde.gov.in",
+    "pdf": false
+  },
+  {
+    "domain": "skills_employment",
+    "schemes": [
+      "vb_g_ram_g",
+      "mgnrega"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "guideline",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "static.pib.gov.in",
+    "id": "src_rural_employment_transition",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/may/doc2026511867701.pdf",
+    "title": "Official guidance on the rural employment transition",
+    "pdf": true
+  },
+  {
+    "domain": "skills_employment",
+    "schemes": [
+      "vb_g_ram_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "www.pib.gov.in",
+    "id": "src_vb_rural_implementation",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290638&lang=1&reg=3",
+    "title": "Rural employment implementation update",
+    "pdf": false
+  },
+  {
+    "domain": "skills_employment",
+    "schemes": [
+      "ddu_gky"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "guideline",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "static.pib.gov.in",
+    "id": "src_ddugky_guide",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10385_20261104_16125701.pdf",
+    "title": "Rural livelihood skills training official overview",
+    "pdf": true,
+    "page_allowlist": [
+      148,
+      149,
+      150,
+      151,
+      152,
+      153
+    ]
+  },
+  {
+    "id": "src_br_cm_pratigya",
+    "domain": "skills_employment",
+    "state": "IN-BR",
+    "jurisdiction": "state",
+    "schemes": [
+      "br_cm_pratigya"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "(?:Pratigya|प्रतिज्ञा)",
+    "language": "en",
+    "url": "https://cmpratigya.bihar.gov.in/",
+    "title": "Bihar Chief Minister Pratigya internship programme",
+    "priority": "P1",
+    "publisher": "cmpratigya.bihar.gov.in",
+    "doc_type": "portal_page",
+    "pdf": false
+  },
+  {
+    "id": "src_naps_pib_update",
+    "domain": "skills_employment",
+    "state": "IN",
+    "jurisdiction": "central",
+    "schemes": [
+      "naps"
+    ],
+    "categories": [
+      "general"
+    ],
+    "content_pattern": "NAPS",
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2289894&lang=1&reg=48",
+    "title": "National Apprenticeship Promotion Scheme features",
+    "priority": "P1",
+    "publisher": "Press Information Bureau",
+    "doc_type": "press_release",
+    "pdf": false
+  },
+  {
+    "id": "src_r2c_pmkvy_hi",
+    "domain": "skills_employment",
+    "schemes": [
+      "pmkvy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298458&lang=2&reg=48",
+    "publisher": "Ministry of Skill Development and Entrepreneurship",
+    "title": "PMKVY 4.0 scope, training and on-the-job education in Hindi",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_pmkvy_hi_annreport",
+    "domain": "skills_employment",
+    "schemes": [
+      "pmkvy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.msde.gov.in/static/uploads/2024/02/9af9ad7e1c49a4e785a392a595d10273.pdf",
+    "publisher": "Ministry of Skill Development and Entrepreneurship",
+    "title": "Annual report sections on PMKVY 4.0 training in Hindi",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "page_allowlist": [
+      174,
+      175
+    ]
+  },
+  {
+    "id": "src_r2c_vb_ram_or",
+    "domain": "skills_employment",
+    "schemes": [
+      "vb_g_ram_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2253971&lang=2&reg=48",
+    "publisher": "Ministry of Rural Development",
+    "title": "Rural employment guarantee transition and benefits in Odia",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "sections": {
+      "1": [
+        [
+          "ନିଯୁକ୍ତି ସୁରକ୍ଷା ଏବଂ ମଜୁରୀ ସହାୟତା",
+          "ଯୋଗାଣ ଶୃଙ୍ଖଳ ଚ୍ୟାଲେଞ୍ଜ ପାଇଁ ପ୍ରସ୍ତୁତ ଗୃହ କାର୍ଯ୍ୟକ୍ରମ"
+        ]
+      ]
+    },
+    "match_language": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_skill_hub_or",
+    "domain": "skills_employment",
+    "schemes": [
+      "pmkvy",
+      "naps"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=155660&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Skill India training and registration pathways, official Odia backgrounder",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_ddgky_access_hi",
+    "domain": "skills_employment",
+    "schemes": [
+      "ddu_gky"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2312347&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "DDU-GKY 2.0 portal and training support in Hindi",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_ddgky_targets_hi",
+    "domain": "skills_employment",
+    "schemes": [
+      "ddu_gky"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2210381&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "DDU-GKY 2.0 training and participant eligibility, Hindi",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "sections": {
+      "2": [
+        [
+          "4. दीन दयाल उपाध्याय ग्रामीण कौशल्य योजना (डीडीयू-जीकेवाई)",
+          "5.ग्रामीण स्वरोजगार प्रशिक्षण संस्थान (RSETI)"
+        ]
+      ]
+    },
+    "match_language": true
+  },
+  {
+    "id": "src_r2c_ddgky_public_hi",
+    "domain": "skills_employment",
+    "schemes": [
+      "ddu_gky"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://ukrd.uk.gov.in/hi/scheme/दीन-दयाल-उपाध्याय-ग्रामीण-कौशल-योजना/",
+    "publisher": "Uttarakhand Rural Development Department",
+    "title": "DDU-GKY official Hindi applicant guide",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-UK",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true
+  },
+  {
+    "id": "src_r2c_ddgky_procedure_note_hi",
+    "domain": "skills_employment",
+    "schemes": [
+      "ddu_gky"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=157350&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Hindi guide to placement-linked skills training and eligibility",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_ncs_fraud_newsletter_hi",
+    "domain": "skills_employment",
+    "schemes": [
+      "ncs"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.ncs.gov.in/Documents/NCS%20%E0%A4%88%20-%20%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0%20%E0%A4%AE%E0%A4%88%202024.pdf",
+    "publisher": "Ministry of Labour and Employment",
+    "title": "National Career Service Hindi newsletter public fraud alert",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "page_allowlist": [
+      1
+    ]
+  },
+  {
+    "id": "src_r2c_up_ddu_guide_hi",
+    "domain": "skills_employment",
+    "schemes": [
+      "ddu_gky"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.upsdm.gov.in/Content/WebAssets/images/resource/DDU-GKY1.pdf",
+    "publisher": "Uttar Pradesh Skill Development Mission",
+    "title": "DDU-GKY official Hindi orientation and applicant guide",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN-UP",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "match_language": true,
+    "decode_kruti_dev_010": true
+  },
+  {
+    "id": "src_r2c_mp_ddu_elig_hi",
+    "domain": "skills_employment",
+    "schemes": [
+      "ddu_gky"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://cmhelpline.mp.gov.in/KnowYourEntitleDetail.aspx?Schemeid=830&pointvalue=2&status=byschemefor",
+    "publisher": "Government of Madhya Pradesh",
+    "title": "DDU-GKY eligibility and registration for residents in Madhya Pradesh",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-MP",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true
+  },
+  {
+    "id": "src_r2c_ncs_faq_hindi",
+    "domain": "skills_employment",
+    "schemes": [
+      "ncs"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.ncs.gov.in/employer/hi-in/_layouts/15/ncsp/faqs.aspx",
+    "publisher": "Directorate General of Employment, Ministry of Labour and Employment",
+    "title": "National Career Service Hindi FAQ on service charges, application and contacts",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2c_ncs_citizen_work_hi",
+    "domain": "skills_employment",
+    "schemes": [
+      "ncs"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2224031&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "National Career Service official Hindi guidance on careers, skills and jobs",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_ncs_public_jobs_hi",
+    "domain": "skills_employment",
+    "schemes": [
+      "ncs"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.ncs.gov.in/job-seeker/hi-in/pages/search.aspx",
+    "publisher": "Directorate General of Employment, Ministry of Labour and Employment",
+    "title": "Official Hindi National Career Service public job search and service charge information",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2c_ncs_faq_jobseeker_hi",
+    "domain": "skills_employment",
+    "schemes": [
+      "ncs"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.ncs.gov.in/local-service-provider/hi-in/_layouts/15/ncsp/faqs.aspx",
+    "publisher": "Directorate General of Employment, Ministry of Labour and Employment",
+    "title": "Jobseeker registration and job fairs, National Career Service Hindi FAQs",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2c_ram_access_rollout_hi",
+    "domain": "skills_employment",
+    "schemes": [
+      "vb_g_ram_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2279452&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Hindi release on VB-G RAM G launch and ground-level registration",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_ram_act_commencement_hi",
+    "domain": "skills_employment",
+    "schemes": [
+      "vb_g_ram_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259720&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Hindi release on VB-G RAM G dates and employment rights",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_ram_transition_hi",
+    "domain": "skills_employment",
+    "schemes": [
+      "vb_g_ram_g",
+      "mgnrega"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=4&NoteId=158512&lang=9&reg=1",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Hindi backgrounder, VB-G RAM G job card and MGNREGA transition",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_ram_legal_text_or",
+    "domain": "skills_employment",
+    "schemes": [
+      "vb_g_ram_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2204719&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Odia release explaining rural household employment guarantees",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_ram_appeals_or",
+    "domain": "skills_employment",
+    "schemes": [
+      "vb_g_ram_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2338187&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "G RAM G Ombudsperson and appeal routes, official Odia guidance",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_ram_access_rules_or",
+    "domain": "skills_employment",
+    "schemes": [
+      "vb_g_ram_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2275258&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Citizen access and rural employment rights in the new framework, Odia",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_ram_history_schemes_or",
+    "domain": "skills_employment",
+    "schemes": [
+      "vb_g_ram_g",
+      "mgnrega"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=156568&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Odia rural employment rights and transition backgrounder",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_ram_panchayat_rights_or",
+    "domain": "skills_employment",
+    "schemes": [
+      "vb_g_ram_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2280559&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Odia official programme information on village decisions and rural employment",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_ram_dec2026_fact_hi",
+    "domain": "skills_employment",
+    "schemes": [
+      "vb_g_ram_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/FactsheetDetails.aspx?ModuleId=16&NoteId=151137&id=151137&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Hindi fact sheet on rural employment rights and citizen-facing procedures",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_ram_delivery_rights_hi",
+    "domain": "skills_employment",
+    "schemes": [
+      "vb_g_ram_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2327846&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Hindi official description of VB-G RAM G accountability and public implementation",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2d_ram_hindi_rules_release",
+    "domain": "skills_employment",
+    "schemes": [
+      "vb_g_ram_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259720&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Hindi public VB-G RAM G releases and worker services",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2d_skill_credentials_or",
+    "domain": "skills_employment",
+    "schemes": [
+      "pmkvy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2339804&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Odia discussion of training and credentials",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "local_example": true
+  }
+]

@@ -84,7 +84,7 @@ The Odisha Gazette or department notice records the KALIA to CM-KISAN name chang
 - [DAHD KCC application resources](https://www.dahd.gov.in/en/division/kcc) · HTTP 404
 - [DAHD campaign guidelines for KCC](https://www.dahd.gov.in/sites/default/files/2023-08/AHDF-KCCGuidelines.pdf) · HTTP 404
 - [Department of Fisheries Hindi handbook](https://www.dof.gov.in/static/uploads/2026/05/92a7bc2fb6b6e0802bc7463b92ea48a6.pdf) · file exceeds 36 MB intake limit
-- [MyScheme farmer pension eligibility and process](https://www.myscheme.gov.in/schemes/pmkmy) · no accessible public body or links
+- [MyScheme farmer pension eligibility and process](https://www.myscheme.gov.in/schemes/pmkmy) · source host or URL is outside the approved intake policy
 - [Uttarakhand government copy of PMFBY operational guidelines](https://agriculture.uk.gov.in/files/PMFBY_Revised_Operational_Guidelines.pdf) · HTTP 404
 - [Department of Financial Services agricultural credit](https://www.financialservices.gov.in/agriculture-credit) · network error (SSLError)
 - [Department of Fisheries Kisan Credit Card](https://www.dof.gov.in/offerings/schemes-and-services/details/kisan-credit-card-2-ITMyUTMtQWa) · no accessible public body or links

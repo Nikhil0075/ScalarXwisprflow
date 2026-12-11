@@ -71,3 +71,19 @@ export async function askAgent(session: Session, text: string, history: HistoryI
     return null;
   }
 }
+
+/** Built-in official-passage search with no AI model (scholarship and child-scheme screens, or no agent). */
+export async function searchLocal(q: string, opts: { lang: string; domain?: string; region?: string; scheme?: string }): Promise<{ text: string; url: string }[]> {
+  try {
+    const r = await fetch("/api/search", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ q, ...opts }),
+      signal: AbortSignal.timeout(6_000),
+    });
+    if (!r.ok) return [];
+    return ((await r.json()) as { hits?: { text: string; url: string }[] }).hits ?? [];
+  } catch {
+    return [];
+  }
+}

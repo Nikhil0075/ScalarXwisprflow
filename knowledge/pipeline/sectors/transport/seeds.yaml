@@ -1,0 +1,159 @@
+[
+  {
+    "id": "src_rail_concession_pwd",
+    "domain": "transport",
+    "schemes": [
+      "rail_concession_pwd"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://scr.indianrailways.gov.in/ministry/our-division/preview/1655",
+    "title": "Railway Divyangjan concession card",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "scr.indianrailways.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_rail_concession_forms",
+    "domain": "transport",
+    "schemes": [
+      "rail_concession_forms"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://indianrail.gov.in/enquiry/StaticPages/StaticEnquiry.jsp?StaticPage=concession_Forms.html&locale=en",
+    "title": "Indian Railways concession forms",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "indianrail.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_od_bus_concession",
+    "domain": "transport",
+    "schemes": [
+      "od_bus_concession"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://odishatransport.gov.in/Application/uploadDocuments/Notification/Rules_1794567848.pdf",
+    "title": "Odisha bus fare concessions",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "state",
+    "state": "IN-OR",
+    "publisher": "odishatransport.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_dl_dtc_pass",
+    "domain": "transport",
+    "schemes": [
+      "dl_dtc_pass"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://dtc.delhi.gov.in/dtc/get-dtc-pass",
+    "title": "Delhi DTC bus pass",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "state",
+    "state": "IN-DL",
+    "publisher": "dtc.delhi.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_tn_student_bus_pass",
+    "domain": "transport",
+    "schemes": [
+      "tn_student_bus_pass"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://mtcbus.tn.gov.in/Home/students/14",
+    "title": "Chennai student bus pass",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "state",
+    "state": "IN-TN",
+    "publisher": "mtcbus.tn.gov.in",
+    "pdf": false
+  },
+  {
+    "domain": "transport",
+    "schemes": [
+      "rail_concession_pwd"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "er.indianrailways.gov.in",
+    "id": "src_railway_train_booking",
+    "url": "https://er.indianrailways.gov.in/offerings/schemes-and-services/preview/360",
+    "title": "Indian Railways how to book concession tickets",
+    "pdf": false
+  },
+  {
+    "domain": "transport",
+    "schemes": [
+      "rail_concession_pwd"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "guideline",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "rb.indianrailways.gov.in",
+    "id": "src_rail_pwd_2025_report",
+    "url": "https://rb.indianrailways.gov.in/uploads/directorate/stat_econ/2025/Indian%20Railways%20Annual%20Report%20%20Accounts%202023-24%20-English.pdf",
+    "title": "Indian Railways annual facilities report excerpt",
+    "pdf": true,
+    "page_allowlist": [
+      89,
+      90,
+      91,
+      92
+    ]
+  },
+  {
+    "domain": "transport",
+    "schemes": [
+      "rail_concession_forms"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "sr.indianrailways.gov.in",
+    "id": "src_southern_rail_forms",
+    "url": "https://sr.indianrailways.gov.in/offerings/schemes-and-services/preview/762",
+    "title": "Southern Railway public concession forms",
+    "pdf": false,
+    "discover": "concession form|student",
+    "limit": 6
+  }
+]

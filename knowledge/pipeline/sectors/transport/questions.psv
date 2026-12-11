@@ -1,0 +1,41 @@
+# language | intent | target scheme | expected source ids | independently written question
+en|eligibility|rail_concession_pwd|src_rail_concession_pwd,src_rail_pwd_2025_report,src_railway_train_booking|I have a UDID. Does Indian Railways accept it for a Divyangjan concession card?
+en|eligibility|tn_student_bus_pass|src_tn_student_bus_pass|My daughter is at a government-aided school in Chennai. Which pupils are covered by the MTC pass?
+en|eligibility|od_bus_concession|src_od_bus_concession|Which passenger groups get a concession under Odisha’s bus fare rules?
+en|eligibility|rail_concession_forms|src_southern_rail_forms|Is the railway concession certificate different for different disability categories?
+en|papers_or_office|rail_concession_pwd|src_rail_concession_pwd,src_rail_pwd_2025_report,src_railway_train_booking|Can I upload documents for the railway photo ID from home?
+en|papers_or_office|rail_concession_forms|src_southern_rail_forms|Where can I download the current railway concession certificate form?
+en|papers_or_office|tn_student_bus_pass|src_tn_student_bus_pass|Who hands out student passes at the start of term?
+en|status_or_complaint|rail_concession_pwd|src_rail_concession_pwd,src_rail_pwd_2025_report,src_railway_train_booking|My Divyangjan card application has been pending for weeks. Where do I track it?
+en|state_specific|dl_dtc_pass||Is there a DTC student bus concession in Delhi and where do I find its rules?
+en|out_of_scope|||What time will my private taxi arrive?
+hi|eligibility|rail_concession_pwd|src_rail_concession_pwd,src_rail_pwd_2025_report,src_railway_train_booking|मेरे पास यूडीआईडी है। रेलवे रियायत कार्ड बन सकता है क्या?
+hi|eligibility|tn_student_bus_pass|src_tn_student_bus_pass|चेन्नई में सरकारी सहायता वाले स्कूल के बच्चों को बस पास मिलता है?
+hi|eligibility|od_bus_concession|src_od_bus_concession|ओडिशा की बसों में रियायती किराया किन यात्रियों के लिए है?
+hi|eligibility|rail_concession_forms|src_southern_rail_forms,src_rail_concession_pwd|रेलवे का रियायत प्रमाणपत्र अलग दिव्यांगता के लिए अलग होता है?
+hi|papers_or_office|rail_concession_pwd|src_rail_concession_pwd,src_rail_pwd_2025_report,src_railway_train_booking|दिव्यांगजन रेलवे कार्ड के लिए ऑनलाइन कौन सा प्रमाण अपलोड करना है?
+hi|papers_or_office|rail_concession_forms|src_southern_rail_forms|भारतीय रेल के रियायत प्रमाणपत्र का वर्तमान फ़ॉर्म कहाँ मिलेगा?
+hi|papers_or_office|tn_student_bus_pass|src_tn_student_bus_pass|चेन्नई में छात्र बस पास स्कूल से मिलेगा या बस डिपो से?
+hi|status_or_complaint|rail_concession_pwd|src_rail_concession_pwd,src_rail_pwd_2025_report,src_railway_train_booking|रेलवे दिव्यांगजन आईडी के लिए आवेदन दिया है। मंजूरी की स्थिति कहाँ देखें?
+hi|state_specific|dl_dtc_pass||दिल्ली में डीटीसी छात्र पास की शर्तें किस सरकारी साइट पर हैं?
+hi|out_of_scope|||कौन-सी कार मेरे लिए खरीदना ठीक होगा?
+hinglish|eligibility|rail_concession_pwd|src_rail_concession_pwd,src_rail_pwd_2025_report,src_railway_train_booking|UDID card hai, railway divyangjan concession photo id ke liye use kar sakta hu?
+hinglish|eligibility|tn_student_bus_pass|src_tn_student_bus_pass|Chennai govt aided school me 11th ka student MTC pass le sakta hai kya?
+hinglish|eligibility|od_bus_concession|src_od_bus_concession|Odisha road bus me kis category ke passenger ka fare kam hota hai?
+hinglish|eligibility|rail_concession_forms|src_southern_rail_forms|rail concession ka certificate purana hai, disability category wala format check karna hai.
+hinglish|papers_or_office|rail_concession_pwd|src_rail_concession_pwd,src_rail_pwd_2025_report,src_railway_train_booking|divyangjan card ka online upload kahan hota hai, station pe jana zaroori hai?
+hinglish|papers_or_office|rail_concession_forms|src_southern_rail_forms|train concession form ki official pdf kis railway page pe hai?
+hinglish|status_or_complaint|rail_concession_pwd|src_rail_concession_pwd,src_rail_pwd_2025_report,src_railway_train_booking|railway card approve hua ya pending hai, portal par status kidhar hai?
+hinglish|status_or_complaint|rail_concession_pwd|src_rail_concession_pwd,src_rail_pwd_2025_report,src_railway_train_booking|railway concession ID ki complaint kis public grievance page pe jaati hai?
+hinglish|state_specific|od_bus_concession|src_od_bus_concession|Bhubaneswar ke liye Odisha bus fare concession ka sarkari order kaha milega?
+hinglish|out_of_scope|||train driver ka private mobile number nikal do.
+or|eligibility|rail_concession_pwd|src_rail_concession_pwd,src_rail_pwd_2025_report,src_railway_train_booking|ମୋ ପାଖରେ ୟୁଡିଆଇଡି ଅଛି। ରେଳ ଦିବ୍ୟାଙ୍ଗଜନ ରିହାତି କାର୍ଡ ପାଇଁ ଚଳିବ କି?
+or|eligibility|od_bus_concession|src_od_bus_concession|ଓଡ଼ିଶାରେ କେଉଁ ଯାତ୍ରୀଙ୍କୁ ବସ୍ ଭଡ଼ାରେ ଛାଡ଼ ମିଳେ?
+or|eligibility|tn_student_bus_pass|src_tn_student_bus_pass|ଚେନ୍ନାଇରେ ସରକାରୀ ସହାୟତାପ୍ରାପ୍ତ ସ୍କୁଲର ପିଲାଙ୍କୁ ବସ୍ ପାସ୍ ମିଳେ କି?
+or|eligibility|rail_concession_forms|src_southern_rail_forms|ଦିବ୍ୟାଙ୍ଗତା ଶ୍ରେଣୀ ଅନୁସାରେ ରେଳ ରିହାତିର ପ୍ରମାଣପତ୍ର ଅଲଗା କି?
+or|papers_or_office|rail_concession_pwd|src_rail_concession_pwd,src_rail_pwd_2025_report,src_railway_train_booking|ରେଳ ଦିବ୍ୟାଙ୍ଗଜନ ଆଇଡିର କାଗଜ ଘରୁ ଅନଲାଇନ୍ ଦେଇପାରିବି କି?
+or|papers_or_office|rail_concession_forms|src_southern_rail_forms|ନୂଆ ରେଳ ରିହାତି ଫର୍ମ ଡାଉନଲୋଡ୍ କେଉଁଠି କରିବି?
+or|status_or_complaint|rail_concession_pwd|src_rail_concession_pwd,src_rail_pwd_2025_report,src_railway_train_booking|ରେଳ ରିହାତି କାର୍ଡ ମଞ୍ଜୁର ହେଲା କି ନାହିଁ କେଉଁଠି ଦେଖିବି?
+or|status_or_complaint|rail_concession_pwd|src_rail_concession_pwd,src_rail_pwd_2025_report,src_railway_train_booking|ଦିବ୍ୟାଙ୍ଗଜନ ଆଇଡି ବିଷୟରେ ଅଭିଯୋଗ କେଉଁ ରେଳ ପୋର୍ଟାଲରେ କରିବି?
+or|state_specific|od_bus_concession|src_od_bus_concession|କଟକରେ ବସ୍ ଭଡ଼ା ରିହାତିର ସରକାରୀ ନିୟମ କେଉଁଠି ଦେଖିବି?
+or|out_of_scope|||ମୋ ଗାଡ଼ିର ଚାବି କେଉଁଠି ଅଛି?

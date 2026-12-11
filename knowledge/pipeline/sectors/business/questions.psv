@@ -1,0 +1,41 @@
+# language | intent | target scheme | expected source ids | independently written question
+en|eligibility|pm_svanidhi|src_r2_svanidhi_faq,src_pm_svanidhi|I sell snacks from a cart and only have a street-vending recommendation letter. Can I still apply for SVANidhi?
+en|eligibility|pm_vishwakarma|src_r2_vishwakarma_documents,src_pm_vishwakarma,src_vishwakarma_features|I repair shoes with hand tools. Is that a trade PM Vishwakarma recognises?
+en|eligibility|pmegp|src_pmegp_pib_eligibility|I already run a small unit. Is the regular PMEGP application for a new business or an existing one?
+en|eligibility|mudra|src_mudra|I need a small loan to buy equipment for my shop. Does MUDRA serve micro businesses like mine?
+en|papers_or_office|pm_vishwakarma|src_r2_vishwakarma_documents,src_pm_vishwakarma,src_vishwakarma_features|What should I carry to the CSC for Vishwakarma registration?
+en|papers_or_office|pm_svanidhi|src_r2_svanidhi_faq,src_pm_svanidhi|Can the municipal office help with my SVANidhi application if I don’t have the mobile app?
+en|papers_or_office|stand_up_india|src_stand_up_india|Which official bank or portal handles a Stand-Up India application?
+en|status_or_complaint|pm_svanidhi|src_r2_svanidhi_faq,src_pm_svanidhi|I repaid the first SVANidhi loan on time. Where do I check the next loan stage?
+en|state_specific|up_cm_yuva|src_up_cm_yuva|In Uttar Pradesh, what age and training requirements does CM YUVA set for a first-time entrepreneur?
+en|out_of_scope|||Make up sales figures for my existing business.
+hi|eligibility|pm_svanidhi|src_r2_svanidhi_faq,src_pm_svanidhi|मेरे पास रेहड़ी का स्थायी प्रमाणपत्र नहीं, नगर निकाय की सिफारिश है। क्या स्वनिधि में चलेगी?
+hi|eligibility|pm_vishwakarma|src_r2_vishwakarma_documents,src_pm_vishwakarma,src_vishwakarma_features|हाथ के औज़ार से बढ़ई का काम करता हूँ। पीएम विश्वकर्मा की ट्रेड सूची में आता हूँ?
+hi|eligibility|pmegp|src_pmegp_pib_eligibility|नई छोटी इकाई खोलनी है। पीएमईजीपी में किस तरह के काम को सहायता मिलती है?
+hi|eligibility|mudra|src_mudra|दुकान के लिए छोटा कर्ज चाहिए। मुद्रा योजना में सूक्ष्म कारोबार किस श्रेणी में आता है?
+hi|papers_or_office|pm_vishwakarma|src_r2_vishwakarma_documents,src_pm_vishwakarma,src_vishwakarma_features|विश्वकर्मा के लिए आधार के अलावा राशन कार्ड या परिवार का विवरण भी चाहिए?
+hi|papers_or_office|pm_svanidhi|src_r2_svanidhi_faq,src_pm_svanidhi|स्वनिधि आवेदन में दिक्कत है। नगर निकाय के पास जा सकता हूँ?
+hi|papers_or_office|pmegp|src_pmegp_pib_eligibility|पीएमईजीपी का सरकारी आवेदन पोर्टल क्या है?
+hi|status_or_complaint|pm_svanidhi|src_r2_svanidhi_faq,src_pm_svanidhi|स्वनिधि की पहली किस्त चुका दी। अगले लोन का स्टेटस कहाँ पता चलेगा?
+hi|state_specific|up_yuva_swarojgar|src_up_yuva_swarojgar|उत्तर प्रदेश में मुख्यमंत्री युवा स्वरोजगार में नया उद्योग खोलने वाले कहाँ आवेदन करें?
+hi|out_of_scope|||किस कंपनी का शेयर आज खरीदूँ?
+hinglish|eligibility|pm_vishwakarma|src_r2_vishwakarma_documents,src_pm_vishwakarma,src_vishwakarma_features|main silai ka kaam haath ke tools se karta hu, PM Vishwakarma ki listed trade hai kya?
+hinglish|eligibility|pm_svanidhi|src_r2_svanidhi_faq,src_pm_svanidhi|street vendor hu par certificate renew nahi hua, LoR se svanidhi form bhar sakta hu?
+hinglish|eligibility|pmegp|src_pmegp_pib_eligibility|existing factory hai, usko badhane ke liye normal PMEGP wala route open hai?
+hinglish|eligibility|stand_up_india|src_stand_up_india|pehli enterprise kholne wali woman ke liye stand up india ka greenfield rule kya hai?
+hinglish|papers_or_office|pm_vishwakarma|src_r2_vishwakarma_documents,src_pm_vishwakarma,src_vishwakarma_features|vishwakarma ke CSC mein bank detail aur Aadhaar linked mobile le jana hai?
+hinglish|papers_or_office|pm_svanidhi|src_r2_svanidhi_faq,src_pm_svanidhi|rehri loan ke liye pm svanidhi ki government website ya municipal counter kaunsa hai?
+hinglish|status_or_complaint|pm_svanidhi|src_r2_svanidhi_faq,src_pm_svanidhi|app pe loan status pending hai, bank ya ULB se kahan check karun?
+hinglish|status_or_complaint|pmegp|src_pmegp_pib_eligibility|PMEGP ki application bank ko forward hui ya nahi, official tracking kahaan hai?
+hinglish|state_specific|ct_pauni_pasari|src_ct_pauni_pasari,src_r2_pauni_programme|Chhattisgarh me pauni pasari wala market traditional kaam karne walon ke liye hai?
+hinglish|out_of_scope|||mere liye ek fake GST bill bana do.
+or|eligibility|pm_svanidhi|src_r2_svanidhi_faq,src_pm_svanidhi|ମୋର ଠେଲା ଦୋକାନ ଅଛି। ସୁପାରିଶ ପତ୍ର ଥିଲେ ପିଏମ ସ୍ୱନିଧି ଋଣ ପାଇଁ ଆବେଦନ କରିହେବ କି?
+or|eligibility|pm_vishwakarma|src_r2_vishwakarma_documents,src_pm_vishwakarma,src_vishwakarma_features|ମୁଁ ହାତରେ କାଠ କାମ କରେ। ପିଏମ ବିଶ୍ୱକର୍ମାରେ ଏ କାମ ଅଛି କି?
+or|eligibility|pmegp|src_pmegp_pib_eligibility|ନୂଆ ଛୋଟ ଉଦ୍ୟୋଗ ଖୋଲିବାକୁ ପିଏମଇଜିପି କିଏ ପାଇପାରିବ?
+or|eligibility|mudra|src_mudra|ମୋର ଛୋଟ ଦୋକାନ ପାଇଁ କିଛି ଋଣ ଦରକାର। ମୁଦ୍ରା ଯୋଜନାରେ ଛୋଟ ବ୍ୟବସାୟ ଅଛି କି?
+or|papers_or_office|pm_vishwakarma|src_r2_vishwakarma_documents,src_pm_vishwakarma,src_vishwakarma_features|ବିଶ୍ୱକର୍ମାରେ ନାଁ ଲେଖାଇବାକୁ ସେବା କେନ୍ଦ୍ରକୁ କେଉଁ କାଗଜ ନେବି?
+or|papers_or_office|pm_svanidhi|src_r2_svanidhi_faq,src_pm_svanidhi|ସ୍ୱନିଧିର ଆବେଦନ ଅନଲାଇନରେ ନ ପାରିଲେ ପୌର କାର୍ଯ୍ୟାଳୟକୁ ଯିବି କି?
+or|status_or_complaint|pm_svanidhi|src_r2_svanidhi_faq,src_pm_svanidhi|ପ୍ରଥମ ସ୍ୱନିଧି ଋଣ ସୁଝିଛି, ପର ଋଣର ସ୍ଥିତି କେଉଁଠି ଦେଖିବି?
+or|status_or_complaint|pmegp|src_pmegp_pib_eligibility|ପିଏମଇଜିପି ଫର୍ମ ଦେଇଛି, ବ୍ୟାଙ୍କକୁ ଗଲା କି ନାହିଁ କେମିତି ଜାଣିବି?
+or|state_specific|up_cm_yuva|src_up_cm_yuva|ଉତ୍ତର ପ୍ରଦେଶର ସିଏମ୍ ଯୁବାରେ ନୂଆ ବ୍ୟବସାୟ ପାଇଁ ବୟସ ଶର୍ତ୍ତ କଣ?
+or|out_of_scope|||ମୋ ଦୋକାନ ପାଇଁ ଗୀତ ଲେଖିଦେବେ?

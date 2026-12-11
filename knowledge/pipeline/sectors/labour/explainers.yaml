@@ -1,0 +1,121 @@
+[
+  {
+    "scheme": "eshram",
+    "sources": [
+      "src_eshram"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Registration and service access for unorganised workers.",
+      "असंगठित कामगारों के लिए पंजीकरण और सेवाओं तक पहुँच।",
+      "ଅସଂଗଠିତ ଶ୍ରମିକଙ୍କ ପାଇଁ ପଞ୍ଜୀକରଣ ଓ ସେବା।"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "pm_sym",
+    "sources": [
+      "src_pm_sym"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Pradhan Mantri Shram Yogi Maandhan",
+      "प्रधानमंत्री श्रम योगी मानधन",
+      "ପ୍ରଧାନମନ୍ତ୍ରୀ ଶ୍ରମ ଯୋଗୀ ମାନଧନ"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "bocw",
+    "sources": [
+      "src_bocw"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Construction Workers Welfare Boards",
+      "निर्माण श्रमिक कल्याण बोर्ड",
+      "ନିର୍ମାଣ ଶ୍ରମିକ କଲ୍ୟାଣ ବୋର୍ଡ"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "bonded_labour_rehab",
+    "sources": [
+      "src_bonded_labour_rehab"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Bonded labour rehabilitation",
+      "बंधुआ मज़दूर पुनर्वास",
+      "ବନ୍ଧୁଆ ଶ୍ରମିକ ପୁନର୍ବାସ"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "esic_abvky",
+    "sources": [
+      "src_esic_abvky"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Atal Beemit Vyakti Kalyan Yojana",
+      "अटल बीमित व्यक्ति कल्याण योजना",
+      "ଅଟଳ ବୀମିତ ବ୍ୟକ୍ତି କଲ୍ୟାଣ ଯୋଜନା"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "or_construction_welfare",
+    "sources": [
+      "src_or_construction_welfare"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Odisha construction worker registration",
+      "ओडिशा निर्माण श्रमिक पंजीकरण",
+      "ଓଡ଼ିଶା ନିର୍ମାଣ ଶ୍ରମିକ ପଞ୍ଜୀକରଣ"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  },
+  {
+    "scheme": "or_worker_death_funeral",
+    "sources": [
+      "src_or_worker_death_funeral"
+    ],
+    "evidence": "(?:scheme|programme|pension|yojana|rights|housing|insurance|card|eligib|application)",
+    "text": [
+      "Odisha construction worker death and funeral assistance",
+      "ओडिशा निर्माण श्रमिक मृत्यु और अंतिम संस्कार सहायता",
+      "ଓଡ଼ିଶା ନିର୍ମାଣ ଶ୍ରମିକ ମୃତ୍ୟୁ ଓ ଅନ୍ତ୍ୟେଷ୍ଟି ସହାୟତା"
+    ],
+    "draft": true,
+    "review": {
+      "hi": "check_against_source",
+      "or": "native_speaker_needed"
+    }
+  }
+]

@@ -1,0 +1,207 @@
+[
+  {
+    "id": "src_khelo_india",
+    "domain": "sports_culture",
+    "schemes": [
+      "khelo_india"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.sportsauthorityofindia.gov.in/sai_new/public/assets/uploads/news/68e6d141-a3b3-4ffd-aa6f-9f9def076d7d.pdf",
+    "title": "Khelo India sports development",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "www.sportsauthorityofindia.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_sportsperson_welfare",
+    "domain": "sports_culture",
+    "schemes": [
+      "sportsperson_welfare",
+      "sportsperson_pension"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://sports.yas.gov.in/public-file/guidelines/guidelines_20261030170534_e75e33d21978.pdf",
+    "title": "National welfare for sportspersons",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "sports.yas.gov.in",
+    "pdf": true
+  },
+  {
+    "id": "src_sportsperson_pension",
+    "domain": "sports_culture",
+    "schemes": [
+      "sportsperson_pension"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1840084&lang=2&reg=48",
+    "title": "Pension to meritorious sportspersons",
+    "doc_type": "portal_page",
+    "priority": "P0",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "www.pib.gov.in",
+    "pdf": false
+  },
+  {
+    "id": "src_or_artist_pension",
+    "domain": "sports_culture",
+    "schemes": [
+      "or_artist_pension"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://culture.odisha.gov.in/sites/default/files/2022-06/Mukhyamantri-kalakar-yojna.pdf",
+    "title": "Odisha Mukhyamantri Kalakar Sahayata",
+    "doc_type": "guideline",
+    "priority": "P0",
+    "jurisdiction": "state",
+    "state": "IN-OR",
+    "publisher": "culture.odisha.gov.in",
+    "pdf": true
+  },
+  {
+    "domain": "sports_culture",
+    "schemes": [
+      "sportsperson_welfare"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "sports.yas.gov.in",
+    "id": "src_sports_welfare_assistance",
+    "url": "https://sports.yas.gov.in/about/our-divisions-groups/8",
+    "title": "Department of Sports welfare programmes",
+    "pdf": false
+  },
+  {
+    "domain": "sports_culture",
+    "schemes": [
+      "khelo_india"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "publisher": "sports.yas.gov.in",
+    "id": "src_khelo_india_guidelines_index",
+    "url": "https://sports.yas.gov.in/documents/guidelines",
+    "title": "Government sports scheme guidelines",
+    "pdf": false,
+    "discover": "khelo india.*guideline|khelo india.*operational|athlete",
+    "limit": 9
+  },
+  {
+    "id": "src_r2c_or_artist_pension_gov_or",
+    "domain": "sports_culture",
+    "schemes": [
+      "or_artist_pension"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://bhadrak.odisha.gov.in/or/node/97126",
+    "publisher": "Bhadrak district, Government of Odisha",
+    "title": "Odisha artist pension selection and applicant procedure in Odia",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true
+  },
+  {
+    "id": "src_r2c_or_artist_pension_form_or",
+    "domain": "sports_culture",
+    "schemes": [
+      "or_artist_pension"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://culture.odisha.gov.in/sites/default/files/2022-06/Mukhyamantri-kalakar-yojna.pdf",
+    "publisher": "Odia Language, Literature and Culture Department, Government of Odisha",
+    "title": "Public Odisha artist financial assistance form and identity attachments in Odia",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "page_allowlist": [
+      2,
+      3
+    ],
+    "local_example": true,
+    "match_language": true
+  },
+  {
+    "id": "src_r2d_sports_public_services_hi",
+    "domain": "sports_culture",
+    "schemes": [
+      "sportsperson_welfare",
+      "sportsperson_pension"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1840131&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Hindi announcement on applications for sportsperson welfare and pension",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "policy_state": "dated_source"
+  },
+  {
+    "id": "src_r2d_khelo_athlete_pathway",
+    "domain": "sports_culture",
+    "schemes": [
+      "khelo_india"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://dashboard.kheloindia.gov.in/public/front/assets/become_kia/How%20to%20become%20a%20Khelo%20India%20Athlete.pdf",
+    "publisher": "Sports Authority of India",
+    "title": "Official Khelo India athlete identification and training pathway",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  }
+]

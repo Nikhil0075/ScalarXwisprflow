@@ -2,6 +2,7 @@ import { findNumbers, matchesWord, parseCertificate, parseIncome, parseYesNo, to
 import type { CertStatus, Need } from "./types";
 import type { Sector } from "./sectors";
 import { farmNeeds, mentionsOdisha, parseFarmerType, type FarmerType } from "./farm";
+import { detectOpenSector } from "./open";
 
 /**
  * Deterministic, keyless fact extraction from one free-form utterance.
@@ -23,6 +24,8 @@ export interface Extracted {
   switchTopic?: boolean;
   /** The person named a sector ("kisan yojana", "divyang") but not which help. */
   sector?: Sector;
+  /** An "ask about a scheme" sector (ration, health, housing…) named without disability or farming words. */
+  openSector?: string;
 }
 
 const NEED_WORDS: Partial<Record<Need, string[]>> = {
@@ -102,7 +105,15 @@ export function extract(input: string): Extracted {
   const farm = farmNeeds(tokens);
   if (farm.farmerPension) out.needs = out.needs.filter((n) => n !== "pension");
   for (const n of farm.needs) if (!out.needs.includes(n)) out.needs.push(n);
-  if (!out.needs.length) {
+  // "राशन कार्ड", "विधवा पेंशन", "आयुष्मान कार्ड": specific words of another sector beat the generic
+  // disability words they contain ("card", "pension") — unless the person also says disability or farming.
+  const guidedContext = farm.farmerContext || farm.needs.length > 0 || hasAny(DISABILITY_CONTEXT);
+  const open = guidedContext ? undefined : detectOpenSector(input);
+  if (open) {
+    out.openSector = open;
+    out.needs = [];
+  }
+  if (!out.needs.length && !open) {
     if (farm.farmerContext) out.sector = "agriculture";
     else if (hasAny(DISABILITY_CONTEXT)) out.sector = "disability";
   }

@@ -29,6 +29,8 @@ export interface Hit {
   source_url: string;
   last_verified: string;
   score: number;
+  /** Sector the passage belongs to (corpus passages). */
+  domain?: string;
 }
 
 const SCHEMES = data.schemes as unknown as Scheme[];
@@ -332,6 +334,8 @@ export interface Passage {
   title: string;
   url: string;
   verified: string;
+  /** ISO 3166-2 state of a state-specific passage; "IN" or undefined = central / all India. */
+  state?: string;
 }
 
 interface Doc {
@@ -379,7 +383,11 @@ addPassages(
 
 const LEVEL_BOOST: Record<Passage["level"], number> = { seed: 1.5, L0: 0.8, L1: 1.2, L2: 0.8, L3: 0 };
 
-export function searchKnowledge(query: string, opts: { lang: Lang; scheme?: string; k?: number; domain?: string }): Hit[] {
+/**
+ * @param opts.region the person's state (e.g. IN-OR): other states' passages are left out, so an Odisha
+ *   user never hears a Rajasthan rule. "IN" or undefined = no state filter.
+ */
+export function searchKnowledge(query: string, opts: { lang: Lang; scheme?: string; k?: number; domain?: string; region?: string }): Hit[] {
   const qTokens = tokenize(query);
   const c = concepts(qTokens);
   if (opts.scheme) c.add(opts.scheme);
@@ -393,7 +401,10 @@ export function searchKnowledge(query: string, opts: { lang: Lang; scheme?: stri
   const k1 = 1.4;
   const b = 0.75;
   const N = DOCS_IDX.length;
-  const docs = opts.domain ? DOCS_IDX.filter((d) => d.p.domain === opts.domain) : DOCS_IDX;
+  const region = opts.region && opts.region !== "IN" ? opts.region : undefined;
+  const docs = DOCS_IDX.filter(
+    (d) => (!opts.domain || d.p.domain === opts.domain) && (!region || !d.p.state || d.p.state === "IN" || d.p.state === region),
+  );
   const scored = docs.map((d) => {
     let lexical = 0;
     for (const [t, w] of weighted) {
@@ -432,8 +443,19 @@ export function searchKnowledge(query: string, opts: { lang: Lang; scheme?: stri
         source_url: p.url,
         last_verified: p.verified,
         score: Math.round(s * 100) / 100,
+        domain: p.domain,
       };
     });
+}
+
+/**
+ * Which sectors a question is most likely about (best built-in matches first), so a question asked before
+ * any sector is known searches one or two Vertex AI stores, not all eighteen.
+ */
+export function guessDomains(query: string, lang: Lang, n = 2): string[] {
+  const out: string[] = [];
+  for (const h of searchKnowledge(query, { lang, k: 8 })) if (h.domain && !out.includes(h.domain)) out.push(h.domain);
+  return out.slice(0, n);
 }
 
 export const knowledgeSize = () => PASSAGES.length;

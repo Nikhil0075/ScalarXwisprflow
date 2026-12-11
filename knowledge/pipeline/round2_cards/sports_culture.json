@@ -1,0 +1,226 @@
+{
+  "or_artist_pension": {
+    "where_to_apply": {
+      "value": [
+        "Submit the application with the required papers to your District Collector and District Magistrate in person, by post, or by email.",
+        "आवेदन और ज़रूरी कागज़ अपने ज़िला कलेक्टर एवं ज़िला मजिस्ट्रेट को स्वयं, डाक या ईमेल से दें।",
+        "ଆବେଦନ ଏବଂ ଦରକାରୀ କାଗଜ ନିଜ ଜିଲ୍ଲାପାଳଙ୍କୁ ସାମ୍ନାସାମ୍ନି, ଡାକ କିମ୍ବା ଇମେଲ୍‌ରେ ଦିଅନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_or_artist_pension",
+        8,
+        "The applications with all required documents shall be addressed and submitted to the concerned Collector & District Magistrate in person, through post or e-mail"
+      ]
+    }
+  },
+  "sportsperson_welfare": {
+    "eligibility": [
+      {
+        "text_en": "Retired athletes who won senior-level medals at the National Games or National Championships are one group listed in the eligibility rules.",
+        "evidence": [
+          "src_sportsperson_welfare",
+          25,
+          "Retired sportsperson who has won medals in the National Games or National Championships in the Senior category"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Apply for financial assistance through the Department of Sports DBT portal.",
+        "आर्थिक सहायता के लिए खेल विभाग के डीबीटी पोर्टल पर आवेदन करें।",
+        "ଆର୍ଥିକ ସହାୟତା ପାଇଁ କ୍ରୀଡ଼ା ବିଭାଗର ଡିବିଟି ପୋର୍ଟାଲରେ ଆବେଦନ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_sportsperson_welfare",
+        27,
+        "Applicant may apply for financial assistance through the designated portal presently DBT portal of the Department of Sports"
+      ]
+    },
+    "portal": {
+      "value": "https://dbtyas-sports.gov.in/",
+      "evidence": [
+        "src_sportsperson_welfare",
+        27,
+        "https://dbtyas- sports.gov.in"
+      ]
+    },
+    "documents": [
+      {
+        "doc_id": "prior_assistance_details",
+        "evidence": [
+          "src_sportsperson_welfare",
+          27,
+          "shall furnish details of any assistance received, whether in cash or in kind, from any other source for the same purpose"
+        ]
+      }
+    ],
+    "department": {
+      "value": "Department of Sports, Ministry of Youth Affairs and Sports",
+      "evidence": [
+        "src_sportsperson_welfare",
+        27,
+        "Department of Sports, Ministry of Youth Affairs and Sports"
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "The scheme offers financial assistance to outstanding sportspersons and their families in need.",
+        "यह योजना जरूरतमंद उत्कृष्ट खिलाड़ियों और उनके परिवारों को आर्थिक सहायता देती है।",
+        "ଏହି ଯୋଜନା ଆବଶ୍ୟକତାରେ ଥିବା ଉତ୍କୃଷ୍ଟ କ୍ରୀଡ଼ାବିତ୍ ଓ ସେମାନଙ୍କ ପରିବାରକୁ ଆର୍ଥିକ ସହାୟତା ଦିଏ।"
+      ],
+      "evidence": [
+        "src_sports_welfare_assistance",
+        4,
+        "This scheme offers financial assistance to outstanding sportspersons and their families in need"
+      ]
+    }
+  },
+  "sportsperson_pension": {
+    "eligibility": [
+      {
+        "text_en": "The financial assistance starts at age 30 or retirement from active sports, whichever occurs later. The medal and other eligibility rules also apply.",
+        "evidence": [
+          "src_sportsperson_welfare",
+          28,
+          "The financial assistance shall be payable to a sportsperson on his or her attaining the age of 30 years or date of retirement from active sports, whichever is later"
+        ]
+      },
+      {
+        "text_en": "Indian athletes with a gold, silver or bronze medal at the listed qualifying international competitions may be eligible.",
+        "evidence": [
+          "src_sportsperson_welfare",
+          28,
+          "sportspersons, who are Indian citizens and have won Gold, Silver or Bronze medals in Olympic Games, World Cup in Olympics and Asian Games disciplines, Asian Games, Commonwealth Games , Para-Olympic Games and Para Asian Games"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "doc_id": "sports_retirement_undertaking",
+        "evidence": [
+          "src_sportsperson_welfare",
+          28,
+          "An undertaking to this effect will have to be given by the sportsperson in the application form itself."
+        ]
+      },
+      {
+        "doc_id": "ag_bank_account_details",
+        "evidence": [
+          "src_sportsperson_welfare",
+          29,
+          "along with the requisite bank account details"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Eligible athletes apply online through the Department of Sports portal.",
+        "पात्र खिलाड़ी खेल विभाग के पोर्टल पर ऑनलाइन आवेदन करें।",
+        "ଯୋଗ୍ୟ କ୍ରୀଡ଼ାବିତ୍ କ୍ରୀଡ଼ା ବିଭାଗର ପୋର୍ଟାଲରେ ଅନଲାଇନ୍ ଆବେଦନ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_sportsperson_welfare",
+        29,
+        "eligible sportspersons have to apply online through the online portal designated by the Government"
+      ]
+    },
+    "portal": {
+      "value": "https://dbtyas-sports.gov.in/",
+      "evidence": [
+        "src_r2d_sports_public_services_hi",
+        2,
+        "वेब पोर्टल dbtyas-sports.gov.in"
+      ]
+    },
+    "department": {
+      "value": "Department of Sports, Ministry of Youth Affairs and Sports",
+      "evidence": [
+        "src_sportsperson_welfare",
+        28,
+        "Department of Sports, Ministry of Youth Affairs & Sports"
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "The scheme provides lifetime financial assistance to eligible athletes who retire from active sports.",
+        "यह योजना सक्रिय खेल से संन्यास लेने वाले पात्र खिलाड़ियों को आजीवन आर्थिक सहायता देती है।",
+        "ଏହି ଯୋଜନା ସକ୍ରିୟ କ୍ରୀଡ଼ାରୁ ଅବସର ନେଇଥିବା ଯୋଗ୍ୟ କ୍ରୀଡ଼ାବିତ୍‌ଙ୍କୁ ଆଜୀବନ ଆର୍ଥିକ ସହାୟତା ଦିଏ।"
+      ],
+      "evidence": [
+        "src_sportsperson_welfare",
+        28,
+        "provide additional financial security to sportspersons post retirement from active sports career in the form of life-time financial assistance"
+      ]
+    },
+    "status": {
+      "value": "revised",
+      "evidence": [
+        "src_sportsperson_welfare",
+        28,
+        "LIFETIME FINANCIAL ASSISTANCE TO THE MERITORIOUS SPORTSPERSONS (As amended on 01.10.2026)"
+      ]
+    }
+  },
+  "khelo_india": {
+    "eligibility": [
+      {
+        "text_en": "Athletes who perform well in recognised competitions may be selected for Khelo India.",
+        "evidence": [
+          "src_r2d_khelo_athlete_pathway",
+          1,
+          "Athletes who demonstrate outstanding performance in these competitions may be selected for the program."
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Create a Khelo India sports profile on the National Sports Repository System.",
+        "राष्ट्रीय खेल रिपॉज़िटरी प्रणाली पर अपना खेलो इंडिया प्रोफ़ाइल बनाएँ।",
+        "ଜାତୀୟ କ୍ରୀଡ଼ା ଭଣ୍ଡାର ବ୍ୟବସ୍ଥାରେ ନିଜର ଖେଲୋ ଇଣ୍ଡିଆ ପ୍ରୋଫାଇଲ୍ ତିଆରି କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r2d_khelo_athlete_pathway",
+        2,
+        "The athletes are required to create a profile on the National Sports Repository System (NSRS)."
+      ]
+    },
+    "documents": [
+      {
+        "doc_id": "age_proof",
+        "evidence": [
+          "src_r2d_khelo_athlete_pathway",
+          2,
+          "provide your age proof (Aadhar/Birth Certificate)"
+        ]
+      },
+      {
+        "doc_id": "sports_achievement_records",
+        "evidence": [
+          "src_r2d_khelo_athlete_pathway",
+          2,
+          "past achievements/certificates"
+        ]
+      }
+    ],
+    "portal": {
+      "value": "https://nsrs.kheloindia.gov.in/",
+      "evidence": [
+        "src_r2d_khelo_athlete_pathway",
+        2,
+        "Website: Visit nsrs.kheloindia.gov.in."
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "Selected Khelo India athletes receive structured support for training and competition.",
+        "चुने गए खेलो इंडिया खिलाड़ियों को प्रशिक्षण और प्रतियोगिता के लिए व्यवस्थित सहायता मिलती है।",
+        "ମନୋନୀତ ଖେଲୋ ଇଣ୍ଡିଆ କ୍ରୀଡ଼ାବିତ୍‌ଙ୍କୁ ପ୍ରଶିକ୍ଷଣ ଓ ପ୍ରତିଯୋଗିତା ପାଇଁ ସହାୟତା ମିଳେ।"
+      ],
+      "evidence": [
+        "src_r2d_khelo_athlete_pathway",
+        1,
+        "the scheme provides a structured platform to develop their sporting potential through professional training, financial assistance, modern sports infrastructure, and exposure to national competitions"
+      ]
+    }
+  }
+}

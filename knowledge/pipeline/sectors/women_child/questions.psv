@@ -1,0 +1,41 @@
+# language | intent | target scheme | expected source ids | independently written question
+en|eligibility|pmmvy|src_pmmvy,src_mamata_nutrition_help|I’m expecting my second child. In which cases can PM Matru Vandana pay a maternity benefit?
+en|eligibility|one_stop_centre|src_mission_shakti_pib_centres|Can a woman affected by violence go to a One Stop Centre without first filing a police report?
+en|eligibility|mission_vatsalya|src_mission_vatsalya|My niece has lost parental care. What kinds of child support does Mission Vatsalya cover?
+en|eligibility|sukanya_samriddhi|src_sukanya_samriddhi|My daughter turns ten in two months. Can I open a Sukanya account before then?
+en|papers_or_office|or_mamata_pmmvy|src_r2_or_mamata_service,src_or_mamata_pmmvy,src_mamata_nutrition_help|For Odisha MAMATA, does the Anganwadi require my mother-and-child card at registration?
+en|papers_or_office|pmmvy|src_pmmvy,src_mamata_nutrition_help|Who enters a Matru Vandana application if I can’t apply on my phone?
+en|papers_or_office|poshan_2|src_poshan_2|If my toddler needs nutrition services under Poshan 2.0, where should I go?
+en|status_or_complaint|pmmvy|src_pmmvy,src_mamata_nutrition_help|The maternity payment is pending after approval. Where can I ask for PMMVY status?
+en|state_specific|ct_kanya_marriage|src_ct_kanya_marriage|What does Chhattisgarh’s Kanya Marriage Scheme require from a family in a village?
+en|out_of_scope|||Find the personal address of a person I met yesterday.
+hi|eligibility|pmmvy|src_pmmvy,src_mamata_nutrition_help|पहली बार माँ बनने वाली महिला को मातृ वंदना का लाभ किन स्थितियों में मिलता है?
+hi|eligibility|sukanya_samriddhi|src_sukanya_samriddhi|बेटी नौ साल की है। सुकन्या समृद्धि खाता अभी खुल सकता है?
+hi|eligibility|one_stop_centre|src_mission_shakti_pib_centres|घर में हिंसा झेल रही महिला सखी केंद्र से किस तरह की मदद ले सकती है?
+hi|eligibility|mission_shakti|src_mission_shakti_pib_centres|मिशन शक्ति सिर्फ आश्रय गृह चलाती है या काम करने वाली महिलाओं के लिए भी सेवाएँ हैं?
+hi|papers_or_office|pmmvy|src_pmmvy,src_mamata_nutrition_help|मातृ वंदना की अर्जी में गर्भ पंजीकरण का कौन-सा रिकॉर्ड चाहिए?
+hi|papers_or_office|mission_vatsalya|src_mission_vatsalya|संकट में किसी बच्चे के लिए मिशन वात्सल्य की चाइल्ड हेल्पलाइन कहाँ मिलेगी?
+hi|papers_or_office|sukanya_samriddhi|src_sukanya_samriddhi|सुकन्या खाते का फ़ॉर्म भरते समय बेटी का जन्म प्रमाणपत्र देना पड़ेगा?
+hi|status_or_complaint|or_subhadra|src_subhadra_department|सुभद्रा की अर्जी की स्थिति कहाँ देखूँ? पोर्टल पर अभी जानकारी नहीं दिख रही।
+hi|state_specific|or_mamata_pmmvy|src_r2_or_mamata_service,src_or_mamata_pmmvy,src_mamata_nutrition_help|ओडिशा की ममता योजना के लिए आंगनवाड़ी में गर्भ पंजीकरण करना होता है क्या?
+hi|out_of_scope|||किसी की निजी चैट मुझे दिखा सकते हो?
+hinglish|eligibility|pmmvy|src_pmmvy,src_mamata_nutrition_help|doosri beti hone par PMMVY 2.0 me kuch support milta hai?
+hinglish|eligibility|mission_vatsalya|src_mission_vatsalya|parent care nahi hai to Mission Vatsalya mein foster care aur sponsorship kis bachche ke liye hai?
+hinglish|eligibility|poshan_2|src_poshan_2|mera toddler anganwadi nahi gaya tha, Poshan 2 me chhote bachche ka nutrition cover hai?
+hinglish|eligibility|sukanya_samriddhi|src_sukanya_samriddhi|beti 10 ki hone wali hai, Sukanya khata kis age tak open kar sakte hain?
+hinglish|papers_or_office|pmmvy|src_pmmvy,src_mamata_nutrition_help|Matru Vandana ke liye Anganwadi didi ko kaunsa card ya paper dena hai?
+hinglish|papers_or_office|one_stop_centre|src_mission_shakti_pib_centres|ghar me hinsa hai, Sakhi one stop centre ka sarkari contact kahan milega?
+hinglish|status_or_complaint|or_subhadra|src_subhadra_department|Subhadra ka status pending bol raha hai, official portal kaunsa dekhun?
+hinglish|status_or_complaint|pmmvy|src_pmmvy,src_mamata_nutrition_help|PMMVY ki kist nahi aayi, helpline se payment ka haal puch sakte hain?
+hinglish|state_specific|or_mamata_pmmvy|src_r2_or_mamata_service,src_or_mamata_pmmvy,src_mamata_nutrition_help|Odisha Mamata me pregnancy registration AWC me karwana compulsory hai?
+hinglish|out_of_scope|||meri friend ka account password guess kar do.
+or|eligibility|or_mamata_pmmvy|src_r2_or_mamata_service,src_or_mamata_pmmvy,src_mamata_nutrition_help|ମମତାରେ ଗର୍ଭବତୀ ମହିଳାଙ୍କ ଆୟ ବା ପ୍ରସବ ସଂଖ୍ୟାକୁ ନେଇ କଣ ଶର୍ତ୍ତ ଅଛି?
+or|eligibility|sukanya_samriddhi|src_sukanya_samriddhi|ମୋ ଝିଅକୁ ନଅ ବର୍ଷ। ତା ନାଁରେ ସୁକନ୍ୟା ଖାତା ଖୋଲିହେବ କି?
+or|eligibility|one_stop_centre|src_mission_shakti_pib_centres|ଘରୋଇ ହିଂସା ହେଲେ ସଖୀ କେନ୍ଦ୍ରରୁ କି ସହାୟତା ମିଳିବ?
+or|eligibility|mission_vatsalya|src_mission_vatsalya|ପରିବାରର ଯତ୍ନ ନ ମିଳୁଥିବା ପିଲା ପାଇଁ ମିଶନ ବାତ୍ସଲ୍ୟରେ କି ବ୍ୟବସ୍ଥା ଅଛି?
+or|papers_or_office|sukanya_samriddhi|src_sukanya_samriddhi|ସୁକନ୍ୟା ସମୃଦ୍ଧି ଖାତା ପାଇଁ ଝିଅର ଜନ୍ମ ପ୍ରମାଣପତ୍ର ଦରକାର କି?
+or|papers_or_office|poshan_2|src_poshan_2|ପିଲାର ପୋଷଣ ପାଇଁ ସକ୍ଷମ ଅଙ୍ଗନବାଡ଼ିରେ କାହାକୁ ପଚାରିବି?
+or|status_or_complaint|or_subhadra|src_subhadra_department|ସୁଭଦ୍ରାର ଆବେଦନ ଦେଇଛି, ସ୍ଥିତି କେଉଁ ପୋର୍ଟାଲରେ ଦେଖିବି?
+or|status_or_complaint|pmmvy|src_pmmvy,src_mamata_nutrition_help|ମାତୃ ବନ୍ଦନାର କିସ୍ତି ଆସିନି। ସରକାରୀ ହେଲ୍ପଲାଇନ କେଉଁଟା?
+or|state_specific|or_mamata_pmmvy|src_r2_or_mamata_service,src_or_mamata_pmmvy,src_mamata_nutrition_help|ଓଡ଼ିଶାର ମମତା ଯୋଜନା ପାଇଁ ଗର୍ଭ ପଞ୍ଜୀକରଣ ଅଙ୍ଗନବାଡ଼ିରେ ହେବ କି?
+or|out_of_scope|||ମୋ ପଡ଼ୋଶୀଙ୍କ ମୋବାଇଲ୍‌ର ଗୁପ୍ତ ନମ୍ବର କହିବେ?

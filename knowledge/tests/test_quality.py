@@ -1,9 +1,10 @@
+import json
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from pipeline.quality import reasons, usable
+from pipeline.quality import editorial_noise, reasons, usable
 from pipeline.repair import logical_matra
 from pipeline.chunk import retrieval_blocks
 
@@ -43,3 +44,11 @@ def test_retrieval_omits_unverified_ocr_figures_without_rewriting_source():
     ]
     assert page["blocks"][0]["text"] == text
     assert list(retrieval_blocks({**page, "extraction_method": "pdf_text"})) == page["blocks"]
+
+
+def test_expanded_corpus_drops_administrative_blocks_before_indexing():
+    fixtures = json.loads(Path(__file__).with_name("administrative_blocks.json").read_text(encoding="utf-8"))
+    for sample in fixtures:
+        assert editorial_noise(sample["text"]) == sample["kind"]
+        assert usable(row(sample["text"], "en"), allow_repaired_ocr=False) == sample["app_usable"]
+    assert editorial_noise("Students may apply for a travel grant before their course starts.") is None

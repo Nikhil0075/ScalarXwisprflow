@@ -1,0 +1,397 @@
+{
+  "schemes": {
+    "nsap_old_age": {
+      "name": [
+        "National Old Age Pension",
+        "राष्ट्रीय वृद्धावस्था पेंशन",
+        "ଜାତୀୟ ବାର୍ଦ୍ଧକ୍ୟ ଭତ୍ତା"
+      ],
+      "sources": [
+        "src_nsap_old_age",
+        "src_nsap_welfare_manual",
+        "src_wave1_official_18"
+      ],
+      "portal": "https://nsap.nic.in/circular.do?method=showguidlines",
+      "status": "unverified",
+      "audience": [
+        "senior",
+        "bpl"
+      ],
+      "life_events": [
+        "old_age"
+      ],
+      "summary": [
+        "Social assistance for eligible older people.",
+        "पात्र बुज़ुर्गों के लिए सामाजिक सहायता।",
+        "ଯୋଗ୍ୟ ବୃଦ୍ଧଙ୍କ ପାଇଁ ସାମାଜିକ ସହାୟତା।"
+      ]
+    },
+    "nsap_widow": {
+      "name": [
+        "National Widow Pension",
+        "राष्ट्रीय विधवा पेंशन",
+        "ଜାତୀୟ ବିଧବା ଭତ୍ତା"
+      ],
+      "sources": [
+        "src_nsap_widow",
+        "src_nsap_welfare_odia",
+        "src_wave1_official_18"
+      ],
+      "portal": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323264&lang=1&reg=3",
+      "status": "unverified",
+      "audience": [
+        "widow",
+        "bpl"
+      ],
+      "life_events": [
+        "death_in_family"
+      ],
+      "summary": [
+        "Social assistance for eligible widows.",
+        "पात्र विधवाओं के लिए सहायता।",
+        "ଯୋଗ୍ୟ ବିଧବାଙ୍କ ପାଇଁ ସହାୟତା।"
+      ]
+    },
+    "nsap_family": {
+      "name": [
+        "National Family Benefit Scheme",
+        "राष्ट्रीय परिवार लाभ योजना",
+        "ଜାତୀୟ ପରିବାର ମଙ୍ଗଳ ଯୋଜନା"
+      ],
+      "sources": [
+        "src_nsap_family",
+        "src_wave1_official_18"
+      ],
+      "portal": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160529&lang=1&reg=3",
+      "status": "unverified",
+      "audience": [
+        "bpl"
+      ],
+      "life_events": [
+        "death_in_family"
+      ],
+      "summary": [
+        "Assistance after the death of an eligible household’s main earner.",
+        "पात्र परिवार के मुख्य कमाने वाले की मृत्यु के बाद सहायता।",
+        "ଯୋଗ୍ୟ ପରିବାରର ମୁଖ୍ୟ ରୋଜଗାରିଆଙ୍କ ମୃତ୍ୟୁ ପରେ ସହାୟତା।"
+      ]
+    },
+    "avyay": {
+      "name": [
+        "Atal Vayo Abhyuday Yojana",
+        "अटल वयो अभ्युदय योजना",
+        "ଅଟଳ ବୟୋ ଅଭ୍ୟୁଦୟ ଯୋଜନା"
+      ],
+      "sources": [
+        "src_avyay",
+        "src_wave1_official_08",
+        "src_wave1_official_09",
+        "src_avyay_dec2026"
+      ],
+      "portal": "https://scw.dosje.gov.in/public/uploads/documents/AVYAY%20Scheme%20document%20FY%202021-26%20%28including%20IPSrC%20scheme%29.pdf",
+      "status": "unverified",
+      "audience": [
+        "senior"
+      ],
+      "life_events": [
+        "old_age"
+      ]
+    },
+    "smile": {
+      "name": [
+        "SMILE social inclusion scheme",
+        "स्माइल सामाजिक समावेशन योजना",
+        "ସ୍ମାଇଲ୍ ସାମାଜିକ ଅନ୍ତର୍ଭୁକ୍ତି ଯୋଜନା"
+      ],
+      "sources": [
+        "src_smile",
+        "src_smile_pib_update"
+      ],
+      "portal": "https://socialjustice.gov.in/schemes/99",
+      "status": "unverified",
+      "audience": [
+        "transgender"
+      ],
+      "life_events": []
+    },
+    "pm_ajay": {
+      "name": [
+        "PM Anusuchit Jaati Abhyuday Yojana",
+        "प्रधानमंत्री अनुसूचित जाति अभ्युदय योजना",
+        "ପ୍ରଧାନମନ୍ତ୍ରୀ ଅନୁସୂଚିତ ଜାତି ଅଭ୍ୟୁଦୟ ଯୋଜନା"
+      ],
+      "sources": [
+        "src_pm_ajay",
+        "src_wave1_official_10",
+        "src_wave1_official_11",
+        "src_pm_ajay_pib_oct2026"
+      ],
+      "portal": "https://pmajay.dosje.gov.in/",
+      "status": "unverified",
+      "audience": [
+        "sc"
+      ],
+      "life_events": []
+    },
+    "or_mbp_pension": {
+      "name": [
+        "Odisha Madhu Babu Pension Yojana",
+        "ओडिशा मधु बाबू पेंशन योजना",
+        "ଓଡ଼ିଶା ମଧୁ ବାବୁ ପେନସନ ଯୋଜନା"
+      ],
+      "sources": [
+        "src_or_mbp_pension"
+      ],
+      "portal": "https://ssepd.odisha.gov.in/index.php/en/schemes-programmes/schemes/madhu-babu-pension-yojna-mbpy",
+      "status": "unverified",
+      "audience": [
+        "senior",
+        "widow",
+        "pwd"
+      ],
+      "life_events": [
+        "old_age",
+        "disability"
+      ]
+    },
+    "or_sweekruti": {
+      "name": [
+        "Odisha Sweekruti",
+        "ओडिशा स्वीकृति योजना",
+        "ଓଡ଼ିଶା ସ୍ୱୀକୃତି ଯୋଜନା"
+      ],
+      "sources": [
+        "src_or_sweekruti"
+      ],
+      "portal": "https://ssepd.odisha.gov.in/sites/default/files/2026-02/SWEEKRUTI%20GAZETTE%20NOTIFICATION_0.pdf",
+      "status": "unverified",
+      "audience": [
+        "transgender"
+      ],
+      "life_events": []
+    },
+    "or_abadana": {
+      "name": [
+        "Odisha ABADANA senior citizen support",
+        "ओडिशा अबदाना वरिष्ठ नागरिक सहायता",
+        "ଓଡ଼ିଶା ଅବଦାନ ବରିଷ୍ଠ ନାଗରିକ ସହାୟତା"
+      ],
+      "sources": [
+        "src_or_abadana"
+      ],
+      "portal": "https://ssepd.odisha.gov.in/index.php/or/node/180550",
+      "status": "unverified",
+      "audience": [
+        "senior"
+      ],
+      "life_events": [
+        "old_age"
+      ]
+    },
+    "br_old_age_pension": {
+      "name": [
+        "Bihar Mukhyamantri Vridhjan Pension",
+        "बिहार मुख्यमंत्री वृद्धजन पेंशन",
+        "ବିହାର ମୁଖ୍ୟମନ୍ତ୍ରୀ ବୃଦ୍ଧଜନ ଭତ୍ତା"
+      ],
+      "sources": [
+        "src_br_old_age_pension",
+        "src_br_mvp_y"
+      ],
+      "portal": "https://www.sspmis.bihar.gov.in/BNP/Home/aboutUs",
+      "status": "unverified",
+      "audience": [
+        "senior"
+      ],
+      "life_events": [
+        "old_age"
+      ]
+    },
+    "rj_old_age_pension": {
+      "name": [
+        "Rajasthan old age pension",
+        "राजस्थान वृद्धावस्था पेंशन",
+        "ରାଜସ୍ଥାନ ବାର୍ଦ୍ଧକ୍ୟ ଭତ୍ତା"
+      ],
+      "sources": [
+        "src_rj_old_age_pension"
+      ],
+      "portal": "https://sje.rajasthan.gov.in/Schemes/pension_old_age.pdf",
+      "status": "unverified",
+      "audience": [
+        "senior"
+      ],
+      "life_events": [
+        "old_age"
+      ]
+    },
+    "mp_social_security_pension": {
+      "name": [
+        "Madhya Pradesh social security pension",
+        "मध्य प्रदेश सामाजिक सुरक्षा पेंशन",
+        "ମଧ୍ୟପ୍ରଦେଶ ସାମାଜିକ ସୁରକ୍ଷା ପେନସନ"
+      ],
+      "sources": [
+        "src_mp_social_security_pension",
+        "src_mp_samagra_pension"
+      ],
+      "portal": "https://socialjustice.mp.gov.in/social-assistance",
+      "status": "unverified",
+      "audience": [
+        "senior",
+        "pwd"
+      ],
+      "life_events": [
+        "old_age"
+      ]
+    },
+    "br_laxmibai_pension": {
+      "name": [
+        "Bihar Lakshmi Bai Social Security Pension",
+        "बिहार लक्ष्मीबाई सामाजिक सुरक्षा पेंशन",
+        "ବିହାର ଲକ୍ଷ୍ମୀବାଇ ସାମାଜିକ ସୁରକ୍ଷା ଭତ୍ତା"
+      ],
+      "sources": [
+        "src_br_laxmibai_pension"
+      ],
+      "portal": "https://www.sspmis.bihar.gov.in/LBSPS/Home/aboutUs",
+      "status": "unverified",
+      "audience": [
+        "widow"
+      ],
+      "life_events": [
+        "death_in_family"
+      ]
+    },
+    "jh_sarvajan_pension": {
+      "name": [
+        "Jharkhand Sarvajan Pension",
+        "झारखंड सर्वजन पेंशन",
+        "ଝାଡ଼ଖଣ୍ଡ ସର୍ବଜନ ପେନସନ"
+      ],
+      "sources": [
+        "src_jh_sarvajan_pension"
+      ],
+      "portal": "https://cm.jharkhand.gov.in/sites/default/files/press-release/2026-02/Press_Release-2-03-02-2026%28Hindi%29.pdf",
+      "status": "unverified",
+      "audience": [
+        "senior",
+        "widow",
+        "pwd"
+      ],
+      "life_events": [
+        "old_age"
+      ]
+    },
+    "up_old_age_pension": {
+      "name": [
+        "Uttar Pradesh old age pension",
+        "उत्तर प्रदेश वृद्धावस्था पेंशन",
+        "ଉତ୍ତରପ୍ରଦେଶ ବାର୍ଦ୍ଧକ୍ୟ ଭତ୍ତା"
+      ],
+      "sources": [
+        "src_up_old_age_pension"
+      ],
+      "portal": "https://sspy-up.gov.in/HindiPages/oldage_h.aspx",
+      "status": "unverified",
+      "audience": [
+        "senior"
+      ],
+      "life_events": [
+        "old_age"
+      ]
+    },
+    "up_widow_pension": {
+      "name": [
+        "Uttar Pradesh widow pension",
+        "उत्तर प्रदेश विधवा पेंशन",
+        "ଉତ୍ତରପ୍ରଦେଶ ବିଧବା ଭତ୍ତା"
+      ],
+      "sources": [
+        "src_up_widow_pension"
+      ],
+      "portal": "https://sspy-up.gov.in/HindiPages/widow_h.aspx",
+      "status": "unverified",
+      "audience": [
+        "widow"
+      ],
+      "life_events": [
+        "death_in_family"
+      ]
+    },
+    "mp_sc_relief": {
+      "name": [
+        "Madhya Pradesh state relief for Scheduled Caste households in distress",
+        "मध्य प्रदेश अत्याचार निवारण अधिनियम आर्थिक सहायता",
+        "ମଧ୍ୟପ୍ରଦେଶ ଅନୁସୂଚିତ ଜାତି ପାଇଁ ଆର୍ଥିକ ସହାୟତା"
+      ],
+      "sources": [
+        "src_mp_sc_relief"
+      ],
+      "portal": "https://www.cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=14",
+      "status": "unverified",
+      "audience": [
+        "sc"
+      ],
+      "life_events": [
+        "crisis"
+      ]
+    },
+    "mp_unmarried_pension": {
+      "name": [
+        "Madhya Pradesh pension for unmarried women",
+        "मध्य प्रदेश मुख्यमंत्री अविवाहिता पेंशन",
+        "ମଧ୍ୟପ୍ରଦେଶ ଅବିବାହିତ ମହିଳା ପେନସନ"
+      ],
+      "sources": [
+        "src_mp_unmarried_pension"
+      ],
+      "portal": "https://www.cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=572",
+      "status": "unverified",
+      "audience": [
+        "woman"
+      ],
+      "life_events": [
+        "old_age"
+      ]
+    },
+    "br_kabir_antyeshti": {
+      "name": [
+        "Bihar Kabir Antyeshti Anudan Yojana",
+        "बिहार कबीर अंत्येष्टि अनुदान योजना",
+        "ବିହାର କବୀର ଅନ୍ତ୍ୟେଷ୍ଟି ସହାୟତା ଯୋଜନା"
+      ],
+      "sources": [
+        "src_br_kabir_antyeshti"
+      ],
+      "portal": "https://state.bihar.gov.in/cache/39/Chhatra%20Yojna/Mukhyamantri%20Samajik%20Sahayata%20Evam%20Protsahan%20Chhatra%20Yojna/KAAY.pdf",
+      "status": "unverified",
+      "audience": [
+        "bpl"
+      ],
+      "life_events": [
+        "death_in_family"
+      ]
+    },
+    "br_family_benefit": {
+      "name": [
+        "Bihar Mukhyamantri Parivar Labh Yojana",
+        "बिहार मुख्यमंत्री परिवार लाभ योजना",
+        "ବିହାର ମୁଖ୍ୟମନ୍ତ୍ରୀ ପରିବାର ଲାଭ ଯୋଜନା"
+      ],
+      "sources": [
+        "src_br_family_benefit"
+      ],
+      "portal": "https://esuvidha.bihar.gov.in/ESUV/Documents/MPLY.pdf",
+      "status": "unverified",
+      "audience": [
+        "bpl"
+      ],
+      "life_events": [
+        "death_in_family"
+      ]
+    }
+  },
+  "rules": [],
+  "conflicts": []
+}
