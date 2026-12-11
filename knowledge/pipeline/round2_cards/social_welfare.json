@@ -502,6 +502,40 @@
         1,
         "Provides Information, Guidance and Support to Senior Citizens Across India"
       ]
+    },
+    "documents": [
+      {
+        "doc_id": "avyay_rvy_identity",
+        "evidence": [
+          "src_r3_avyay_documentary_identity_guidelines",
+          56,
+          "possessing an Aadhaar card or should have applied for Aadhaar card and having Aadhaar enrolment acknowledgement. In case, the beneficiary does not possess an Aadhaar card, any of the specified identity documents shall be acceptable"
+        ]
+      }
+    ],
+    "portal": {
+      "value": "https://www.dosje.gov.in/samavesh-citizen-portals/",
+      "evidence": [
+        "src_avyay_dec2026",
+        2,
+        "https://www.dosje.gov.in/samavesh-citizen-portals/"
+      ]
+    },
+    "status": {
+      "value": "active",
+      "evidence": [
+        "src_avyay_dec2026",
+        2,
+        "has integrated the Senior Citizens Welfare Portal with SAMAVESH"
+      ]
+    },
+    "department": {
+      "value": "Ministry of Social Justice and Empowerment",
+      "evidence": [
+        "src_avyay_dec2026",
+        2,
+        "Ministry of Social Justice and Empowerment"
+      ]
     }
   },
   "pm_ajay": {
@@ -651,6 +685,84 @@
         "src_r3_rj_sje_pension_hindi_service",
         1,
         "पेंशन हेतु पात्र ग्रामीण व्‍यक्ति निर्धारित प्रपत्र में विकास अधिकारी, पंचायत समिति (जिसमें आवेदन निवास कर रहा है) एवं शहरी क्षेत्र का आवेदन उपखण्‍ड अधिकारी कार्यालय में आवेदन पत्र प्रस्‍तुत कर सकता है"
+      ]
+    }
+  },
+  "jh_sarvajan_pension": {
+    "documents": [
+      {
+        "doc_id": "jh_social_aadhaar",
+        "evidence": [
+          "src_r3_jh_social_security_application_checklist",
+          2,
+          "Aadhaar Photocopy Self"
+        ]
+      },
+      {
+        "doc_id": "jh_social_residence",
+        "evidence": [
+          "src_r3_jh_social_security_application_checklist",
+          2,
+          "Residential Certificate Photocopy Self"
+        ]
+      },
+      {
+        "doc_id": "jh_social_age",
+        "evidence": [
+          "src_r3_jh_social_security_application_checklist",
+          2,
+          "Age Proof Photocopy Self"
+        ]
+      },
+      {
+        "doc_id": "jh_social_passbook",
+        "evidence": [
+          "src_r3_jh_social_security_application_checklist",
+          2,
+          "Bank/Post Office Passbook Photocopy Self"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "In Jharkhand, submit the social security pension application online through JharSewa or at a service kiosk.",
+        "झारखंड में सामाजिक सुरक्षा पेंशन का आवेदन झारसेवा पर ऑनलाइन या सेवा कियोस्क से जमा करें।",
+        "ଝାଡ଼ଖଣ୍ଡରେ ସାମାଜିକ ସୁରକ୍ଷା ପେନସନ୍ ଆବେଦନ ଝାରସେବାରେ ଅନଲାଇନ୍ ବା ସେବା କିଓସ୍କରେ ଦାଖଲ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r3_jh_social_security_application_checklist",
+        2,
+        "The Application can be submitted by the following: Online Kiosk"
+      ]
+    },
+    "portal": {
+      "value": "https://jharsewa.jharkhand.gov.in/getServiceDesc.html?grievDefined=1&serviceId=3590001&state=20",
+      "evidence": [
+        "src_r3_jh_social_security_application_checklist",
+        2,
+        "Jharkhand Social Security Pensions"
+      ]
+    },
+    "status": {
+      "value": "active",
+      "evidence": [
+        "src_r3_jh_seraikela_pension_update_hi",
+        1,
+        "सर्वजन पेंशन योजना, मुख्यमंत्री मइयां सम्मान योजना एवं अन्य लाभकारी योजनाओं से वंचित पात्र लाभुकों की पहचान कर उनसे आवेदन प्राप्त किए जाएँ"
+      ]
+    }
+  },
+  "smile": {
+    "where_to_apply": {
+      "value": [
+        "Select the National Portal for Transgender Persons from the Ministry’s SAMAVESH page for the transgender component.",
+        "ट्रांसजेंडर घटक के लिए मंत्रालय के समावेश पेज से राष्ट्रीय ट्रांसजेंडर पोर्टल चुनें।",
+        "ଟ୍ରାନ୍ସଜେଣ୍ଡର ବିଭାଗ ପାଇଁ ମନ୍ତ୍ରଣାଳୟର ସମାବେଶ ପୃଷ୍ଠାରୁ ଜାତୀୟ ଟ୍ରାନ୍ସଜେଣ୍ଡର ପୋର୍ଟାଲ୍ ବାଛନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r3_dosje_samavesh_citizen_services",
+        2,
+        "SMILE - Transgender National Portal for Transgender Persons"
       ]
     }
   }

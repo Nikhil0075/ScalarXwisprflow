@@ -299,5 +299,17 @@
         ]
       }
     ]
+  },
+  "jal_jeevan_mission": {
+    "eligibility": [
+      {
+        "text_en": "The mission aims to provide tap-water service to rural households.",
+        "evidence": [
+          "src_r3_pib_jjm_eligible_households_hi",
+          2,
+          "देश के प्रत्येक ग्रामीण परिवार को नल कनेक्शन के माध्यम से"
+        ]
+      }
+    ]
   }
 }

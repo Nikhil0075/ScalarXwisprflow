@@ -182,6 +182,28 @@
         1,
         "National Apprenticeship Promotion Scheme"
       ]
+    },
+    "documents": [
+      {
+        "doc_id": "naps_identity_apprentice",
+        "evidence": [
+          "src_r3_odisha_dtet_apprentice_faq",
+          12,
+          "Apprentice must have an Aadhaar number / or a Unique Identification Number in the case of J & K and North-East candidates/apprentices."
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Register on the apprenticeship portal and apply for a listed apprenticeship opening.",
+        "अप्रेंटिसशिप पोर्टल पर पंजीकरण करें और सूचीबद्ध प्रशिक्षु पद के लिए आवेदन दें।",
+        "ଆପ୍ରେଣ୍ଟିସ୍‌ସିପ୍ ପୋର୍ଟାଲରେ ପଞ୍ଜୀକରଣ କରି ତାଲିକାଭୁକ୍ତ ଶିକ୍ଷାନବିଶ ପଦ ପାଇଁ ଆବେଦନ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r3_odisha_dtet_apprentice_faq",
+        11,
+        "Candidate registers on the apprenticeship portal & applies for an establishment"
+      ]
     }
   },
   "pmkvy": {

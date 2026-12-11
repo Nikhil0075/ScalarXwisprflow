@@ -390,6 +390,36 @@
         2,
         "New helpline number 1515 will be live from 1st November 2025"
       ]
+    },
+    "documents": [
+      {
+        "doc_id": "poshan_thr_kyc_identity",
+        "evidence": [
+          "src_r3_wcd_poshan_kyc_frs_faq_b",
+          2,
+          "Anganwadi Worker enters the Aadhaar number and registered mobile number in the Poshan Tracker application"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Ask the Anganwadi worker to complete take-home ration e-KYC.",
+        "आंगनवाड़ी कार्यकर्ता पोषण ट्रैकर ऐप में लाभार्थी का आधार नंबर और पंजीकृत मोबाइल नंबर दर्ज करती हैं।",
+        "ଘରକୁ ନେବା ରାସନର ଇ-କେୱାଇସି ପାଇଁ ଅଙ୍ଗନବାଡ଼ି କର୍ମୀଙ୍କୁ କୁହନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r3_wcd_poshan_kyc_frs_faq_b",
+        6,
+        "आंगनवाड़ी कार्यकर्ता पोषण ट्रैकर ऐप में लाभार्थी का आधार नंबर और पंजीकृत मोबाइल नंबर दर्ज करती हैं।"
+      ]
+    },
+    "department": {
+      "value": "Ministry of Women and Child Development",
+      "evidence": [
+        "src_r3_wcd_poshan_kyc_frs_faq_b",
+        2,
+        "Ministry of Women and Child Development"
+      ]
     }
   },
   "mission_shakti": {

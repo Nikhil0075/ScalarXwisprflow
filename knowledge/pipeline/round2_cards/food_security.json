@@ -53,7 +53,18 @@
           "Aadhaar Card"
         ]
       }
-    ]
+    ],
+    "helpline": {
+      "value": {
+        "number": "1967",
+        "label": "PDS complaints where your state uses 1967"
+      },
+      "evidence": [
+        "src_wave1_official_17",
+        8,
+        "Helpline number 1967/1800 -State series number is operational in all the States/ UTs"
+      ]
+    }
   },
   "aay": {
     "where_to_apply": {
@@ -284,7 +295,18 @@
           "using their existing ration card/Aadhaar card"
         ]
       }
-    ]
+    ],
+    "helpline": {
+      "value": {
+        "number": "1967",
+        "label": "PDS complaints where your state uses 1967"
+      },
+      "evidence": [
+        "src_wave1_official_17",
+        8,
+        "Helpline number 1967/1800 -State series number is operational in all the States/ UTs"
+      ]
+    }
   },
   "or_aahaar_overview": {
     "where_to_apply": {

@@ -942,5 +942,56 @@
       2
     ],
     "article_layout": true
+  },
+  {
+    "id": "src_r3_odisha_dtet_apprentice_faq",
+    "domain": "skills_employment",
+    "schemes": [
+      "naps"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://dtet.odisha.gov.in/en/naps-faqs",
+    "publisher": "Odisha Directorate of Technical Education and Training",
+    "title": "National Apprenticeship Promotion Scheme FAQ",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_pages": [
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  {
+    "id": "src_r3_pib_naps_job_roles_hi",
+    "domain": "skills_employment",
+    "schemes": [
+      "naps"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238700&lang=2&reg=3",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi rules for the National Apprenticeship Promotion Scheme",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      1
+    ],
+    "article_layout": true
   }
 ]

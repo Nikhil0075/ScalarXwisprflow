@@ -65,6 +65,36 @@
         2,
         "Common Service Centres have been established up to the Gram Panchayat level in all the States"
       ]
-    }
+    },
+    "documents": [
+      {
+        "doc_id": "csc_uk_tec",
+        "evidence": [
+          "src_r3_uk_csc_applicant_hindi",
+          138,
+          "टी0ई0सी0 नंबर टाइप करें"
+        ]
+      },
+      {
+        "doc_id": "csc_uk_aadhaar",
+        "evidence": [
+          "src_r3_uk_csc_applicant_hindi",
+          138,
+          "आधार संख्या एवं मोबाइल नंबंर एवं ईमेल आईडी अनिवार्य है"
+        ]
+      }
+    ]
+  },
+  "pmgdisha": {
+    "documents": [
+      {
+        "doc_id": "pmgdisha_uk_legacy_aadhaar",
+        "evidence": [
+          "src_r3_uk_csc_applicant_hindi",
+          139,
+          "लाभार्थी का आधार संख्या, मोबाइल नंबंर एवं बेसिक जानकारी की आवश्यकता होती है"
+        ]
+      }
+    ]
   }
 }

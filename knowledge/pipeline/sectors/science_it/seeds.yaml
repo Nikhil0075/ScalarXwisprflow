@@ -167,5 +167,36 @@
         ]
       ]
     }
+  },
+  {
+    "id": "src_r3_uk_csc_applicant_hindi",
+    "domain": "science_it",
+    "schemes": [
+      "common_service_centres",
+      "pmgdisha"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3e9412ee564384b987d086df32d4ce6b7/uploads/2025/01/202501301792739511.pdf",
+    "publisher": "Government of Uttarakhand",
+    "title": "Hindi state guide for CSC kiosk operator registration",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN-UK",
+    "jurisdiction": "state",
+    "native_only": true,
+    "page_allowlist": [
+      138,
+      139
+    ],
+    "local_example": true,
+    "decode_kruti_dev_010": true,
+    "match_language": true,
+    "index_pages": [
+      138
+    ]
   }
 ]

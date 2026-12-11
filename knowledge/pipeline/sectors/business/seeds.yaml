@@ -1022,5 +1022,61 @@
       2
     ],
     "article_layout": true
+  },
+  {
+    "id": "src_r3_up_ghaziabad_youth_papers_hi",
+    "domain": "business",
+    "schemes": [
+      "up_yuva_swarojgar"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://ghaziabad.nic.in/%E0%A4%AE%E0%A5%81%E0%A4%96%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80-%E0%A4%AF%E0%A5%81%E0%A4%B5%E0%A4%BE-%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%B0%E0%A5%8B%E0%A4%9C%E0%A4%97/",
+    "publisher": "Ghaziabad District Administration",
+    "title": "Hindi Ghaziabad youth self-employment programme and checklist",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-UP",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_pages": [
+      1
+    ],
+    "district": "Ghaziabad"
+  },
+  {
+    "id": "src_r3_balrampur_pauni_status_hi",
+    "domain": "business",
+    "schemes": [
+      "ct_pauni_pasari"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://balrampur.gov.in/%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%AE-%E0%A4%94%E0%A4%B0-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE%E0%A4%8F%E0%A4%82/",
+    "publisher": "Balrampur District Administration",
+    "title": "Hindi Chhattisgarh district programme status register",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-CT",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_only": true,
+    "district": "Balrampur",
+    "sections": {
+      "1": [
+        [
+          "27. | पौनी पसारी योजना | नगरीय प्रशासन एवं विकास विभाग | निष्क्रि",
+          "28. | मुख्यमंत्री सुगम सड़क योजना | लोक निर्माण विभाग | निष्क्रिय"
+        ]
+      ]
+    }
   }
 ]

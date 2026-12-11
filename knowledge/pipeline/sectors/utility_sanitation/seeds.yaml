@@ -1045,5 +1045,101 @@
       2
     ],
     "article_layout": true
+  },
+  {
+    "id": "src_r3_mp_refill_helpline_service",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "mp_lpg_refill"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://cmhelpline.mp.gov.in/KnowYourEntitleDetail.aspx?Schemeid=965&pointvalue=0&status=BySchemeFor",
+    "publisher": "Madhya Pradesh CM Helpline",
+    "title": "Hindi service record for the Madhya Pradesh cooking gas refill grant",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-MP",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_pages": [
+      1
+    ]
+  },
+  {
+    "id": "src_r3_pib_water_gp_maintenance_hi",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "jal_jeevan_mission"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2310624&lang=2&reg=3",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi Jal Jeevan Mission local water management and service guidance",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_pib_water_handovers_hi",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "jal_jeevan_mission"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2316542&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi village water supply consumer operations and grievance channels",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_pib_water_grievance_hi",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "jal_jeevan_mission"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2336267&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi drinking water service support and grievance update",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true
   }
 ]

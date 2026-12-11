@@ -374,7 +374,49 @@
         2,
         "Mukhyamantri Yuva Swarojgar Yojana"
       ]
-    }
+    },
+    "documents": [
+      {
+        "doc_id": "gzb_swarojgar_high_school",
+        "evidence": [
+          "src_r3_up_ghaziabad_youth_papers_hi",
+          1,
+          "हाईस्कूल की मार्कशीट अथवा प्रमाणपत्र"
+        ]
+      },
+      {
+        "doc_id": "gzb_swarojgar_identity",
+        "evidence": [
+          "src_r3_up_ghaziabad_youth_papers_hi",
+          1,
+          "आधारकार्ड, निवास प्रमाण पत्र"
+        ]
+      },
+      {
+        "doc_id": "gzb_swarojgar_passbook",
+        "evidence": [
+          "src_r3_up_ghaziabad_youth_papers_hi",
+          1,
+          "बैंक पासबुक"
+        ]
+      },
+      {
+        "doc_id": "gzb_swarojgar_photo",
+        "evidence": [
+          "src_r3_up_ghaziabad_youth_papers_hi",
+          1,
+          "नवीनतम कलर्ड फोटो."
+        ]
+      },
+      {
+        "doc_id": "gzb_swarojgar_lease",
+        "evidence": [
+          "src_r3_up_ghaziabad_youth_papers_hi",
+          1,
+          "उपयुक्त भूमिकिराये पर ली जाती है, तो उक्त भूमि का रजिस्टर्ड लीज डीड"
+        ]
+      }
+    ]
   },
   "ct_saksham_suraksha": {
     "eligibility": [

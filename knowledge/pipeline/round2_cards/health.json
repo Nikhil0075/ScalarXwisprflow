@@ -368,7 +368,25 @@
         2,
         "ओडिशा के लाभार्थियों को निःशुल्क स्वास्थ्य सेवा सुविधा मिलेगी। राज्य के बाहर रहने वाले ओडिया लोगों को भी इसका लाभ मिलेगा। वे राज्य के बाहर के अस्पतालों में इस सुविधा का लाभ उठा सकते हैं।"
       ]
-    }
+    },
+    "eligibility": [
+      {
+        "text_en": "The state report describes the government-facility component as available at Odisha government health facilities.",
+        "evidence": [
+          "src_r3_or_state_health_eligibility_report",
+          122,
+          "provides universal health coverage to all at all Government health facilities"
+        ]
+      },
+      {
+        "text_en": "The separate component at empanelled hospitals covers eligible economically backward families.",
+        "evidence": [
+          "src_r3_or_state_health_eligibility_report",
+          122,
+          "Provides comprehensive health care to economically backward families"
+        ]
+      }
+    ]
   },
   "rbsk": {
     "where_to_apply": {
@@ -377,6 +395,24 @@
         "स्क्रीनिंग सेवाएं आंगनवाड़ी केंद्रों और स्कूलों में मोबाइल स्वास्थ्य टीमों के माध्यम से प्रदान की जाती रहेंगी।",
         "ମୋବାଇଲ୍ ସ୍ୱାସ୍ଥ୍ୟ ଦଳର ପରୀକ୍ଷା ବିଷୟରେ ଶିଶୁର ଅଙ୍ଗନୱାଡ଼ି କେନ୍ଦ୍ର ବା ସ୍କୁଲରେ ପଚାରନ୍ତୁ।"
       ],
+      "evidence": [
+        "src_r3_pib_child_screening_hi_2026",
+        2,
+        "स्क्रीनिंग सेवाएं आंगनवाड़ी केंद्रों और स्कूलों में मोबाइल स्वास्थ्य टीमों के माध्यम से प्रदान की जाती रहेंगी"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "RBSK covers children from birth through age 18.",
+        "evidence": [
+          "src_r3_pib_child_screening_hi_2026",
+          2,
+          "जन्म से 18 वर्ष तक के बच्चों को कवर करने वाले कार्यक्रम"
+        ]
+      }
+    ],
+    "status": {
+      "value": "revised",
       "evidence": [
         "src_r3_pib_child_screening_hi_2026",
         2,
