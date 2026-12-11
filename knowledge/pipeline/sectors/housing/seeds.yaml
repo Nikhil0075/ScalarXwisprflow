@@ -867,5 +867,154 @@
     "jurisdiction": "central",
     "native_only": true,
     "article_layout": true
+  },
+  {
+    "id": "src_r2d_pm_janman_official_guide",
+    "domain": "housing",
+    "schemes": [
+      "pm_janman_housing"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://tribal.nic.in/downloads/PM-JANMAN/PM-JANMAN-OperationalGuidelines2024.pdf",
+    "publisher": "Ministry of Tribal Affairs, Government of India",
+    "title": "PM-JANMAN operational guidelines for housing and eligibility",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "page_allowlist": [
+      1,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      16,
+      17
+    ]
+  },
+  {
+    "id": "src_r2d_janman_action_hi",
+    "domain": "housing",
+    "schemes": [
+      "pm_janman_housing"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244134&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Hindi parliamentary response on PM-JANMAN coverage",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "sections": {
+      "1": [
+        [
+          "प्रधानमंत्री जनजाति आदिवासी न्याय महा अभियान (पीएम-जनमन): सरकार ने 15 नवम्",
+          "प्रधानमंत्री जनजातीय विकास मिशन (पीएमजेवीएम): जनजातीय कार्य मंत्रालय जनजात"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "src_r2d_janman_action_or",
+    "domain": "housing",
+    "schemes": [
+      "pm_janman_housing"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2223503&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Odia parliamentary response on PM-JANMAN coverage in Odisha",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "article_layout": true,
+    "sections": {
+      "1": [
+        [
+          "ପ୍ରଧାନମନ୍ତ୍ରୀ ଜନଜାତି ଆଦିବାସୀ ନ୍ୟାୟ ମହା ଅଭିଯାନ (ପିଏମ୍- ଜନମନ): ସରକାର ୧୫ ନଭେମ",
+          "ପ୍ରଧାନମନ୍ତ୍ରୀ ଜନଜାତି ବିକାଶ ମିଶନ (ପିଏମଜେଭିଏମ୍): ଜନଜାତି ବ୍ୟାପାର ମନ୍ତ୍ରଣାଳୟ ପ"
+        ]
+      ]
+    },
+    "local_example": true
+  },
+  {
+    "id": "src_r2d_pmayg_survey_latest_or",
+    "domain": "housing",
+    "schemes": [
+      "pmay_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2336288&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Odia release on housing survey follow-up in Odisha",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "article_layout": true,
+    "sections": {
+      "2": [
+        [
+          "ନୂଆଦିଲ୍ଲୀ: କେନ୍ଦ୍ର କୃଷି ଓ କୃଷକ କଲ୍ୟାଣ ତଥା ଗ୍ରାମ୍ୟ ଉନ୍ନୟନ ମନ୍ତ୍ରୀ ଶ୍ରୀ ଶିବର",
+          "ଓଡ଼ିଶାରେ ୨୯ ଲକ୍ଷ ଲକ୍ଷପତି ଦିଦି, ଏବେ ୧୦ ଲକ୍ଷ କୋଟିର ଋଣ ଅଭିଯାନ"
+        ]
+      ]
+    },
+    "local_example": true
+  },
+  {
+    "id": "src_r2d_pmayg_application_odisha_or",
+    "domain": "housing",
+    "schemes": [
+      "pmay_u"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2086797&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Odia explanation of the PMAY-U 2.0 rental housing component",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "sections": {
+      "2": [
+        [
+          "ପ୍ରଧାନମନ୍ତ୍ରୀ ଆବାସ ଯୋଜନା (ପିଏମଏୱାଇ) ୨.୦ ଅଧୀନରେ ଏକ ନୂତନ ରେଣ୍ଟାଲ ହାଉସିଂ ଭର୍ଟ",
+          "ଶିଳ୍ପ କେନ୍ଦ୍ର ଓ ପ୍ରବାସୀ କେନ୍ଦ୍ର ସମେତ ୨୫ଟି ସହରରେ ବର୍ତ୍ତମାନ ଚାଲିଥିବା ଏକ ପାଇଲ"
+        ]
+      ]
+    }
   }
 ]

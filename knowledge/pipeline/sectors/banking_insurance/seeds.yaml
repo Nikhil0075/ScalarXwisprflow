@@ -695,5 +695,26 @@
     "jurisdiction": "central",
     "native_only": true,
     "article_layout": true
+  },
+  {
+    "id": "src_r2d_jandhan_annual_or",
+    "domain": "banking_insurance",
+    "schemes": [
+      "pmjdy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2161510&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Odia Jan Dhan account access and features",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
   }
 ]

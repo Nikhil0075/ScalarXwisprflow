@@ -120,11 +120,11 @@
       ]
     },
     "portal": {
-      "value": "https://www.labour.gov.in/offerings/schemes-and-services/details/pm-sym-QTOzATMtQWa",
+      "value": "https://maandhan.in/",
       "evidence": [
-        "src_r2c_pm_sym_current_procedure",
+        "src_r2d_maandhan_official_scheme_hi",
         2,
-        "The Pradhan Mantri Shram Yogi Maandhan scheme"
+        "वैकल्पिक रूप से, पात्र श्रमिक मानधन पोर्टल ( https://maandhan.in/ ) के माध्यम से पंजीकरण कर सकते हैं।"
       ]
     },
     "eligibility": [
@@ -431,6 +431,17 @@
         4,
         "ପଞ୍ଜୀକରଣ ଅଧିକାରୀଙ୍କ ନିକଟରେ ନିଜର ନାମ ପଞ୍ଜୀକରଣ କରାଇନେବେ"
       ]
+    },
+    "helpline": {
+      "value": {
+        "number": "155368",
+        "label": "Shramik Sahayata for workers inside Odisha"
+      },
+      "evidence": [
+        "src_r2d_od_labor_public_helpline",
+        2,
+        "155368 for workers inside Odisha"
+      ]
     }
   },
   "bocw": {
@@ -500,6 +511,77 @@
         "src_r2c_esic_abvky_update_en",
         1,
         "direct benefit transfer (DBT) to the bank accounts of beneficiaries"
+      ]
+    },
+    "documents": [
+      {
+        "doc_id": "cancelled_cheque",
+        "evidence": [
+          "src_r2d_abvky_odisha_brochure",
+          1,
+          "(Calcelled cheque enclosed)"
+        ]
+      }
+    ]
+  },
+  "or_worker_death_funeral": {
+    "helpline": {
+      "value": {
+        "number": "155368",
+        "label": "Odisha labour department support for workers inside Odisha"
+      },
+      "evidence": [
+        "src_r2d_od_labor_public_helpline",
+        2,
+        "155368 for workers inside Odisha"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "The nominee or legal heir of a deceased registered beneficiary can receive funeral assistance.",
+        "evidence": [
+          "src_r2d_odisha_bocw_gazette",
+          9,
+          "as funeral assistance to the nominee / legal heir of the deceased beneficiary, in case of death of a registered beneficiary"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "doc_id": "legal_heir_certificate",
+        "evidence": [
+          "src_r2d_odisha_bocw_gazette",
+          5,
+          "on production of legal heir certificate from the Competent Authority"
+        ]
+      },
+      {
+        "doc_id": "death_certificate",
+        "evidence": [
+          "src_r2d_odisha_bocw_gazette",
+          5,
+          "A certificate regarding the natural or accidental death issued by a Government Doctor not below the rank of an Assistant Surgeon shall be produced along with the application"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "For the death benefit, submit Form XXXV to the Board Secretary or authorised officer.",
+        "मृत्यु लाभ के लिए फॉर्म XXXV बोर्ड सचिव या अधिकृत अधिकारी को दें।",
+        "ମୃତ୍ୟୁ ସହାୟତା ପାଇଁ ଫର୍ମ XXXV ବୋର୍ଡ ସଚିବ କିମ୍ବା ଅଧିକୃତ ଅଧିକାରୀଙ୍କୁ ଦିଅନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r2d_odisha_bocw_gazette",
+        5,
+        "A nominee who is entitled to Death Benefit under this rule shall submit to the Secretary or any other Officer authorized by him an application in Form XXXV."
+      ]
+    },
+    "department": {
+      "value": "Labour and Employees’ State Insurance Department, Government of Odisha",
+      "evidence": [
+        "src_r2d_odisha_bocw_gazette",
+        1,
+        "LABOUR & E.S.I. DEPARTMENT"
       ]
     }
   }

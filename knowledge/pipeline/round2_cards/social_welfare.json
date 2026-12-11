@@ -465,5 +465,131 @@
         "Provides Information, Guidance and Support to Senior Citizens Across India"
       ]
     }
+  },
+  "pm_ajay": {
+    "eligibility": [
+      {
+        "text_en": "Scheduled Caste people living below the poverty line are eligible for the income-generation and skills programmes described in the scheme.",
+        "evidence": [
+          "src_r2d_pm_ajay_hindi_details",
+          3,
+          "गरीबी रेखा से नीचे वाले अनुसूचित जाति के व्यक्ति विभिन्न आय सृजन योजनाओं और कौशल विकास कार्यक्रमों के अंतर्गत लाभ पाने के पात्र हैं।"
+        ]
+      }
+    ],
+    "portal": {
+      "value": "https://pmajay.dosje.gov.in/",
+      "evidence": [
+        "src_r2d_pm_ajay_hindi_details",
+        3,
+        "https://pmajay.dosje.gov.in/"
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "PM-AJAY supports the social and economic development of Scheduled Caste communities.",
+        "पीएम-अजय का उद्देश्य अनुसूचित जातियों का सामाजिक और आर्थिक उत्थान करना है।",
+        "ପିଏମ୍-ଅଜୟ ଅନୁସୂଚିତ ଜାତି ସମ୍ପ୍ରଦାୟର ସାମାଜିକ ଓ ଆର୍ଥିକ ବିକାଶକୁ ସହାୟତା କରେ।"
+      ],
+      "evidence": [
+        "src_r2d_pm_ajay_hindi_details",
+        3,
+        "इस योजना का उद्देश्य अनुसूचित जातियों (एससी) का सामाजिक-आर्थिक उत्थान करना है।"
+      ]
+    }
+  },
+  "or_sweekruti": {
+    "eligibility": [
+      {
+        "text_en": "Applicants must be registered on the National Transgender Portal and have a valid Aadhaar-linked bank account.",
+        "evidence": [
+          "src_or_sweekruti",
+          3,
+          "To be eligible for all the above mentioned components, the applicant must be registered on the National Transgender Portal and must have a valid Aadhaar linked bank account."
+        ]
+      },
+      {
+        "text_en": "Applicants under 18 must have a valid Aadhaar-linked joint bank account.",
+        "evidence": [
+          "src_or_sweekruti",
+          3,
+          "Minor applicants must have a valid Aadhaar linked joint bank account."
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "doc_id": "transgender_certificate",
+        "evidence": [
+          "src_or_sweekruti",
+          6,
+          "submit the following documents: i. TG certificate issued through National portal."
+        ]
+      },
+      {
+        "doc_id": "income_certificate",
+        "evidence": [
+          "src_or_sweekruti",
+          6,
+          "ii. Income certificate."
+        ]
+      },
+      {
+        "doc_id": "course_enrolment_proof",
+        "evidence": [
+          "src_or_sweekruti",
+          6,
+          "iii. Course enrolment certificate/ proof of admission"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Apply for the scholarship through the Odisha State Scholarship Portal or the Sweekruti portal.",
+        "छात्रवृत्ति के लिए ओडिशा राज्य छात्रवृत्ति पोर्टल या स्वीकृति पोर्टल पर आवेदन करें।",
+        "ଛାତ୍ରବୃତ୍ତି ପାଇଁ ଓଡ଼ିଶା ରାଜ୍ୟ ଛାତ୍ରବୃତ୍ତି ପୋର୍ଟାଲ୍ କିମ୍ବା ସ୍ୱୀକୃତି ପୋର୍ଟାଲ୍‌ରେ ଆବେଦନ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_or_sweekruti",
+        5,
+        "the scholarship must submit an application with a TG certificate (issued via the national portal) in the prescribed format through the State Scholarship portal (https://scholarship.odisha.gov.in)/ SWEEKRUTI Portal."
+      ]
+    },
+    "portal": {
+      "value": "https://scholarship.odisha.gov.in/",
+      "evidence": [
+        "src_or_sweekruti",
+        5,
+        "State Scholarship portal (https://scholarship.odisha.gov.in)/ SWEEKRUTI Portal"
+      ]
+    },
+    "department": {
+      "value": "Social Security and Empowerment of Persons with Disabilities Department, Government of Odisha",
+      "evidence": [
+        "src_or_sweekruti",
+        1,
+        "DEPARTMENT OF SOCIAL SECURITY & EMPOWERMENT OF PERSONS WITH DISABILITIES"
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "The programme includes pre-matric and post-matric scholarships for eligible transgender students.",
+        "इस कार्यक्रम में पात्र ट्रांसजेंडर विद्यार्थियों के लिए प्री-मैट्रिक और पोस्ट-मैट्रिक छात्रवृत्तियाँ शामिल हैं।",
+        "ଏହି କାର୍ଯ୍ୟକ୍ରମରେ ଯୋଗ୍ୟ ଟ୍ରାନ୍ସଜେଣ୍ଡର ଶିକ୍ଷାର୍ଥୀଙ୍କ ପାଇଁ ପ୍ରି-ମାଟ୍ରିକ୍ ଓ ପୋଷ୍ଟ-ମାଟ୍ରିକ୍ ଛାତ୍ରବୃତ୍ତି ରହିଛି।"
+      ],
+      "evidence": [
+        "src_or_sweekruti",
+        3,
+        "provision of pre- and postmatric scholarship for all transgender children pursuing education."
+      ]
+    },
+    "status": {
+      "value": "revised",
+      "evidence": [
+        "src_or_sweekruti",
+        1,
+        "The 29th December, 2025 Guideline on SWEEKRUTI"
+      ]
+    }
   }
 }

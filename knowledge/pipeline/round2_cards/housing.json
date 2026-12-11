@@ -160,5 +160,37 @@
         "To avail the benefits of the scheme, contact the Mukhiya of the Panchayat or the block office"
       ]
     }
+  },
+  "pm_janman_housing": {
+    "eligibility": [
+      {
+        "text_en": "The mission covers households and habitations of Particularly Vulnerable Tribal Groups.",
+        "evidence": [
+          "src_r2d_pm_janman_official_guide",
+          9,
+          "The mission's primary scope is to comprehensively enhance the living conditions of PVTG (Particularly Vulnerable Tribal Group) households and habitations"
+        ]
+      }
+    ],
+    "benefit_summary": {
+      "value": [
+        "PM-JANMAN aims to provide secure and habitable housing for Particularly Vulnerable Tribal Group households.",
+        "पीएम-जनमन का उद्देश्य विशेष रूप से कमजोर जनजातीय समूहों के परिवारों को सुरक्षित और रहने योग्य आवास उपलब्ध कराना है।",
+        "ପିଏମ୍-ଜନମନ୍‌ର ଲକ୍ଷ୍ୟ ବିଶେଷ ଭାବେ ଦୁର୍ବଳ ଜନଜାତି ଗୋଷ୍ଠୀର ପରିବାରଙ୍କୁ ନିରାପଦ ଓ ରହିବାଯୋଗ୍ୟ ଘର ଯୋଗାଇବା।"
+      ],
+      "evidence": [
+        "src_r2d_pm_janman_official_guide",
+        9,
+        "Ensuring that every PVTG household has access to secure and habitable housing"
+      ]
+    },
+    "department": {
+      "value": "Ministry of Tribal Affairs",
+      "evidence": [
+        "src_r2d_pm_janman_official_guide",
+        8,
+        "Ministry of Tribal Affairs will be the nodal Ministry"
+      ]
+    }
   }
 }

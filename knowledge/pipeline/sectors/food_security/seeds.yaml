@@ -1571,5 +1571,116 @@
     "jurisdiction": "state",
     "native_only": true,
     "local_example": true
+  },
+  {
+    "id": "src_r2d_or_nfsa_citizen_access",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "or_sfss"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://food.odisha.gov.in/en/citizen-information/citizen-services",
+    "publisher": "Food Supplies and Consumer Welfare Department, Odisha",
+    "title": "Odia citizen services for ration card application and changes",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_only": true
+  },
+  {
+    "id": "src_r2d_onorc_portable_public",
+    "domain": "food_security",
+    "schemes": [
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://nfsa.gov.in/portal/know_your_ration_card",
+    "publisher": "Department of Food and Public Distribution, Government of India",
+    "title": "National food programme ration card help and public portability support",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_only": true
+  },
+  {
+    "id": "src_r2d_or_pds_balangir",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "or_sfss"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://balangir.odisha.gov.in/departments/khaadaya-yaogaana-ebam-khaautai-kalayaana",
+    "publisher": "District Food Supply Office, Balangir",
+    "title": "Odia district information on ration card and grievance access",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true
+  },
+  {
+    "id": "src_r2d_rj_annapurna_public_faq",
+    "domain": "food_security",
+    "schemes": [
+      "rj_annapurna_rasoi"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://shreeannapurnarasoi.rajasthan.gov.in/fAQs.aspx",
+    "publisher": "Government of Rajasthan",
+    "title": "Rajasthan Annapurna Rasoi official FAQ and meal access",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-RJ",
+    "jurisdiction": "state",
+    "native_only": true
+  },
+  {
+    "id": "src_r2d_puri_aahar_services",
+    "domain": "food_security",
+    "schemes": [
+      "or_aahaar_overview"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://pmcpuri.odisha.gov.in/ProgrammeScheme.htm",
+    "publisher": "Puri Municipality, Odisha",
+    "title": "Aahaar service availability in Puri municipality",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "page_allowlist": [
+      4
+    ],
+    "local_example": true,
+    "index_only": true
   }
 ]

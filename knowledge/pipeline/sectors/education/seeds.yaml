@@ -890,5 +890,108 @@
     "state": "IN",
     "jurisdiction": "central",
     "native_only": true
+  },
+  {
+    "id": "src_r2d_nsp_public_docs",
+    "domain": "education",
+    "schemes": [
+      "nsp",
+      "pm_usp_csss",
+      "nmms"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://scholarships.gov.in/All-Scholarships",
+    "publisher": "National Scholarship Portal, Government of India",
+    "title": "Published scholarship application site and official links",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_only": true
+  },
+  {
+    "id": "src_r2d_nsp_helpdesk",
+    "domain": "education",
+    "schemes": [
+      "nsp"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://scholarships.gov.in/nsphelpdesk",
+    "publisher": "Ministry of Education, Government of India",
+    "title": "Official public National Scholarship Portal helpdesk",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_only": true
+  },
+  {
+    "id": "src_r2d_pm_poshan_guidelines_hi",
+    "domain": "education",
+    "schemes": [
+      "pm_poshan"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1887890&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Hindi PM POSHAN revised guidelines for school meals",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "sections": {
+      "2": [
+        [
+          "पीएम पोषण योजना",
+          "स्कूली शिक्षा एवं साक्षरता विभाग ने स्कूल न्यूट्रीशन (किचन) गार्डन स्थापित"
+        ]
+      ]
+    },
+    "policy_state": "dated_source"
+  },
+  {
+    "id": "src_r2d_pm_poshan_current_hi",
+    "domain": "education",
+    "schemes": [
+      "pm_poshan"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290166&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Hindi PM POSHAN school meals update",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "sections": {
+      "1": [
+        [
+          "इसके अतिरिक्त, केंद्र प्रायोजित प्रधानमंत्री पोषण शक्ति निर्माण (पीएम पोषण",
+          "आज लोकसभा में शिक्षा राज्य मंत्री श्री जयंत चौधरी ने एक लिखित उत्तर में यह"
+        ]
+      ]
+    }
   }
 ]

@@ -1119,5 +1119,95 @@
       25,
       26
     ]
+  },
+  {
+    "id": "src_r2d_jay_benefit_or",
+    "domain": "health",
+    "schemes": [
+      "pmjay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2185349&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Odia Ayushman Bharat treatment and hospital access information",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2d_jay_enrolment_or",
+    "domain": "health",
+    "schemes": [
+      "pmjay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1996094&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Odia health card enrolment information",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2d_odisha_gjay_claims_or",
+    "domain": "health",
+    "schemes": [
+      "or_gjay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://cm.odisha.gov.in/or/latest-news/ayausamaana-bhaarata-gaopabanadhau-jana-araogaya-yaojanaa-o-ayausamaana-bayao-banadanaa",
+    "publisher": "Chief Minister's Office, Odisha",
+    "title": "Odia government announcement on GJAY and Ayushman Bharat joint coverage",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "page_allowlist": [
+      1
+    ]
+  },
+  {
+    "id": "src_r2d_pmjay_odia_sept_mag",
+    "domain": "health",
+    "schemes": [
+      "pmjay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://newindiasamachar.pib.gov.in/archive/pdf/NIS%20Odia%20September%2016-30.pdf",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Odia public information on Ayushman Bharat health coverage",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "page_allowlist": [
+      15,
+      16
+    ],
+    "policy_state": "historical"
   }
 ]

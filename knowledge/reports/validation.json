@@ -27,7 +27,7 @@
  {
   "check": "Chunk word limits and documented short clauses",
   "passed": true,
-  "detail": "2,965 short page/section exceptions"
+  "detail": "3,007 short page/section exceptions"
  },
  {
   "check": "Duplicate and near-duplicate chunks",
@@ -52,12 +52,12 @@
  {
   "check": "scheme card completeness · social_welfare",
   "passed": false,
-  "detail": "eligibility 9/14 (64%), documents 4/14 (29%), where_to_apply 8/14 (57%), portal 10/14 (71%), helpline 1/14 (7%), department 7/14 (50%), benefit_summary 8/14 (57%)"
+  "detail": "eligibility 11/14 (79%), documents 5/14 (36%), where_to_apply 9/14 (64%), portal 11/14 (79%), helpline 1/14 (7%), department 8/14 (57%), benefit_summary 10/14 (71%)"
  },
  {
   "check": "scheme card completeness",
   "passed": false,
-  "detail": "eligibility 66/107 (62%), documents 35/107 (33%), where_to_apply 62/107 (58%), portal 82/107 (77%), helpline 14/107 (13%), department 31/107 (29%), benefit_summary 57/107 (53%)"
+  "detail": "eligibility 75/107 (70%), documents 45/107 (42%), where_to_apply 71/107 (66%), portal 89/107 (83%), helpline 21/107 (20%), department 37/107 (35%), benefit_summary 64/107 (60%)"
  },
  {
   "check": "scheme card completeness · health",
@@ -67,17 +67,17 @@
  {
   "check": "scheme card completeness · food_security",
   "passed": false,
-  "detail": "eligibility 4/7 (57%), documents 2/7 (29%), where_to_apply 4/7 (57%), portal 6/7 (86%), helpline 0/7 (0%), department 0/7 (0%), benefit_summary 4/7 (57%)"
+  "detail": "eligibility 5/7 (71%), documents 2/7 (29%), where_to_apply 6/7 (86%), portal 6/7 (86%), helpline 0/7 (0%), department 1/7 (14%), benefit_summary 5/7 (71%)"
  },
  {
   "check": "scheme card completeness · housing",
   "passed": false,
-  "detail": "eligibility 2/4 (50%), documents 2/4 (50%), where_to_apply 3/4 (75%), portal 4/4 (100%), helpline 0/4 (0%), department 2/4 (50%), benefit_summary 3/4 (75%)"
+  "detail": "eligibility 3/4 (75%), documents 2/4 (50%), where_to_apply 3/4 (75%), portal 4/4 (100%), helpline 0/4 (0%), department 3/4 (75%), benefit_summary 4/4 (100%)"
  },
  {
   "check": "scheme card completeness · labour",
   "passed": false,
-  "detail": "eligibility 8/11 (73%), documents 6/11 (55%), where_to_apply 9/11 (82%), portal 9/11 (82%), helpline 2/11 (18%), department 5/11 (45%), benefit_summary 6/11 (55%)"
+  "detail": "eligibility 9/11 (82%), documents 8/11 (73%), where_to_apply 10/11 (91%), portal 10/11 (91%), helpline 4/11 (36%), department 6/11 (55%), benefit_summary 6/11 (55%)"
  },
  {
   "check": "scheme card completeness · banking_insurance",
@@ -87,12 +87,12 @@
  {
   "check": "scheme card completeness · women_child",
   "passed": false,
-  "detail": "eligibility 8/9 (89%), documents 4/9 (44%), where_to_apply 5/9 (56%), portal 7/9 (78%), helpline 4/9 (44%), department 4/9 (44%), benefit_summary 6/9 (67%)"
+  "detail": "eligibility 8/9 (89%), documents 4/9 (44%), where_to_apply 5/9 (56%), portal 7/9 (78%), helpline 7/9 (78%), department 4/9 (44%), benefit_summary 6/9 (67%)"
  },
  {
   "check": "scheme card completeness · education",
   "passed": false,
-  "detail": "eligibility 6/10 (60%), documents 0/10 (0%), where_to_apply 2/10 (20%), portal 7/10 (70%), helpline 0/10 (0%), department 6/10 (60%), benefit_summary 5/10 (50%)"
+  "detail": "eligibility 6/10 (60%), documents 4/10 (40%), where_to_apply 4/10 (40%), portal 9/10 (90%), helpline 1/10 (10%), department 6/10 (60%), benefit_summary 5/10 (50%)"
  },
  {
   "check": "scheme card completeness · skills_employment",
@@ -107,7 +107,7 @@
  {
   "check": "scheme card completeness · utility_sanitation",
   "passed": false,
-  "detail": "eligibility 3/5 (60%), documents 1/5 (20%), where_to_apply 3/5 (60%), portal 4/5 (80%), helpline 0/5 (0%), department 1/5 (20%), benefit_summary 4/5 (80%)"
+  "detail": "eligibility 4/5 (80%), documents 1/5 (20%), where_to_apply 3/5 (60%), portal 4/5 (80%), helpline 1/5 (20%), department 1/5 (20%), benefit_summary 4/5 (80%)"
  },
  {
   "check": "scheme card completeness · public_safety_justice",
@@ -122,7 +122,7 @@
  {
   "check": "scheme card completeness · sports_culture",
   "passed": false,
-  "detail": "eligibility 0/4 (0%), documents 0/4 (0%), where_to_apply 1/4 (25%), portal 0/4 (0%), helpline 0/4 (0%), department 0/4 (0%), benefit_summary 0/4 (0%)"
+  "detail": "eligibility 3/4 (75%), documents 3/4 (75%), where_to_apply 4/4 (100%), portal 3/4 (75%), helpline 0/4 (0%), department 2/4 (50%), benefit_summary 3/4 (75%)"
  },
  {
   "check": "scheme card completeness · science_it",
@@ -137,12 +137,12 @@
  {
   "check": "Round 2 native passage growth · hi",
   "passed": false,
-  "detail": "+354 net native additions of 600 required; 618 in expanded sectors"
+  "detail": "+369 net native additions of 600 required; 633 in expanded sectors"
  },
  {
   "check": "Round 2 native passage growth · or",
   "passed": false,
-  "detail": "+191 net native additions of 300 required; 196 in expanded sectors"
+  "detail": "+246 net native additions of 300 required; 251 in expanded sectors"
  },
  {
   "check": "Plain-language parent and translation flags",
@@ -447,7 +447,7 @@
  {
   "check": "Top-five source coverage · housing · or",
   "passed": false,
-  "detail": "6/9"
+  "detail": "5/9"
  },
  {
   "check": "Welfare evaluation fixtures · labour",
@@ -671,8 +671,8 @@
  },
  {
   "check": "Top-five source coverage · utility_sanitation · or",
-  "passed": true,
-  "detail": "8/9"
+  "passed": false,
+  "detail": "7/9"
  },
  {
   "check": "Welfare evaluation fixtures · women_child",
@@ -722,6 +722,6 @@
  {
   "check": "Unpacked package size recorded",
   "passed": true,
-  "detail": "347.03 MB"
+  "detail": "351.61 MB"
  }
 ]

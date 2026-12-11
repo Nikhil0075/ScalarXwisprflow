@@ -169,6 +169,28 @@
         2,
         "शुद्ध, ताजा एवं पौष्टिक भोजन। सम्मानपूर्वक एक स्थान पर बैठाकर भोजन व्यवस्था"
       ]
+    },
+    "eligibility": [
+      {
+        "text_en": "Anyone can have a meal at the Rasoi.",
+        "evidence": [
+          "src_r2d_rj_annapurna_public_faq",
+          1,
+          "रसोई में कोई भी व्यक्ति बिना किसी भेदभाव के भोजन ग्रहण कर सकता है।"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Go to a Shree Annapurna Rasoi for a meal. The official FAQ says you can come without documents.",
+        "भोजन के लिए श्री अन्नपूर्णा रसोई जाएँ। आधिकारिक प्रश्नोत्तर के अनुसार भोजन के लिए कोई दस्तावेज़ ज़रूरी नहीं है।",
+        "ଭୋଜନ ପାଇଁ ଶ୍ରୀ ଅନ୍ନପୂର୍ଣ୍ଣା ରସୋଇକୁ ଯାଆନ୍ତୁ। ଅଧିକାରିକ ପ୍ରଶ୍ନୋତ୍ତର ଅନୁସାରେ କୌଣସି କାଗଜପତ୍ର ଦରକାର ନାହିଁ।"
+      ],
+      "evidence": [
+        "src_r2d_rj_annapurna_public_faq",
+        1,
+        "रसोई में कोई भी व्यक्ति बिना किसी भेदभाव के भोजन ग्रहण कर सकता है। नहीं, भोजन के समय कोई दस्तावेज लाना आवश्यक नहीं है।"
+      ]
     }
   },
   "pmgkay": {
@@ -182,5 +204,39 @@
         ]
       }
     ]
+  },
+  "or_aahaar_overview": {
+    "where_to_apply": {
+      "value": [
+        "Visit an Aahaar outlet. The municipality lists hospitals and areas near bus stands, railway stations, courts and collectorates as common locations.",
+        "आहार केंद्र जाएँ। नगर पालिका के अनुसार ये केंद्र अक्सर अस्पतालों, बस अड्डों, रेलवे स्टेशनों, अदालतों और कलेक्ट्रेट के पास होते हैं।",
+        "ଆହାର କେନ୍ଦ୍ରକୁ ଯାଆନ୍ତୁ। ପୌରପାଳିକା ଅନୁସାରେ ଏହି କେନ୍ଦ୍ରଗୁଡ଼ିକ ପ୍ରାୟତଃ ଡାକ୍ତରଖାନା, ବସ୍ ଷ୍ଟାଣ୍ଡ, ରେଳ ଷ୍ଟେସନ୍, ଅଦାଲତ ଓ ଜିଲ୍ଲାପାଳ କାର୍ଯ୍ୟାଳୟ ନିକଟରେ ଥାଏ।"
+      ],
+      "evidence": [
+        "src_r2d_puri_aahar_services",
+        4,
+        "Aahaar outlets are mostly opened at hospitals and near bus- stands, railway stations, Courts, Collectorates"
+      ]
+    },
+    "department": {
+      "value": "Housing and Urban Development Department, Government of Odisha",
+      "evidence": [
+        "src_r2d_puri_aahar_services",
+        4,
+        "Housing and Urban Development Department is the nodal department to implement the Aahaar program in the State."
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "Odisha Aahaar offers cooked meals to people in need.",
+        "ओडिशा की आहार योजना जरूरतमंद लोगों को पका हुआ भोजन देती है।",
+        "ଓଡ଼ିଶାର ଆହାର ଯୋଜନା ଆବଶ୍ୟକତାରେ ଥିବା ଲୋକଙ୍କୁ ରନ୍ଧା ଖାଦ୍ୟ ପ୍ରଦାନ କରେ।"
+      ],
+      "evidence": [
+        "src_r2d_puri_aahar_services",
+        4,
+        "The objective of the program is to provide cooked hot meals - steamed rice and dalma- to the poor and needy people"
+      ]
+    }
   }
 }

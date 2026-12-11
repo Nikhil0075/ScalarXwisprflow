@@ -108,7 +108,18 @@
           "beneficiaries’ Aadhaar-seeded and DBT-enabled bank accounts"
         ]
       }
-    ]
+    ],
+    "helpline": {
+      "value": {
+        "number": "14678",
+        "label": "Odisha SUBHADRA helpline"
+      },
+      "evidence": [
+        "src_r2d_mamata_contact_or",
+        1,
+        "Subhadra- 14678"
+      ]
+    }
   },
   "sukanya_samriddhi": {
     "documents": [
@@ -283,7 +294,18 @@
           "Duly filled Mother and Child Protection (MCP) Card"
         ]
       }
-    ]
+    ],
+    "helpline": {
+      "value": {
+        "number": "181",
+        "label": "Odisha MAMATA helpline"
+      },
+      "evidence": [
+        "src_r2d_mamata_contact_or",
+        1,
+        "Mamata- 181"
+      ]
+    }
   },
   "poshan_2": {
     "eligibility": [
@@ -306,6 +328,17 @@
         "src_r2c_women_services_hi",
         2,
         "एकीकृत पोषण, स्वास्थ्य और प्रारंभिक बाल्यावस्था देखभाल सेवाओं"
+      ]
+    },
+    "helpline": {
+      "value": {
+        "number": "1515",
+        "label": "POSHAN helpline"
+      },
+      "evidence": [
+        "src_r2d_poshan_telecare_hi",
+        2,
+        "New helpline number 1515 will be live from 1st November 2025"
       ]
     }
   },

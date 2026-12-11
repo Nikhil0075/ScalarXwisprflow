@@ -834,5 +834,47 @@
     "match_language": true,
     "decode_kruti_dev_010": true,
     "content_pattern": "पीएमईजीपी|रोजगार सृजन कार्यक्रम"
+  },
+  {
+    "id": "src_r2d_svanidhi_latest_cabinet_or",
+    "domain": "business",
+    "schemes": [
+      "pm_svanidhi"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2161324&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Odia official Cabinet release on the restructured PM SVANidhi scheme",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2d_mudra_access_hi",
+    "domain": "business",
+    "schemes": [
+      "mudra"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2240225&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Hindi update on MUDRA loan access",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
   }
 ]

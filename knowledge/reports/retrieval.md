@@ -36,7 +36,7 @@ Scores measure whether a cited source appears in the top five. They do not measu
 | housing | en | — | 9/9 |
 | housing | hi | — | 5/9 |
 | housing | hinglish | — | 8/8 |
-| housing | or | — | 6/8 |
+| housing | or | — | 5/8 |
 | labour | en | — | 9/9 |
 | labour | hi | — | 4/9 |
 | labour | hinglish | — | 9/9 |
@@ -72,7 +72,7 @@ Scores measure whether a cited source appears in the top five. They do not measu
 | utility_sanitation | en | — | 8/9 |
 | utility_sanitation | hi | — | 9/9 |
 | utility_sanitation | hinglish | — | 9/9 |
-| utility_sanitation | or | — | 8/9 |
+| utility_sanitation | or | — | 7/9 |
 | women_child | en | — | 9/9 |
 | women_child | hi | — | 9/9 |
 | women_child | hinglish | — | 8/9 |
@@ -207,6 +207,7 @@ Scores measure whether a cited source appears in the top five. They do not measu
 - hi · पीएम आवास शहरी का आवेदन करने के लिए सरकारी पोर्टल कौन-सा है?
 - or · ସହରରେ ଭଡ଼ା ଘରେ ରହୁଛୁ ଆଉ ପକ୍କା ଘର ନାହିଁ। ପିଏମ୍ ଆବାସ ସହରୀ ପାଇଁ ଯୋଗ୍ୟ କି?
 - or · ନିଜ ଜମିରେ ଘର କରିବାକୁ ପିଏମ୍ ଆବାସ ସହରୀରେ ଜମି କାଗଜ ଦରକାର କି?
+- or · ସହରୀ ଆବାସର ଫର୍ମ ଦେଇଛି। ପିଏମ୍ ଆବାସ ପୋର୍ଟାଲରେ ତା ସ୍ଥିତି ଦେଖିପାରିବି କି?
 - hi · निर्माण मज़दूर बोर्ड में नाम लिखाने के लिए साल भर में कितने दिन काम किया होना चाहिए?
 - hi · ई-श्रम पंजीकरण में आधार देना है। फ़ोन आधार से जुड़ा न हो तो कहाँ जाऊँ?
 - hi · मानधन के लिए बैंक की कौन-सी जानकारी लेकर सेवा केंद्र जाना चाहिए?
@@ -223,6 +224,7 @@ Scores measure whether a cited source appears in the top five. They do not measu
 - or · ସ୍ୱନିଧିର ଆବେଦନ ଅନଲାଇନରେ ନ ପାରିଲେ ପୌର କାର୍ଯ୍ୟାଳୟକୁ ଯିବି କି?
 - en · Where can a Ujjwala consumer in Madhya Pradesh find the state’s separate refill subsidy conditions?
 - or · ଗାଁର ଛୋଟ ପଡ଼ାର ଘରକୁ ମଧ୍ୟ ଜଳ ଜୀବନ ମିଶନରେ ନଳ ଆସିବ କି?
+- or · ହର ଘର ଜଳ ନଳରେ ପାଣି ଆସୁନି। କେଉଁଠି ଅଭିଯୋଗ କରିବି?
 - or · ନାଲସାରେ ଦରଖାସ୍ତ ଦେଇଛି, ଉତ୍ତର ଆସିନି। ସରକାରୀ ହେଲ୍ପଲାଇନ କେଉଁଟା?
 - hinglish · Odisha ke block me CSC location official tareeke se kaise check karu?
 - or · ପିଏମଜିଦିଶା ତାଲିମର ପ୍ରମାଣପତ୍ର ମିଳିନି। ସରକାରୀ ରେକର୍ଡଟା କେଉଁଠି ଦେଖିବି?

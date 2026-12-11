@@ -7,6 +7,8 @@ This checkpoint continues the [previous Round 2 report](round2.md). The comparis
 The build contains 644 official sources (+151 since the previous checkpoint), 7,733 indexed passages and 47 expanded scheme cards with unverified status.
 State expansion remains gated by card completeness and native-language coverage.
 
+The later checkpoint records additional card evidence, language coverage and retrieval results. [Round 2 evidence and language coverage](round2-evidence-follow-up.md)
+
 ## Scheme cards
 
 | Card field | Prior checkpoint | Current | Target | Fields still needed |

@@ -2,6 +2,10 @@
 
 Built on the local `data-expansion` branch on 11 December 2026.
 
+## Latest evidence and language coverage
+
+The latest checkpoint records 369 net new Hindi passages, 246 net new Odia passages and 72 passing retrieval groups. It includes the current card gaps and verification output. [Round 2 evidence and language coverage](round2-evidence-follow-up.md)
+
 ## Continuation checkpoint
 
 The continuation added 151 official sources. It reached 354 net new Hindi passages and 191 net new Odia passages over Round 1. All 72 retrieval groups reached the 85% floor, with 87.5% as the lowest result. The card and native-language targets remain open. State expansion is on hold.

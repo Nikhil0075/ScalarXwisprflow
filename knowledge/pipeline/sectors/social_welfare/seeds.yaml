@@ -2234,7 +2234,10 @@
       6,
       7
     ],
-    "local_example": true
+    "local_example": true,
+    "policy_state": "historical",
+    "superseded_by": "src_or_sweekruti",
+    "index_only": true
   },
   {
     "id": "src_r2c_smile_ministry_guide",
@@ -2348,27 +2351,6 @@
     "jurisdiction": "central",
     "native_only": true,
     "article_layout": true
-  },
-  {
-    "id": "src_r2c_rj_pension_public_eligibility",
-    "domain": "social_welfare",
-    "schemes": [
-      "rj_old_age_pension"
-    ],
-    "categories": [
-      "general"
-    ],
-    "language": "en",
-    "url": "https://rrcc.rajasthan.gov.in/",
-    "publisher": "Government of Rajasthan",
-    "title": "Rajasthan social security pension public eligibility site",
-    "priority": "P1",
-    "doc_type": "portal_page",
-    "pdf": false,
-    "state": "IN-RJ",
-    "jurisdiction": "state",
-    "native_only": true,
-    "local_example": true
   },
   {
     "id": "src_r2c_mbp_guidance_or",
@@ -2516,5 +2498,59 @@
       ]
     },
     "match_language": true
+  },
+  {
+    "id": "src_r2d_smile_pib_2026_hi",
+    "domain": "social_welfare",
+    "schemes": [
+      "smile"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2226262&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Hindi information on SMILE support and registration channels",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2d_pm_ajay_hindi_details",
+    "domain": "social_welfare",
+    "schemes": [
+      "pm_ajay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=154386&id=154386&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Hindi PM-AJAY eligibility and public programme description",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "sections": {
+      "3": [
+        [
+          "लक्षित कार्यक्रमों के माध्यम से सामाजिक-आर्थिक असमानताओं को दूर करना",
+          "4. निगरानी और मूल्यांकन"
+        ],
+        [
+          "https://pmajay.dosje.gov.in/",
+          "https://pmajay.dosje.gov.in/Writereaddata/Guidelines_PM-Ajay_may2023.pdf"
+        ]
+      ]
+    }
   }
 ]

@@ -8,7 +8,7 @@ from .common import INPUT, cite, official, read_json
 from .sector import LEGACY
 
 FIELDS = ("eligibility", "documents", "where_to_apply", "portal", "helpline", "department", "benefit_summary")
-OFFICIAL_PHONE = re.compile(r"(?<!\d)(?:1800(?:[ -]?\d){6,8}|1[0-9]{2,5})(?!\d)")
+OFFICIAL_PHONE = re.compile(r"(?<!\d)(?:1800(?:[ -]?\d){6,8}|0[0-9]{2,4}[ -]{1,3}[0-9]{6,8}|1[0-9]{2,5})(?!\d)")
 NOT_PUBLIC = re.compile(r"\[(?:contact|identifier|bank identifier) omitted\]")
 PORTAL_ARTICLE = re.compile(r"\.(?:pdf|docx?|xlsx?)(?:$|/)|pressrelease|pressnote|factsheetdetails|archivecontent|/uploads/", re.I)
 DOCUMENT_LABELS = {
@@ -39,6 +39,16 @@ DOCUMENT_LABELS = {
     "age_proof": ("Proof of age", "उम्र का प्रमाण", "ବୟସ ପ୍ରମାଣ"),
     "training_certificate": ("Training certificate", "प्रशिक्षण प्रमाणपत्र", "ତାଲିମ ପ୍ରମାଣପତ୍ର"),
     "project_report": ("Project report", "परियोजना रिपोर्ट", "ପ୍ରକଳ୍ପ ରିପୋର୍ଟ"),
+    "transgender_certificate": ("Transgender certificate", "ट्रांसजेंडर प्रमाणपत्र", "ଟ୍ରାନ୍ସଜେଣ୍ଡର ପ୍ରମାଣପତ୍ର"),
+    "sports_retirement_undertaking": ("Undertaking that you have retired from active sport", "सक्रिय खेल से संन्यास लेने का वचन-पत्र", "ସକ୍ରିୟ କ୍ରୀଡ଼ାରୁ ଅବସର ନେବାର ଅଙ୍ଗୀକାର ପତ୍ର"),
+    "prior_assistance_details": ("Details of other assistance received for the same purpose", "उसी उद्देश्य के लिए मिली अन्य सहायता का विवरण", "ସମାନ ଉଦ୍ଦେଶ୍ୟ ପାଇଁ ପାଇଥିବା ଅନ୍ୟ ସହାୟତାର ବିବରଣୀ"),
+    "income_certificate": ("Income certificate", "आय प्रमाणपत्र", "ଆୟ ପ୍ରମାଣପତ୍ର"),
+    "legal_heir_certificate": ("Legal heir certificate if no nominee is recorded", "नामित व्यक्ति दर्ज न होने पर कानूनी वारिस प्रमाणपत्र", "ନାମନିର୍ଦ୍ଦେଶ ନଥିଲେ ଆଇନଗତ ଉତ୍ତରାଧିକାରୀ ପ୍ରମାଣପତ୍ର"),
+    "cancelled_cheque": ("Cancelled cheque", "रद्द किया हुआ चेक", "ବାତିଲ ହୋଇଥିବା ଚେକ୍"),
+    "aadhaar_or_enrolment_id": ("Aadhaar or Aadhaar enrolment ID for portal registration", "पोर्टल पंजीकरण के लिए आधार या आधार नामांकन आईडी", "ପୋର୍ଟାଲ ପଞ୍ଜୀକରଣ ପାଇଁ ଆଧାର କିମ୍ବା ଆଧାର ନାମଲେଖା ଆଇଡି"),
+    "nsp_otr": ("National Scholarship Portal One Time Registration number", "राष्ट्रीय छात्रवृत्ति पोर्टल की वन टाइम रजिस्ट्रेशन संख्या", "ଜାତୀୟ ଛାତ୍ରବୃତ୍ତି ପୋର୍ଟାଲର ଏକକାଳୀନ ପଞ୍ଜୀକରଣ ନମ୍ବର"),
+    "sports_achievement_records": ("Sports achievement records or certificates", "खेल उपलब्धियों के रिकॉर्ड या प्रमाणपत्र", "କ୍ରୀଡ଼ା ସଫଳତାର ରେକର୍ଡ କିମ୍ବା ପ୍ରମାଣପତ୍ର"),
+    "course_enrolment_proof": ("Course enrolment certificate or proof of admission", "पाठ्यक्रम नामांकन प्रमाणपत्र या प्रवेश का प्रमाण", "ପାଠ୍ୟକ୍ରମ ପଞ୍ଜୀକରଣ ପ୍ରମାଣପତ୍ର କିମ୍ବା ଭର୍ତ୍ତିର ପ୍ରମାଣ"),
 }
 
 
@@ -103,8 +113,10 @@ class CardEvidence:
                 continue
             value = entries["value"]
             if field == "portal" and not is_portal(value):
-                warnings.append(f"{key} · portal: no scheme home or application page")
-                continue
+                # The Labour Ministry explicitly designates this enrolment service.
+                if not (key == "pm_sym" and value == "https://maandhan.in/" and value in evidence["quote"]):
+                    warnings.append(f"{key} · portal: no scheme home or application page")
+                    continue
             if field == "helpline":
                 public = self.public_helplines.get(evidence["source_id"], [])
                 if value["number"] not in public or not any(

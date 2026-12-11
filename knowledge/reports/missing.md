@@ -45,7 +45,7 @@
 - SSEPD beneficiary service links · src_od_services · robots.txt returned HTTP 403 · [https://ssepd.odisha.gov.in/en/ssedp-beneficiary-services](https://ssepd.odisha.gov.in/en/ssedp-beneficiary-services)
 - SSEPD applications and tracking · src_od_apply · robots.txt returned HTTP 403 · [https://ssepd.odisha.gov.in/en/ssedpdepartmenthometabconten/apply-services](https://ssepd.odisha.gov.in/en/ssedpdepartmenthometabconten/apply-services)
 - SSEPD official disability scheme guidelines · src_od_guidelines · robots.txt returned HTTP 403 · [https://ssepd.odisha.gov.in/en/guidelines](https://ssepd.odisha.gov.in/en/guidelines)
-- Madhu Babu Pension guidelines and resolutions · src_od_madhu_current · no public scheme text passed the privacy screen · [https://ssepd.odisha.gov.in/sites/default/files/2026-03/18%20GUIDELINES%20ON%20MADHU%20BABU%20PENSION%20YOJNA%20%28MBPY%29_0.pdf](https://ssepd.odisha.gov.in/sites/default/files/2026-03/18%20GUIDELINES%20ON%20MADHU%20BABU%20PENSION%20YOJNA%20%28MBPY%29_0.pdf)
+- Madhu Babu Pension guidelines and resolutions · src_od_madhu_current · not available in offline cache · [https://ssepd.odisha.gov.in/sites/default/files/2026-03/18%20GUIDELINES%20ON%20MADHU%20BABU%20PENSION%20YOJNA%20%28MBPY%29_0.pdf](https://ssepd.odisha.gov.in/sites/default/files/2026-03/18%20GUIDELINES%20ON%20MADHU%20BABU%20PENSION%20YOJNA%20%28MBPY%29_0.pdf)
 - Madhu Babu Pension original rules · src_od_madhu_rules · robots.txt returned HTTP 403 · [https://ssepd.odisha.gov.in/sites/default/files/2024-04/GUIDELINE%20ON%20MADHU%20BABU%20PENSION%20YOJANA%20%28MBPY%29.pdf](https://ssepd.odisha.gov.in/sites/default/files/2024-04/GUIDELINE%20ON%20MADHU%20BABU%20PENSION%20YOJANA%20%28MBPY%29.pdf)
 - Madhu Babu Pension revisions to disability criteria · src_od_madhu_amend · robots.txt returned HTTP 403 · [https://ssepd.odisha.gov.in/sites/default/files/2024-01/GUIDELINE%20ON%20MADHU%20BABU%20PENSION%20YOJANA%20%28MBPY%29.pdf](https://ssepd.odisha.gov.in/sites/default/files/2024-01/GUIDELINE%20ON%20MADHU%20BABU%20PENSION%20YOJANA%20%28MBPY%29.pdf)
 - Madhu Babu Pension scheme page · src_od_madhu_web · not available in offline cache · [https://ssepd.odisha.gov.in/index.php/en/schemes-programmes/schemes/madhu-babu-pension-yojna-mbpy](https://ssepd.odisha.gov.in/index.php/en/schemes-programmes/schemes/madhu-babu-pension-yojna-mbpy)
@@ -128,7 +128,7 @@
 - Bihar Mukhyamantri Parivar Labh Yojana · src_br_family_benefit · named scheme not found in the cleared official text · [https://esuvidha.bihar.gov.in/ESUV/Documents/MPLY.pdf](https://esuvidha.bihar.gov.in/ESUV/Documents/MPLY.pdf)
 - Bihar Mukhyamantri Vriddhjan Pension public registration · src_r2_bihar_mvp_portal · response is neither a PDF nor an HTML document · [https://www.sspmis.bihar.gov.in/CheckMvpyAadharAuth](https://www.sspmis.bihar.gov.in/CheckMvpyAadharAuth)
 - Madhu Babu Pension service information in Odia · src_r2_mbp_angul · robots.txt unavailable (ConnectionError) · [https://angul.odisha.gov.in/or/more/servicesmadhau-baabau-paenasana-yaojanaa-emabaipai-waai](https://angul.odisha.gov.in/or/more/servicesmadhau-baabau-paenasana-yaojanaa-emabaipai-waai)
-- Madhu Babu Pension rules and age proof · src_r2_mbp_rules_2026 · no public scheme text passed the privacy screen · [https://ssepd.odisha.gov.in/sites/default/files/2026-03/18%20GUIDELINES%20ON%20MADHU%20BABU%20PENSION%20YOJNA%20%28MBPY%29_0.pdf](https://ssepd.odisha.gov.in/sites/default/files/2026-03/18%20GUIDELINES%20ON%20MADHU%20BABU%20PENSION%20YOJNA%20%28MBPY%29_0.pdf)
+- Madhu Babu Pension rules and age proof · src_r2_mbp_rules_2026 · not available in offline cache · [https://ssepd.odisha.gov.in/sites/default/files/2026-03/18%20GUIDELINES%20ON%20MADHU%20BABU%20PENSION%20YOJNA%20%28MBPY%29_0.pdf](https://ssepd.odisha.gov.in/sites/default/files/2026-03/18%20GUIDELINES%20ON%20MADHU%20BABU%20PENSION%20YOJNA%20%28MBPY%29_0.pdf)
 - National Family Benefit Scheme public FAQ in Odia · src_r2c_or_family_benefit_question · no public scheme text passed the privacy screen · [https://subarnapur.odisha.gov.in/sites/default/files/2023-07/2018051975.pdf](https://subarnapur.odisha.gov.in/sites/default/files/2023-07/2018051975.pdf)
 - SMILE official programme guidance, scholarship eligibility and documents · src_r2c_smile_ministry_guide · robots.txt unavailable (ConnectTimeout) · [https://socialjustice.gov.in/public/ckeditor/upload/SMILE%20Guidelines_1649742207.pdf](https://socialjustice.gov.in/public/ckeditor/upload/SMILE%20Guidelines_1649742207.pdf)
 - Official SMILE programme page and application links · src_r2c_smile_public_portal · robots.txt unavailable (ConnectTimeout) · [https://socialjustice.gov.in/index.php/schemes/99](https://socialjustice.gov.in/index.php/schemes/99)
@@ -214,7 +214,7 @@
 - Mission Shakti women's support · src_mission_shakti · robots.txt returned HTTP 403 · [https://missionshakti.wcd.gov.in/](https://missionshakti.wcd.gov.in/)
 - One Stop Centre for women · src_one_stop_centre · robots.txt unavailable (SSLError) · [https://www.wcd.gov.in/women/one-stop-centre-header](https://www.wcd.gov.in/women/one-stop-centre-header)
 - Odisha Subhadra Yojana · src_or_subhadra · no public scheme text passed the privacy screen · [https://wcd.odisha.gov.in/sites/default/files/2025-06/148.%20Lt.%20No.%2019188Dt.%2029.08.2024%20Circulation%20of%20Subhadra%20guideline%20English.pdf](https://wcd.odisha.gov.in/sites/default/files/2025-06/148.%20Lt.%20No.%2019188Dt.%2029.08.2024%20Circulation%20of%20Subhadra%20guideline%20English.pdf)
-- Odisha Subhadra standard operating procedure · src_or_subhadra_sop · no public scheme text passed the privacy screen · [https://wcd.odisha.gov.in/sites/default/files/2025-07/26139%20Dt.%2011.11.2024%20SOP%20Subhadra%20English.pdf](https://wcd.odisha.gov.in/sites/default/files/2025-07/26139%20Dt.%2011.11.2024%20SOP%20Subhadra%20English.pdf)
+- Odisha Subhadra standard operating procedure · src_or_subhadra_sop · robots.txt returned HTTP 403 · [https://wcd.odisha.gov.in/sites/default/files/2025-07/26139%20Dt.%2011.11.2024%20SOP%20Subhadra%20English.pdf](https://wcd.odisha.gov.in/sites/default/files/2025-07/26139%20Dt.%2011.11.2024%20SOP%20Subhadra%20English.pdf)
 - India Post small-savings guide to Sukanya Samriddhi · src_post_savings_ebook · HTTP 404 · [https://www.indiapost.gov.in/VAS/Pages/News/IP_24102024_Ebook_SB_English.pdf](https://www.indiapost.gov.in/VAS/Pages/News/IP_24102024_Ebook_SB_English.pdf)
 - Rajasthan Palanhar Yojana · src_rj_palanhar · named scheme not found in the cleared official text · [https://sje.rajasthan.gov.in/Misc/GuidlineofPalanharScheme.pdf](https://sje.rajasthan.gov.in/Misc/GuidlineofPalanharScheme.pdf)
 - Chhattisgarh Mahtari Vandan Yojana · src_ct_mahtari_vandan · named scheme not found in the cleared official text · [https://finance.cg.gov.in/budget_doc/2026-2027/key_Highlight/Key_Highlight-E.pdf](https://finance.cg.gov.in/budget_doc/2026-2027/key_Highlight/Key_Highlight-E.pdf)
@@ -266,6 +266,7 @@
 - PMEGP Hindi official procedure and checklist · src_r2c_pmegp_uk_guide_hi · No reliably decoded PMEGP text in selected pages · [https://cdnbbsr.s3waas.gov.in/s3e9412ee564384b987d086df32d4ce6b7/uploads/2025/01/202501301792739511.pdf](https://cdnbbsr.s3waas.gov.in/s3e9412ee564384b987d086df32d4ce6b7/uploads/2025/01/202501301792739511.pdf)
 - Official Odia release on new PM Ujjwala connections for eligible households · src_r2c_ujjwala_odia_expansion · no public scheme text passed the privacy screen · [https://www.pib.gov.in/PressReleasePage.aspx?PRID=1959167&lang=2&reg=48](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1959167&lang=2&reg=48)
 - Ujjwala welfare access and published public helpline · src_r2c_pmuy_mota_helpline · no public scheme text passed the privacy screen · [https://stcmis.gov.in/Documents/DAPSTBooklet.pdf](https://stcmis.gov.in/Documents/DAPSTBooklet.pdf)
+- Ujjwala public e-KYC instructions and support · src_r2d_pmuy_ekyc · not available in offline cache · [https://www.pmuy.gov.in/e-kyc.html](https://www.pmuy.gov.in/e-kyc.html)
 - Tele-Law legal advice · src_tele_law · robots.txt unavailable (SSLError) · [https://tele-law.doj.gov.in/](https://tele-law.doj.gov.in/)
 - Nyaya Bandhu pro bono legal services · src_nyaya_bandhu · robots.txt unavailable (ConnectionError) · [https://nyayabandhu.doj.gov.in/](https://nyayabandhu.doj.gov.in/)
 - Odisha State Legal Services assistance · src_or_oslsa_legal_aid · robots.txt unavailable (SSLError) · [https://oslsa.odisha.gov.in/?page_id=1110](https://oslsa.odisha.gov.in/?page_id=1110)
@@ -306,6 +307,7 @@
 - Official Sweekruti eligibility and service chapters · selected page extracts from [src_r2c_sweekruti_district_public](https://ssepd.odisha.gov.in/sites/default/files/2024-01/Guideline%20on%20Sweekruti.pdf)
 - Central TB Division historical nutrition benefit circular · selected page extracts from [src_tb_poshan_guideline](https://tbcindia.mohfw.gov.in/wp-content/uploads/2023/05/6851513623Nutrition-support-DBT-Scheme-details.pdf)
 - Maternal health programme summary · selected page extracts from [src_wave1_official_07](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc202666885701.pdf)
+- Odia public information on Ayushman Bharat health coverage · selected page extracts from [src_r2d_pmjay_odia_sept_mag](https://newindiasamachar.pib.gov.in/archive/pdf/NIS%20Odia%20September%2016-30.pdf)
 - Department food portability explainer · selected page extracts from [src_wave1_official_16](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10448_20261112_11530101.pdf)
 - Public distribution and ration reforms overview · selected page extracts from [src_wave1_official_17](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/oct/doc20251015667601.pdf)
 - Odisha Aahaar programme · selected page extracts from [src_or_aahaar_overview](https://urban.odisha.gov.in/sites/default/files/2023-09/AAHAR.pdf)
@@ -316,12 +318,15 @@
 - PMAY Urban 2.0 operational guidelines · selected page extracts from [src_pmay_urban_guidelines](https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf)
 - PMAY-G Awaas Plus survey procedure · selected page extracts from [src_r2_pmayg_awaa_sop](https://pmayg.dord.gov.in/netiay/writereaddata/Circulars/SOP_AwaasPlus2024.pdf)
 - PMAY-U 2.0 operational guidelines in Hindi · selected page extracts from [src_r2c_pmay_u_hindi](https://pmaymis.gov.in/PMAYMIS2_2024/Operational-Guidelines-of-PMAY-U-2-Hindi.pdf)
+- PM-JANMAN operational guidelines for housing and eligibility · selected page extracts from [src_r2d_pm_janman_official_guide](https://tribal.nic.in/downloads/PM-JANMAN/PM-JANMAN-OperationalGuidelines2024.pdf)
 - 2 Affordable Housing in Partnership - Standard Operating Procedure (April, 2026) Click Here · selected page extracts from [src_pmay_u_guidance_87cb32e2bb](https://pmay-urban.gov.in/uploads/guidelines/AHP-SOP.pdf)
 - Pradhan Mantri Shram Yogi Maandhan · selected page extracts from [src_pm_sym](https://www.labour.gov.in/static/uploads/2025/07/cdc13db52c1398b561576094a81b7b7d.pdf)
 - Odisha construction worker death and funeral assistance · selected page extracts from [src_or_worker_death_funeral](https://labourdirectorate.odisha.gov.in/sites/default/files/2022-03/OB%26OCWWB-Death%20%26%20Funeral%20Benefits%20Schemes.pdf)
 - Social Security Code access and safeguards in Hindi · selected page extracts from [src_r2c_labour_code_hi_explainer](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251121701601.pdf)
 - Pradhan Mantri Shram Yogi Maandhan public FAQ · selected page extracts from [src_r2c_pmsym_faq](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/jan/doc20221185201.pdf)
 - PM Shram Yogi Maandhan, Odia enrolment and process pages · selected page extracts from [src_r2c_maandhan_manual_or](https://newindiasamachar.pib.gov.in/WriteReadData/Magazine/2023/Mar/M2023030118.pdf)
+- Odisha construction worker welfare board rules and eligible benefits · selected page extracts from [src_r2d_odisha_bocw_gazette](https://labourdirectorate.odisha.gov.in/sites/default/files/2022-04/W.pdf)
+- Official ESIC ABVKY claim and applicant requirements · selected page extracts from [src_r2d_abvky_odisha_brochure](https://roodisha.esic.gov.in/attachments/publicationfile/d6e14f86c51e3210aaa3b3eb4cd086e5.pdf)
 - DBT Mission bank seeding process · selected page extracts from [src_dbt_adhar_seeding](https://dbtbharat.gov.in/data/aadhaar-uidai/Aadhaar-seeding-process.pdf)
 - Atal Pension Yojana features and access · selected page extracts from [src_wave1_official_19](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/may/doc202558551701.pdf)
 - Official Hindi service terms for household insurance and pensions · selected page extracts from [src_r2c_jan_suraksha_latest_hindi](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/may/doc2026530879801.pdf)
@@ -349,6 +354,8 @@
 - November 2026 official rooftop solar factsheet · selected page extracts from [src_solar_2026_factsheet](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10462_20261113_13064301.pdf)
 - Jal Jeevan Mission 2.0 eligibility and rural household service · selected page extracts from [src_r2_jjm_services](https://jaljeevanmission.gov.in/sites/default/files/2026-05/Jal-Jeevan-Samvad-march-2026.pdf)
 - Hindi backgrounder, selected residential rooftop-solar pages · selected page extracts from [src_r2c_solar_official_aug_hi](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/aug/doc2025819616401.pdf)
+- Hindi household and village sanitation public guidance · selected page extracts from [src_r2d_sbm_hindi_ddws](https://www.swachhbharatmission.ddws.gov.in/sites/default/files/Swachhata-Samachar-Hindi/Swachhata_Samachar_Hindi_August_2023_0.pdf)
+- Official Odia Jal Jeevan Mission overview and local participation · selected page extracts from [src_r2d_odia_jal_magazine_core](https://newindiasamachar.pib.gov.in/archive/pdf/NIS%20Odia%20November1-15.pdf)
 - JJM-Guideline-Hindi.pdf · selected page extracts from [src_jjm_hindi_rules_9ddb614a2c](https://jaljeevanmission.gov.in/sites/default/files/guideline/JJM-Guideline-Hindi.pdf)
 - National Legal Services Authority Hindi citizen guidance · selected page extracts from [src_r2c_nalsa_guide_hi](https://cdnbbsr.s3waas.gov.in/s3ec0487f7ee4fdb57bdfd52179947211b/uploads/2024/09/2024092466.pdf)
 - Odisha bus fare concessions · selected page extracts from [src_od_bus_concession](https://odishatransport.gov.in/Application/uploadDocuments/Notification/Rules_1794567848.pdf)
@@ -356,6 +363,7 @@
 - Khelo India sports development · selected page extracts from [src_khelo_india](https://www.sportsauthorityofindia.gov.in/sai_new/public/assets/uploads/news/68e6d141-a3b3-4ffd-aa6f-9f9def076d7d.pdf)
 - National welfare for sportspersons · selected page extracts from [src_sportsperson_welfare](https://sports.yas.gov.in/public-file/guidelines/guidelines_20261030170534_e75e33d21978.pdf)
 - Odisha Mukhyamantri Kalakar Sahayata · selected page extracts from [src_or_artist_pension](https://culture.odisha.gov.in/sites/default/files/2022-06/Mukhyamantri-kalakar-yojna.pdf)
+- Official Khelo India athlete identification and training pathway · selected page extracts from [src_r2d_khelo_athlete_pathway](https://dashboard.kheloindia.gov.in/public/front/assets/become_kia/How%20to%20become%20a%20Khelo%20India%20Athlete.pdf)
 - Rajasthan senior citizen pilgrimage · selected page extracts from [src_rj_senior_pilgrimage](https://janaadhaar.rajasthan.gov.in/content/dam/doitassets/janaadhaar/PDF/State_Schemes_Notified_under_Aadhaar/37.Devasthan%20varishath%20nagrik%20Tirth%20Yatra.pdf)
 - Odisha senior citizen pilgrimage revised guidelines · selected page extracts from [src_or_bntyy_revised](https://dot.odisha.gov.in/sites/default/files/2022-06/Baristha%20Nagarika%20Tirtha%20Yatra%20Yojana%20%28BNTYY%29%20Revised%20Guideline%202018.pdf)
 - Tourism Ministry report excerpt on service-provider training · selected page extracts from [src_tourism_report_hsrt](https://data.tourism.gov.in/mrd/Uploads/annual-reports/Ministry%20of%20Tourism%20Annual%20Report_2024-25_ENGLISH_0_1.pdf)
@@ -382,14 +390,12 @@
 - rj_maa_arogya: no accepted official source for catalog entry
 - or_antyodaya_gruha: no accepted official source for catalog entry
 - or_nirman_pucca: no accepted official source for catalog entry
-- pm_sym · portal: pinned quote does not match accepted source evidence
 - bonded_labour_rehab: no accepted official source for catalog entry
 - rj_vishwakarma_pension: no accepted official source for catalog entry
 - rj_palanhar: no accepted official source for catalog entry
 - ct_mahtari_vandan: no accepted official source for catalog entry
 - br_cm_pratigya: no accepted official source for catalog entry
 - or_mission_shakti_loan: no accepted official source for catalog entry
-- pmuy · helpline: pinned quote does not match accepted source evidence
 - tele_law: no accepted official source for catalog entry
 - nyaya_bandhu: no accepted official source for catalog entry
 - or_oslsa_legal_aid: no accepted official source for catalog entry

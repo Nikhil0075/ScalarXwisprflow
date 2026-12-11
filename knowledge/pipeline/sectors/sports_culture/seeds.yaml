@@ -22,7 +22,8 @@
     "id": "src_sportsperson_welfare",
     "domain": "sports_culture",
     "schemes": [
-      "sportsperson_welfare"
+      "sportsperson_welfare",
+      "sportsperson_pension"
     ],
     "categories": [
       "general"
@@ -159,5 +160,48 @@
     ],
     "local_example": true,
     "match_language": true
+  },
+  {
+    "id": "src_r2d_sports_public_services_hi",
+    "domain": "sports_culture",
+    "schemes": [
+      "sportsperson_welfare",
+      "sportsperson_pension"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1840131&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Hindi announcement on applications for sportsperson welfare and pension",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "policy_state": "dated_source"
+  },
+  {
+    "id": "src_r2d_khelo_athlete_pathway",
+    "domain": "sports_culture",
+    "schemes": [
+      "khelo_india"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://dashboard.kheloindia.gov.in/public/front/assets/become_kia/How%20to%20become%20a%20Khelo%20India%20Athlete.pdf",
+    "publisher": "Sports Authority of India",
+    "title": "Official Khelo India athlete identification and training pathway",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
   }
 ]

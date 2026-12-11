@@ -948,5 +948,190 @@
     "jurisdiction": "state",
     "native_only": true,
     "local_example": true
+  },
+  {
+    "id": "src_r2d_mamata_contact_or",
+    "domain": "women_child",
+    "schemes": [
+      "or_mamata_pmmvy",
+      "or_subhadra"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://mamata-pmmvy.odisha.gov.in/menuInternalPage/contactDtls",
+    "publisher": "Government of Odisha",
+    "title": "Odisha public MAMATA and SUBHADRA helplines",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "page_allowlist": [
+      1
+    ],
+    "index_only": true
+  },
+  {
+    "id": "src_r2d_sukanya_update_or",
+    "domain": "women_child",
+    "schemes": [
+      "sukanya_samriddhi"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2218110&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Odia official information on Sukanya Samriddhi account services",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2d_poshan_telecare_hi",
+    "domain": "women_child",
+    "schemes": [
+      "poshan_2"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2182173&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official POSHAN and PMMVY helpline change to 1515",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_only": true
+  },
+  {
+    "id": "src_r2d_maternal_claims_or",
+    "domain": "women_child",
+    "schemes": [
+      "pmmvy",
+      "poshan_2"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2301409&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Odia PMMVY maternal welfare and access information",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "sections": {
+      "1": [
+        [
+          "ପ୍ରଧାନମନ୍ତ୍ରୀ ମାତୃ ବନ୍ଦନା ଯୋଜନା (ପିଏମ୍‌ଏମ୍‌ଭିୱାଇ)",
+          "ପ୍ରଧାନମନ୍ତ୍ରୀ ସୁରକ୍ଷିତ ମାତୃତ୍ବ ଅଭିଯାନ (ପିଏମ୍‌ଏସ୍‌ଏମ୍‌ଏ)"
+        ],
+        [
+          "ସକ୍ଷମ ଅଙ୍ଗନୱାଡ଼ି ପୋଷଣ ୨.୦",
+          "ମିଶନ ଇନ୍ଦ୍ରଧନୁଷ"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "src_r2d_maternal_provisions_or",
+    "domain": "women_child",
+    "schemes": [
+      "pmmvy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2167905&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Odia PMMVY provisions and registrations",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2d_poshan_public_field_or",
+    "domain": "women_child",
+    "schemes": [
+      "poshan_2"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1910604&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Odia official explanation of revised Anganwadi and nutrition benefits",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2d_poshan_tracking_or",
+    "domain": "women_child",
+    "schemes": [
+      "poshan_2"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1923781&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Odia official information on Anganwadi enrolment and nutrition monitoring",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2d_maternity_benefits_feature_or",
+    "domain": "women_child",
+    "schemes": [
+      "pmmvy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/FeaturesDeatils.aspx?ModuleId=2&NoteId=154827&id=154827&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Odia official feature on maternity benefit access and support",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
   }
 ]
