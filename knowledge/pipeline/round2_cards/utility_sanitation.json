@@ -163,6 +163,17 @@
         3,
         "by submitting a request through Online Portal"
       ]
+    },
+    "helpline": {
+      "value": {
+        "number": "1800-266-6696",
+        "label": "Ujjwala helpline"
+      },
+      "evidence": [
+        "src_r2c_pmuy_official_faq",
+        34,
+        "toll free number – 1800 266 6696"
+      ]
     }
   },
   "pm_surya_ghar": {

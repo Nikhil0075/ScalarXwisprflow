@@ -48,7 +48,17 @@
         2,
         "toll-free national helpline 14555"
       ]
-    }
+    },
+    "documents": [
+      {
+        "doc_id": "aadhaar",
+        "evidence": [
+          "src_r2c_ayushman_hi_access",
+          2,
+          "आधार-आधारित ई-केवाईसी पूरी करने"
+        ]
+      }
+    ]
   },
   "pmjay_vay_vandana": {
     "eligibility": [
@@ -67,6 +77,39 @@
         "src_wave1_official_04",
         2,
         "Ayushman Vay Vandana"
+      ]
+    },
+    "documents": [
+      {
+        "doc_id": "aadhaar",
+        "evidence": [
+          "src_r2c_ayushman_hi_access",
+          2,
+          "आधार-आधारित ई-केवाईसी पूरी करने"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Use the NHA beneficiary portal to check eligibility, complete Aadhaar e-KYC and download the card.",
+        "पात्रता जाँचने, आधार ई-केवाईसी और कार्ड डाउनलोड करने के लिए एनएचए लाभार्थी पोर्टल का उपयोग करें।",
+        "ଯୋଗ୍ୟତା ଯାଞ୍ଚ, ଆଧାର ଇ-କେୱାଇସି ଓ କାର୍ଡ ଡାଉନଲୋଡ୍ ପାଇଁ ଏନ୍‌ଏଚ୍‌ଏ ହିତାଧିକାରୀ ପୋର୍ଟାଲ୍ ବ୍ୟବହାର କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r2c_ayushman_hi_access",
+        2,
+        "लाभार्थी अपनी पात्रता को जांचने, आधार-आधारित ई-केवाईसी पूरी करने और अपना आयुष्मान कार्ड डाउनलोड करने के लिए आधिकारिक पोर्टल beneficiary.nha.gov.in पर जा सकते हैं"
+      ]
+    },
+    "helpline": {
+      "value": {
+        "number": "14555",
+        "label": "Ayushman Bharat PM-JAY national helpline"
+      },
+      "evidence": [
+        "src_r2c_ayushman_hi_access",
+        2,
+        "राष्ट्रीय हेल्पलाइन नंबर 14555"
       ]
     }
   },
@@ -94,7 +137,17 @@
         8,
         "antenatal check-ups at government health facilities"
       ]
-    }
+    },
+    "eligibility": [
+      {
+        "text_en": "The official guidance describes prenatal care for pregnant women, with particular focus on the second and third trimesters.",
+        "evidence": [
+          "src_r2c_nhm_benefit_access",
+          3,
+          "गर्भवती महिलाओं को विशेषकर गर्भावस्था की दूसरी और तीसरी तिमाही में"
+        ]
+      }
+    ]
   },
   "nikshay_poshan": {
     "eligibility": [
@@ -105,8 +158,28 @@
           2,
           "Each TB patient whether public or private sector notified must be notified on the Nikshay, platform"
         ]
+      },
+      {
+        "text_en": "The scheme covers patients whose tuberculosis diagnosis has been officially notified.",
+        "evidence": [
+          "src_tb_poshan_guideline",
+          1,
+          "All notified TB patients are beneficiaries of the scheme"
+        ]
       }
-    ]
+    ],
+    "where_to_apply": {
+      "value": [
+        "Have your treating health provider check your notification and registration in Nikshay.",
+        "इलाज करने वाले स्वास्थ्यकर्मी से निक्षय में अपनी सूचना और पंजीकरण की जाँच कराएँ।",
+        "ଆପଣଙ୍କ ଚିକିତ୍ସା କରୁଥିବା ସ୍ୱାସ୍ଥ୍ୟକର୍ମୀଙ୍କୁ ନିକ୍ଷୟରେ ସୂଚନା ଓ ପଞ୍ଜୀକରଣ ଯାଞ୍ଚ କରିବାକୁ କୁହନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_tb_poshan_guideline",
+        1,
+        "The patient must be registered\\notified on the NIKSHAY portal"
+      ]
+    }
   },
   "ct_slum_health": {
     "benefit_summary": {
@@ -155,5 +228,74 @@
         "every pregnant woman at a public facility"
       ]
     }
+  },
+  "or_niramaya_medicines": {
+    "documents": [
+      {
+        "doc_id": "prescription",
+        "evidence": [
+          "src_r2c_scb_dental_niramaya",
+          9,
+          "by showing the prescription slip"
+        ]
+      }
+    ],
+    "eligibility": [
+      {
+        "text_en": "At SCB Dental College, patients can receive available medicines by showing the prescription slip.",
+        "evidence": [
+          "src_r2c_scb_dental_niramaya",
+          9,
+          "patients & inpatients. At Out Patient department of SCB Dental College and Hospital patients can get free of cost medicine by showing the prescription slip"
+        ]
+      }
+    ],
+    "benefit_summary": {
+      "value": [
+        "The Niramaya scheme supplies essential medicines free of charge.",
+        "निरामय योजना ज़रूरी दवाएँ मुफ़्त देती है।",
+        "ନିରାମୟ ଯୋଜନାରେ ଅତ୍ୟାବଶ୍ୟକ ଔଷଧ ମାଗଣା ମିଳେ।"
+      ],
+      "evidence": [
+        "src_r2c_or_niramaya_state_hp",
+        8,
+        "This is a free medicine distribution scheme. The aim of this scheme is to provide quality essential medicines"
+      ]
+    }
+  },
+  "jsy": {
+    "where_to_apply": {
+      "value": [
+        "In Buldhana, Maharashtra, ask the nearest ASHA worker, Anganwadi worker, or health centre.",
+        "महाराष्ट्र के बुलढाणा में नज़दीकी आशा कार्यकर्ता, आंगनवाड़ी कार्यकर्ता या स्वास्थ्य केंद्र में पूछें।",
+        "ମହାରାଷ୍ଟ୍ରର ବୁଲଢାଣାରେ ନିକଟସ୍ଥ ଆଶା କର୍ମୀ, ଅଙ୍ଗନବାଡ଼ି କର୍ମୀ କିମ୍ବା ସ୍ୱାସ୍ଥ୍ୟକେନ୍ଦ୍ରରେ ପଚାରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r2c_buldhana_jsy_documents",
+        2,
+        "Contact your nearest ASHA worker, health worker, Anganwadi worker, health worker Contact the nearest health center"
+      ]
+    },
+    "helpline": {
+      "value": {
+        "number": "104",
+        "label": "Maharashtra health helpline (Buldhana JSY guide)"
+      },
+      "evidence": [
+        "src_r2c_buldhana_jsy_documents",
+        2,
+        "Call the helpline 104"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "Buldhana district lists pregnant women from Scheduled Castes, Scheduled Tribes or below-poverty-line households.",
+        "evidence": [
+          "src_r2c_buldhana_jsy_documents",
+          2,
+          "Beneficiaries: Scheduled Castes, Scheduled Tribes and all pregnant women below the poverty line"
+        ]
+      }
+    ]
   }
 }

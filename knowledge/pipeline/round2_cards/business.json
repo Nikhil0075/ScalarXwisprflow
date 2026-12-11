@@ -39,6 +39,14 @@
         3,
         "through the scheme portal"
       ]
+    },
+    "status": {
+      "value": "revised",
+      "evidence": [
+        "src_r2c_new_svanidhi_hi",
+        2,
+        "योजना के पुनर्गठन को स्वीकृति प्रदान की। इस निर्णय के बाद योजना की ऋण अवधि 31 मार्च, 2030 तक बढ़ा दी गई है।"
+      ]
     }
   },
   "pm_vishwakarma": {
@@ -105,6 +113,17 @@
         14,
         "through the PM Vishwakarma portal"
       ]
+    },
+    "helpline": {
+      "value": {
+        "number": "1800 267 7777",
+        "label": "PM Vishwakarma registration helpline"
+      },
+      "evidence": [
+        "src_r2c_vishwakarma_help",
+        2,
+        "Helpline number 1800 267 7777"
+      ]
     }
   },
   "up_cm_yuva": {
@@ -162,6 +181,100 @@
         "src_up_cm_yuva",
         5,
         "Visit the UPMSME (Directorate of Industries, Uttar Pradesh) portal"
+      ]
+    }
+  },
+  "mudra": {
+    "eligibility": [
+      {
+        "text_en": "Applicants need a business plan for a small income-generating enterprise and must qualify for a loan.",
+        "evidence": [
+          "src_mudra",
+          3,
+          "Any individual, who is otherwise eligible to take a loan and has a business plan for small business enterprise can avail loan under the Scheme for income generating activities"
+        ]
+      }
+    ],
+    "benefit_summary": {
+      "value": [
+        "The scheme offers small-business loans for income-generating activities in manufacturing, trade, services and activities allied to agriculture.",
+        "योजना विनिर्माण, व्यापार, सेवाओं और कृषि से जुड़े छोटे आय वाले कामों के लिए ऋण देती है।",
+        "ଏହି ଯୋଜନା ଉତ୍ପାଦନ, ବାଣିଜ୍ୟ, ସେବା ଏବଂ କୃଷି ସହାୟକ ଛୋଟ ଆୟମୂଳକ କାମ ପାଇଁ ଋଣ ଦିଏ।"
+      ],
+      "evidence": [
+        "src_mudra",
+        3,
+        "for income generating activities in the manufacturing, trading, service sectors including activities allied to agriculture"
+      ]
+    },
+    "where_to_apply": {
+      "value": [
+        "Ask a participating bank, NBFC, or microfinance institution about a MUDRA loan.",
+        "मुद्रा ऋण के लिए किसी भागीदार बैंक, एनबीएफसी या सूक्ष्म-वित्त संस्था से पूछें।",
+        "ମୁଦ୍ରା ଋଣ ପାଇଁ ଭାଗ ନେଉଥିବା ବ୍ୟାଙ୍କ, ଏନ୍‌ବିଏଫ୍‌ସି କିମ୍ବା କ୍ଷୁଦ୍ର ଋଣ ସଂସ୍ଥାରେ ପଚାରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_mudra",
+        3,
+        "Commercial Banks (SCBs), Non-Banking Financial Companies (NBFCs) and Micro Finance Institutions (MFIs)"
+      ]
+    }
+  },
+  "pmegp": {
+    "eligibility": [
+      {
+        "text_en": "The Goa PMEGP application guidance lists people above age 18 as eligible to apply.",
+        "evidence": [
+          "src_r2c_goa_pmegp",
+          10,
+          "Any individual, above 18 years of age"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "doc_id": "project_report",
+        "evidence": [
+          "src_r2c_goa_pmegp",
+          11,
+          "Required Documentation Aadhaar Card Pan Card Address proof Project Report"
+        ]
+      },
+      {
+        "doc_id": "aadhaar",
+        "evidence": [
+          "src_r2c_goa_pmegp",
+          11,
+          "Required Documentation Aadhaar Card Pan Card Address proof Project Report"
+        ]
+      },
+      {
+        "doc_id": "address",
+        "evidence": [
+          "src_r2c_goa_pmegp",
+          11,
+          "Required Documentation Aadhaar Card Pan Card Address proof Project Report"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Use KVIC’s online PMEGP application portal.",
+        "केवीआईसी के पीएमईजीपी ऑनलाइन आवेदन पोर्टल का उपयोग करें।",
+        "କେଭିଆଇସିର ପିଏମ୍‌ଇଜିପି ଅନଲାଇନ୍ ଆବେଦନ ପୋର୍ଟାଲ୍ ବ୍ୟବହାର କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r2c_goa_pmegp",
+        12,
+        "Visit the official website: https://www.kviconline.gov.in/pmegpeportal/pmegphome/index.jsp"
+      ]
+    },
+    "portal": {
+      "value": "https://www.kviconline.gov.in/pmegpeportal/pmegphome/index.jsp",
+      "evidence": [
+        "src_r2c_goa_pmegp",
+        12,
+        "Visit the official website: https://www.kviconline.gov.in/pmegpeportal/pmegphome/index.jsp"
       ]
     }
   }

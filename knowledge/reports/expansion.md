@@ -19,35 +19,35 @@ Jurisdiction values are normalized to central or state. The state code preserves
 | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
 | disability | 203 | 145 | 58 | 19 | 3178 | en 2,620, hi 538, or 20 | 0 localized explainers |
 | agriculture | 131 | 83 | 48 | 16 | 1534 | en 1,321, hi 193, or 20 | 0 localized explainers |
-| social_welfare | 92 | 56 | 36 | 14 | 258 | en 211, hi 38, or 9 | 8 localized explainers |
-| health | 28 | 18 | 10 | 10 | 116 | en 62, hi 39, or 15 | 2 localized explainers |
-| food_security | 58 | 52 | 6 | 7 | 225 | en 206, hi 8, or 11 | 2 localized explainers |
-| housing | 23 | 15 | 8 | 4 | 547 | en 540, hi 6, or 1 | 2 localized explainers |
-| labour | 24 | 20 | 4 | 11 | 152 | en 132, hi 7, or 13 | 4 localized explainers |
-| banking_insurance | 17 | 12 | 5 | 5 | 42 | en 40, hi 1, or 1 | 2 localized explainers |
-| women_child | 20 | 12 | 8 | 9 | 119 | en 107, hi 6, or 6 | 12 localized explainers |
-| education | 40 | 23 | 17 | 10 | 105 | en 81, hi 19, or 5 | 10 localized explainers |
-| skills_employment | 11 | 8 | 3 | 6 | 144 | en 132, hi 6, or 6 | 12 localized explainers |
-| business | 17 | 13 | 4 | 9 | 110 | en 97, hi 8, or 5 | 10 localized explainers |
-| utility_sanitation | 12 | 12 | 0 | 5 | 405 | en 139, hi 263, or 3 | 6 localized explainers |
-| public_safety_justice | 10 | 5 | 5 | 3 | 114 | en 108, hi 3, or 3 | 6 localized explainers |
+| social_welfare | 112 | 70 | 42 | 14 | 302 | en 235, hi 53, or 14 | 8 localized explainers |
+| health | 50 | 31 | 19 | 10 | 123 | en 50, hi 53, or 20 | 2 localized explainers |
+| food_security | 75 | 65 | 10 | 7 | 268 | en 206, hi 21, or 41 | 2 localized explainers |
+| housing | 37 | 25 | 12 | 4 | 450 | en 384, hi 56, or 10 | 2 localized explainers |
+| labour | 38 | 31 | 7 | 11 | 193 | en 143, hi 32, or 18 | 4 localized explainers |
+| banking_insurance | 33 | 26 | 7 | 5 | 94 | en 40, hi 35, or 19 | 2 localized explainers |
+| women_child | 43 | 31 | 12 | 9 | 190 | en 109, hi 42, or 39 | 12 localized explainers |
+| education | 55 | 28 | 27 | 10 | 116 | en 89, hi 21, or 6 | 10 localized explainers |
+| skills_employment | 34 | 29 | 5 | 6 | 216 | en 132, hi 55, or 29 | 12 localized explainers |
+| business | 36 | 27 | 9 | 9 | 153 | en 109, hi 34, or 10 | 10 localized explainers |
+| utility_sanitation | 29 | 27 | 2 | 5 | 461 | en 139, hi 297, or 25 | 6 localized explainers |
+| public_safety_justice | 12 | 7 | 5 | 3 | 117 | en 109, hi 5, or 3 | 6 localized explainers |
 | transport | 8 | 6 | 2 | 4 | 29 | en 22, hi 4, or 3 | 6 localized explainers |
-| sports_culture | 6 | 6 | 0 | 4 | 173 | en 165, hi 4, or 4 | 8 localized explainers |
-| science_it | 5 | 3 | 2 | 3 | 97 | en 91, hi 3, or 3 | 6 localized explainers |
-| tourism | 8 | 4 | 4 | 3 | 39 | en 37, hi 1, or 1 | 2 localized explainers |
+| sports_culture | 8 | 6 | 2 | 4 | 173 | en 165, hi 4, or 4 | 8 localized explainers |
+| science_it | 6 | 3 | 3 | 3 | 97 | en 91, hi 3, or 3 | 6 localized explainers |
+| tourism | 10 | 4 | 6 | 3 | 39 | en 37, hi 1, or 1 | 2 localized explainers |
 
 ## State and union territory coverage
 
 | Region | Official sources | Schemes | Wave 1 schemes | Passages |
 | --- | ---: | ---: | ---: | ---: |
-| Central (IN) | 335 | 97 | 29 | 6787 |
-| Odisha (IN-OR) | 62 | 22 | 9 | 367 |
-| Uttar Pradesh (IN-UP) | 6 | 3 | 1 | 24 |
+| Central (IN) | 465 | 97 | 29 | 7034 |
+| Odisha (IN-OR) | 73 | 22 | 9 | 422 |
+| Uttar Pradesh (IN-UP) | 7 | 3 | 1 | 25 |
 | Bihar (IN-BR) | 3 | 0 | 0 | 3 |
-| Madhya Pradesh (IN-MP) | 14 | 8 | 7 | 16 |
-| Rajasthan (IN-RJ) | 4 | 3 | 2 | 31 |
+| Madhya Pradesh (IN-MP) | 16 | 8 | 7 | 20 |
+| Rajasthan (IN-RJ) | 6 | 3 | 2 | 50 |
 | Jharkhand (IN-JH) | 6 | 3 | 2 | 16 |
-| Chhattisgarh (IN-CT) | 9 | 4 | 1 | 10 |
+| Chhattisgarh (IN-CT) | 10 | 4 | 1 | 14 |
 | Andaman and Nicobar Islands (IN-AN) | 1 | 0 | 0 | 3 |
 | Andhra Pradesh (IN-AP) | 1 | 0 | 0 | 3 |
 | Arunachal Pradesh (IN-AR) | 2 | 0 | 0 | 3 |
@@ -55,16 +55,16 @@ Jurisdiction values are normalized to central or state. The state code preserves
 | Chandigarh (IN-CH) | 2 | 0 | 0 | 3 |
 | Dadra and Nagar Haveli and Daman and Diu (IN-DH) | 2 | 0 | 0 | 2 |
 | Delhi (IN-DL) | 2 | 0 | 0 | 2 |
-| Goa (IN-GA) | 2 | 0 | 0 | 6 |
+| Goa (IN-GA) | 3 | 0 | 0 | 14 |
 | Gujarat (IN-GJ) | 1 | 0 | 0 | 2 |
 | Haryana (IN-HR) | 3 | 0 | 0 | 4 |
-| Himachal Pradesh (IN-HP) | 3 | 1 | 0 | 7 |
+| Himachal Pradesh (IN-HP) | 4 | 1 | 0 | 9 |
 | Jammu and Kashmir (IN-JK) | 2 | 0 | 0 | 7 |
 | Karnataka (IN-KA) | 2 | 0 | 0 | 1 |
 | Kerala (IN-KL) | 2 | 0 | 0 | 3 |
 | Ladakh (IN-LA) | 2 | 0 | 0 | 2 |
 | Lakshadweep (IN-LD) | 1 | 0 | 0 | 4 |
-| Maharashtra (IN-MH) | 2 | 0 | 0 | 10 |
+| Maharashtra (IN-MH) | 3 | 0 | 0 | 11 |
 | Manipur (IN-MN) | 1 | 0 | 0 | 6 |
 | Meghalaya (IN-ML) | 2 | 0 | 0 | 5 |
 | Mizoram (IN-MZ) | 1 | 0 | 0 | 5 |
@@ -75,7 +75,7 @@ Jurisdiction values are normalized to central or state. The state code preserves
 | Tamil Nadu (IN-TN) | 3 | 1 | 0 | 8 |
 | Telangana (IN-TG) | 2 | 0 | 0 | 0 |
 | Tripura (IN-TR) | 2 | 0 | 0 | 6 |
-| Uttarakhand (IN-UK) | 2 | 0 | 0 | 4 |
+| Uttarakhand (IN-UK) | 3 | 0 | 0 | 9 |
 | West Bengal (IN-WB) | 2 | 0 | 0 | 1 |
 
 Wave 1 targets are 25 central schemes and 10 per launch and priority state. The table counts jurisdiction-specific schemes with retained evidence. A state with a directory alone can have zero scheme passages.
@@ -88,17 +88,17 @@ Counts include all questions declared in scope. A missing expected source counts
 | --- | ---: | ---: | ---: | ---: |
 | disability | 16/27 | 6/27 | 16/27 | 16/27 |
 | agriculture | 20/32 | 12/32 | 17/32 | 14/32 |
-| social_welfare | 9/9 | 8/9 | 8/9 | 9/9 |
+| social_welfare | 9/9 | 8/9 | 8/9 | 8/9 |
 | health | 9/9 | 9/9 | 9/9 | 9/9 |
-| food_security | 9/9 | 8/9 | 9/9 | 9/9 |
-| housing | 9/9 | 7/9 | 8/9 | 8/9 |
-| labour | 9/9 | 4/9 | 9/9 | 9/9 |
-| banking_insurance | 9/9 | 7/9 | 9/9 | 8/9 |
-| women_child | 9/9 | 9/9 | 9/9 | 9/9 |
+| food_security | 9/9 | 6/9 | 9/9 | 8/9 |
+| housing | 9/9 | 5/9 | 8/9 | 6/9 |
+| labour | 9/9 | 4/9 | 9/9 | 7/9 |
+| banking_insurance | 9/9 | 8/9 | 9/9 | 9/9 |
+| women_child | 9/9 | 9/9 | 8/9 | 8/9 |
 | education | 9/9 | 9/9 | 9/9 | 9/9 |
-| skills_employment | 9/9 | 8/9 | 9/9 | 7/9 |
-| business | 9/9 | 9/9 | 9/9 | 6/9 |
-| utility_sanitation | 9/9 | 9/9 | 9/9 | 9/9 |
+| skills_employment | 9/9 | 8/9 | 9/9 | 8/9 |
+| business | 9/9 | 8/9 | 9/9 | 8/9 |
+| utility_sanitation | 8/9 | 9/9 | 9/9 | 8/9 |
 | public_safety_justice | 9/9 | 9/9 | 9/9 | 8/9 |
 | transport | 8/9 | 8/9 | 9/9 | 9/9 |
 | sports_culture | 9/9 | 9/9 | 9/9 | 9/9 |
@@ -116,31 +116,31 @@ Counts include all questions declared in scope. A missing expected source counts
 
 | Sector | Schemes | eligibility | documents | where_to_apply | portal | helpline | department | benefit_summary |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| social_welfare | 14 | 50% | 21% | 50% | 71% | 0% | 50% | 43% |
-| All expanded sectors | 107 | 40% | 22% | 38% | 73% | 7% | 28% | 46% |
-| health | 10 | 50% | 0% | 30% | 100% | 10% | 10% | 60% |
-| food_security | 7 | 14% | 14% | 57% | 86% | 0% | 0% | 43% |
-| housing | 4 | 25% | 50% | 75% | 100% | 0% | 50% | 75% |
-| labour | 11 | 55% | 45% | 55% | 82% | 9% | 45% | 36% |
+| social_welfare | 14 | 64% | 29% | 57% | 71% | 7% | 50% | 57% |
+| All expanded sectors | 107 | 62% | 33% | 58% | 77% | 13% | 29% | 53% |
+| health | 10 | 80% | 30% | 60% | 100% | 30% | 10% | 70% |
+| food_security | 7 | 57% | 29% | 57% | 86% | 0% | 0% | 57% |
+| housing | 4 | 50% | 50% | 75% | 100% | 0% | 50% | 75% |
+| labour | 11 | 73% | 55% | 82% | 82% | 18% | 45% | 55% |
 | banking_insurance | 5 | 80% | 80% | 80% | 100% | 0% | 40% | 40% |
-| women_child | 9 | 44% | 22% | 11% | 56% | 22% | 33% | 44% |
-| education | 10 | 40% | 0% | 10% | 70% | 0% | 60% | 50% |
-| skills_employment | 6 | 33% | 0% | 33% | 50% | 17% | 17% | 50% |
-| business | 9 | 33% | 33% | 33% | 78% | 0% | 22% | 33% |
+| women_child | 9 | 89% | 44% | 56% | 78% | 44% | 44% | 67% |
+| education | 10 | 60% | 0% | 20% | 70% | 0% | 60% | 50% |
+| skills_employment | 6 | 67% | 17% | 83% | 83% | 17% | 17% | 33% |
+| business | 9 | 56% | 44% | 56% | 78% | 11% | 22% | 44% |
 | utility_sanitation | 5 | 60% | 20% | 60% | 80% | 0% | 20% | 80% |
 | public_safety_justice | 3 | 33% | 33% | 67% | 100% | 67% | 0% | 100% |
-| transport | 4 | 0% | 25% | 25% | 75% | 0% | 0% | 0% |
-| sports_culture | 4 | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
-| science_it | 3 | 33% | 0% | 0% | 33% | 0% | 0% | 67% |
+| transport | 4 | 50% | 50% | 50% | 75% | 0% | 0% | 0% |
+| sports_culture | 4 | 0% | 0% | 25% | 0% | 0% | 0% | 0% |
+| science_it | 3 | 33% | 0% | 67% | 33% | 0% | 0% | 67% |
 | tourism | 3 | 33% | 33% | 33% | 33% | 0% | 0% | 33% |
 
 - `nsap_old_age` · An official applicant checklist still needs a pinned quote. A number explicitly published for this scheme still needs verification.
 
 - `nsap_widow` · An official applicant checklist still needs a pinned quote. A number explicitly published for this scheme still needs verification.
 
-- `nsap_family` · An official applicant checklist still needs a pinned quote. A number explicitly published for this scheme still needs verification.
+- `nsap_family` · A number explicitly published for this scheme still needs verification.
 
-- `avyay` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A scheme home or application URL still needs verification. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
+- `avyay` · An official applicant checklist still needs a pinned quote. A scheme home or application URL still needs verification. The responsible department still needs a source citation.
 
 - `smile` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A number explicitly published for this scheme still needs verification. A short multilingual summary still needs a source citation.
 
@@ -150,7 +150,7 @@ Counts include all questions declared in scope. A missing expected source counts
 
 - `or_sweekruti` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A scheme home or application URL still needs verification. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
 
-- `or_abadana` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
+- `or_abadana` · An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation.
 
 - `rj_old_age_pension` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A scheme home or application URL still needs verification. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
 
@@ -162,41 +162,39 @@ Counts include all questions declared in scope. A missing expected source counts
 
 - `mp_unmarried_pension` · A number explicitly published for this scheme still needs verification.
 
-- `pmjay` · An official applicant checklist still needs a pinned quote.
+- `pmjay_vay_vandana` · The responsible department still needs a source citation.
 
-- `pmjay_vay_vandana` · An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation.
-
-- `jsy` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation.
+- `jsy` · An official applicant checklist still needs a pinned quote. The responsible department still needs a source citation.
 
 - `jssk` · An official applicant checklist still needs a pinned quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
 
-- `pmsma` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation.
+- `pmsma` · An official applicant checklist still needs a pinned quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation.
 
-- `nikshay_poshan` · An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation.
+- `nikshay_poshan` · An official applicant checklist still needs a pinned quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation.
 
 - `rbsk` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
 
 - `or_gjay` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
 
-- `or_niramaya_medicines` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
+- `or_niramaya_medicines` · The public application channel still needs a pinned quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation.
 
 - `ct_slum_health` · An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation.
 
 - `nfsa` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
 
-- `pmgkay` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation.
+- `pmgkay` · An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation.
 
-- `onorc` · An applicable eligibility clause still needs a pinned source quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation.
+- `onorc` · A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation.
 
 - `aay` · An official applicant checklist still needs a pinned quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
 
-- `or_sfss` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation.
+- `or_sfss` · A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation.
 
 - `or_aahaar_overview` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A scheme home or application URL still needs verification. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
 
-- `rj_annapurna_rasoi` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
+- `rj_annapurna_rasoi` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation.
 
-- `pmay_g` · An applicable eligibility clause still needs a pinned source quote. A number explicitly published for this scheme still needs verification.
+- `pmay_g` · A number explicitly published for this scheme still needs verification.
 
 - `pmay_u` · A number explicitly published for this scheme still needs verification.
 
@@ -204,13 +202,13 @@ Counts include all questions declared in scope. A missing expected source counts
 
 - `jh_abua_awas` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation.
 
-- `pm_sym` · A scheme home or application URL still needs verification. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
+- `pm_sym` · A scheme home or application URL still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
 
-- `bocw` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
+- `bocw` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation.
 
-- `esic_abvky` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
+- `esic_abvky` · An official applicant checklist still needs a pinned quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation.
 
-- `or_construction_welfare` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
+- `or_construction_welfare` · A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
 
 - `or_worker_death_funeral` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A scheme home or application URL still needs verification. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
 
@@ -236,25 +234,25 @@ Counts include all questions declared in scope. A missing expected source counts
 
 - `pmmvy` · The responsible department still needs a source citation.
 
-- `mission_shakti` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A number explicitly published for this scheme still needs verification. A short multilingual summary still needs a source citation.
+- `mission_shakti` · An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote.
 
-- `one_stop_centre` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A number explicitly published for this scheme still needs verification.
+- `one_stop_centre` · An official applicant checklist still needs a pinned quote.
 
-- `mission_vatsalya` · An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A scheme home or application URL still needs verification. A short multilingual summary still needs a source citation.
+- `mission_vatsalya` · An official applicant checklist still needs a pinned quote. A short multilingual summary still needs a source citation.
 
-- `poshan_2` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A scheme home or application URL still needs verification. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
+- `poshan_2` · An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A scheme home or application URL still needs verification. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation.
 
-- `sukanya_samriddhi` · The public application channel still needs a pinned quote. A scheme home or application URL still needs verification. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation.
+- `sukanya_samriddhi` · A scheme home or application URL still needs verification. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation.
 
-- `or_subhadra` · An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation.
+- `or_subhadra` · The public application channel still needs a pinned quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation.
 
-- `or_mamata_pmmvy` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A scheme home or application URL still needs verification. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
+- `or_mamata_pmmvy` · A number explicitly published for this scheme still needs verification. A short multilingual summary still needs a source citation.
 
 - `ct_kanya_marriage` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
 
-- `nsp` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
+- `nsp` · An official applicant checklist still needs a pinned quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
 
-- `pm_yasasvi` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A scheme home or application URL still needs verification. A number explicitly published for this scheme still needs verification.
+- `pm_yasasvi` · An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A scheme home or application URL still needs verification. A number explicitly published for this scheme still needs verification.
 
 - `sc_pre_matric` · An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A number explicitly published for this scheme still needs verification.
 
@@ -276,23 +274,23 @@ Counts include all questions declared in scope. A missing expected source counts
 
 - `mgnrega` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. A scheme home or application URL still needs verification. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
 
-- `pmkvy` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A scheme home or application URL still needs verification. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
+- `pmkvy` · A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
 
-- `ddu_gky` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A scheme home or application URL still needs verification. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation.
+- `ddu_gky` · An official applicant checklist still needs a pinned quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
 
-- `ncs` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
+- `ncs` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
 
 - `naps` · An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A number explicitly published for this scheme still needs verification.
 
 - `pm_svanidhi` · A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation.
 
-- `pmegp` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A number explicitly published for this scheme still needs verification.
+- `pmegp` · A number explicitly published for this scheme still needs verification.
 
-- `mudra` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A scheme home or application URL still needs verification. A number explicitly published for this scheme still needs verification. A short multilingual summary still needs a source citation.
+- `mudra` · An official applicant checklist still needs a pinned quote. A scheme home or application URL still needs verification. A number explicitly published for this scheme still needs verification.
 
 - `stand_up_india` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A scheme home or application URL still needs verification. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
 
-- `pm_vishwakarma` · A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation.
+- `pm_vishwakarma` · The responsible department still needs a source citation.
 
 - `up_cm_yuva` · A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
 
@@ -322,9 +320,9 @@ Counts include all questions declared in scope. A missing expected source counts
 
 - `rail_concession_forms` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
 
-- `od_bus_concession` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A scheme home or application URL still needs verification. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
+- `od_bus_concession` · An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A scheme home or application URL still needs verification. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
 
-- `tn_student_bus_pass` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
+- `tn_student_bus_pass` · A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
 
 - `khelo_india` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A scheme home or application URL still needs verification. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
 
@@ -332,13 +330,13 @@ Counts include all questions declared in scope. A missing expected source counts
 
 - `sportsperson_pension` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A scheme home or application URL still needs verification. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
 
-- `or_artist_pension` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A scheme home or application URL still needs verification. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
+- `or_artist_pension` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. A scheme home or application URL still needs verification. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
 
 - `pmgdisha` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A scheme home or application URL still needs verification. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
 
-- `digilocker` · An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation.
+- `digilocker` · An official applicant checklist still needs a pinned quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation.
 
-- `common_service_centres` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. The public application channel still needs a pinned quote. A scheme home or application URL still needs verification. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation.
+- `common_service_centres` · An applicable eligibility clause still needs a pinned source quote. An official applicant checklist still needs a pinned quote. A scheme home or application URL still needs verification. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation.
 
 - `or_senior_pilgrimage` · A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation.
 

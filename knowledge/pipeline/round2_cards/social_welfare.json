@@ -173,9 +173,9 @@
     "status": {
       "value": "revised",
       "evidence": [
-        "src_nsap_family",
-        3,
-        "The old age pension, the widow pension and the family benefit scheme continue in their existing form"
+        "src_r2c_nsap_cabinet_revised_hi",
+        1,
+        "प्रधानमंत्री वृद्धावस्था पेंशन योजना"
       ]
     },
     "department": {
@@ -229,9 +229,9 @@
     "status": {
       "value": "revised",
       "evidence": [
-        "src_nsap_family",
-        3,
-        "The old age pension, the widow pension and the family benefit scheme continue in their existing form"
+        "src_r2c_nsap_cabinet_revised_hi",
+        1,
+        "प्रधानमंत्री विधवा पेंशन योजना"
       ]
     },
     "department": {
@@ -285,9 +285,9 @@
     "status": {
       "value": "revised",
       "evidence": [
-        "src_nsap_family",
-        3,
-        "The old age pension, the widow pension and the family benefit scheme continue in their existing form"
+        "src_r2c_nsap_cabinet_revised_hi",
+        1,
+        "राष्ट्रीय परिवार लाभ योजना | प्रधानमंत्री परिवार लाभ योजना"
       ]
     },
     "department": {
@@ -335,6 +335,16 @@
           "The death of such a breadwinner should have occurred whilst he/she is more than 18 years of age and less than 60 years of age"
         ]
       }
+    ],
+    "documents": [
+      {
+        "doc_id": "death_certificate",
+        "evidence": [
+          "src_r2c_gajapati_services_or",
+          3,
+          "କ୍ଷମତାପନ୍ନ ଅଧିକାରୀଙ୍କ ଦ୍ୱାରା ପ୍ରଦତ୍ତ ମୃତ୍ୟୁ ପ୍ରମାଣପତ୍ର"
+        ]
+      }
     ]
   },
   "or_mbp_pension": {
@@ -379,9 +389,80 @@
     "status": {
       "value": "revised",
       "evidence": [
-        "src_r2_mbp_cm",
+        "src_r2c_or_mbp_cmo_changes",
         1,
-        "launched the saturation drive for social security pensions under the Madhubabu Pension Yojana (MBPY)"
+        "କୋଟା ବ୍ୟବସ୍ଥାର ଅବସାନ, ସମସ୍ତ ଯୋଗ୍ୟଙ୍କୁ ମିଳିବ ନିୟମିତ ସାମାଜିକ"
+      ]
+    }
+  },
+  "or_abadana": {
+    "benefit_summary": {
+      "value": [
+        "One component supports day centres that offer care, recreation and companionship to older people.",
+        "योजना का एक घटक बुज़ुर्गों के लिए दिन में देखभाल, मनोरंजन और साथ मिलने वाले केंद्रों का समर्थन करता है।",
+        "ଯୋଜନାର ଏକ ଅଂଶ ବରିଷ୍ଠ ନାଗରିକଙ୍କ ଦିନବେଳା ଯତ୍ନ, ମନୋରଞ୍ଜନ ଓ ସାଙ୍ଗସାଥୀ ପାଇଁ ସେବା କେନ୍ଦ୍ରକୁ ସହାୟତା ଦିଏ।"
+      ],
+      "evidence": [
+        "src_r2_abadana_guidelines",
+        4,
+        "provides for promoting specialized day service centres for senior citizens with facilities of day-care, healthcare, library, recreation, peer interaction, entertainment, and companionship"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "Supported old-age homes consider applications without discrimination on the basis of religion, caste, sex or disability.",
+        "evidence": [
+          "src_r2_abadana_guidelines",
+          4,
+          "The homes while considering applications or cases for admission, no distinction shall be made on the basis of religion, caste, sex, disability"
+        ]
+      }
+    ]
+  },
+  "avyay": {
+    "helpline": {
+      "value": {
+        "number": "14567",
+        "label": "Elderline for senior citizens in participating states and UTs"
+      },
+      "evidence": [
+        "src_r2c_avyay_tele_assist_en",
+        2,
+        "TOLL-FREE ELDERLINE NUMBER 14567"
+      ]
+    },
+    "where_to_apply": {
+      "value": [
+        "Call Elderline 14567 for programme information and referrals where the service operates.",
+        "जहाँ यह सेवा चलती है, वहाँ योजना की जानकारी और संबंधित सेवा से जुड़ने के लिए एल्डरलाइन 14567 पर कॉल करें।",
+        "ଯେଉଁଠି ସେବା ଚାଲୁଛି, ସେଠାରେ ଯୋଜନା ସୂଚନା ଓ ସମ୍ପର୍କିତ ସେବା ପାଇଁ ଏଲ୍ଡରଲାଇନ୍ 14567କୁ ଫୋନ୍ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r2c_avyay_tele_assist_en",
+        2,
+        "can call the TOLL-FREE ELDERLINE NUMBER 14567"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "Elderline, a component of AVYAY, serves senior citizens.",
+        "evidence": [
+          "src_r2c_avyay_tele_assist_en",
+          2,
+          "ELDERLINE 14567, the National Helpline for Senior Citizens"
+        ]
+      }
+    ],
+    "benefit_summary": {
+      "value": [
+        "AVYAY’s Elderline offers senior citizens information, guidance, and referrals.",
+        "अव्यय की एल्डरलाइन वरिष्ठ नागरिकों को जानकारी, मार्गदर्शन और संबंधित सेवाओं तक पहुँच देती है।",
+        "ଅଟଳ ବୟୋ ଅଭ୍ୟୁଦୟ ଯୋଜନାର ଏଲ୍ଡରଲାଇନ୍ ବରିଷ୍ଠ ନାଗରିକଙ୍କୁ ସୂଚନା, ମାର୍ଗଦର୍ଶନ ଓ ସମ୍ପର୍କିତ ସେବାର ସହାୟତା ଦେଇଥାଏ।"
+      ],
+      "evidence": [
+        "src_r2c_avyay_tele_assist_en",
+        1,
+        "Provides Information, Guidance and Support to Senior Citizens Across India"
       ]
     }
   }

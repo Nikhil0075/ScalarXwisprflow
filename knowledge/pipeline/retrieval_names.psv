@@ -1,7 +1,7 @@
 # scheme | English abbreviations | Devanagari variants | Roman Hindi variants | Odia variants
-nsap_old_age|IGNOAPS|बुढ़ापा पेंशन,बुजुर्ग पेंशन,प्रधानमंत्री वृद्धावस्था पेंशन|vridha pension,budhape ki pension,PM Vridhavastha Pension|ବୃଦ୍ଧାବସ୍ଥା ଭତ୍ତା,ବୁଢ଼ାବୁଢ଼ୀ ଭତ୍ତା
-nsap_widow|IGNWPS|विधवा पेंशन,प्रधानमंत्री विधवा पेंशन|vidhwa pension,vidhwa bhatta|ବିଧବା ଭତ୍ତା,ବିଧବା ପେନସନ
-nsap_family|NFBS,National Family Benefit|राष्ट्रीय परिवार लाभ,प्रधानमंत्री परिवार लाभ|parivar labh yojana,rastriya parivar labh|ଜାତୀୟ ପରିବାର ଲାଭ,ପରିବାର ମଙ୍ଗଳ ସହାୟତା
+nsap_old_age|IGNOAPS,Pradhan Mantri Vridhavastha Pension Yojana|बुढ़ापा पेंशन,बुजुर्ग पेंशन,प्रधानमंत्री वृद्धावस्था पेंशन|vridha pension,budhape ki pension,PM Vridhavastha Pension|ବୃଦ୍ଧାବସ୍ଥା ଭତ୍ତା,ବୁଢ଼ାବୁଢ଼ୀ ଭତ୍ତା
+nsap_widow|IGNWPS,Pradhan Mantri Vidhawa Pension Yojana|विधवा पेंशन,प्रधानमंत्री विधवा पेंशन|vidhwa pension,vidhwa bhatta|ବିଧବା ଭତ୍ତା,ବିଧବା ପେନସନ
+nsap_family|NFBS,National Family Benefit,Pradhan Mantri Parivar Labh Yojana|राष्ट्रीय परिवार लाभ,प्रधानमंत्री परिवार लाभ|parivar labh yojana,rastriya parivar labh|ଜାତୀୟ ପରିବାର ଲାଭ,ପରିବାର ମଙ୍ଗଳ ସହାୟତା
 avyay|AVYAY,Atal Vayo Abhyuday|अटल वयो अभ्युदय,अव्यय योजना|vayo abhyuday|ଅଟଳ ବୟୋ ଅଭ୍ୟୁଦୟ
 smile|SMILE|स्माइल योजना,स्माइल स्कीम|smile yojana|ସ୍ମାଇଲ୍ ଯୋଜନା,ସ୍ମାଇଲ ଯୋଜନା
 pm_ajay|PM AJAY,PMAJAY|पीएम अजय,अनुसूचित जाति अभ्युदय|pm ajay yojana|ପିଏମ ଅଜୟ,ଅନୁସୂଚିତ ଜାତି ଅଭ୍ୟୁଦୟ
@@ -35,9 +35,9 @@ mission_shakti|Mission Shakti|मिशन शक्ति,मिशन शक�
 one_stop_centre|One Stop Centre,Sakhi Centre,Domestic violence support|सखी केंद्र,वन स्टॉप सेंटर|sakhi centre,one stop center|ସଖୀ କେନ୍ଦ୍ର,ୱାନ ଷ୍ଟପ ସେଣ୍ଟର,ଘରୋଇ ହିଂସା
 mission_vatsalya|Mission Vatsalya|मिशन वात्सल्य|vatsalya mission|ମିଶନ ବାତ୍ସଲ୍ୟ
 poshan_2|Saksham Anganwadi,Poshan 2.0|सक्षम आंगनवाड़ी,पोषण 2|anganwadi poshan,saksham anganwadi|ସକ୍ଷମ ଅଙ୍ଗନବାଡ଼ି,ପୋଷଣ ଅଭିଯାନ
-sukanya_samriddhi|Sukanya Samriddhi,SSY|सुकन्या खाता,सुकन्या समृद्धि|sukanya khata,sukanya samridhi|ସୁକନ୍ୟା ଖାତା,ସୁକନ୍ୟା ସମୃଦ୍ଧି
+sukanya_samriddhi|Sukanya Samriddhi,SSY|सुकन्या,सुकन्या खाता,सुकन्या खाते,सुकन्या समृद्धि|sukanya khata,sukanya samridhi|ସୁକନ୍ୟା ଖାତା,ସୁକନ୍ୟା ସମୃଦ୍ଧି
 or_subhadra|Subhadra Yojana|सुभद्रा योजना,सुभद्रा|subhadra yojna|ସୁଭଦ୍ରା ଯୋଜନା,ସୁଭଦ୍ରା,ସୁଭଦ୍ରାର
-or_mamata_pmmvy|Odisha Mamata,MAMATA-PMMVY|ओडिशा ममता योजना,ममता पीएमएमवीवाई|odisha mamta yojana,mamata pmmvy|ମମତା ଯୋଜନା,ମମତା,ମମତାରେ,ମମତା ପିଏମଏମଭିୱାଇ
+or_mamata_pmmvy|Odisha Mamata,MAMATA-PMMVY|ममता योजना,ओडिशा ममता योजना,ममता पीएमएमवीवाई|odisha mamta yojana,mamata pmmvy|ମମତା ଯୋଜନା,ମମତା,ମମତାରେ,ମମତା ପିଏମଏମଭିୱାଇ
 eshram|eShram,e-Shram,UAN|ई श्रम,ईश्रम कार्ड|e shram card,ishram card|ଇ ଶ୍ରମ କାର୍ଡ,ଇଶ୍ରମ
 pm_sym|PM-SYM,Maandhan|श्रम योगी मानधन,पीएम श्रम योगी|shram yogi mandhan,maandhan pension|ଶ୍ରମ ଯୋଗୀ ମାନଧନ
 bocw|BOCW,Construction Workers Welfare Board|निर्माण मजदूर बोर्ड,भवन निर्माण श्रमिक बोर्ड|nirman majdoor board,bocw card|ନିର୍ମାଣ ଶ୍ରମିକ ବୋର୍ଡ
@@ -47,8 +47,8 @@ or_worker_death_funeral||ओडिशा श्रमिक मृत्यु �
 up_migrant_support|UP migrant worker|यूपी प्रवासी मज़दूर,प्रवासी श्रमिक उत्तर प्रदेश|up pravasi majdoor|ୟୁପି ପ୍ରବାସୀ ଶ୍ରମିକ
 nfsa|NFSA,NFSA ration|राशन कार्ड,खाद्य सुरक्षा राशन|ration card,rashan card|ରାସନ କାର୍ଡ,ଖାଦ୍ୟ ସୁରକ୍ଷା କାର୍ଡ
 pmgkay|PMGKAY,PM Garib Kalyan Anna,Free foodgrains|गरीब कल्याण अन्न,मुफ्त अनाज योजना|garib kalyan anna|ଗରିବ କଲ୍ୟାଣ ଅନ୍ନ,ମାଗଣା ଚାଉଳ,ମାଗଣା ଖାଦ୍ୟଶସ୍ୟ
-onorc|ONORC,Ration portability,Portable ration card|वन नेशन वन राशन,एक देश एक राशन|one nation one ration,dusre rajya me ration,home-state ration card|ଏକ ଦେଶ ଏକ ରାସନ,ଅନ୍ୟ ରାଜ୍ୟରେ ରାସନ
-aay|AAY,Antyodaya ration|अंत्योदय राशन,अन्त्योदय कार्ड|antyodaya ration,antyodaya card|ଅନ୍ତ୍ୟୋଦୟ ରାସନ,ଅନ୍ତ୍ୟୋଦୟ କାର୍ଡ
+onorc|ONORC,Ration portability,Portable ration card|वन नेशन वन राशन,एक देश एक राशन,दूसरे राज्य में राशन|one nation one ration,dusre rajya me ration,home-state ration card|ଏକ ଦେଶ ଏକ ରାସନ,ଅନ୍ୟ ରାଜ୍ୟରେ ରାସନ
+aay|AAY,Antyodaya ration|अंत्योदय,अंत्योदय कार्ड,अंत्योदय राशन,अन्त्योदय कार्ड|antyodaya ration,antyodaya card|ଅନ୍ତ୍ୟୋଦୟ ରାସନ,ଅନ୍ତ୍ୟୋଦୟ କାର୍ଡ
 or_sfss|SFSS,Odisha SFSS|ओडिशा राज्य राशन,एसएफएसएस|odisha state ration,sfss ration|ରାଜ୍ୟ ଖାଦ୍ୟ ସୁରକ୍ଷା,ରାଜ୍ୟ ରାସନ କାର୍ଡ
 or_aahaar_overview|Odisha Aahaar,Aahaar centre|ओडिशा आहार केंद्र|odisha aahar kendra|ଆହାର କେନ୍ଦ୍ର,ଆହାର ଯୋଜନା
 rj_annapurna_rasoi|Annapurna Rasoi,Shree Annapurna Rasoi|अन्नपूर्णा रसोई|annapurna rasoi yojana|ଅନ୍ନପୂର୍ଣ୍ଣା ରୋଷେଇ
@@ -61,17 +61,24 @@ rail_concession_forms|Railway concession form,Concession certificate form|रि
 od_bus_concession||ओडिशा बस रियायत|odisha bus concession|ଓଡ଼ିଶା ବସ ରିହାତି,ବସ୍ ଭଡ଼ା ଛାଡ଼
 tn_student_bus_pass|MTC Student Bus Pass|चेन्नई छात्र बस पास|chennai student bus pass|ଚେନ୍ନାଇ ଛାତ୍ର ବସ ପାସ
 jal_jeevan_mission|JJM,Har Ghar Jal|हर घर जल,जल जीवन मिशन|har ghar jal,nal se jal|ହର ଘର ଜଳ,ଜଳ ଜୀବନ ମିଶନ
-pmuy|PMUY,Ujjwala|उज्ज्वला,उज्ज्वला गैस,उज्वला योजना|ujjwala gas,ujwala yojana|ଉଜ୍ଜ୍ୱଳା ଗ୍ୟାସ,ଉଜ୍ଜଳା ଯୋଜନା
+pmuy|PMUY,Ujjwala|उज्ज्वला,उज्ज्वला गैस,उज्वला योजना|ujjwala gas,ujwala yojana|ଉଜ୍ଜ୍ୱଳା,ଉଜ୍ଜ୍ୱଳା ଗ୍ୟାସ,ଉଜ୍ଜଳା ଯୋଜନା
 pm_surya_ghar|Surya Ghar,PM Surya Ghar|सूर्य घर,मुफ्त बिजली योजना|surya ghar solar,muft bijli|ସୂର୍ଯ୍ୟ ଘର,ମାଗଣା ବିଜୁଳି
 sbm_g|SBM-G,Swachh Bharat Gramin|स्वच्छ भारत ग्रामीण,ग्रामीण शौचालय|swachh bharat gramin,gaon shauchalay|ଗ୍ରାମୀଣ ସ୍ୱଚ୍ଛ ଭାରତ,ଗାଁ ଶୌଚାଳୟ
 pmjdy|PMJDY,Jan Dhan|जन धन खाता|jan dhan khata|ଜନ ଧନ ଖାତା
-pmjjby|PMJJBY,Jeevan Jyoti|जीवन ज्योति बीमा|jeevan jyoti bima|ଜୀବନ ଜ୍ୟୋତି ବୀମା
-pmsby|PMSBY,Suraksha Bima|सुरक्षा बीमा,प्रधानमंत्री दुर्घटना बीमा|suraksha bima|ସୁରକ୍ଷା ବୀମା
+pmjjby|PMJJBY,Jeevan Jyoti|जीवन ज्योति बीमा,जीवन ज्योति बीमे,पीएमजेजेबीवाई|jeevan jyoti bima|ଜୀବନ ଜ୍ୟୋତି ବୀମା
+pmsby|PMSBY,Suraksha Bima|सुरक्षा बीमा,पीएमएसबीवाई,प्रधानमंत्री दुर्घटना बीमा|suraksha bima|ସୁରକ୍ଷା ବୀମା
 apy|APY,Atal Pension|अटल पेंशन|atal pension yojna|ଅଟଳ ପେନସନ
 pm_svanidhi|PM SVANidhi|स्वनिधि,रेहड़ी पटरी ऋण|pm svanidhi,rehri loan|ପିଏମ ସ୍ୱନିଧି,ଉଠା ଦୋକାନୀ ଋଣ
-pm_vishwakarma|PM Vishwakarma|विश्वकर्मा योजना,पीएम विश्वकर्मा|pm vishwakarma,karigar yojana|ପିଏମ ବିଶ୍ୱକର୍ମା,କାରିଗର ସହାୟତା
-up_cm_yuva|CM YUVA|मुख्यमंत्री युवा उद्यमी|cm yuva up,yuva udyami|ମୁଖ୍ୟମନ୍ତ୍ରୀ ଯୁବ ଉଦ୍ୟୋଗୀ
+vb_g_ram_g|VB-G RAM G,Gramin Rozgar Guarantee|विकसित भारत रोजगार गारंटी,जी राम जी योजना|vb g ram g,gramin rozgar guarantee|ବିକଶିତ ଭାରତ ଜି ରାମ ଜି,ଗ୍ରାମୀଣ ରୋଜଗାର ଗ୍ୟାରେଣ୍ଟି
+pm_vishwakarma|PM Vishwakarma|विश्वकर्मा योजना,पीएम विश्वकर्मा|pm vishwakarma,karigar yojana|ପିଏମ ବିଶ୍ୱକର୍ମା,ବିଶ୍ୱକର୍ମା,କାରିଗର ସହାୟତା
+up_cm_yuva|CM YUVA|मुख्यमंत्री युवा उद्यमी,सीएम युवा|cm yuva up,yuva udyami|ସିଏମ୍ ଯୁବା,ମୁଖ୍ୟମନ୍ତ୍ରୀ ଯୁବ ଉଦ୍ୟୋଗୀ
 or_senior_pilgrimage|BNTYY,Baristha Nagarika Tirtha Yatra|ओडिशा वरिष्ठ नागरिक तीर्थयात्रा|baristha nagarika tirtha yatra|ବରିଷ୍ଠ ନାଗରିକ ତୀର୍ଥଯାତ୍ରା
 pmkvy|PMKVY,Skill India Training|पीएमकेवीवाई,पीएम कौशल विकास|pm kaushal vikas|ପିଏମ୍ କୌଶଳ ବିକାଶ,ପିଏମକେଭିୱାଇ
 naps|NAPS,Apprenticeship Training|अप्रेंटिसशिप,अप्रेंटिसशिप पोर्टल|apprenticeship portal,ITI apprenticeship|ଆପ୍ରେଣ୍ଟିସସିପ,ଆପ୍ରେଣ୍ଟିସଶିପ
 mgnrega|MGNREGA,NREGA,Rural employment guarantee|मनरेगा,ग्रामीण मजदूरी,जॉब कार्ड|manrega,nrega job card|ମନରେଗା,ଜବ୍ କାର୍ଡ,ଗ୍ରାମୀଣ କାମ
+pmegp|PMEGP,Prime Minister Employment Generation Programme|पीएमईजीपी,प्रधानमंत्री रोजगार सृजन कार्यक्रम|pmegp subsidy,rojgar srijan karyakram|ପିଏମଇଜିପି,ପ୍ରଧାନମନ୍ତ୍ରୀ ନିଯୁକ୍ତି ସୃଜନ କାର୍ଯ୍ୟକ୍ରମ
+mudra|MUDRA,PMMY,MUDRA loan|मुद्रा योजना,मुद्रा ऋण,प्रधानमंत्री मुद्रा योजना|mudra yojana,mudra loan|ମୁଦ୍ରା ଯୋଜନା,ମୁଦ୍ରା ଋଣ
+ddu_gky|DDU-GKY,DDUGKY|दीन दयाल उपाध्याय ग्रामीण कौशल्य योजना,डीडीयू जीकेवाई|deendayal gramin kaushalya,ddu gky|ଦୀନଦୟାଳ ଗ୍ରାମୀଣ କୌଶଲ୍ୟ,ଦୀନଦୟାଳ ଉପାଧ୍ୟାୟ ଗ୍ରାମୀଣ କୌଶଳ,ଡିଡିୟୁ ଜିକେୱାଇ
+ncs|NCS,National Career Service|नेशनल करियर सर्विस,एनसीएस,राष्ट्रीय करियर सेवा|ncs portal,national career service|ଏନସିଏସ,ଜାତୀୟ କ୍ୟାରିୟର ସେବା
+mp_lpg_refill|Madhya Pradesh LPG Refill,LPG refill subsidy|मध्य प्रदेश गैस रिफिल,रसोई गैस सिलेंडर रिफिल|mp lpg refill,mp gas refill|ମଧ୍ୟପ୍ରଦେଶ ଗ୍ୟାସ୍ ରିଫିଲ,ଗ୍ୟାସ୍ ରିଫିଲ ସହାୟତା
+dbt|DBT,Direct Benefit Transfer,PFMS|डीबीटी,प्रत्यक्ष लाभ अंतरण,पीएफएमएस|dbt payment,direct benefit transfer,pfms payment|ଡିବିଟି,ପ୍ରତ୍ୟକ୍ଷ ଲାଭ ହସ୍ତାନ୍ତର,ପିଏଫଏମଏସ

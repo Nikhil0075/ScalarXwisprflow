@@ -83,7 +83,17 @@
         2,
         "ONORC uses technology to enable beneficiaries to access their entitled foodgrains anywhere in the country"
       ]
-    }
+    },
+    "eligibility": [
+      {
+        "text_en": "The portability facility is for people who already have a foodgrain entitlement.",
+        "evidence": [
+          "src_r2_onorc_factsheet",
+          2,
+          "ONORC uses technology to enable beneficiaries to access their entitled foodgrains anywhere in the country"
+        ]
+      }
+    ]
   },
   "or_sfss": {
     "where_to_apply": {
@@ -117,6 +127,60 @@
         3,
         "streamline the process of applying for various services, including the vital ration card issuance"
       ]
+    },
+    "documents": [
+      {
+        "doc_id": "address",
+        "evidence": [
+          "src_r2_odisha_sfss",
+          9,
+          "This typically includes proof of identity, address, and income, among others"
+        ]
+      },
+      {
+        "doc_id": "income",
+        "evidence": [
+          "src_r2_odisha_sfss",
+          9,
+          "This typically includes proof of identity, address, and income, among others"
+        ]
+      }
+    ],
+    "eligibility": [
+      {
+        "text_en": "Ganjam district’s guidance lists Odisha residency and being in a household below the poverty line among the criteria.",
+        "evidence": [
+          "src_r2c_or_food_security_ganjam",
+          11,
+          "ହିତାଧିକାରୀ ଓଡିଶା ରାଜ୍ୟର ଅଧିବାସୀ ହୋଇଥିବେ ଦାରିଦ୍ର୍ୟର ସୀମାରେଖା ତଳେ ଅବସ୍ଥାନ କରୁଥିବା ପରିବାରର ହୋଇଥିବେ"
+        ]
+      }
+    ]
+  },
+  "rj_annapurna_rasoi": {
+    "benefit_summary": {
+      "value": [
+        "Rasoi centres offer fresh cooked meals with a place to sit and eat.",
+        "रसोई केंद्रों पर ताज़ा पका भोजन बैठकर खाने की व्यवस्था है।",
+        "ରୋଷେଇ କେନ୍ଦ୍ରରେ ବସି ସଜ ରନ୍ଧା ଖାଦ୍ୟ ଖାଇବାର ବ୍ୟବସ୍ଥା ଅଛି।"
+      ],
+      "evidence": [
+        "src_rj_annapurna_rasoi",
+        2,
+        "शुद्ध, ताजा एवं पौष्टिक भोजन। सम्मानपूर्वक एक स्थान पर बैठाकर भोजन व्यवस्था"
+      ]
     }
+  },
+  "pmgkay": {
+    "eligibility": [
+      {
+        "text_en": "The free-grain scheme covers eligible Antyodaya Anna Yojana households and Priority Households.",
+        "evidence": [
+          "src_r2c_pmgkay_categories_hi",
+          1,
+          "अंत्योदय अन्न योजना (एएवाई) परिवारों और प्राथमिक परिवारों (पीएचएच) लाभार्थियों को मुफ्त खाद्यान्न"
+        ]
+      }
+    ]
   }
 }

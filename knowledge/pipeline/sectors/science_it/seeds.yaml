@@ -98,5 +98,40 @@
       3,
       4
     ]
+  },
+  {
+    "id": "src_r2c_digilocker_odia_startupindia",
+    "domain": "science_it",
+    "schemes": [
+      "digilocker"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.startupindia.gov.in/oriya/content/sih/en/startupgov/validate-startup-recognition.html",
+    "publisher": "Department for Promotion of Industry and Internal Trade",
+    "title": "Odia instructions for retrieving a startup certificate through DigiLocker",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "sections": {
+      "2": [
+        [
+          "ଷ୍ଟାର୍ଟଅପ୍ମାନ୍ୟତା ପ୍ରମାଣପତ୍ରକୁ ଡିଜିଲକର୍ମାଧ୍ୟମରେ ଆକ୍ସେସ୍କ",
+          "କିମ୍ବା"
+        ]
+      ],
+      "3": [
+        [
+          "ଷ୍ଟାର୍ଟଅପ୍ମାନ୍ୟତା ପ୍ରମାଣପତ୍ର ଡିଜି ଲକର୍ମାଧ୍ୟମରେ ଆକ୍ସେସ୍କର",
+          "ଡିପିଆଇଆଇଟି ସାର୍ଟିଫିକେଟ୍ର ଆପଣଙ୍କର ମାନ୍ୟତା ବିବରଣୀକୁ ସଂଶୋଧନ"
+        ]
+      ]
+    },
+    "match_language": true
   }
 ]

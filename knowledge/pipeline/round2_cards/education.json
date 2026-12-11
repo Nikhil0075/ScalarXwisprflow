@@ -126,5 +126,49 @@
         "one hot cooked meal is provided to all eligible children on all school working days"
       ]
     }
+  },
+  "nsp": {
+    "where_to_apply": {
+      "value": [
+        "Sign in to the National Scholarship Portal using your OTR ID to submit or check a fresh or renewal application.",
+        "नया आवेदन देने, नवीनीकरण करने या स्थिति देखने के लिए राष्ट्रीय छात्रवृत्ति पोर्टल पर अपने ओटीआर आईडी से लॉगिन करें।",
+        "ନୂଆ ଆବେଦନ, ନବୀକରଣ କିମ୍ବା ସ୍ଥିତି ଦେଖିବା ପାଇଁ ଜାତୀୟ ଛାତ୍ରବୃତ୍ତି ପୋର୍ଟାଲରେ ନିଜ OTR ID ଦେଇ ଲଗ୍‌ଇନ୍ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_nsp",
+        3,
+        "Login with your OTR ID and PASSWORD to fill and check status of your Fresh and Renewal Scholarship application"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "Eligibility depends on the particular scholarship scheme listed on the National Scholarship Portal.",
+        "evidence": [
+          "src_nsp",
+          5,
+          "Know your eligibility for different scholarship schemes available on National Scholarship Portal."
+        ]
+      }
+    ]
+  },
+  "pm_yasasvi": {
+    "eligibility": [
+      {
+        "text_en": "PM YASASVI serves students from the OBC, EBC and DNT categories. Eligibility varies by component.",
+        "evidence": [
+          "src_r2c_yasasvi_update_hi",
+          1,
+          "अन्य पिछड़ा वर्ग (ओबीसी), आर्थिक रूप से पिछड़ा वर्ग (ईबीसी) और विमुक्त जनजाति (डीएनटी) विद्यार्थियों के कल्याण के लिए पीएम-यशस्वी"
+        ]
+      }
+    ],
+    "department": {
+      "value": "Ministry of Social Justice and Empowerment",
+      "evidence": [
+        "src_r2c_yasasvi_update_hi",
+        1,
+        "सामाजिक न्याय और अधिकारिता"
+      ]
+    }
   }
 }

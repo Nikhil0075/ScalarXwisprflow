@@ -8,10 +8,17 @@ from .common import INPUT, cite, official, read_json
 from .sector import LEGACY
 
 FIELDS = ("eligibility", "documents", "where_to_apply", "portal", "helpline", "department", "benefit_summary")
-OFFICIAL_PHONE = re.compile(r"(?<!\d)(?:1[0-9]{2,5}|1800(?:[ -]?\d){6,8})(?!\d)")
+OFFICIAL_PHONE = re.compile(r"(?<!\d)(?:1800(?:[ -]?\d){6,8}|1[0-9]{2,5})(?!\d)")
 NOT_PUBLIC = re.compile(r"\[(?:contact|identifier|bank identifier) omitted\]")
 PORTAL_ARTICLE = re.compile(r"\.(?:pdf|docx?|xlsx?)(?:$|/)|pressrelease|pressnote|factsheetdetails|archivecontent|/uploads/", re.I)
 DOCUMENT_LABELS = {
+    "housing_undertaking": ("Undertaking for housing verification", "आवास सत्यापन का वचन-पत्र", "ଆବାସ ଯାଞ୍ଚ ପାଇଁ ଅଙ୍ଗୀକାର ପତ୍ର"),
+    "pan_or_form_60": ("PAN or Form 60", "पैन या फॉर्म 60", "ପାନ୍ କିମ୍ବା ଫର୍ମ ୬୦"),
+    "income_affidavit": ("Income affidavit when claiming income-based legal aid", "आय के आधार पर विधिक सहायता के लिए आय का शपथपत्र", "ଆୟ ଆଧାରରେ ଆଇନ ସହାୟତା ଦାବି ପାଇଁ ଆୟ ଶପଥପତ୍ର"),
+    "prescription": ("Prescription", "डॉक्टर की पर्ची", "ଡାକ୍ତରଙ୍କ ପ୍ରେସକ୍ରିପ୍‌ସନ୍"),
+    "aadhaar_linked_bank": ("Aadhaar-linked bank account", "आधार से जुड़ा बैंक खाता", "ଆଧାର ସହ ଯୋଡ଼ା ବ୍ୟାଙ୍କ ଖାତା"),
+    "aadhaar_linked_bank_account": ("Aadhaar-linked bank or post office account details", "आधार से जुड़े बैंक या डाकघर खाते का विवरण", "ଆଧାର ସହ ଯୋଡ଼ା ବ୍ୟାଙ୍କ କିମ୍ବା ଡାକଘର ଖାତା ବିବରଣୀ"),
+    "employment_certificate": ("Employment certificate", "रोजगार प्रमाणपत्र", "କାର୍ଯ୍ୟ ପ୍ରମାଣପତ୍ର"),
     "ration_card": ("Ration card", "राशन कार्ड", "ରାସନ କାର୍ଡ"),
     "death_certificate": ("Death certificate", "मृत्यु प्रमाणपत्र", "ମୃତ୍ୟୁ ପ୍ରମାଣପତ୍ର"),
     "caste_certificate": ("Caste certificate", "जाति प्रमाणपत्र", "ଜାତି ପ୍ରମାଣପତ୍ର"),
@@ -58,11 +65,14 @@ class CardEvidence:
                 self.cards.update(read_json(path))
         self.public_helplines = read_json(folder / "public_helplines.json", {})
 
-    def proof(self, pin, reference_ids):
+    def proof(self, pin, reference_ids, *, field=None):
         source_id, number, quote = pin
         page = self.pages.get((source_id, number))
-        if (source_id not in reference_ids or not page or page["ocr"] or not quote
-                or NOT_PUBLIC.search(quote) or quote not in page["evidence"]):
+        if source_id not in reference_ids or not page or page["ocr"] or not quote or NOT_PUBLIC.search(quote):
+            return None
+        if quote not in page["evidence"] and not (
+            field == "helpline" and quote in page.get("public_contact_evidence", [])
+        ):
             return None
         url = page["url"]
         fragment = urlsplit(url).fragment
@@ -87,7 +97,7 @@ class CardEvidence:
         for field, entries in config.items():
             if field in {"eligibility", "documents"}:
                 continue
-            evidence = self.proof(entries["evidence"], ids)
+            evidence = self.proof(entries["evidence"], ids, field=field)
             if not evidence:
                 warnings.append(f"{key} · {field}: pinned quote does not match accepted source evidence")
                 continue

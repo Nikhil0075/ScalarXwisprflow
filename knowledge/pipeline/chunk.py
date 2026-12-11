@@ -56,8 +56,17 @@ def split_long(text):
 def page_fragments(page, seed):
     heading = page["title"]
     parts = []
-    for block in retrieval_blocks(page):
+    blocks = retrieval_blocks(page)
+    paragraphs = set()
+    if seed.get("article_layout"):
+        blocks = list(blocks)
+        paragraphs = {remove_contacts(clean_text(block["text"])) for block in blocks
+                      if block["kind"] == "paragraph" and len(block["text"]) >= 96}
+    for block in blocks:
         text = remove_contacts(clean_text(block["text"]))
+        if paragraphs and block["kind"] == "row" and len(text) >= 750 and sum(p in text for p in paragraphs) >= 2:
+            # Some official article templates repeat the body inside a layout table.
+            continue
         if not text or PAGE_NUMBER.fullmatch(text) or NOISE.match(text):
             continue
         if seed["domain"] not in LEGACY and editorial_noise(text):

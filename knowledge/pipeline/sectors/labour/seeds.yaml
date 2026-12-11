@@ -466,5 +466,341 @@
     "state": "IN",
     "jurisdiction": "central",
     "native_only": true
+  },
+  {
+    "id": "src_r2c_labour_code_hi_explainer",
+    "domain": "labour",
+    "schemes": [
+      "bocw",
+      "eshram"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251121701601.pdf",
+    "publisher": "Ministry of Labour and Employment",
+    "title": "Social Security Code access and safeguards in Hindi",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "page_allowlist": [
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  {
+    "id": "src_r2c_pmsym_faq",
+    "domain": "labour",
+    "schemes": [
+      "pm_sym"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/jan/doc20221185201.pdf",
+    "publisher": "Ministry of Labour and Employment",
+    "title": "Pradhan Mantri Shram Yogi Maandhan public FAQ",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "page_allowlist": [
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "id": "src_r2c_eshram_or_launch",
+    "domain": "labour",
+    "schemes": [
+      "eshram"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1749383&lang=2&reg=48",
+    "publisher": "Ministry of Labour and Employment",
+    "title": "e-Shram registration and intended workers in Odia",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_labour_rollout_hi",
+    "domain": "labour",
+    "schemes": [
+      "bocw",
+      "eshram"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2195766&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Worker coverage and labour-code implementation in Hindi",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_maandhan_manual_or",
+    "domain": "labour",
+    "schemes": [
+      "pm_sym"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://newindiasamachar.pib.gov.in/WriteReadData/Magazine/2023/Mar/M2023030118.pdf",
+    "publisher": "New India Samachar, Ministry of Information and Broadcasting",
+    "title": "PM Shram Yogi Maandhan, Odia enrolment and process pages",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "page_allowlist": [
+      28,
+      29
+    ]
+  },
+  {
+    "id": "src_r2c_eshram_nic_hi",
+    "domain": "labour",
+    "schemes": [
+      "eshram"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.nic.gov.in/project/e-shram/",
+    "publisher": "National Informatics Centre",
+    "title": "Hindi e-Shram portal objectives and registration support",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2c_pmsym_backgr_hi",
+    "domain": "labour",
+    "schemes": [
+      "pm_sym"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=153852&lang=2&reg=48",
+    "publisher": "Ministry of Labour and Employment",
+    "title": "Hindi overview of Shram Yogi Maandhan contributions and eligibility",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_bocw_vvgnli_hi",
+    "domain": "labour",
+    "schemes": [
+      "bocw"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://vvgnli.gov.in/hi/code-social-security-2020",
+    "publisher": "V. V. Giri National Labour Institute",
+    "title": "Building worker registration and Hindi Social Security Code overview",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2c_maandhan_labour_portal",
+    "domain": "labour",
+    "schemes": [
+      "pm_sym"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://labour.gov.in/pm-sym",
+    "publisher": "Ministry of Labour and Employment",
+    "title": "Ministry service page for PM Shram Yogi Maandhan",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2c_esic_abvky_update_en",
+    "domain": "labour",
+    "schemes": [
+      "esic_abvky"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2289944&lang=1&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "ESIC unemployment relief coverage and claim settlement, official reply",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_esic_abvky_service_guide",
+    "domain": "labour",
+    "schemes": [
+      "esic_abvky"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://esic.gov.in/attachments/circularfile/ESIC_1771842739.pdf",
+    "publisher": "Employees' State Insurance Corporation",
+    "title": "Official ESIC service guide and ABVKY eligibility and claim procedures",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "page_allowlist": [
+      15,
+      16,
+      17
+    ]
+  },
+  {
+    "id": "src_r2c_pm_sym_official_portal",
+    "domain": "labour",
+    "schemes": [
+      "pm_sym"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.labour.gov.in/offerings/schemes-and-services/details/pm-sym-QTOzATMtQWa",
+    "publisher": "Ministry of Labour and Employment",
+    "title": "Ministry PM Shram Yogi Maandhan scheme home page",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2c_pm_sym_current_procedure",
+    "domain": "labour",
+    "schemes": [
+      "pm_sym"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.labour.gov.in/static/uploads/2025/07/cdc13db52c1398b561576094a81b7b7d.pdf",
+    "publisher": "Ministry of Labour and Employment",
+    "title": "Official PM-SYM eligibility and enrolment guidance",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "page_allowlist": [
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "id": "src_r2c_abvky_forms_apply_public",
+    "domain": "labour",
+    "schemes": [
+      "esic_abvky"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1671209&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Hindi ESIC guidance on virtual claim and identity/bank paperwork",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_e_shram_integration_hi",
+    "domain": "labour",
+    "schemes": [
+      "pm_sym",
+      "eshram"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=159705&lang=1&reg=6",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official labour-benefit continuity and e-Shram-related services",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
   }
 ]

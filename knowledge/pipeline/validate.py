@@ -8,7 +8,7 @@ from urllib.parse import urlsplit
 from .chunk import DuplicateCheck
 from .clean import AADHAAR, PHONE, language
 from .common import AG_CATEGORIES, AG_FIELDS, AG_P0, AG_STAGES, CATEGORIES, FIELDS, MB, P0, ROOT, STAGES, official, sector_ids, sha, write
-from .quality import usable
+from .quality import NATIVE_ADDITIONS, NATIVE_BASELINE, native_welfare_counts, usable
 from .scheme_cards import card_counts
 from .sector import AUDIENCE, LEGACY, STATE_CODES
 
@@ -31,7 +31,10 @@ def validate(sources, pages, chunks, terms, schemes, documents, offices, disabil
                     and urlsplit(item.get("url", "")).scheme in {"http", "https"})
 
     def check_quote(record, page_id):
-        return page_id in page_evidence and record["quote"] in page_evidence[page_id]["evidence"]
+        page = page_evidence.get(page_id)
+        return bool(page and (record["quote"] in page["evidence"] or
+                              record.get("field") == "helpline" and
+                              record["quote"] in page.get("public_contact_evidence", [])))
 
     add("Official source hosts and provenance", all(official(s["url"]) and s["trust"] == "official" for s in sources.values()) and bool(sources))
     bad_hashes = []
@@ -93,7 +96,15 @@ def validate(sources, pages, chunks, terms, schemes, documents, offices, disabil
     for sector, (total, filled) in counts.items():
         label = "scheme card completeness" if sector == "All expanded sectors" else f"scheme card completeness · {sector}"
         detail = ", ".join(f"{field} {n}/{total} ({n / total:.0%})" for field, n in filled.items())
-        add(label, all(filled[key] / total >= 0.9 for key in ("eligibility", "documents", "where_to_apply")), detail)
+        thresholds = {"eligibility": .9, "documents": .9, "where_to_apply": .9}
+        if sector == "All expanded sectors":
+            thresholds.update(portal=.9, helpline=.6)
+        add(label, all(filled[key] / total >= floor for key, floor in thresholds.items()), detail)
+    native = native_welfare_counts(chunks)
+    for lang, target in NATIVE_ADDITIONS.items():
+        growth = native[lang] - NATIVE_BASELINE[lang]
+        add(f"Round 2 native passage growth · {lang}", growth >= target,
+            f"{growth:+,} net native additions of {target:,} required; {native[lang]:,} in expanded sectors")
     chunk_ids = {ch["chunk_id"]: ch for ch in chunks}
     add("Plain-language parent and translation flags", all(
         ch.get("level") != "L1" or (

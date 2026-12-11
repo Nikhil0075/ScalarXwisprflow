@@ -112,5 +112,52 @@
     "pdf": false,
     "discover": "khelo india.*guideline|khelo india.*operational|athlete",
     "limit": 9
+  },
+  {
+    "id": "src_r2c_or_artist_pension_gov_or",
+    "domain": "sports_culture",
+    "schemes": [
+      "or_artist_pension"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://bhadrak.odisha.gov.in/or/node/97126",
+    "publisher": "Bhadrak district, Government of Odisha",
+    "title": "Odisha artist pension selection and applicant procedure in Odia",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true
+  },
+  {
+    "id": "src_r2c_or_artist_pension_form_or",
+    "domain": "sports_culture",
+    "schemes": [
+      "or_artist_pension"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://culture.odisha.gov.in/sites/default/files/2022-06/Mukhyamantri-kalakar-yojna.pdf",
+    "publisher": "Odia Language, Literature and Culture Department, Government of Odisha",
+    "title": "Public Odisha artist financial assistance form and identity attachments in Odia",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "page_allowlist": [
+      2,
+      3
+    ],
+    "local_example": true,
+    "match_language": true
   }
 ]
