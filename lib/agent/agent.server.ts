@@ -17,7 +17,9 @@ import { loc } from "../core/i18n";
 import { incomeDisplay, evaluateAll } from "../core/rules";
 import { ageDisplay, applyInput, classDisplay, nextStep, promptFor, type Session } from "../core/session";
 import type { Fact, FieldId, Lang, Need } from "../core/types";
-import { searchKnowledge, type Hit } from "../knowledge/search";
+import { guessDomains, searchKnowledge, type Hit } from "../knowledge/search";
+import { cardLines, isMinorScheme, openScheme, openSchemes } from "../knowledge/open-catalog.server";
+import { detectOpenScheme, detectOpenSector, MINOR_SECTORS, openSectorName } from "../core/open";
 import { ensureCorpus } from "../knowledge/corpus.server";
 import { applyRouted, routeIntent, type Routed } from "./intent.server";
 import { parseLand } from "../core/farm";
@@ -62,6 +64,10 @@ export function agentSkippedNeeds(): Need[] {
 }
 export const agentSkips = (needs: Need[]) => needs.some((n) => agentSkippedNeeds().includes(n));
 
+/** Open-sector journeys that stay off Gemini: scholarships (education) and child schemes (minor_likely). */
+export const topicSkips = (s: Session) =>
+  !s.needs.length && !!s.topic && (MINOR_SECTORS.includes(s.topic.sector) || isMinorScheme(s.topic.scheme));
+
 export interface AgentTurn {
   reply: string;
   session: Session;
@@ -80,7 +86,7 @@ const LANG_NAME: Record<Lang, string> = {
   or: "Odia in Odia script (simple spoken Odia) — even if the person typed in Roman letters",
 };
 
-const INSTRUCTION = `You are "Sahayak", the voice helper inside Sahayak Setu, an app that helps people in India find government benefits in two sectors: (1) persons with disabilities and their families (disability certificate/UDID, assistive devices/ADIP, disability pension/IGNDPS, pre/post-matric scholarships) and (2) farmers, tenant farmers and farm labourers (PM-KISAN income support, Odisha CM-KISAN, PMFBY crop insurance, Kisan Credit Card, PM Kisan Maandhan pension). Many users cannot read; everything you write is spoken aloud.
+const INSTRUCTION = `You are "Sahayak", the voice helper inside Sahayak Setu, an app that helps people in India find government benefits. Two sectors have a full eligibility check: (1) persons with disabilities and their families (disability certificate/UDID, assistive devices/ADIP, disability pension/IGNDPS, pre/post-matric scholarships) and (2) farmers, tenant farmers and farm labourers (PM-KISAN income support, Odisha CM-KISAN, PMFBY crop insurance, Kisan Credit Card, PM Kisan Maandhan pension). For other welfare sectors — pensions for the old and widows, health cover, ration, housing, workers, bank accounts and insurance, women and children, jobs and skills, small business, gas/electricity/water, legal aid, travel passes, artists and sportspersons, digital services — the app shows official scheme cards and you answer questions about them. Many users cannot read; everything you write is spoken aloud.
 
 Each user message gives you: LANGUAGE, who the help is FOR (if known), the RECENT CONVERSATION, what the person SAID, what the app's PARSER understood, the FACTS known so far, and the NEXT_QUESTION the app needs answered (or DONE). When DONE, it also gives RESULTS: the rules engine's findings that the person sees on the results screen.
 
@@ -89,14 +95,15 @@ How to reply:
 - Do NOT ask the next question yourself and do not ask any other question: the app adds NEXT_QUESTION after your words. Write only a short acknowledgement, or the answer to what they asked.
 - Never say you noted or saved something unless a tool result says saved: true. If a tool returns a note (e.g. land said in bigha), tell the person that briefly.
 - If NEXT_QUESTION is DONE, the person is on the results screen asking follow-up questions. Answer from RESULTS and search_knowledge, naming the scheme you mean (e.g. "ADIP योजना में…"). Use the RECENT CONVERSATION: "isme", "uske liye", "aur batao", "detail mein" refer to what was just discussed. If they ask for more detail, you may use up to 4 short sentences. Never just say "it is on the screen" — say what it is. You may restate a RESULTS line exactly as written.
-- INTENT (when given) is what a router found the person wants; the app has already acted on it. off_topic: in one kind sentence say you can help with disability and farmer benefits — no other answer. switch_help: acknowledge the new topic in a few words. greeting: greet back in a few words. repeat: say nothing new. Never re-ask which help they want if FACTS already has needs.
+- If TOPIC is given, the person is on a scheme screen of that sector (no eligibility check there). Answer from SCHEME CARD and search_knowledge, in at most 3 short sentences, naming the scheme. "Who can get it" lines in the card are official English text: explain them in LANGUAGE without adding conditions. If neither has the answer, say so and point to the office or helpline on the card. Never say the person will get it.
+- INTENT (when given) is what a router found the person wants; the app has already acted on it. off_topic: in one kind sentence say you can help with government schemes and benefits — no other answer. switch_help: acknowledge the new topic in a few words. greeting: greet back in a few words. repeat: say nothing new. Never re-ask which help they want if FACTS already has needs.
 - Make it feel like a kind, attentive person: notice what they told you (who it is FOR — son, mother, husband; their worry) and reflect it briefly, e.g. "आपके बेटे के लिए…". Never sound like a form.
 
 Rules you must never break:
 - Never say or hint whether someone will get help ("mil sakti hai", "milegi", "you can get", "eligible"), and never promise money. Only the check_eligibility tool decides, and the screen shows its result. Just acknowledge what they said.
 - Never state a fact, amount, office, phone number or website that is not in a tool result. If search_knowledge returns nothing useful, say you don't know and suggest the helpline or the office shown on screen.
 - Never ask for Aadhaar number, bank account, phone number or address.
-- Stay on disability and farmer benefits. For anything else, politely bring the person back.
+- Stay on government schemes and benefits. For anything else, politely bring the person back.
 - "My PM-KISAN money stopped" is common: search_knowledge for eKYC, land seeding and Aadhaar–bank linking, and explain the checks in plain words.
 
 When to use tools:
@@ -119,7 +126,8 @@ function describeFacts(s: Session): string {
 
 function nextQuestionText(s: Session): string {
   const st = nextStep(s);
-  return st.kind === "done" ? "DONE" : promptFor(s, st);
+  // On a scheme screen the person asks; the app has no next question to add.
+  return st.kind === "done" || st.kind === "topic" ? "DONE" : promptFor(s, st);
 }
 
 /** Build per-request tools over a mutable session holder. */
@@ -226,20 +234,23 @@ function makeTools(state: TurnState, askedConfirm: FieldId | null) {
       "Search the official scheme information (benefits, conditions, papers needed, where to apply, fees, helplines). Use for any question the person asks. Returns short passages with sources; answer only from them.",
     parameters: z.object({
       query: z.string().describe("The question in the person's own words or keywords"),
-      scheme: z.enum(["udid", "adip", "pension", "pre_matric", "post_matric", "pm_kisan", "od_cm_kisan", "pmfby", "kcc", "pm_kmy"]).optional(),
+      scheme: z.string().optional().describe("Scheme id if the question is about one scheme (e.g. udid, pm_kisan, or the scheme= id in SCHEME CARD)"),
     }),
     execute: async ({ query, scheme }) => {
       state.used.push("search_knowledge");
-      // Search the sector this conversation is about; before a need is known, both.
-      const domain = sectorOf(state.session.needs);
+      // Search the sector the question names ("ration card kaise banega" on the results screen of a
+      // disability check), else the sector this conversation is about; before either is known, the one
+      // or two sectors the built-in search finds most likely.
+      const domain = searchDomain(state.session, query);
+      const region = state.session.region;
       // Built-in search (hand-written answers per scheme + official passages) is always used; with
       // Vertex AI RAG Engine set up, its passages from the full official documents are mixed in.
       // Any Vertex failure or timeout just leaves the built-in results.
-      const local = searchKnowledge(query, { lang: lang(), scheme, k: 3, domain });
+      const local = searchKnowledge(query, { lang: lang(), scheme, k: 3, domain, region });
       let hits: Hit[] = local;
       if (vertexRagEnabled()) {
         // Usually already finished: it was started on the person's words when the turn began.
-        const remote = await (state.prefetch ?? searchVertexRag(query, { domain, k: 3 })).catch((e) => {
+        const remote = await (state.prefetch ?? searchVertexRag(query, { domain, domains: domain ? undefined : guessDomains(query, lang()), k: 3, region })).catch((e) => {
           console.error(`[rag] vertex failed, using built-in search: ${e instanceof Error ? e.message.slice(0, 160) : e}`);
           return [] as Hit[];
         });
@@ -292,6 +303,11 @@ function makeTools(state: TurnState, askedConfirm: FieldId | null) {
   return [setFacts, answerConfirmation, search, eligibility, phrase];
 }
 
+/** The sector a search should use: named in the question, else the conversation's, else undefined. */
+export function searchDomain(s: Session, query: string): string | undefined {
+  return detectOpenSector(query) ?? s.topic?.sector ?? sectorOf(s.needs);
+}
+
 /** Best of each search in turn (built-in first: its hand-written answers are the most direct), no repeats. */
 export function mergeHits(local: Hit[], remote: Hit[], k: number): Hit[] {
   const out: Hit[] = [];
@@ -316,14 +332,21 @@ export async function runAgentTurn(input: { session: Session; text: string; hist
   const before = nextStep(input.session);
   const askedConfirm = before.kind === "confirm" ? before.field : null;
   const det = applyInput(input.session, { type: "text", text: input.text });
+  // A scheme named on an open sector ("ujjwala ka connection"): open its card.
+  if (det.session.topic && !det.session.topic.scheme) {
+    const named = detectOpenScheme(input.text, openSchemes(), det.session.topic.sector);
+    if (named) det.session.topic = { ...det.session.topic, scheme: named };
+  }
   const state: TurnState = { session: det.session, sources: [], changed: false, used: [], ruleLines: [] };
   if (vertexRagEnabled() && input.text.trim().length > 8) {
-    state.prefetch = searchVertexRag(input.text, { domain: sectorOf(det.session.needs), k: 3 });
+    const domain = searchDomain(det.session, input.text);
+    const region = det.session.region;
+    state.prefetch = searchVertexRag(input.text, { domain, domains: domain ? undefined : guessDomains(input.text, det.session.lang), k: 3, region });
     state.prefetch.catch(() => {}); // unused when no search happens; errors are handled where it is awaited
   }
   // 2) Intent router: only when the word parser did not settle the turn (keeps clear turns fast).
   let routed: Routed | null = null;
-  if (process.env.AGENT_ROUTER !== "0" && (!det.understood || (before.kind === "need" && !det.session.needs.length && !det.session.sector))) {
+  if (process.env.AGENT_ROUTER !== "0" && (!det.understood || (before.kind === "need" && !det.session.needs.length && !det.session.sector && !det.session.topic))) {
     routed = await routeIntent(state.session, input.text, agentLlm(), { thinkingConfig: { thinkingLevel: ThinkingLevel.MINIMAL } });
     if (routed) {
       if (applyRouted(state.session, routed)) state.changed = true;
@@ -347,6 +370,11 @@ export async function runAgentTurn(input: { session: Session; text: string; hist
   // On the results screen the agent sees exactly what the screen shows (rules-engine output), so it can explain it.
   const resultLines = nextStep(state.session).kind === "done" && state.session.needs.length ? evaluateAll(state.session.needs, state.session.facts).map((r) => `- ${r.scheme.id}: ${headline(r, lang).full}`) : [];
   state.ruleLines.push(...resultLines);
+  // On a scheme screen the agent sees the card the person sees (official fields only).
+  const topic = nextStep(state.session).kind === "topic" ? state.session.topic : undefined;
+  const card = topic?.scheme ? openScheme(topic.scheme) : undefined;
+  const cardText = card ? cardLines(card, lang) : [];
+  state.ruleLines.push(...cardText);
   const message = [
     `LANGUAGE: ${LANG_NAME[lang]}`,
     state.session.about ? `FOR: ${relationForPrompt(state.session.about)}` : "",
@@ -357,6 +385,8 @@ export async function runAgentTurn(input: { session: Session; text: string; hist
     `FACTS: ${describeFacts(state.session)}`,
     `NEXT_QUESTION${nextStep(state.session).kind === "ask" ? ` (field=${(nextStep(state.session) as { field: string }).field})` : ""}: ${nextQuestionText(state.session)}`,
     resultLines.length ? `RESULTS:\n${resultLines.join("\n")}` : "",
+    topic ? `TOPIC: ${openSectorName(topic.sector, "en")}${state.session.region ? ` (person's state: ${state.session.region})` : ""}` : "",
+    cardText.length ? `SCHEME CARD:\n${cardText.join("\n")}` : "",
   ]
     .filter(Boolean)
     .join("\n");
@@ -427,7 +457,9 @@ export async function runAgentTurn(input: { session: Session; text: string; hist
     reply,
     session: state.session,
     understood: det.understood || state.changed || state.sources.length > 0,
-    sources: [...new Map(state.sources.map((h) => [h.source_url, { title: h.id, url: h.source_url }])).values()].slice(0, 2),
+    sources: [
+      ...new Map([...(card ? [[card.source_url, { title: card.id, url: card.source_url }] as const] : []), ...state.sources.map((h) => [h.source_url, { title: h.id, url: h.source_url }] as const)]).values(),
+    ].slice(0, 2),
     tools: state.used,
     model,
     ms: Date.now() - t0,

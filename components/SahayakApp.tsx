@@ -7,9 +7,12 @@ import { FIELDS, T, type Choice } from "@/lib/core/fields";
 import { LANG_LABEL, LANGS, pick, tr } from "@/lib/core/i18n";
 import { sectorOf, type Sector } from "@/lib/core/sectors";
 import { udidBand } from "@/lib/ui/doc-visuals";
-import { applyInput, applyScan, newSession, nextStep, promptFor, type Input, type ScanFacts, type Session } from "@/lib/core/session";
+import { applyInput, applyScan, defaultRegion, newSession, nextStep, promptFor, type Input, type ScanFacts, type Session } from "@/lib/core/session";
 import type { Lang, Need } from "@/lib/core/types";
-import { askAgent, askSummary, detectAgent, LOCAL_ONLY_NEEDS, looksLikeQuestion, warmAgent, type HistoryItem } from "@/lib/agent/client";
+import { askAgent, askSummary, detectAgent, LOCAL_ONLY_NEEDS, looksLikeQuestion, searchLocal, warmAgent, type HistoryItem } from "@/lib/agent/client";
+import { detectOpenScheme, isOpenSector, MINOR_SECTORS, OPEN_SECTORS } from "@/lib/core/open";
+import { cardQuestions, cardsFor, cardSpeech, loadOpenCatalog, useOpenCatalog, type OpenCatalog } from "@/lib/ui/open-catalog";
+import TopicPanel, { SchemeTiles } from "./TopicPanel";
 import { cue } from "@/lib/feedback";
 import { ACKS, ackFor } from "@/lib/conversation/acks";
 import { isSimpleAnswer, voiceCommand, type VoiceCommand } from "@/lib/conversation/fast-path";
@@ -36,10 +39,18 @@ const NEED_TILES: { id: Need; sector: Sector; img: string; emoji?: string; bg: s
   { id: "farm_pension", sector: "agriculture", img: "/illustrations/farm-pension.svg", bg: "bg-tile-green", dot: "bg-leaf", hi: "किसान पेंशन", en: "Farmer pension", or: "କୃଷକ ପେନସନ", sub_hi: "60 के बाद ₹3,000/माह", sub_en: "₹3,000/month after 60", sub_or: "60 ପରେ ମାସକୁ ₹3,000" },
 ];
 
-const SECTOR_TABS: { id: Sector; icon: string; hi: string; en: string; or: string }[] = [
-  { id: "disability", icon: "♿", hi: "दिव्यांग सहायता", en: "Disability support", or: "ଦିବ୍ୟାଙ୍ଗ ସହାୟତା" },
-  { id: "agriculture", icon: "🌾", hi: "किसान योजना", en: "Farmer schemes", or: "କୃଷକ ଯୋଜନା" },
+/** Every sector: the two with a full eligibility check first, then the "ask about a scheme" sectors. */
+const SECTOR_TABS: { id: string; img: string; hi: string; en: string; or: string }[] = [
+  { id: "disability", img: "/illustrations/thumb/sectors/disability.webp", hi: "दिव्यांग सहायता", en: "Disability support", or: "ଦିବ୍ୟାଙ୍ଗ ସହାୟତା" },
+  { id: "agriculture", img: "/illustrations/thumb/sectors/agriculture.webp", hi: "किसान योजना", en: "Farmer schemes", or: "କୃଷକ ଯୋଜନା" },
+  ...OPEN_SECTORS.map((s) => ({ id: s.id, img: `/illustrations/thumb/sectors/${s.id}.webp`, hi: s.hi, en: s.en, or: s.or })),
 ];
+
+/** Scholarship and child-scheme screens never go to the AI model (students under 18). */
+function minorTopic(s: Session, cat: OpenCatalog | null): boolean {
+  if (s.needs.length || !s.topic) return false;
+  return MINOR_SECTORS.includes(s.topic.sector) || !!cat?.schemes.find((x) => x.id === s.topic?.scheme)?.minor;
+}
 
 /** A press at least this long is hold-to-talk (release sends); shorter is a tap (tap again to send). */
 const HOLD_MS = 450;
@@ -53,6 +64,7 @@ const STATUS_TEXT: Record<OrbStatus, [string, string, string]> = {
 
 function stepKeyOf(s: Session): string {
   const st = nextStep(s);
+  if (st.kind === "topic") return `topic-${s.topic?.sector}-${s.topic?.scheme ?? ""}`;
   return st.kind === "ask" || st.kind === "confirm" ? `${st.kind}-${st.field}` : st.kind;
 }
 
@@ -82,7 +94,7 @@ export default function SahayakApp() {
   const [shakeKey, setShakeKey] = useState(0);
   const [showScan, setShowScan] = useState(false);
   const [showLangs, setShowLangs] = useState(false);
-  const [sectorTab, setSectorTab] = useState<Sector>("disability");
+  const [sectorTab, setSectorTab] = useState<string>("disability");
   const [moreTime, setMoreTime] = useState(false);
   const [showConsent, setShowConsent] = useState(false);
   const [agentOn, setAgentOn] = useState(false);
@@ -111,6 +123,12 @@ export default function SahayakApp() {
   useEffect(() => {
     if (session.sector && !session.needs.length) setSectorTab(session.sector);
   }, [session.sector, session.needs.length]);
+  // An open sector named or tapped: its tab stays selected when the person comes back.
+  useEffect(() => {
+    if (session.topic) setSectorTab(session.topic.sector);
+  }, [session.topic]);
+  /** Scheme cards of the new sectors: fetched only once such a screen is needed. */
+  const catalog = useOpenCatalog(isOpenSector(sectorTab) || !!session.topic);
 
   useEffect(() => {
     if (thread.length) document.getElementById("thread-end")?.scrollIntoView({ block: "center", behavior: "smooth" });
@@ -217,6 +235,12 @@ export default function SahayakApp() {
       setDocState({});
       cue("success");
       void speakResults(s, aiSummary);
+    } else if (st.kind === "topic" && s.topic?.scheme) {
+      // A scheme card opened: say what it gives and where to go (official card fields only).
+      void loadOpenCatalog().then((cat) => {
+        const card = cat?.schemes.find((x) => x.id === s.topic?.scheme);
+        say(card ? cardSpeech(card, s.lang) : promptFor(s, st));
+      });
     } else say(ack ? [ack, promptFor(s, st)] : promptFor(s, st));
   }
 
@@ -281,6 +305,10 @@ export default function SahayakApp() {
     const lng = s.lang;
     if (input.type === "text") return input.text;
     if (input.type === "choice") return `${input.choice.icon} ${tr(input.choice, lng)}`;
+    if (input.type === "topic") {
+      const card = catalog?.schemes.find((x) => x.id === input.scheme);
+      return card ? card.name[lng] || card.name.en : (SECTOR_TABS.find((t) => t.id === input.sector)?.[lng] ?? input.sector);
+    }
     if (input.type === "need") {
       const c = NEED_TILES.find((n) => n.id === input.need)!;
       return tr(c, lng);
@@ -298,7 +326,8 @@ export default function SahayakApp() {
       // Fast path: a short, unambiguous answer the parser fully understood needs no AI round trip.
       const quick = applyInput(sessionRef.current, input);
       // Student (scholarship) journeys stay on the deterministic path (Gemini terms re. under-18 users).
-      const localOnly = quick.session.needs.some((n) => (LOCAL_ONLY_NEEDS as readonly string[]).includes(n));
+      const localOnly =
+        quick.session.needs.some((n) => (LOCAL_ONLY_NEEDS as readonly string[]).includes(n)) || minorTopic(quick.session, catalog) || minorTopic(sessionRef.current, catalog);
       if (!localOnly && !(quick.understood && isSimpleAnswer(input.text, nextStep(sessionRef.current)))) {
         void handleWithAgent(input.text);
         return;
@@ -315,7 +344,8 @@ export default function SahayakApp() {
     setHint(null);
     setAgentReply(null);
     setStatus("thinking");
-    const wasDone = nextStep(sessionRef.current).kind === "done";
+    const before = nextStep(sessionRef.current).kind;
+    const wasDone = before === "done" || before === "topic";
     const waiting = withFillers(sessionRef.current.lang, looksLikeQuestion(text) ? "search" : "short");
     const res = await askAgent(sessionRef.current, text, history.current);
     await waiting.done();
@@ -331,7 +361,7 @@ export default function SahayakApp() {
     history.current = [...history.current, { role: "user" as const, text }, { role: "assistant" as const, text: res.reply }].slice(-10);
     setSession(res.session);
     const st = nextStep(res.session);
-    if (st.kind === "done" && wasDone) {
+    if ((st.kind === "done" || (st.kind === "topic" && res.session.topic?.scheme === sessionRef.current.topic?.scheme)) && wasDone) {
       // A question asked on the results screen: show and speak the answer, keep the results.
       setAgentReply(null);
       setThread((t) => [...t, { q: text, a: res.reply, sources: res.sources }].slice(-12));
@@ -358,9 +388,21 @@ export default function SahayakApp() {
     if (!started) setStarted(true);
     setAgentReply(null);
     const prev = sessionRef.current;
-    const { session: s, understood } = applyInput(prev, input);
+    let { session: s, understood } = applyInput(prev, input);
+    // "Ujjwala gas connection" on the ration/gas screen: open that scheme's card.
+    if (input.type === "text" && s.topic && !s.topic.scheme && catalog) {
+      const named = detectOpenScheme(input.text, catalog.schemes, s.topic.sector);
+      if (named) {
+        s = { ...s, topic: { ...s.topic, scheme: named } };
+        understood = true;
+      }
+    }
     setHeard({ text: heardLabel(input, s), demo: isDemo });
     setSession(s);
+    if (!understood && input.type === "text" && nextStep(s).kind === "topic") {
+      void answerFromPassages(input.text, s);
+      return;
+    }
     if (!understood) {
       misses.current++;
       if (misses.current >= 2) voiceMode.current = false;
@@ -375,6 +417,29 @@ export default function SahayakApp() {
     misses.current = 0;
     // Spoken/typed answers get a short, meaningful acknowledgement (taps are self-evident).
     advance(s, undefined, input.type === "text" && !isDemo ? ackFor(prev, s, input) : undefined);
+  }
+
+  /**
+   * A question on a scheme screen without the AI model (scholarships, child schemes, or no agent): the
+   * card's own fields when they answer it, else the best official passage, shown with its source.
+   */
+  async function answerFromPassages(q: string, s: Session) {
+    const run = runId.current;
+    setStatus("thinking");
+    const hits = await searchLocal(q, { lang: s.lang, domain: s.topic?.sector, region: s.region, scheme: s.topic?.scheme });
+    if (run !== runId.current) return;
+    setStatus("idle");
+    const L2 = pick(s.lang);
+    const a = hits.length
+      ? L2("सरकारी जानकारी में यह लिखा है (स्रोत नीचे है):", "The official information says (source below):", "ସରକାରୀ ତଥ୍ୟରେ ଏହା ଲେଖାଅଛି (ଉତ୍ସ ତଳେ):") + " " + hits[0].text
+      : L2("इसका पक्का जवाब मेरे पास नहीं है। कार्ड पर दिए दफ़्तर या हेल्पलाइन पर पूछिए।", "I don't have a sure answer. Please ask at the office or helpline on the card.", "ଏହାର ନିଶ୍ଚିତ ଉତ୍ତର ମୋ ପାଖରେ ନାହିଁ। କାର୍ଡରେ ଥିବା ଅଫିସ କିମ୍ବା ହେଲ୍ପଲାଇନରେ ପଚାରନ୍ତୁ।");
+    setThread((t) => [...t, { q, a, sources: hits.slice(0, 1).map((h) => ({ title: h.url, url: h.url })) }].slice(-12));
+    // Passages are mostly English: speak a short pointer, not a foreign-language paragraph.
+    say(
+      hits.length
+        ? L2("सरकारी जानकारी स्क्रीन पर लिखी है।", "The official information is on the screen.", "ସରକାରୀ ତଥ୍ୟ ସ୍କ୍ରିନରେ ଲେଖାଅଛି।")
+        : a,
+    );
   }
 
   /** manual: the person decides when they're done (tap again / release), not a pause. */
@@ -647,9 +712,106 @@ export default function SahayakApp() {
   // ------------------------------------------------------------ render
 
   const statusText = STATUS_TEXT[status][hi ? 0 : lang === "or" ? 2 : 1];
-  const appQuestion = step.kind === "done" ? "" : step.kind === "need" && !started ? "" : promptFor(session, step);
+  const appQuestion = step.kind === "done" || (step.kind === "topic" && session.topic?.scheme) ? "" : step.kind === "need" && !started ? "" : promptFor(session, step);
   // The agent's reply replaces the fixed question while it still belongs to the current step.
   const currentQuestion = agentReply && agentReply.key === stepKeyOf(session) ? agentReply.text : appQuestion;
+
+  // Questions and answers on the results screen and on a scheme screen.
+  const askSection = (
+          <section className="no-print mt-3 flex flex-col gap-2" aria-label={L("सवाल पूछिए", "Ask a question", "ପ୍ରଶ୍ନ ପଚାରନ୍ତୁ")}>
+            {session.about && (
+              <p className="text-center text-sm font-semibold text-ink-soft">
+                👤 {L("किसके लिए", "For", "କାହା ପାଇଁ")}: {relationLabel(session.about, lang)}
+              </p>
+            )}
+            {thread.map((m, i) => (
+              <div key={i} className="flex flex-col gap-2">
+                <div className="pop-in ml-10 self-end rounded-[22px] rounded-tr-md bg-white px-4 py-2.5 text-[17px] font-semibold text-ink shadow-sm">{m.q}</div>
+                <div className="pop-in flex items-start gap-3">
+                  <img src="/illustrations/helper.svg" alt="" className="h-11 w-11 shrink-0 rounded-full bg-tile-peach object-cover" />
+                  <div className="flex-1 rounded-[22px] rounded-tl-md bg-ink px-4 py-3 text-[18px] font-semibold leading-snug text-white shadow-lg">
+                    {m.a}
+                    {m.sources.length > 0 && (
+                      <span className="mt-1.5 flex flex-wrap gap-1.5">
+                        {m.sources.map((src) => (
+                          <a key={src.url} href={src.url} target="_blank" rel="noreferrer" className="rounded-full bg-white/15 px-2.5 py-0.5 text-xs underline">
+                            📄 {src.url.replace(/^https?:\/\/(www\.)?/, "").split("/")[0]}
+                          </a>
+                        ))}
+                      </span>
+                    )}
+                    {i === thread.length - 1 && (
+                      <button onClick={() => say(m.a, { record: false })} className="ml-1 align-middle text-base opacity-80" aria-label={L("फिर से सुनें", "Listen again", "ପୁଣି ଶୁଣନ୍ତୁ")}>
+                        🔊
+                      </button>
+                    )}
+                  </div>
+                </div>
+              </div>
+            ))}
+            <span id="thread-end" aria-hidden />
+            {(() => {
+              const asked = thread.map((m) => m.q);
+              const next = session.topic && step.kind === "topic"
+                ? cardQuestions(catalog?.schemes.find((x) => x.id === session.topic?.scheme), session.topic.sector, lang).filter((q) => !asked.includes(q))
+                : followUps(session.needs, lang, asked);
+              return next.length > 0 && status !== "thinking" ? (
+                <div className="flex flex-col gap-1.5">
+                  <p className="text-center text-sm font-semibold text-ink-soft">{L("लोग अक्सर यह भी पूछते हैं", "People often ask", "ଲୋକେ ପ୍ରାୟତଃ ପଚାରନ୍ତି")}</p>
+                  <div className="flex flex-wrap justify-center gap-2">
+                    {next.map((q) => (
+                      <button
+                        key={q}
+                        onClick={() => {
+                          cue("tap");
+                          voiceMode.current = false;
+                          followUp.current = false;
+                          handle({ type: "text", text: q });
+                        }}
+                        className="press rounded-full border-2 border-saffron/40 bg-white px-3.5 py-2 text-[16px] font-bold text-ink shadow-sm"
+                      >
+                        {q}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              ) : null;
+            })()}
+            <button
+              onClick={() => {
+                if (status === "listening") {
+                  cue("tap");
+                  finishListening(); // send what was said
+                  return;
+                }
+                cue("tap");
+                voiceMode.current = true;
+                followUp.current = true; // keep listening after each answer until the person goes quiet
+                startListening();
+              }}
+              className={`press flex items-center justify-center gap-2 rounded-full px-4 py-3 text-[17px] font-bold shadow-md ${status === "listening" ? "bg-coral text-white" : "bg-white text-ink"}`}
+            >
+              <span aria-hidden>{status === "listening" ? "●" : "🎤"}</span>
+              {status === "listening"
+                ? L("सुन रही हूँ…", "Listening…", "ଶୁଣୁଛି…")
+                : status === "thinking"
+                  ? L("देख रही हूँ…", "Checking…", "ଦେଖୁଛି…")
+                  : thread.length
+                    ? L("और पूछिए — जैसे \"इसके बारे में और बताइए\"", "Ask more — e.g. \"tell me more about this\"", "ଆହୁରି ପଚାରନ୍ତୁ — ଯେପରି \"ଏହା ବିଷୟରେ ଆହୁରି କୁହନ୍ତୁ\"")
+                    : L("और कुछ पूछना है? दबाकर पूछिए", "Anything else? Tap and ask", "ଆଉ କିଛି ପଚାରିବେ? ଦବାଇ ପଚାରନ୍ତୁ")}
+            </button>
+            <form onSubmit={submitTyped} className="flex gap-2">
+              <input
+                value={typed}
+                onChange={(e) => setTyped(e.target.value)}
+                className="flex-1 rounded-2xl border-2 border-cream-2 bg-white px-4 py-2.5 text-[16px] outline-none focus:border-saffron"
+                placeholder={L("या यहाँ लिखकर पूछिए…", "…or type your question", "…କିମ୍ବା ଏଠାରେ ଲେଖି ପଚାରନ୍ତୁ")}
+                aria-label={L("सवाल लिखिए", "Type a question", "ପ୍ରଶ୍ନ ଲେଖନ୍ତୁ")}
+              />
+              <button className="press rounded-2xl bg-gradient-to-r from-saffron to-coral px-4 text-[16px] font-bold text-white">{L("पूछें", "Ask", "ପଚାରନ୍ତୁ")}</button>
+            </form>
+          </section>
+  );
 
   return (
     <div className="relative mx-auto flex min-h-dvh max-w-md flex-col overflow-x-hidden">
@@ -710,98 +872,7 @@ export default function SahayakApp() {
       )}
 
       <main className="relative z-10 flex flex-1 flex-col px-4 pb-40">
-        {summary && agentOn && (
-          <section className="no-print mt-3 flex flex-col gap-2" aria-label={L("सवाल पूछिए", "Ask a question", "ପ୍ରଶ୍ନ ପଚାରନ୍ତୁ")}>
-            {session.about && (
-              <p className="text-center text-sm font-semibold text-ink-soft">
-                👤 {L("किसके लिए", "For", "କାହା ପାଇଁ")}: {relationLabel(session.about, lang)}
-              </p>
-            )}
-            {thread.map((m, i) => (
-              <div key={i} className="flex flex-col gap-2">
-                <div className="pop-in ml-10 self-end rounded-[22px] rounded-tr-md bg-white px-4 py-2.5 text-[17px] font-semibold text-ink shadow-sm">{m.q}</div>
-                <div className="pop-in flex items-start gap-3">
-                  <img src="/illustrations/helper.svg" alt="" className="h-11 w-11 shrink-0 rounded-full bg-tile-peach object-cover" />
-                  <div className="flex-1 rounded-[22px] rounded-tl-md bg-ink px-4 py-3 text-[18px] font-semibold leading-snug text-white shadow-lg">
-                    {m.a}
-                    {m.sources.length > 0 && (
-                      <span className="mt-1.5 flex flex-wrap gap-1.5">
-                        {m.sources.map((src) => (
-                          <a key={src.url} href={src.url} target="_blank" rel="noreferrer" className="rounded-full bg-white/15 px-2.5 py-0.5 text-xs underline">
-                            📄 {src.url.replace(/^https?:\/\/(www\.)?/, "").split("/")[0]}
-                          </a>
-                        ))}
-                      </span>
-                    )}
-                    {i === thread.length - 1 && (
-                      <button onClick={() => say(m.a, { record: false })} className="ml-1 align-middle text-base opacity-80" aria-label={L("फिर से सुनें", "Listen again", "ପୁଣି ଶୁଣନ୍ତୁ")}>
-                        🔊
-                      </button>
-                    )}
-                  </div>
-                </div>
-              </div>
-            ))}
-            <span id="thread-end" aria-hidden />
-            {(() => {
-              const next = followUps(session.needs, lang, thread.map((m) => m.q));
-              return next.length > 0 && status !== "thinking" ? (
-                <div className="flex flex-col gap-1.5">
-                  <p className="text-center text-sm font-semibold text-ink-soft">{L("लोग अक्सर यह भी पूछते हैं", "People often ask", "ଲୋକେ ପ୍ରାୟତଃ ପଚାରନ୍ତି")}</p>
-                  <div className="flex flex-wrap justify-center gap-2">
-                    {next.map((q) => (
-                      <button
-                        key={q}
-                        onClick={() => {
-                          cue("tap");
-                          voiceMode.current = false;
-                          followUp.current = false;
-                          handle({ type: "text", text: q });
-                        }}
-                        className="press rounded-full border-2 border-saffron/40 bg-white px-3.5 py-2 text-[16px] font-bold text-ink shadow-sm"
-                      >
-                        {q}
-                      </button>
-                    ))}
-                  </div>
-                </div>
-              ) : null;
-            })()}
-            <button
-              onClick={() => {
-                if (status === "listening") {
-                  cue("tap");
-                  finishListening(); // send what was said
-                  return;
-                }
-                cue("tap");
-                voiceMode.current = true;
-                followUp.current = true; // keep listening after each answer until the person goes quiet
-                startListening();
-              }}
-              className={`press flex items-center justify-center gap-2 rounded-full px-4 py-3 text-[17px] font-bold shadow-md ${status === "listening" ? "bg-coral text-white" : "bg-white text-ink"}`}
-            >
-              <span aria-hidden>{status === "listening" ? "●" : "🎤"}</span>
-              {status === "listening"
-                ? L("सुन रही हूँ…", "Listening…", "ଶୁଣୁଛି…")
-                : status === "thinking"
-                  ? L("देख रही हूँ…", "Checking…", "ଦେଖୁଛି…")
-                  : thread.length
-                    ? L("और पूछिए — जैसे \"इसके बारे में और बताइए\"", "Ask more — e.g. \"tell me more about this\"", "ଆହୁରି ପଚାରନ୍ତୁ — ଯେପରି \"ଏହା ବିଷୟରେ ଆହୁରି କୁହନ୍ତୁ\"")
-                    : L("और कुछ पूछना है? दबाकर पूछिए", "Anything else? Tap and ask", "ଆଉ କିଛି ପଚାରିବେ? ଦବାଇ ପଚାରନ୍ତୁ")}
-            </button>
-            <form onSubmit={submitTyped} className="flex gap-2">
-              <input
-                value={typed}
-                onChange={(e) => setTyped(e.target.value)}
-                className="flex-1 rounded-2xl border-2 border-cream-2 bg-white px-4 py-2.5 text-[16px] outline-none focus:border-saffron"
-                placeholder={L("या यहाँ लिखकर पूछिए…", "…or type your question", "…କିମ୍ବା ଏଠାରେ ଲେଖି ପଚାରନ୍ତୁ")}
-                aria-label={L("सवाल लिखिए", "Type a question", "ପ୍ରଶ୍ନ ଲେଖନ୍ତୁ")}
-              />
-              <button className="press rounded-2xl bg-gradient-to-r from-saffron to-coral px-4 text-[16px] font-bold text-white">{L("पूछें", "Ask", "ପଚାରନ୍ତୁ")}</button>
-            </form>
-          </section>
-        )}
+        {summary && agentOn && askSection}
         {summary ? (
           <ResultsPanel
             summary={summary}
@@ -914,7 +985,7 @@ export default function SahayakApp() {
             {/* Tap answers */}
             <div className="no-print mt-4">
               {step.kind === "need" && (
-                <div className="mb-3 grid grid-cols-2 gap-2 rounded-[22px] bg-white/60 p-1.5 shadow-sm" role="tablist" aria-label={L("मदद का प्रकार", "Kind of help", "ସାହାଯ୍ୟର ପ୍ରକାର")}>
+                <div className="-mx-4 mb-3 flex gap-2 overflow-x-auto px-4 pb-1.5" role="tablist" aria-label={L("मदद का प्रकार", "Kind of help", "ସାହାଯ୍ୟର ପ୍ରକାର")}>
                   {SECTOR_TABS.map((t) => (
                     <button
                       key={t.id}
@@ -924,17 +995,43 @@ export default function SahayakApp() {
                         cue("tap");
                         setSectorTab(t.id);
                       }}
-                      className={`press flex items-center justify-center gap-1.5 rounded-[18px] px-2 py-2.5 text-[16px] font-bold leading-tight ${sectorTab === t.id ? "bg-gradient-to-r from-saffron to-coral text-white shadow-md" : "text-ink"}`}
+                      className={`press flex w-[92px] shrink-0 flex-col items-center gap-1 rounded-[20px] px-1.5 py-2 text-center text-[13px] font-bold leading-tight ${sectorTab === t.id ? "bg-gradient-to-b from-saffron to-coral text-white shadow-md" : "bg-white/80 text-ink shadow-sm"}`}
                     >
-                      <span className="text-xl" aria-hidden>
-                        {t.icon}
-                      </span>
+                      <img src={t.img} alt="" className="h-12 w-12 rounded-xl bg-white/90 object-contain p-0.5" />
                       {L(t.hi, t.en, t.or)}
                     </button>
                   ))}
                 </div>
               )}
-              {step.kind === "need" && (
+              {step.kind === "need" && isOpenSector(sectorTab) && (
+                <SchemeTiles
+                  lang={lang}
+                  cards={cardsFor(catalog, sectorTab, session.region ?? defaultRegion(session))}
+                  onPick={(id) => tap({ type: "topic", sector: sectorTab, scheme: id })}
+                />
+              )}
+              {step.kind === "topic" && session.topic && (
+                <>
+                  <TopicPanel
+                    lang={lang}
+                    sector={session.topic.sector}
+                    scheme={session.topic.scheme}
+                    region={session.region ?? defaultRegion(session)}
+                    catalog={catalog}
+                    onPick={(id) => tap({ type: "topic", sector: session.topic!.sector, scheme: id })}
+                    onRegion={(r) => {
+                      cue("tap");
+                      setSession({ ...sessionRef.current, region: r });
+                    }}
+                    onSpeakCard={(card) => {
+                      cue("tap");
+                      say(cardSpeech(card, lang), { record: false });
+                    }}
+                  />
+                  <div className="mt-3">{askSection}</div>
+                </>
+              )}
+              {step.kind === "need" && !isOpenSector(sectorTab) && (
                 <div className="grid grid-cols-2 gap-3">
                   {NEED_TILES.filter((c) => c.sector === sectorTab).map((c, i) => (
                     <button

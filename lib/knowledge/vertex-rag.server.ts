@@ -29,7 +29,7 @@ export function ragCorpora(): Record<string, string> {
 
 export const vertexRagEnabled = () => !!gcpProject() && Object.keys(ragCorpora()).length > 0 && process.env.VERTEX_RAG !== "0";
 
-type Source = { url: string; title: string; scheme_ids?: string[] };
+type Source = { url: string; title: string; scheme_ids?: string[]; state?: string; domain?: string };
 let sources: Map<string, Source> | null = null;
 function sourceInfo(id: string): Source | undefined {
   if (!sources) {
@@ -38,7 +38,7 @@ function sourceInfo(id: string): Source | undefined {
       for (const line of fs.readFileSync(path.join(process.cwd(), "knowledge/sources.jsonl"), "utf8").split("\n")) {
         if (!line.trim()) continue;
         const s = JSON.parse(line) as Source & { source_id: string };
-        sources.set(s.source_id, { url: s.url, title: s.title, scheme_ids: s.scheme_ids });
+        sources.set(s.source_id, { url: s.url, title: s.title, scheme_ids: s.scheme_ids, state: s.state, domain: s.domain });
       }
     } catch {
       /* a document added straight to Cloud Storage may have no entry: its gs:// name is used */
@@ -53,7 +53,8 @@ export const sourceIdOf = (uri: string) => uri.split("/").pop()?.replace(/\.[a-z
 type Context = { sourceUri?: string; sourceDisplayName?: string; text?: string; score?: number };
 
 /** Turn a retrieveContexts response into the same Hit shape the built-in search returns. */
-export function toHits(contexts: Context[], k: number): Hit[] {
+export function toHits(contexts: Context[], k: number, region?: string): Hit[] {
+  const only = region && region !== "IN" ? region : undefined;
   const seen = new Set<string>();
   const hits: Hit[] = [];
   for (const c of contexts) {
@@ -62,6 +63,8 @@ export function toHits(contexts: Context[], k: number): Hit[] {
     seen.add(text);
     const id = sourceIdOf(c.sourceUri ?? c.sourceDisplayName ?? "");
     const src = sourceInfo(id);
+    // Another state's document (e.g. a Rajasthan rule for an Odisha user) is never shown.
+    if (only && src?.state && src.state !== "IN" && src.state !== only) continue;
     hits.push({
       id: `rag:${id}:${hits.length}`,
       scheme: src?.scheme_ids?.[0] ?? "",
@@ -70,6 +73,7 @@ export function toHits(contexts: Context[], k: number): Hit[] {
       source_url: src?.url ?? c.sourceUri ?? "",
       last_verified: "",
       score: typeof c.score === "number" ? Math.round(c.score * 1000) / 1000 : 0,
+      domain: src?.domain,
     });
     if (hits.length >= k) break;
   }
@@ -91,16 +95,23 @@ async function retrieve(corpus: string, query: string, k: number, token: string)
   return j.contexts?.contexts ?? [];
 }
 
-/** Search the sector's corpus (or every corpus before the sector is known). */
-export async function searchVertexRag(query: string, opts: { domain?: string; k?: number }): Promise<Hit[]> {
+/**
+ * Search the sector's store. Before the sector is known, only the stores in `domains` (the sectors the
+ * built-in search guessed) are searched — at most three — so latency and cost stay flat as sectors grow.
+ * `region` drops other states' documents; a few extra are fetched so k remain after filtering.
+ */
+export async function searchVertexRag(query: string, opts: { domain?: string; domains?: string[]; k?: number; region?: string }): Promise<Hit[]> {
   const k = opts.k ?? 3;
   const all = ragCorpora();
-  const corpora = opts.domain && all[opts.domain] ? [all[opts.domain]] : Object.values(all);
+  const wanted = opts.domain ? [opts.domain] : (opts.domains ?? []).slice(0, 3);
+  const corpora = wanted.map((d) => all[d]).filter(Boolean);
+  if (!corpora.length && !opts.domain && Object.keys(all).length <= 3) corpora.push(...Object.values(all));
   if (!corpora.length || !query.trim()) return [];
   const token = await accessToken();
-  const results = await Promise.all(corpora.map((c) => retrieve(c, query, k, token)));
+  const fetchK = opts.region && opts.region !== "IN" ? k + 3 : k;
+  const results = await Promise.all(corpora.map((c) => retrieve(c, query, fetchK, token)));
   // One corpus: keep its order. Several: take the best of each in turn.
   const merged: Context[] = [];
-  for (let i = 0; i < k; i++) for (const r of results) if (r[i]) merged.push(r[i]);
-  return toHits(merged, k);
+  for (let i = 0; i < fetchK; i++) for (const r of results) if (r[i]) merged.push(r[i]);
+  return toHits(merged, k, opts.region);
 }

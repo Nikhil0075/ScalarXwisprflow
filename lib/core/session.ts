@@ -7,6 +7,7 @@ import type { Fact, FactValue, Facts, FieldId, Lang, Need } from "./types";
 import { mentionsOdisha, parseFarmerType, parseLand } from "./farm";
 import { detectRelation, type Relation } from "./relation";
 import type { Sector } from "./sectors";
+import { openSectorName, regionOf } from "./open";
 
 /**
  * The whole conversation as a pure state machine.
@@ -30,6 +31,10 @@ export interface Session {
   about?: Relation;
   /** Sector named before a specific need ("kisan yojana") — the need question then lists only its help. */
   sector?: Sector;
+  /** An "ask about a scheme" sector (and scheme, once picked or named): shows its card and answers questions. */
+  topic?: { sector: string; scheme?: string };
+  /** State the person lives in (ISO 3166-2, e.g. IN-OR; "IN" = other) — picks state schemes and passages. */
+  region?: string;
 }
 
 /** What a confirmed Aadhaar scan contributes. See lib/aadhaar. */
@@ -42,6 +47,8 @@ export interface ScanFacts {
 
 export type Step =
   | { kind: "need" }
+  /** On an "ask about a scheme" sector: its scheme cards and questions (no rules interview). */
+  | { kind: "topic" }
   | { kind: "ask"; field: FieldId }
   | { kind: "confirm"; field: FieldId }
   | { kind: "done" };
@@ -50,6 +57,7 @@ export type Input =
   | { type: "text"; text: string }
   | { type: "choice"; choice: Choice }
   | { type: "need"; need: Need }
+  | { type: "topic"; sector: string; scheme?: string }
   | { type: "confirm"; yes: boolean };
 
 export function newSession(lang: Lang = "hi"): Session {
@@ -59,7 +67,7 @@ export function newSession(lang: Lang = "hi"): Session {
 const CONFIRM_ORDER: FieldId[] = ["landHectares", "age", "studyClass", "disabilityPercent", "monthlyIncome"];
 
 export function nextStep(s: Session): Step {
-  if (!s.needs.length) return { kind: "need" };
+  if (!s.needs.length) return s.topic ? { kind: "topic" } : { kind: "need" };
   const required = requiredFields(s.needs, s.facts);
   for (const f of CONFIRM_ORDER) {
     const fact = s.facts[f];
@@ -187,14 +195,23 @@ function merge(s: Session, ex: Extracted, text = ""): boolean {
 }
 
 function clone(s: Session): Session {
-  return { ...s, needs: [...s.needs], facts: { ...s.facts }, asked: [...s.asked], place: s.place ? { ...s.place } : undefined };
+  return { ...s, needs: [...s.needs], facts: { ...s.facts }, asked: [...s.asked], place: s.place ? { ...s.place } : undefined, topic: s.topic ? { ...s.topic } : undefined };
 }
 
 export function applyInput(prev: Session, input: Input): { session: Session; understood: boolean } {
   const step = nextStep(prev);
   const s = clone(prev);
 
+  if (input.type === "topic") {
+    s.topic = { sector: input.sector, scheme: input.scheme };
+    s.region ??= defaultRegion(s);
+    s.needs = [];
+    s.sector = undefined;
+    return { session: s, understood: true };
+  }
+
   if (input.type === "need") {
+    s.topic = undefined;
     if (!s.needs.includes(input.need)) s.needs.push(input.need);
     if (input.need === "udid" && !s.facts.certificate) {
       s.facts.certificate = { value: "no", confirmed: true, source: "tap" };
@@ -218,7 +235,7 @@ export function applyInput(prev: Session, input: Input): { session: Session; und
   const text = input.text.trim();
   if (!text) return { session: s, understood: false };
 
-  if (step.kind === "need" && s.autoLang) s.lang = detectLang(text);
+  if ((step.kind === "need" || step.kind === "topic") && s.autoLang) s.lang = detectLang(text);
   s.about ??= detectRelation(text);
 
   if (step.kind === "confirm") {
@@ -235,7 +252,19 @@ export function applyInput(prev: Session, input: Input): { session: Session; und
     return { session: s, understood: false };
   }
 
-  const changed = merge(s, extract(text), text);
+  const ex = extract(text);
+  // Another sector's words: open (or switch to) it. During a rules interview only an explicit switch
+  // ("chhodiye, ration card ke baare mein") leaves it, so answers like "haan card hai" stay in the interview.
+  if (ex.openSector && (step.kind === "need" || step.kind === "topic" || ex.switchTopic)) {
+    if (s.topic?.sector !== ex.openSector) s.topic = { sector: ex.openSector };
+    s.region ??= defaultRegion(s);
+    s.needs = [];
+    s.sector = undefined;
+    return { session: s, understood: true };
+  }
+  const changed = merge(s, ex, text);
+  // A guided need named while on an open sector: the rules interview takes over.
+  if (s.needs.length) s.topic = undefined;
 
   if (step.kind === "ask") {
     if (isUnknown(text)) {
@@ -282,6 +311,7 @@ function resolveConfirm(s: Session, field: FieldId, yes: boolean): Session {
 /** What the app says for a step (not for "done" — see explain.ts). */
 export function promptFor(s: Session, step: Step): string {
   const L = s.lang;
+  if (step.kind === "topic") return topicPrompt(s);
   if (step.kind === "need") return s.sector === "agriculture" ? T.askFarmNeed[L] : s.sector === "disability" ? T.askDisabilityNeed[L] : T.askNeed[L];
   if (step.kind === "ask") {
     const f = FIELDS[step.field];
@@ -295,4 +325,21 @@ export function promptFor(s: Session, step: Step): string {
     return `${display.startsWith(label) ? display : `${label}: ${display}`} ${T.isCorrect[L]}`;
   }
   return "";
+}
+
+/** The state to show schemes for: from an Aadhaar scan or "I live in Odisha", else the launch state. */
+export function defaultRegion(s: Session): string {
+  if (s.place?.state) return regionOf(s.place.state) ?? "IN";
+  if (s.facts.inOdisha?.confirmed) return s.facts.inOdisha.value === true ? "IN-OR" : "IN";
+  return "IN-OR";
+}
+
+/** "Ration help: pick a scheme or ask your question." — spoken when an open sector is opened. */
+function topicPrompt(s: Session): string {
+  const name = openSectorName(s.topic?.sector ?? "", s.lang);
+  return pick(s.lang)(
+    `${name}: नीचे योजना चुनिए, या अपना सवाल पूछिए।`,
+    `${name}: pick a scheme below, or ask your question.`,
+    `${name}: ତଳୁ ଯୋଜନା ବାଛନ୍ତୁ, କିମ୍ବା ଆପଣଙ୍କ ପ୍ରଶ୍ନ ପଚାରନ୍ତୁ।`,
+  );
 }

@@ -59,6 +59,7 @@ export function ensureCorpus(root = process.cwd()): CorpusStats {
       title: c.title ?? c.source_id,
       url: c.url,
       verified: (c.fetched_at ?? "").slice(0, 10),
+      state: c.state,
     })),
   );
   let terms = 0;
