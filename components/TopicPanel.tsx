@@ -37,8 +37,8 @@ export function SchemeTiles({ lang, cards, onPick }: { lang: Lang; cards: OpenCa
   const L = pick(lang);
   if (!cards.length) return <p className="py-6 text-center text-[17px] font-semibold text-ink-soft">{L("जानकारी आ रही है…", "Loading…", "ତଥ୍ୟ ଆସୁଛି…")}</p>;
   return (
-    <div className="grid grid-cols-2 gap-3">
-      {cards.slice(0, 10).map((c, i) => (
+    <div className="grid grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-2 xl:grid-cols-3">
+      {cards.slice(0, 12).map((c, i) => (
         <button
           key={c.id}
           onClick={() => onPick(c.id)}

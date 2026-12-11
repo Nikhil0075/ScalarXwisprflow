@@ -8,6 +8,8 @@ export interface AgentReply {
   understood: boolean;
   sources: { title: string; url: string }[];
   summary?: string;
+  /** Scheme ids the agent listed (find_schemes), shown as buttons. */
+  suggest?: string[];
 }
 
 export type HistoryItem = { role: "user" | "assistant"; text: string };

@@ -19,7 +19,7 @@ import { ageDisplay, applyInput, classDisplay, nextStep, promptFor, type Session
 import type { Fact, FieldId, Lang, Need } from "../core/types";
 import { guessDomains, searchKnowledge, type Hit } from "../knowledge/search";
 import { cardLines, isMinorScheme, openScheme, openSchemes } from "../knowledge/open-catalog.server";
-import { detectOpenScheme, detectOpenSector, MINOR_SECTORS, openSectorName } from "../core/open";
+import { detectOpenSector, isOpenSector, MINOR_SECTORS, openSectorName, schemeJump } from "../core/open";
 import { ensureCorpus } from "../knowledge/corpus.server";
 import { applyRouted, routeIntent, type Routed } from "./intent.server";
 import { parseLand } from "../core/farm";
@@ -78,6 +78,8 @@ export interface AgentTurn {
   ms: number;
   /** Personal spoken summary when this turn finished the questions (rules-engine facts only). */
   summary?: string;
+  /** Scheme ids to offer as buttons (from find_schemes). */
+  suggest?: string[];
 }
 
 const LANG_NAME: Record<Lang, string> = {
@@ -112,6 +114,8 @@ When to use tools:
 - NEXT_QUESTION is a read-back that was ALREADY asked in the previous turn and the person now said yes/no in words the parser missed -> call answer_confirmation. Never confirm a number the person just said; it must be read back to them first.
 - The person gives a different or corrected value (e.g. the parser caught 40 but they said 42) -> call set_facts with the value they actually meant; it replaces the unconfirmed one.
 - Use check_eligibility only if the person asks what they can get.
+- FACTS has no needs and the person asks which schemes there are for something (gas, house, old-age pension, ration, loan, insurance...) -> call find_schemes with that sector and name at most 3 of them; the app shows all of them as buttons.
+- FACTS has no needs and the person wants to know about ONE scheme by name or description ("ujjwala wala", "ghar banane wali yojana") -> call open_scheme with its id (from find_schemes or SCHEME CARD) and say one short sentence about it. The card opens on screen and is read out, so do not repeat it.
 - When NEXT_QUESTION is a normal question (not a read-back), you may call phrase_question once to word it more naturally for this person (e.g. "और आपके बेटे की उम्र कितनी है?"). It must ask exactly the same thing, short, in LANGUAGE, ending with "?". If you don't, the app asks its standard wording.`;
 
 function describeFacts(s: Session): string {
@@ -135,7 +139,13 @@ function nextQuestionText(s: Session): string {
  * @param askedConfirm the read-back the person was actually asked BEFORE this turn (if any).
  *   Only that one may be confirmed — a number the parser caught this turn must be read back first.
  */
+/** Scheme cards the agent may list or open: never scholarships or child schemes (kept off the AI model). */
+const adultSchemes = () => openSchemes().filter((x) => !x.minor && !MINOR_SECTORS.includes(x.sector));
+const findable = () => [...new Set(adultSchemes().map((x) => x.sector))].filter((x) => isOpenSector(x));
+
 type TurnState = {
+  /** Scheme ids find_schemes listed: the app shows them as buttons under the reply. */
+  suggest?: string[];
   session: Session;
   sources: Hit[];
   changed: boolean;
@@ -300,7 +310,40 @@ function makeTools(state: TurnState, askedConfirm: FieldId | null) {
     },
   });
 
-  return [setFacts, answerConfirmation, search, eligibility, phrase];
+  const findSchemes = new FunctionTool({
+    name: "find_schemes",
+    description:
+      "List the official scheme cards of one welfare sector for the person's state (central schemes plus their state's). Use when they ask which schemes exist for something (gas, house, pension, ration, loan...). Name at most 3 in your reply; the app shows the list as buttons.",
+    parameters: z.object({
+      sector: z.string().describe(`One of: ${findable().join(", ")}`),
+    }),
+    execute: ({ sector }) => {
+      state.used.push("find_schemes");
+      if (!findable().includes(sector)) return { schemes: [], note: `Unknown sector. Use one of: ${findable().join(", ")}` };
+      const region = state.session.region;
+      const list = adultSchemes().filter((x) => x.sector === sector && (x.state === "IN" || (region && region !== "IN" && x.state === region)));
+      state.suggest = list.slice(0, 6).map((x) => x.id);
+      return { schemes: list.slice(0, 8).map((x) => ({ id: x.id, name: x.name[lang()] || x.name.en, benefit: x.benefit ? x.benefit[lang()] || x.benefit.en : undefined })) };
+    },
+  });
+
+  const openSchemeCard = new FunctionTool({
+    name: "open_scheme",
+    description:
+      "Open one scheme's card on the person's screen (they see its papers, office and helpline, and it is read aloud). Use when they ask to see or know about one scheme, by id from find_schemes or SCHEME CARD. Not during an eligibility check (FACTS has needs).",
+    parameters: z.object({ scheme: z.string().describe("Scheme id, e.g. from find_schemes") }),
+    execute: ({ scheme }) => {
+      state.used.push("open_scheme");
+      if (state.session.needs.length) return { ok: false, note: "An eligibility check is running; answer instead of opening a card." };
+      const card = adultSchemes().find((x) => x.id === scheme);
+      if (!card) return { ok: false, note: "No such scheme id. Call find_schemes first." };
+      state.session = { ...state.session, topic: { sector: card.sector, scheme: card.id }, region: state.session.region ?? "IN" };
+      state.changed = true;
+      return { ok: true, opened: card.name[lang()] || card.name.en, card: cardLines(card, lang()) };
+    },
+  });
+
+  return [setFacts, answerConfirmation, search, eligibility, phrase, findSchemes, openSchemeCard];
 }
 
 /** The sector a search should use: named in the question, else the conversation's, else undefined. */
@@ -332,10 +375,12 @@ export async function runAgentTurn(input: { session: Session; text: string; hist
   const before = nextStep(input.session);
   const askedConfirm = before.kind === "confirm" ? before.field : null;
   const det = applyInput(input.session, { type: "text", text: input.text });
-  // A scheme named on an open sector ("ujjwala ka connection"): open its card.
-  if (det.session.topic && !det.session.topic.scheme) {
-    const named = detectOpenScheme(input.text, openSchemes(), det.session.topic.sector);
-    if (named) det.session.topic = { ...det.session.topic, scheme: named };
+  // A scheme named outside an eligibility check ("ujjwala ka connection"): open its card, in whichever
+  // sector it is. Scholarship and child schemes never open here (they stay off the AI model).
+  const jump = schemeJump(det.session, input.text, adultSchemes());
+  if (jump) {
+    det.session.topic = jump;
+    det.session.region ??= "IN";
   }
   const state: TurnState = { session: det.session, sources: [], changed: false, used: [], ruleLines: [] };
   if (vertexRagEnabled() && input.text.trim().length > 8) {
@@ -464,6 +509,8 @@ export async function runAgentTurn(input: { session: Session; text: string; hist
     model,
     ms: Date.now() - t0,
     summary,
+    // Buttons only when no card was opened this turn (the card itself is then on screen).
+    suggest: state.session.topic?.scheme && state.session.topic.scheme !== input.session.topic?.scheme ? undefined : state.suggest,
   };
 }
 

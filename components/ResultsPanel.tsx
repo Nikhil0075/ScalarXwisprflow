@@ -280,7 +280,7 @@ export default function ResultsPanel({ summary, lang, docState, onToggleDoc, onS
       </p>
 
       {/* Sticky actions */}
-      <div className="no-print fixed inset-x-0 bottom-0 z-20 mx-auto flex max-w-md flex-col gap-2 bg-gradient-to-t from-cream via-cream/95 to-transparent px-4 pb-4 pt-8">
+      <div className="no-print fixed inset-x-0 bottom-0 z-20 mx-auto flex max-w-md flex-col gap-2 bg-gradient-to-t from-cream via-cream/95 to-transparent px-4 pb-4 pt-8 md:max-w-2xl lg:static lg:mx-0 lg:max-w-none lg:bg-none lg:px-0 lg:pt-2">
         <button
           onClick={() => onSpeak(summary.spoken)}
           className="press flex items-center justify-center gap-3 rounded-full bg-gradient-to-r from-saffron to-coral py-4 text-white shadow-[0_14px_30px_-12px_rgba(255,90,60,0.8)]"
