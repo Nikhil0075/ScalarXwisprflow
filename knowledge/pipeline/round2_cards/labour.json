@@ -468,7 +468,41 @@
         4,
         "providing them with social security benefits, including medical assistance, education for their children, and financial support in case of accidents or death"
       ]
-    }
+    },
+    "documents": [
+      {
+        "doc_id": "bocw_jk_age_proof",
+        "evidence": [
+          "src_r3_bocw_jk_board_apply",
+          12,
+          "Age Certificate ( School Certificate/ Registrar of Birth Certificate/ Certificate issued by District Medical Board, if both unavailable)"
+        ]
+      },
+      {
+        "doc_id": "bocw_jk_identity_and_address",
+        "evidence": [
+          "src_r3_bocw_jk_board_apply",
+          12,
+          "Identity and Address Proof"
+        ]
+      },
+      {
+        "doc_id": "bocw_jk_bank_passbook",
+        "evidence": [
+          "src_r3_bocw_jk_board_apply",
+          12,
+          "Bank Passbook"
+        ]
+      },
+      {
+        "doc_id": "bocw_jk_employment_certificate",
+        "evidence": [
+          "src_r3_bocw_jk_board_apply",
+          13,
+          "duly attested employment certificate"
+        ]
+      }
+    ]
   },
   "esic_abvky": {
     "status": {

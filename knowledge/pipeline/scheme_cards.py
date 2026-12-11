@@ -12,6 +12,20 @@ OFFICIAL_PHONE = re.compile(r"(?<!\d)(?:1800(?:[ -]?\d){6,8}|0[0-9]{2,4}[ -]{1,3
 NOT_PUBLIC = re.compile(r"\[(?:contact|identifier|bank identifier) omitted\]")
 PORTAL_ARTICLE = re.compile(r"\.(?:pdf|docx?|xlsx?)(?:$|/)|pressrelease|pressnote|factsheetdetails|archivecontent|/uploads/", re.I)
 DOCUMENT_LABELS = {
+    "rail_vision_concession_form": ("Railway concession certificate for visual impairment, when applying under that category", "दृष्टिबाधिता श्रेणी में आवेदन के लिए रेलवे रियायत प्रमाणपत्र", "ଦୃଷ୍ଟିବାଧିତ ବର୍ଗରେ ଆବେଦନ ପାଇଁ ରେଳ ରିହାତି ପ୍ରମାଣପତ୍ର"),
+    "od_bus_authorised_proof": ("Identity card or authenticated proof issued by an authority listed in the Odisha order", "ओडिशा आदेश में दिए गए सक्षम अधिकारी का पहचान पत्र या प्रमाणित दस्तावेज", "ଓଡ଼ିଶା ଆଦେଶରେ ଦର୍ଶାଯାଇଥିବା କ୍ଷମତାପ୍ରାପ୍ତ କର୍ତ୍ତୃପକ୍ଷଙ୍କ ପରିଚୟ ପତ୍ର ବା ପ୍ରମାଣିତ ଦଲିଲ"),
+    "apy_post_subscriber_form": ("APY subscriber registration form for Post Office enrolment", "डाकघर में नामांकन के लिए एपीवाई अभिदाता पंजीकरण फॉर्म", "ଡାକଘରରେ ନାମଲେଖା ପାଇଁ ଏପିୱାଇ ଗ୍ରାହକ ପଞ୍ଜୀକରଣ ଫର୍ମ"),
+    "nfsa_od_proof_birth": ("Proof of date of birth for a new NFSA ration card through Odisha One", "ओडिशा वन से नया एनएफएसए राशन कार्ड बनवाने के लिए जन्मतिथि का प्रमाण", "ଓଡ଼ିଶା ୱାନ୍‌ରେ ନୂଆ ଏନ୍‌ଏଫ୍‌ଏସ୍‌ଏ ରାସନ କାର୍ଡ ପାଇଁ ଜନ୍ମତାରିଖ ପ୍ରମାଣ"),
+    "nfsa_od_address_proof": ("Address proof for Odisha One, such as a water or electricity bill", "ओडिशा वन के लिए पते का प्रमाण, जैसे पानी या बिजली का बिल", "ଓଡ଼ିଶା ୱାନ୍ ପାଇଁ ଠିକଣା ପ୍ରମାଣ, ଯଥା ପାଣି କିମ୍ବା ବିଦ୍ୟୁତ୍ ବିଲ୍"),
+    "nfsa_od_family_photo": ("Passport-size family group photograph for Odisha One", "ओडिशा वन के लिए परिवार का पासपोर्ट आकार का समूह फोटो", "ଓଡ଼ିଶା ୱାନ୍ ପାଇଁ ପରିବାରର ପାସପୋର୍ଟ ଆକାରର ଗୋଷ୍ଠୀ ଫଟୋ"),
+    "nfsa_od_aadhaar": ("Aadhaar card listed in the Odisha One checklist", "ओडिशा वन की सूची में दिया गया आधार कार्ड", "ଓଡ଼ିଶା ୱାନ୍ ତାଲିକାରେ ଥିବା ଆଧାର କାର୍ଡ"),
+    "bocw_jk_age_proof": ("Age proof for J&K registration, such as a school certificate or birth certificate", "जम्मू-कश्मीर पंजीकरण के लिए आयु प्रमाण, जैसे स्कूल प्रमाणपत्र या जन्म प्रमाणपत्र", "ଜମ୍ମୁ ଓ କାଶ୍ମୀର ପଞ୍ଜୀକରଣ ପାଇଁ ବୟସ ପ୍ରମାଣ, ଯଥା ସ୍କୁଲ ପ୍ରମାଣପତ୍ର କିମ୍ବା ଜନ୍ମ ପ୍ରମାଣପତ୍ର"),
+    "bocw_jk_identity_and_address": ("Identity and address proof for J&K registration", "जम्मू-कश्मीर पंजीकरण के लिए पहचान और पते का प्रमाण", "ଜମ୍ମୁ ଓ କାଶ୍ମୀର ପଞ୍ଜୀକରଣ ପାଇଁ ପରିଚୟ ଓ ଠିକଣା ପ୍ରମାଣ"),
+    "bocw_jk_employment_certificate": ("Attested employment certificate for J&K registration", "जम्मू-कश्मीर पंजीकरण के लिए सत्यापित रोजगार प्रमाणपत्र", "ଜମ୍ମୁ ଓ କାଶ୍ମୀର ପଞ୍ଜୀକରଣ ପାଇଁ ସତ୍ୟାପିତ କାର୍ଯ୍ୟ ପ୍ରମାଣପତ୍ର"),
+    "bocw_jk_bank_passbook": ("Bank passbook for J&K registration", "जम्मू-कश्मीर पंजीकरण के लिए बैंक पासबुक", "ଜମ୍ମୁ ଓ କାଶ୍ମୀର ପଞ୍ଜୀକରଣ ପାଇଁ ବ୍ୟାଙ୍କ ପାସ୍‌ବୁକ୍"),
+    "artist_income_certificate": ("Annual income certificate from the competent authority for Odisha artist assistance", "ओडिशा कलाकार सहायता के लिए सक्षम अधिकारी का वार्षिक आय प्रमाणपत्र", "ଓଡ଼ିଶା କଳାକାର ସହାୟତା ପାଇଁ କ୍ଷମତାପ୍ରାପ୍ତ ଅଧିକାରୀଙ୍କ ବାର୍ଷିକ ଆୟ ପ୍ରମାଣପତ୍ର"),
+    "legal_aid_id_and_category": ("Identity proof and, where applicable, proof or affidavit for the legal-aid eligibility category", "विधिक सहायता के लिए पहचान प्रमाण और, जहाँ लागू हो, पात्रता श्रेणी का प्रमाणपत्र या शपथपत्र", "ଆଇନ ସହାୟତା ପାଇଁ ପରିଚୟ ପ୍ରମାଣ ଏବଂ ପ୍ରଯୁଜ୍ୟ ହେଲେ ଯୋଗ୍ୟତା ବର୍ଗ ପ୍ରମାଣପତ୍ର ବା ସତ୍ୟପାଠ"),
+    "jssk_mp_hospital_registration": ("Hospital registration record if available for JSSK in Madhya Pradesh", "मध्य प्रदेश में जेएसएसके के लिए अस्पताल पंजीकरण रिकॉर्ड, यदि उपलब्ध हो", "ମଧ୍ୟପ୍ରଦେଶରେ ଜେଏସ୍‌ଏସ୍‌କେ ପାଇଁ ଉପଲବ୍ଧ ଥିଲେ ଡାକ୍ତରଖାନା ପଞ୍ଜୀକରଣ ରେକର୍ଡ"),
     "housing_undertaking": ("Undertaking for housing verification", "आवास सत्यापन का वचन-पत्र", "ଆବାସ ଯାଞ୍ଚ ପାଇଁ ଅଙ୍ଗୀକାର ପତ୍ର"),
     "pan_or_form_60": ("PAN or Form 60", "पैन या फॉर्म 60", "ପାନ୍ କିମ୍ବା ଫର୍ମ ୬୦"),
     "income_affidavit": ("Income affidavit when claiming income-based legal aid", "आय के आधार पर विधिक सहायता के लिए आय का शपथपत्र", "ଆୟ ଆଧାରରେ ଆଇନ ସହାୟତା ଦାବି ପାଇଁ ଆୟ ଶପଥପତ୍ର"),

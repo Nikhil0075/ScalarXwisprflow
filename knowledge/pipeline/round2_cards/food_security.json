@@ -19,7 +19,41 @@
         2,
         "Apply for new ration card under NFSA"
       ]
-    }
+    },
+    "documents": [
+      {
+        "doc_id": "nfsa_od_proof_birth",
+        "evidence": [
+          "src_r3_nfsa_odisha_one_apply",
+          17,
+          "Proof of Date of Birth"
+        ]
+      },
+      {
+        "doc_id": "nfsa_od_address_proof",
+        "evidence": [
+          "src_r3_nfsa_odisha_one_apply",
+          17,
+          "Address proof (electricity bill, water bill, telephone bill, passport, etc.)"
+        ]
+      },
+      {
+        "doc_id": "nfsa_od_family_photo",
+        "evidence": [
+          "src_r3_nfsa_odisha_one_apply",
+          17,
+          "Family group passport size photograph"
+        ]
+      },
+      {
+        "doc_id": "nfsa_od_aadhaar",
+        "evidence": [
+          "src_r3_nfsa_odisha_one_apply",
+          17,
+          "Aadhaar Card"
+        ]
+      }
+    ]
   },
   "aay": {
     "where_to_apply": {
@@ -160,14 +194,14 @@
   "rj_annapurna_rasoi": {
     "benefit_summary": {
       "value": [
-        "Rasoi centres offer fresh cooked meals with a place to sit and eat.",
-        "रसोई केंद्रों पर ताज़ा पका भोजन बैठकर खाने की व्यवस्था है।",
-        "ରୋଷେଇ କେନ୍ଦ୍ରରେ ବସି ସଜ ରନ୍ଧା ଖାଦ୍ୟ ଖାଇବାର ବ୍ୟବସ୍ଥା ଅଛି।"
+        "Anyone can eat at a Rajasthan Annapurna Rasoi. The official FAQ says no documents are needed for the meal.",
+        "रसोई में कोई भी व्यक्ति भोजन कर सकता है। भोजन के समय कोई दस्तावेज लाना आवश्यक नहीं है।",
+        "ରାଜସ୍ଥାନ ଅନ୍ନପୂର୍ଣ୍ଣା ରୋଷେଇରେ ଯେକେହି ଖାଇପାରିବେ। ଭୋଜନ ପାଇଁ କୌଣସି କାଗଜପତ୍ର ଦରକାର ନାହିଁ।"
       ],
       "evidence": [
-        "src_rj_annapurna_rasoi",
-        2,
-        "शुद्ध, ताजा एवं पौष्टिक भोजन। सम्मानपूर्वक एक स्थान पर बैठाकर भोजन व्यवस्था"
+        "src_r2d_rj_annapurna_public_faq",
+        1,
+        "रसोई में कोई भी व्यक्ति बिना किसी भेदभाव के भोजन ग्रहण कर सकता है। नहीं, भोजन के समय कोई दस्तावेज लाना आवश्यक नहीं है।"
       ]
     },
     "eligibility": [

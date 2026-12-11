@@ -716,5 +716,28 @@
     "jurisdiction": "central",
     "native_only": true,
     "article_layout": true
+  },
+  {
+    "id": "src_r3_apy_india_post_scheme",
+    "domain": "banking_insurance",
+    "schemes": [
+      "apy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.indiapost.gov.in/insurance-services/apy",
+    "publisher": "India Post",
+    "title": "Atal Pension Yojana enrolment at post offices",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      1
+    ]
   }
 ]

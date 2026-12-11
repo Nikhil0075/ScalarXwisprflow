@@ -203,5 +203,34 @@
     "state": "IN",
     "jurisdiction": "central",
     "native_only": true
+  },
+  {
+    "id": "src_r3_artist_odisha_sdg_compendium",
+    "domain": "sports_culture",
+    "schemes": [
+      "or_artist_pension"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://sdg.odisha.gov.in/uploads/6a3c82c2-ab10-41d2-892d-d60d95d5f36b_70ef39e0-e870-460a-b5ba-be4023540267.pdf",
+    "publisher": "Government of Odisha",
+    "title": "Odisha artist pension eligibility and applicant papers",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "page_allowlist": [
+      105,
+      106,
+      107
+    ],
+    "local_example": true,
+    "index_pages": [
+      106
+    ]
   }
 ]

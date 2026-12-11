@@ -1682,5 +1682,79 @@
     ],
     "local_example": true,
     "index_only": true
+  },
+  {
+    "id": "src_r3_nfsa_odisha_one_apply",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://blogodishaone.odisha.gov.in/how-to-apply-for-a-new-ration-card-under-nfsa-through-odisha-one-portal/",
+    "publisher": "Government of Odisha Odisha One",
+    "title": "Odisha One checklist for new NFSA ration cards",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_pages": [
+      10,
+      11,
+      17
+    ]
+  },
+  {
+    "id": "src_r3_aay_mp_eligibility_documents",
+    "domain": "food_security",
+    "schemes": [
+      "aay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=109",
+    "publisher": "Madhya Pradesh CM Helpline",
+    "title": "Local Antyodaya and priority household ration eligibility and submissions",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-MP",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_pages": [
+      2
+    ]
+  },
+  {
+    "id": "src_r3_pib_onorc_interstate_or",
+    "domain": "food_security",
+    "schemes": [
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1847597&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Odia ration portability eligibility and access",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true
   }
 ]

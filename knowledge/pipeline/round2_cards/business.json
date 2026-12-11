@@ -277,5 +277,65 @@
         "Visit the official website: https://www.kviconline.gov.in/pmegpeportal/pmegphome/index.jsp"
       ]
     }
+  },
+  "stand_up_india": {
+    "eligibility": [
+      {
+        "text_en": "Women and entrepreneurs from Scheduled Castes or Scheduled Tribes may qualify for support to start a new enterprise.",
+        "evidence": [
+          "src_r3_supi_continuation_en",
+          2,
+          "Eligible borrowers: Women, SC and ST entrepreneurs for setting up new/green field enterprises"
+        ]
+      }
+    ],
+    "benefit_summary": {
+      "value": [
+        "The Cabinet approved continuing Stand-Up India through 31 March 2031 for eligible new enterprises.",
+        "कैबिनेट ने पात्र नए उद्यमों के लिए स्टैंड-अप इंडिया को 31 मार्च 2031 तक जारी रखने की मंजूरी दी।",
+        "ଯୋଗ୍ୟ ନୂଆ ଉଦ୍ୟୋଗ ପାଇଁ ଷ୍ଟାଣ୍ଡ୍‌-ଅପ୍ ଇଣ୍ଡିଆକୁ ୩୧ ମାର୍ଚ୍ଚ ୨୦୩୧ ପର୍ଯ୍ୟନ୍ତ ଜାରି ରଖିବାକୁ କ୍ୟାବିନେଟ୍ ଅନୁମୋଦନ ଦେଇଛି।"
+      ],
+      "evidence": [
+        "src_r3_supi_continuation_en",
+        2,
+        "approved thecontinuation of Stand-Up India Scheme for a period of 5 years upto 31.03.2031"
+      ]
+    }
+  },
+  "up_yuva_swarojgar": {
+    "eligibility": [
+      {
+        "text_en": "The applicant must be a native of Uttar Pradesh aged 18 to 40. The official page also specifies education, employment and loan-default conditions.",
+        "evidence": [
+          "src_up_yuva_swarojgar",
+          4,
+          "The applicant should be a native of Uttar Pradesh and their age should be between 18 years to 40 years"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Apply through the Uttar Pradesh Directorate of Industries portal.",
+        "उत्तर प्रदेश उद्योग निदेशालय के पोर्टल पर आवेदन करें।",
+        "ଉତ୍ତର ପ୍ରଦେଶ ଶିଳ୍ପ ନିର୍ଦ୍ଦେଶାଳୟ ପୋର୍ଟାଲରେ ଆବେଦନ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_up_yuva_swarojgar",
+        5,
+        "Applicants applies directly from Directorate of Industries UPMSME portal"
+      ]
+    }
+  },
+  "ct_saksham_suraksha": {
+    "eligibility": [
+      {
+        "text_en": "The district scheme page identifies widows living below the poverty line in Chhattisgarh as beneficiaries.",
+        "evidence": [
+          "src_ct_saksham_suraksha",
+          2,
+          "Widow women living below the poverty line of the beneficiary state"
+        ]
+      }
+    ]
   }
 }

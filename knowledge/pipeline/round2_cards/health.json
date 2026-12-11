@@ -140,14 +140,14 @@
     },
     "where_to_apply": {
       "value": [
-        "Ask at a government health facility that offers the pregnancy check-ups.",
-        "गर्भावस्था की जाँच करने वाले सरकारी स्वास्थ्य केंद्र में पूछें।",
-        "ଗର୍ଭାବସ୍ଥା ଯାଞ୍ଚ କରୁଥିବା ସରକାରୀ ସ୍ୱାସ୍ଥ୍ୟକେନ୍ଦ୍ରରେ ପଚାରନ୍ତୁ।"
+        "Ask an ANM, ASHA or local health worker which government facility offers PMSMA checkups.",
+        "एएनएम, आशा या स्थानीय स्वास्थ्य कार्यकर्ता से पूछें कि पीएमएसएमए जाँच किस सरकारी केंद्र में होती है।",
+        "ପିଏମ୍‌ଏସ୍‌ଏମ୍‌ଏ ପରୀକ୍ଷା କେଉଁ ସରକାରୀ କେନ୍ଦ୍ରରେ ହୁଏ, ଏଏନ୍‌ଏମ୍‌, ଆଶା କିମ୍ବା ସ୍ଥାନୀୟ ସ୍ୱାସ୍ଥ୍ୟ କର୍ମୀଙ୍କୁ ପଚାରନ୍ତୁ।"
       ],
       "evidence": [
-        "src_wave1_official_07",
-        8,
-        "antenatal check-ups at government health facilities"
+        "src_r3_pmsma_nhm_checkup_leaflet",
+        1,
+        "Pregnant women must contact the ANMs / ASHAs / health workers in their area to receive information about the nearest government health facility"
       ]
     },
     "eligibility": [
@@ -249,7 +249,17 @@
         8,
         "every pregnant woman at a public facility"
       ]
-    }
+    },
+    "documents": [
+      {
+        "doc_id": "jssk_mp_hospital_registration",
+        "evidence": [
+          "src_r3_jssk_mp_social_protection",
+          158,
+          "Hospital registration"
+        ]
+      }
+    ]
   },
   "or_niramaya_medicines": {
     "documents": [
@@ -357,6 +367,20 @@
         "src_r3_gjay_card_launch_hi",
         2,
         "ओडिशा के लाभार्थियों को निःशुल्क स्वास्थ्य सेवा सुविधा मिलेगी। राज्य के बाहर रहने वाले ओडिया लोगों को भी इसका लाभ मिलेगा। वे राज्य के बाहर के अस्पतालों में इस सुविधा का लाभ उठा सकते हैं।"
+      ]
+    }
+  },
+  "rbsk": {
+    "where_to_apply": {
+      "value": [
+        "Ask the child’s Anganwadi centre or school about screening by the mobile health team.",
+        "स्क्रीनिंग सेवाएं आंगनवाड़ी केंद्रों और स्कूलों में मोबाइल स्वास्थ्य टीमों के माध्यम से प्रदान की जाती रहेंगी।",
+        "ମୋବାଇଲ୍ ସ୍ୱାସ୍ଥ୍ୟ ଦଳର ପରୀକ୍ଷା ବିଷୟରେ ଶିଶୁର ଅଙ୍ଗନୱାଡ଼ି କେନ୍ଦ୍ର ବା ସ୍କୁଲରେ ପଚାରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r3_pib_child_screening_hi_2026",
+        2,
+        "स्क्रीनिंग सेवाएं आंगनवाड़ी केंद्रों और स्कूलों में मोबाइल स्वास्थ्य टीमों के माध्यम से प्रदान की जाती रहेंगी"
       ]
     }
   }

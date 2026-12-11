@@ -99,6 +99,28 @@
         2,
         "Provides subscribers with a fixed monthly pension at the age of 60 years, based on their contributions"
       ]
+    },
+    "documents": [
+      {
+        "doc_id": "apy_post_subscriber_form",
+        "evidence": [
+          "src_r3_apy_india_post_scheme",
+          1,
+          "Atal Pension Yojana Subscriber Registration Form"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "For Post Office enrolment, visit an authorised Core Banking Solution post office.",
+        "डाकघर में नामांकन के लिए अधिकृत कोर बैंकिंग सुविधा वाले डाकघर जाएँ।",
+        "ଡାକଘରରେ ନାମଲେଖା ପାଇଁ ଅନୁମୋଦିତ କୋର୍ ବ୍ୟାଙ୍କିଂ ସୁବିଧା ଥିବା ଡାକଘରକୁ ଯାଆନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r3_apy_india_post_scheme",
+        1,
+        "can open an Atal Pension Yojana account in any authorized Core Banking Solution Post Office"
+      ]
     }
   },
   "pmjjby": {

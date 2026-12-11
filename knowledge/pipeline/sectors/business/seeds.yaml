@@ -876,5 +876,79 @@
     "jurisdiction": "central",
     "native_only": true,
     "article_layout": true
+  },
+  {
+    "id": "src_r3_supi_continuation_en",
+    "domain": "business",
+    "schemes": [
+      "stand_up_india"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2334978&lang=1&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Cabinet approves continuation of Stand-Up India to March 2031",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "index_pages": [
+      2
+    ]
+  },
+  {
+    "id": "src_r3_supi_continuation_hi",
+    "domain": "business",
+    "schemes": [
+      "stand_up_india"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335024&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi Cabinet decision on Stand-Up India",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "index_pages": [
+      2
+    ],
+    "alternate_of": "src_r3_supi_continuation_en"
+  },
+  {
+    "id": "src_r3_supi_continuation_or",
+    "domain": "business",
+    "schemes": [
+      "stand_up_india"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335249&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Odia Cabinet decision on Stand-Up India",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "index_pages": [
+      2
+    ],
+    "alternate_of": "src_r3_supi_continuation_en"
   }
 ]

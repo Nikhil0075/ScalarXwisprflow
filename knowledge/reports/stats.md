@@ -1,22 +1,22 @@
 # Corpus statistics
 
-- Official sources retained: **708**
+- Official sources retained: **742**
 - Raw source payload: **229.57 MB**
-- RAG chunks: **7,894** · **21.52 MB**
-- Page/section records: **8,107** · OCR: **855**
+- RAG chunks: **7,981** · **21.97 MB**
+- Page/section records: **8,233** · OCR: **855**
 - Glossary concepts: **1,085**
 - Schemes: **142** · Office entries: **61**
-- Useful links: **2,680** · Media references: **401** · Local visual files: **3**
+- Useful links: **2,828** · Media references: **401** · Local visual files: **3**
 - Open policy conflicts: **3**
-- Byte-identical source aliases: **8**
+- Byte-identical source aliases: **9**
 
 ## Language
 
 | Value | Count |
 | --- | ---: |
-| en | 6,059 |
-| hi | 1,480 |
-| or | 355 |
+| en | 6,070 |
+| hi | 1,541 |
+| or | 370 |
 
 ## Level
 
@@ -24,18 +24,18 @@
 | --- | ---: |
 | L0 | 12 |
 | L1 | 187 |
-| L2 | 2,443 |
-| L3 | 5,252 |
+| L2 | 2,529 |
+| L3 | 5,253 |
 
 ## Scheme
 
 | Value | Count |
 | --- | ---: |
-| aay | 22 |
+| aay | 23 |
 | adip | 413 |
-| apy | 40 |
+| apy | 41 |
 | avyay | 12 |
-| bocw | 28 |
+| bocw | 33 |
 | common_service_centres | 9 |
 | ct_kanya_marriage | 1 |
 | ct_pauni_pasari | 3 |
@@ -45,12 +45,12 @@
 | ddu_gky | 23 |
 | digilocker | 83 |
 | enam | 25 |
-| eshram | 24 |
+| eshram | 38 |
 | esic_abvky | 11 |
-| hp_legal_aid | 6 |
+| hp_legal_aid | 17 |
 | hsrt | 15 |
-| jal_jeevan_mission | 299 |
-| jh_abua_awas | 1 |
+| jal_jeevan_mission | 309 |
+| jh_abua_awas | 4 |
 | jh_guruji_credit_card | 7 |
 | jh_sarvajan_pension | 6 |
 | jssk | 40 |
@@ -59,8 +59,8 @@
 | khelo_india | 109 |
 | mgnrega | 29 |
 | mh_disabled_farm_support | 2 |
-| mission_shakti | 22 |
-| mission_vatsalya | 10 |
+| mission_shakti | 25 |
+| mission_vatsalya | 12 |
 | mp_labour_exgratia | 1 |
 | mp_lpg_refill | 1 |
 | mp_sc_relief | 1 |
@@ -70,12 +70,12 @@
 | mp_worker_death | 1 |
 | mp_worker_tools | 1 |
 | mudra | 13 |
-| nalsa_legal_aid | 109 |
+| nalsa_legal_aid | 122 |
 | nalsa_victim_compensation | 5 |
 | naps | 13 |
 | ncs | 13 |
-| nfsa | 183 |
-| nikshay_poshan | 8 |
+| nfsa | 186 |
+| nikshay_poshan | 10 |
 | nmms | 15 |
 | nsap_family | 160 |
 | nsap_old_age | 148 |
@@ -88,11 +88,11 @@
 | od_kalia | 1 |
 | od_madhu_babu_pension | 20 |
 | od_marriage_incentive | 11 |
-| one_stop_centre | 12 |
-| onorc | 115 |
+| one_stop_centre | 15 |
+| onorc | 119 |
 | or_aahaar_overview | 16 |
 | or_abadana | 27 |
-| or_artist_pension | 15 |
+| or_artist_pension | 16 |
 | or_construction_welfare | 51 |
 | or_gjay | 28 |
 | or_laptop_dbt | 1 |
@@ -109,19 +109,19 @@
 | pension | 209 |
 | pkvy | 14 |
 | pm_ajay | 16 |
-| pm_janman_housing | 32 |
+| pm_janman_housing | 33 |
 | pm_kisan | 98 |
 | pm_kmy | 111 |
 | pm_kusum | 136 |
-| pm_poshan | 5 |
+| pm_poshan | 7 |
 | pm_surya_ghar | 35 |
 | pm_svanidhi | 18 |
 | pm_sym | 24 |
 | pm_usp_csss | 22 |
 | pm_vishwakarma | 82 |
 | pm_yasasvi | 7 |
-| pmay_g | 225 |
-| pmay_u | 210 |
+| pmay_g | 227 |
+| pmay_u | 213 |
 | pmegp | 26 |
 | pmfby | 648 |
 | pmgdisha | 5 |
@@ -132,21 +132,21 @@
 | pmjjby | 25 |
 | pmkvy | 100 |
 | pmmsy | 16 |
-| pmmvy | 86 |
+| pmmvy | 87 |
 | pmsby | 39 |
 | pmsma | 41 |
 | pmuy | 70 |
-| poshan_2 | 41 |
+| poshan_2 | 44 |
 | post_matric | 369 |
 | pre_matric | 356 |
 | rail_concession_forms | 1 |
 | rail_concession_pwd | 14 |
-| rbsk | 8 |
+| rbsk | 10 |
 | rj_annapurna_rasoi | 3 |
 | rj_old_age_pension | 18 |
 | rj_senior_pilgrimage | 8 |
 | rwbcis | 51 |
-| sbm_g | 126 |
+| sbm_g | 134 |
 | sc_post_matric | 14 |
 | sc_pre_matric | 10 |
 | sdrf_crop_relief | 42 |
@@ -155,7 +155,7 @@
 | soil_health_card | 51 |
 | sportsperson_pension | 48 |
 | sportsperson_welfare | 48 |
-| stand_up_india | 6 |
+| stand_up_india | 9 |
 | sukanya_samriddhi | 21 |
 | tn_student_bus_pass | 6 |
 | udid | 566 |
@@ -179,7 +179,7 @@
 | farmer_pension | 110 |
 | financial_aid | 4 |
 | fisheries | 16 |
-| general | 3,192 |
+| general | 3,279 |
 | grievance | 53 |
 | income_support | 114 |
 | inputs_subsidy | 14 |
@@ -195,7 +195,7 @@
 | Value | Count |
 | --- | ---: |
 | P0 | 190 |
-| P1 | 432 |
+| P1 | 466 |
 | P2 | 72 |
 | P3 | 14 |
 
@@ -543,6 +543,11 @@
 - [Hindi Odisha co-branded Ayushman and GJAY card guidance](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2121009&lang=2&reg=48) · src_r3_gjay_card_launch_hi · 163,645 bytes · 2026-12-11T11:06:45+00:00
 - [Odia Ayushman Vay Vandana eligibility and application guidance](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2082486&lang=2&reg=48) · src_r3_pmjay_vay_vandana_or · 116,123 bytes · 2026-12-11T11:06:44+00:00
 - [Hindi Ayushman Vay Vandana eligibility and application guidance](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2082304&lang=2&reg=3) · src_r3_pmjay_vay_vandana_hi · 127,748 bytes · 2026-12-11T11:06:46+00:00
+- [Official PMSMA instructions for pregnant women](https://pmsma.mohfw.gov.in/wp-content/uploads/2016/10/i-am-pregnant-women.pdf) · src_r3_pmsma_nhm_checkup_leaflet · 295,713 bytes · 2026-12-11T11:24:10+00:00
+- [Madhya Pradesh JSSK hospital and Anganwadi support](https://mphc.gov.in/PDF/web_pdf/JJC/PDF/LAW%20%26%20POLICY/GUIDELINES/Social%20Protection%20Schemes%20for%20Children%20and%20Adolescents%20in%20Madhya%20Pradesh.pdf) · src_r3_jssk_mp_social_protection · 1,573,188 bytes · 2026-12-11T11:24:13+00:00
+- [Hindi TB nutritional assistance and service access](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160456&id=160456&lang=2&reg=48) · src_r3_pib_nikshay_nutrition_hi_2026 · 965,608 bytes · 2026-12-11T16:33:10+00:00
+- [Hindi child health screening programme and referrals](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2257654&lang=2&reg=48) · src_r3_pib_child_screening_hi_2026 · 147,775 bytes · 2026-12-11T16:28:50+00:00
+- [Hindi official Ni-kshay nutrition eligibility and benefits](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2071033&lang=2&reg=48) · src_r3_pib_nikshay_applicant_curr_hi · 319,747 bytes · 2026-12-11T16:33:06+00:00
 - [National Food Security Act ration](https://nfsa.gov.in/acts-rules) · src_nfsa · 30,697 bytes · 2026-12-10T12:40:23+00:00
 - [Department food portability explainer](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10448_20261112_11530101.pdf) · src_wave1_official_16 · 1,146,379 bytes · 2026-12-10T12:47:30+00:00
 - [Public distribution and ration reforms overview](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/oct/doc20251015667601.pdf) · src_wave1_official_17 · 2,884,798 bytes · 2026-12-10T12:47:31+00:00
@@ -613,6 +618,9 @@
 - [Odia district information on ration card and grievance access](https://balangir.odisha.gov.in/departments/khaadaya-yaogaana-ebam-khaautai-kalayaana) · src_r2d_or_pds_balangir · 444,419 bytes · 2026-12-11T04:39:14+00:00
 - [Rajasthan Annapurna Rasoi official FAQ and meal access](https://shreeannapurnarasoi.rajasthan.gov.in/fAQs.aspx) · src_r2d_rj_annapurna_public_faq · 29,744 bytes · 2026-12-11T04:46:14+00:00
 - [Aahaar service availability in Puri municipality](https://pmcpuri.odisha.gov.in/ProgrammeScheme.htm) · src_r2d_puri_aahar_services · 51,809 bytes · 2026-12-11T04:49:34+00:00
+- [Odisha One checklist for new NFSA ration cards](https://blogodishaone.odisha.gov.in/how-to-apply-for-a-new-ration-card-under-nfsa-through-odisha-one-portal/) · src_r3_nfsa_odisha_one_apply · 146,263 bytes · 2026-12-11T11:22:30+00:00
+- [Local Antyodaya and priority household ration eligibility and submissions](https://cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=109) · src_r3_aay_mp_eligibility_documents · 16,575 bytes · 2026-12-11T11:23:22+00:00
+- [Odia ration portability eligibility and access](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1847597&lang=2&reg=48) · src_r3_pib_onorc_interstate_or · 161,045 bytes · 2026-12-11T16:31:43+00:00
 - [PMAY Gramin](https://pmayg.dord.gov.in/netiayHome/Uploaded/Guidelines-English_Book_Final.pdf) · src_pmay_g · 6,702,111 bytes · 2026-12-10T12:40:24+00:00
 - [PMAY Urban 2.0 operational guidelines](https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf) · src_pmay_urban_guidelines · 5,771,975 bytes · 2026-12-10T12:42:05+00:00
 - [Ministry PMAY Urban operational guideline index](https://pmay-urban.gov.in/index.php/guideline) · src_pmay_u_guidance · 111,236 bytes · 2026-12-10T12:42:13+00:00
@@ -642,6 +650,10 @@
 - [Odia parliamentary response on PM-JANMAN coverage in Odisha](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2223503&lang=2&reg=48) · src_r2d_janman_action_or · 686,846 bytes · 2026-12-11T04:41:58+00:00
 - [Official Odia release on housing survey follow-up in Odisha](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2336288&lang=2&reg=48) · src_r2d_pmayg_survey_latest_or · 155,358 bytes · 2026-12-11T04:49:35+00:00
 - [Official Odia explanation of the PMAY-U 2.0 rental housing component](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2086797&lang=2&reg=3) · src_r2d_pmayg_application_odisha_or · 320,704 bytes · 2026-12-11T04:49:33+00:00
+- [Abua Awas verification and household status notifications](https://cm.jharkhand.gov.in/node/13624) · src_r3_jh_abua_status_portal_hi · 55,140 bytes · 2026-12-11T11:22:30+00:00
+- [Hindi ministry guidance on rural household survey and eligibility](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2226427&lang=2&reg=3) · src_r3_pib_rural_housing_survey_2026_hi · 237,928 bytes · 2026-12-11T16:28:52+00:00
+- [Hindi urban housing scheme options and application route](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2179839&lang=2&reg=48) · src_r3_pib_urban_2_housing_apply_hi · 171,984 bytes · 2026-12-11T16:29:00+00:00
+- [Odia national tribal housing and public services programme](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1980865&lang=2&reg=48) · src_r3_pib_janman_pvtg_cabinet_or · 200,017 bytes · 2026-12-11T16:31:42+00:00
 - [2 Affordable Housing in Partnership - Standard Operating Procedure (April, 2026) Click Here](https://pmay-urban.gov.in/uploads/guidelines/AHP-SOP.pdf) · src_pmay_u_guidance_87cb32e2bb · 17,858,860 bytes · 2026-12-10T12:44:54+00:00
 - [e-Shram card](https://eshram.gov.in/faqs) · src_eshram · 298,445 bytes · 2026-12-10T12:42:02+00:00
 - [Pradhan Mantri Shram Yogi Maandhan](https://www.labour.gov.in/static/uploads/2025/07/cdc13db52c1398b561576094a81b7b7d.pdf) · src_pm_sym · 400,209 bytes · 2026-12-10T12:42:05+00:00
@@ -679,6 +691,10 @@
 - [Odisha Shramik Sahayata helpline and grievance categories](https://labourdirectorate.odisha.gov.in/or/node/295) · src_r2d_od_labor_public_helpline · 34,260 bytes · 2026-12-11T04:41:55+00:00
 - [Odisha construction worker welfare board rules and eligible benefits](https://labourdirectorate.odisha.gov.in/sites/default/files/2022-04/W.pdf) · src_r2d_odisha_bocw_gazette · 103,475 bytes · 2026-12-11T04:49:34+00:00
 - [Official ESIC ABVKY claim and applicant requirements](https://roodisha.esic.gov.in/attachments/publicationfile/d6e14f86c51e3210aaa3b3eb4cd086e5.pdf) · src_r2d_abvky_odisha_brochure · 18,851 bytes · 2026-12-11T04:46:15+00:00
+- [Hindi worker registration and protection under the labour codes](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160662&id=160662&lang=2&reg=6) · src_r3_labour_codes_explainer_hi · 732,576 bytes · 2026-12-11T11:22:27+00:00
+- [Hindi official labour code worker and social-security protections](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2224027&lang=2&reg=3) · src_r3_labour_codes_claims_hi · 138,227 bytes · 2026-12-11T11:22:28+00:00
+- [Jammu and Kashmir construction worker registration documents](https://jkbocw.gov.in/StaticPages/WorkerInformation.aspx) · src_r3_bocw_jk_board_apply · 58,140 bytes · 2026-12-11T11:24:12+00:00
+- [Hindi e-Shram registration and assistance for platform workers](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2303647&lang=2&reg=48) · src_r3_eshram_gig_help_2026_hi · 551,605 bytes · 2026-12-11T11:29:05+00:00
 - [Pradhan Mantri Suraksha Bima Yojana](https://jansuraksha.gov.in/Forms-PMSBY.aspx?hl=en-IN) · src_pmsby · 16,152 bytes · 2026-12-10T12:44:08+00:00
 - [Direct Benefit Transfer](https://www.dbtbharat.gov.in/index.php/static-page-content/spagecont?id=1) · src_dbt · 226,026 bytes · 2026-12-10T12:43:47+00:00
 - [Jan Suraksha public rules and forms](https://jansuraksha.gov.in/Rules.aspx) · src_jansuraksha_rules · 16,087 bytes · 2026-12-10T12:44:23+00:00
@@ -706,6 +722,7 @@
 - [Official Hindi public funds system and direct benefit payments](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2088532&lang=2&reg=48) · src_r2c_dbt_payment_system_hi · 596,280 bytes · 2026-12-10T20:54:06+00:00
 - [Official Hindi guidance on direct benefit transfer and linked accounts](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2330416&lang=2&reg=48) · src_r2c_dbt_identity_hi · 748,000 bytes · 2026-12-10T20:52:06+00:00
 - [Official Odia Jan Dhan account access and features](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2161510&lang=2&reg=3) · src_r2d_jandhan_annual_or · 509,411 bytes · 2026-12-11T04:46:28+00:00
+- [Atal Pension Yojana enrolment at post offices](https://www.indiapost.gov.in/insurance-services/apy) · src_r3_apy_india_post_scheme · 205,904 bytes · 2026-12-11T11:22:26+00:00
 - [Pradhan Mantri Matru Vandana Yojana](https://wcd.gov.in/offerings/pradhan-mantri-matru-vandana-yojana) · src_pmmvy · 517,503 bytes · 2026-12-10T12:57:21+00:00
 - [Saksham Anganwadi and Poshan 2.0](https://www.spniwcd.wcd.gov.in/uploads/pdf/Revision_in_Mission_Saksham_Anganwadi_Poshan2.0_Guidelines.pdf) · src_poshan_2 · 832,907 bytes · 2026-12-10T12:57:19+00:00
 - [Sukanya Samriddhi Account](https://www.nsiindia.gov.in/writereaddata/SchemeRules/SukanyaSamriddhiAccountSchemeRule.pdf) · src_sukanya_samriddhi · 338,192 bytes · 2026-12-10T12:57:25+00:00
@@ -745,6 +762,12 @@
 - [Odia official explanation of revised Anganwadi and nutrition benefits](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1910604&lang=2&reg=48) · src_r2d_poshan_public_field_or · 236,331 bytes · 2026-12-11T04:39:15+00:00
 - [Odia official information on Anganwadi enrolment and nutrition monitoring](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1923781&lang=2&reg=48) · src_r2d_poshan_tracking_or · 198,504 bytes · 2026-12-11T04:39:13+00:00
 - [Odia official feature on maternity benefit access and support](https://www.pib.gov.in/FeaturesDeatils.aspx?ModuleId=2&NoteId=154827&id=154827&lang=2&reg=48) · src_r2d_maternity_benefits_feature_or · 665,710 bytes · 2026-12-11T04:39:19+00:00
+- [Odia Odisha release on Subhadra coverage and access](https://cm.odisha.gov.in/index.php/or/latest-news/saubhadaraa-sahaayataa-raasai-paradaana-kalae-maanayabara-maukhayamanatarai) · src_r3_subhadra_cm_public_or · 54,743 bytes · 2026-12-11T11:23:22+00:00
+- [Hindi Mission Vatsalya eligibility and care services](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2288129&lang=2&reg=48) · src_r3_pib_nikshay_nutrition_payment_hi · 142,304 bytes · 2026-12-11T16:28:57+00:00
+- [Hindi official update on referrals to One Stop Centres](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2341440&lang=2&reg=48) · src_r3_pib_shakti_onesstop_hi_2026 · 328,404 bytes · 2026-12-11T16:28:55+00:00
+- [Odia official POSHAN and maternity helpline and assistance](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2281103&lang=2&reg=48) · src_r3_pib_poshan_helpline_2026_or · 637,556 bytes · 2026-12-11T16:33:08+00:00
+- [Odia early support and referral protocol for Anganwadi children](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1980968&lang=2&reg=48) · src_r3_pib_anganwadi_early_support_or · 184,946 bytes · 2026-12-11T16:31:36+00:00
+- [Hindi official Mission Shakti service components](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2119131&lang=2&reg=48) · src_r3_pib_shakti_component_hi · 168,737 bytes · 2026-12-11T16:31:45+00:00
 - [National Scholarship Portal](https://scholarships.gov.in/Students) · src_nsp · 106,979 bytes · 2026-12-10T12:57:20+00:00
 - [Official National Scholarship Portal scheme index](https://scholarships.gov.in/All-Scholarships) · src_nsp_scholarships_current · 205,156 bytes · 2026-12-10T12:57:27+00:00
 - [PM POSHAN eligibility and school meal standards](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290055&lang=2&reg=48) · src_poshan_school_reply · 122,203 bytes · 2026-12-10T19:31:50+00:00
@@ -773,6 +796,7 @@
 - [Rajasthan NMMS school application document checklist](https://rajshaladarpan.rajasthan.gov.in/sd1/NMMS/howtoapply.aspx) · src_r3_nmms_raj_school · 10,180 bytes · 2026-12-11T10:37:26+00:00
 - [Tamil Nadu SC post-matric scholarship document checklist](https://tnadw.tn.gov.in/scholarships/postmatric) · src_r3_tn_post_matric · 50,666 bytes · 2026-12-11T10:37:25+00:00
 - [Official Goa scholarship scheme checklists](https://cmscholarship.goa.gov.in/flogin.aspx) · src_r3_goa_scholarship_checklist · 179,154 bytes · 2026-12-11T10:39:48+00:00
+- [Hindi official PM POSHAN school meal safety and guidelines](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2082346&lang=2&reg=48) · src_r3_poshan_school_safe_meals_hi · 182,992 bytes · 2026-12-11T11:27:09+00:00
 - [Specifications](https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_3039_G.pdf) · src_nsp_scholarships_current_26465be093 · 272,068 bytes · 2026-12-10T13:01:12+00:00
 - [Specifications](https://scholarships.gov.in/public/schemeGuidelines/AICTE/PM_USPY(SSSJKL)SchemeSpecifications.pdf) · src_nsp_scholarships_current_d93d7bd84d · 847,214 bytes · 2026-12-10T13:02:18+00:00
 - [Specifications](https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2010_G.pdf) · src_nsp_scholarships_current_2d29dd0cbc · 569,125 bytes · 2026-12-10T13:02:14+00:00
@@ -844,6 +868,9 @@
 - [Hindi source on PMEGP new non-farm microenterprise support](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160753&lang=2&reg=48) · src_r2c_pmegp_pub_footprint_hi · 359,446 bytes · 2026-12-10T20:40:31+00:00
 - [Odia official Cabinet release on the restructured PM SVANidhi scheme](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2161324&lang=2&reg=3) · src_r2d_svanidhi_latest_cabinet_or · 224,035 bytes · 2026-12-11T04:36:56+00:00
 - [Official Hindi update on MUDRA loan access](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2240225&lang=2&reg=3) · src_r2d_mudra_access_hi · 127,258 bytes · 2026-12-11T04:51:51+00:00
+- [Cabinet approves continuation of Stand-Up India to March 2031](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2334978&lang=1&reg=48) · src_r3_supi_continuation_en · 92,583 bytes · 2026-12-11T11:28:57+00:00
+- [Hindi Cabinet decision on Stand-Up India](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335024&lang=2&reg=48) · src_r3_supi_continuation_hi · 115,643 bytes · 2026-12-11T11:28:58+00:00
+- [Odia Cabinet decision on Stand-Up India](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335249&lang=2&reg=48) · src_r3_supi_continuation_or · 136,160 bytes · 2026-12-11T11:29:01+00:00
 - [Pradhan Mantri Ujjwala Yojana](https://pmuy.gov.in/faq.html) · src_pmuy · 71,987 bytes · 2026-12-11T04:41:55+00:00
 - [PM Surya Ghar Muft Bijli Yojana](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/mar/doc2025313520001.pdf) · src_pm_surya_ghar · 471,133 bytes · 2026-12-10T13:00:14+00:00
 - [Swachh Bharat Mission Gramin](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc202611750301.pdf) · src_sbm_g · 2,885,923 bytes · 2026-12-10T13:00:15+00:00
@@ -879,6 +906,10 @@
 - [Official Hindi article on household toilets and rural sanitation](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=158750&lang=2&reg=3) · src_r2d_sbm_hindi_household · 664,940 bytes · 2026-12-11T04:49:37+00:00
 - [Official Odia information on Swachh Bharat Gramin services](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1853206&lang=2&reg=48) · src_r2d_sbm_odia_services · 145,580 bytes · 2026-12-11T04:46:19+00:00
 - [PM Surya Ghar documents and consumer application process in West Bengal](https://wb.gov.in/government-schemes-details-pm-surya-ghar-muft-bijli-yojana-scheme.aspx) · src_r3_wb_surya_documents · 62,082 bytes · 2026-12-11T10:37:25+00:00
+- [Hindi rural sanitation applications in Uttarakhand](https://swajal.uk.gov.in/hi/scheme/%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%9A%E0%A5%8D%E0%A4%9B-%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4-%E0%A4%AE%E0%A4%BF%E0%A4%B6%E0%A4%A8-%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A5%80%E0%A4%A3/) · src_r3_sbm_uk_application_hi · 121,850 bytes · 2026-12-11T11:27:10+00:00
+- [Hindi official Jal Jeevan Mission 2.0 handover and certification guidance](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2318753&lang=1&reg=3) · src_r3_pm_janman_responses_hi · 303,968 bytes · 2026-12-11T11:27:11+00:00
+- [Odia official rural water quality and water testing guidance](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1954921&lang=2&reg=48) · src_r3_pib_jjm_water_quality_or · 142,906 bytes · 2026-12-11T16:33:07+00:00
+- [Hindi Jal Jeevan Mission 2.0 extension and community management](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2243592&lang=2&reg=48) · src_r3_pib_water_2_0_status_hi · 487,099 bytes · 2026-12-11T16:31:45+00:00
 - [JJM-Guideline-Hindi.pdf](https://jaljeevanmission.gov.in/sites/default/files/guideline/JJM-Guideline-Hindi.pdf) · src_jjm_hindi_rules_9ddb614a2c · 30,585,182 bytes · 2026-12-10T13:01:09+00:00
 - [NALSA free legal aid](https://nalsa.gov.in/legal-aid/) · src_nalsa_legal_aid · 136,903 bytes · 2026-12-10T14:24:35+00:00
 - [Victim Compensation Scheme](https://nalsa.gov.in/victim-compensation/) · src_nalsa_victim_compensation · 113,416 bytes · 2026-12-10T14:24:37+00:00
@@ -888,6 +919,8 @@
 - [National Legal Services Authority Hindi citizen guidance](https://cdnbbsr.s3waas.gov.in/s3ec0487f7ee4fdb57bdfd52179947211b/uploads/2024/09/2024092466.pdf) · src_r2c_nalsa_guide_hi · 286,954 bytes · 2026-12-10T20:37:54+00:00
 - [Hindi legal aid public service procedures and free helpline](https://himachalpradesh.nalsa.gov.in/hi/विधिक-सहायता/) · src_r2c_hp_nalsa_citizen_hi · 98,923 bytes · 2026-12-10T20:48:08+00:00
 - [Hindi legal authority checklist for the NALSA survivor compensation application](https://damananddiu.nalsa.gov.in/hi/scheme/%E0%A4%AE%E0%A5%81%E0%A4%86%E0%A4%B5%E0%A4%9C%E0%A4%BC%E0%A4%BE-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE/) · src_r3_nalsa_victim_docs_daman_hi · 103,882 bytes · 2026-12-11T11:09:09+00:00
+- [Odia free legal aid eligibility and ways to apply](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=155950&lang=2&reg=48) · src_r3_pib_legal_aid_applicant_or · 316,855 bytes · 2026-12-11T11:27:13+00:00
+- [Hindi national legal aid access and applicant guidance](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2187756&lang=2&reg=48) · src_r3_pib_legal_aid_applicant_hi · 651,466 bytes · 2026-12-11T16:29:02+00:00
 - [Railway Divyangjan concession card](https://scr.indianrailways.gov.in/ministry/our-division/preview/1655) · src_rail_concession_pwd · 108,489 bytes · 2026-12-10T14:24:37+00:00
 - [Odisha bus fare concessions](https://odishatransport.gov.in/Application/uploadDocuments/Notification/Rules_1794567848.pdf) · src_od_bus_concession · 3,300,873 bytes · 2026-12-10T14:24:40+00:00
 - [Chennai student bus pass](https://mtcbus.tn.gov.in/Home/students/14) · src_tn_student_bus_pass · 54,014 bytes · 2026-12-10T14:24:44+00:00
@@ -902,6 +935,7 @@
 - [Government sports scheme guidelines](https://sports.yas.gov.in/documents/guidelines) · src_khelo_india_guidelines_index · 117,198 bytes · 2026-12-10T14:24:45+00:00
 - [Hindi announcement on applications for sportsperson welfare and pension](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1840131&lang=2&reg=3) · src_r2d_sports_public_services_hi · 167,729 bytes · 2026-12-11T04:21:03+00:00
 - [Official Khelo India athlete identification and training pathway](https://dashboard.kheloindia.gov.in/public/front/assets/become_kia/How%20to%20become%20a%20Khelo%20India%20Athlete.pdf) · src_r2d_khelo_athlete_pathway · 99,416 bytes · 2026-12-11T04:53:51+00:00
+- [Odisha artist pension eligibility and applicant papers](https://sdg.odisha.gov.in/uploads/6a3c82c2-ab10-41d2-892d-d60d95d5f36b_70ef39e0-e870-460a-b5ba-be4023540267.pdf) · src_r3_artist_odisha_sdg_compendium · 14,228,110 bytes · 2026-12-11T11:22:28+00:00
 - [Pradhan Mantri Gramin Digital Saksharta Abhiyan](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2037600&lang=2&reg=48) · src_pmgdisha · 89,718 bytes · 2026-12-10T14:24:42+00:00
 - [DigiLocker digital documents](https://wb.digilocker.gov.in/web/about/faq) · src_digilocker · 219,509 bytes · 2026-12-10T14:24:41+00:00
 - [Common Service Centres](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2202905&lang=1&reg=1) · src_common_service_centres · 239,807 bytes · 2026-12-10T14:24:43+00:00

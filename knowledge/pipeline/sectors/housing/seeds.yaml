@@ -1016,5 +1016,97 @@
         ]
       ]
     }
+  },
+  {
+    "id": "src_r3_jh_abua_status_portal_hi",
+    "domain": "housing",
+    "schemes": [
+      "jh_abua_awas"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://cm.jharkhand.gov.in/node/13624",
+    "publisher": "Chief Minister of Jharkhand",
+    "title": "Abua Awas verification and household status notifications",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-JH",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_pib_rural_housing_survey_2026_hi",
+    "domain": "housing",
+    "schemes": [
+      "pmay_g",
+      "pm_janman_housing"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2226427&lang=2&reg=3",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi ministry guidance on rural household survey and eligibility",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_pib_urban_2_housing_apply_hi",
+    "domain": "housing",
+    "schemes": [
+      "pmay_u"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2179839&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi urban housing scheme options and application route",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "index_pages": [
+      2
+    ]
+  },
+  {
+    "id": "src_r3_pib_janman_pvtg_cabinet_or",
+    "domain": "housing",
+    "schemes": [
+      "pm_janman_housing"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1980865&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Odia national tribal housing and public services programme",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      1
+    ],
+    "article_layout": true
   }
 ]

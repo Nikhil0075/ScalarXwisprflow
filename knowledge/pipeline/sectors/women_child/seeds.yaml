@@ -1133,5 +1133,155 @@
     "jurisdiction": "central",
     "native_only": true,
     "article_layout": true
+  },
+  {
+    "id": "src_r3_subhadra_cm_public_or",
+    "domain": "women_child",
+    "schemes": [
+      "or_subhadra"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://cm.odisha.gov.in/index.php/or/latest-news/saubhadaraa-sahaayataa-raasai-paradaana-kalae-maanayabara-maukhayamanatarai",
+    "publisher": "Chief Minister of Odisha",
+    "title": "Odia Odisha release on Subhadra coverage and access",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_pages": [
+      1
+    ]
+  },
+  {
+    "id": "src_r3_pib_nikshay_nutrition_payment_hi",
+    "domain": "women_child",
+    "schemes": [
+      "mission_vatsalya"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2288129&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi Mission Vatsalya eligibility and care services",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_pib_shakti_onesstop_hi_2026",
+    "domain": "women_child",
+    "schemes": [
+      "mission_shakti",
+      "one_stop_centre"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2341440&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi official update on referrals to One Stop Centres",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_pib_poshan_helpline_2026_or",
+    "domain": "women_child",
+    "schemes": [
+      "poshan_2",
+      "pmmvy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2281103&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Odia official POSHAN and maternity helpline and assistance",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "sections": {
+      "2": [
+        [
+          "POSHAN ଟ୍ରାକର ପୁଷ୍ଟିକର",
+          "ପ୍ରଧାନମନ୍ତ୍ରୀ ଗତିଶକ୍ତି ସମନ୍ୱିତ"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "src_r3_pib_anganwadi_early_support_or",
+    "domain": "women_child",
+    "schemes": [
+      "poshan_2"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1980968&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Odia early support and referral protocol for Anganwadi children",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_pib_shakti_component_hi",
+    "domain": "women_child",
+    "schemes": [
+      "mission_shakti"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2119131&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi official Mission Shakti service components",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      1
+    ],
+    "article_layout": true
   }
 ]

@@ -878,5 +878,99 @@
     "jurisdiction": "state",
     "native_only": true,
     "local_example": true
+  },
+  {
+    "id": "src_r3_sbm_uk_application_hi",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "sbm_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://swajal.uk.gov.in/hi/scheme/%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%9A%E0%A5%8D%E0%A4%9B-%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4-%E0%A4%AE%E0%A4%BF%E0%A4%B6%E0%A4%A8-%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A5%80%E0%A4%A3/",
+    "publisher": "Uttarakhand Drinking Water and Sanitation Department",
+    "title": "Hindi rural sanitation applications in Uttarakhand",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-UK",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true
+  },
+  {
+    "id": "src_r3_pm_janman_responses_hi",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "jal_jeevan_mission"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2318753&lang=1&reg=3",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi official Jal Jeevan Mission 2.0 handover and certification guidance",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_pib_jjm_water_quality_or",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "jal_jeevan_mission"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1954921&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Odia official rural water quality and water testing guidance",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "sections": {
+      "2": [
+        [
+          "ଯୋଜନା ଗୁଡ଼ିକର ଦୀର୍ଘକାଳୀନ",
+          "ସବ୍‌କା ସାଥ"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "src_r3_pib_water_2_0_status_hi",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "jal_jeevan_mission"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2243592&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi Jal Jeevan Mission 2.0 extension and community management",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true
   }
 ]

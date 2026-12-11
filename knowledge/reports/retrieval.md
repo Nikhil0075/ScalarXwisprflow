@@ -25,8 +25,8 @@ Scores measure whether a cited source appears in the top five. They do not measu
 | education | hi | — | 9/9 |
 | education | hinglish | — | 9/9 |
 | education | or | — | 9/9 |
-| food_security | en | — | 9/9 |
-| food_security | hi | — | 6/9 |
+| food_security | en | — | 8/9 |
+| food_security | hi | — | 5/9 |
 | food_security | hinglish | — | 9/9 |
 | food_security | or | — | 8/9 |
 | health | en | — | 9/9 |
@@ -38,7 +38,7 @@ Scores measure whether a cited source appears in the top five. They do not measu
 | housing | hinglish | — | 8/8 |
 | housing | or | — | 5/8 |
 | labour | en | — | 9/9 |
-| labour | hi | — | 4/9 |
+| labour | hi | — | 3/9 |
 | labour | hinglish | — | 8/9 |
 | labour | or | — | 7/9 |
 | public_safety_justice | en | — | 9/9 |
@@ -70,11 +70,11 @@ Scores measure whether a cited source appears in the top five. They do not measu
 | transport | hinglish | — | 9/9 |
 | transport | or | — | 9/9 |
 | utility_sanitation | en | — | 8/9 |
-| utility_sanitation | hi | — | 9/9 |
+| utility_sanitation | hi | — | 7/9 |
 | utility_sanitation | hinglish | — | 9/9 |
 | utility_sanitation | or | — | 7/9 |
 | women_child | en | — | 9/9 |
-| women_child | hi | — | 9/9 |
+| women_child | hi | — | 8/9 |
 | women_child | hinglish | — | 8/9 |
 | women_child | or | — | 8/9 |
 
@@ -197,7 +197,9 @@ Scores measure whether a cited source appears in the top five. They do not measu
 - or · ବନ୍ୟାରେ ଫସଲ ନଷ୍ଟ। ରିଲିଫ ବିଷୟରେ କେଉଁଠି ଜାଣିବି?
 - hi · जिसकी कमाई से घर चलता था, उनका देहांत हो गया। परिवार लाभ योजना में किसे मदद मिलती है?
 - or · ମଧୁ ବାବୁ ଭତ୍ତା ପାଇଁ ବୟସ ପ୍ରମାଣ କେଉଁଟା ଦେବି?
+- en · We have no steady income and my father is elderly. What’s the Antyodaya category meant for?
 - hi · मुफ्त अनाज वाली गरीब कल्याण योजना क्या एनएफएसए कार्ड वालों के लिए है?
+- hi · अंत्योदय राशन की श्रेणी बदलवाने के लिए किस दफ्तर में पूछना चाहिए?
 - hi · दुकानदार कह रहा है अनाज उठा लिया है, हमें मिला नहीं। शिकायत का नंबर कहाँ है?
 - hi · भुवनेश्वर के आहार केंद्र में पका भोजन लेने के लिए कोई कार्ड दिखाना पड़ता है क्या?
 - or · ଦୋକାନୀ ଚାଉଳ ଦେଲେନି, ରାସନ ଅଭିଯୋଗ ପାଇଁ କାହାକୁ ଫୋନ କରିବି?
@@ -208,6 +210,7 @@ Scores measure whether a cited source appears in the top five. They do not measu
 - or · ସହରରେ ଭଡ଼ା ଘରେ ରହୁଛୁ ଆଉ ପକ୍କା ଘର ନାହିଁ। ପିଏମ୍ ଆବାସ ସହରୀ ପାଇଁ ଯୋଗ୍ୟ କି?
 - or · ନିଜ ଜମିରେ ଘର କରିବାକୁ ପିଏମ୍ ଆବାସ ସହରୀରେ ଜମି କାଗଜ ଦରକାର କି?
 - or · ସହରୀ ଆବାସର ଫର୍ମ ଦେଇଛି। ପିଏମ୍ ଆବାସ ପୋର୍ଟାଲରେ ତା ସ୍ଥିତି ଦେଖିପାରିବି କି?
+- hi · मैं घरों में काम करती हूँ। ई-श्रम कार्ड असंगठित कामगारों के लिए है क्या?
 - hi · निर्माण मज़दूर बोर्ड में नाम लिखाने के लिए साल भर में कितने दिन काम किया होना चाहिए?
 - hi · ई-श्रम पंजीकरण में आधार देना है। फ़ोन आधार से जुड़ा न हो तो कहाँ जाऊँ?
 - hi · मानधन के लिए बैंक की कौन-सी जानकारी लेकर सेवा केंद्र जाना चाहिए?
@@ -217,6 +220,7 @@ Scores measure whether a cited source appears in the top five. They do not measu
 - or · ଆଧାରରେ ମୋବାଇଲ ନମ୍ବର ଯୋଡ଼ା ନାହିଁ। ଇ-ଶ୍ରମ ପାଇଁ କେଉଁ କେନ୍ଦ୍ରକୁ ଯିବି?
 - or · ଇ-ଶ୍ରମ ପୋର୍ଟାଲରେ ଲଗଇନ ହେଉନି। କେଉଁ ହେଲ୍ପଡେସ୍କ ସହ କଥା ହେବି?
 - hi · पहली बार खाता खोल रहा हूँ। जन धन खाते में न्यूनतम पैसे रखना अनिवार्य है?
+- hi · मिशन शक्ति सिर्फ आश्रय गृह चलाती है या काम करने वाली महिलाओं के लिए भी सेवाएँ हैं?
 - hinglish · mera toddler anganwadi nahi gaya tha, Poshan 2 me chhote bachche ka nutrition cover hai?
 - or · ପିଲାର ପୋଷଣ ପାଇଁ ସକ୍ଷମ ଅଙ୍ଗନବାଡ଼ିରେ କାହାକୁ ପଚାରିବି?
 - hi · मैं ग्रामीण परिवार से हूँ। दीनदयाल ग्रामीण कौशल्य योजना की उम्र की शर्त क्या है?
@@ -224,6 +228,8 @@ Scores measure whether a cited source appears in the top five. They do not measu
 - hi · विश्वकर्मा के लिए आधार के अलावा राशन कार्ड या परिवार का विवरण भी चाहिए?
 - or · ସ୍ୱନିଧିର ଆବେଦନ ଅନଲାଇନରେ ନ ପାରିଲେ ପୌର କାର୍ଯ୍ୟାଳୟକୁ ଯିବି କି?
 - en · Where can a Ujjwala consumer in Madhya Pradesh find the state’s separate refill subsidy conditions?
+- hi · गाँव के घर में शौचालय नहीं है। स्वच्छ भारत ग्रामीण में पात्रता किसे मिलती है?
+- hi · ग्रामीण शौचालय की सहायता के लिए आवेदन पंचायत में दूँ या अलग पोर्टल है?
 - or · ଗାଁର ଛୋଟ ପଡ଼ାର ଘରକୁ ମଧ୍ୟ ଜଳ ଜୀବନ ମିଶନରେ ନଳ ଆସିବ କି?
 - or · ହର ଘର ଜଳ ନଳରେ ପାଣି ଆସୁନି। କେଉଁଠି ଅଭିଯୋଗ କରିବି?
 - or · ନାଲସାରେ ଦରଖାସ୍ତ ଦେଇଛି, ଉତ୍ତର ଆସିନି। ସରକାରୀ ହେଲ୍ପଲାଇନ କେଉଁଟା?

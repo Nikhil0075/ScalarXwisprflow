@@ -87,7 +87,17 @@
         2,
         "Toll-Free Legal Aid Helpline – 15100"
       ]
-    }
+    },
+    "documents": [
+      {
+        "doc_id": "legal_aid_id_and_category",
+        "evidence": [
+          "src_nalsa_legal_aid",
+          2,
+          "identity proofs, requisite certificates/affidavit as proof of belonging to a particular category"
+        ]
+      }
+    ]
   },
   "nalsa_victim_compensation": {
     "documents": [

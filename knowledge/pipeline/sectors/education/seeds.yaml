@@ -1068,5 +1068,26 @@
       18,
       19
     ]
+  },
+  {
+    "id": "src_r3_poshan_school_safe_meals_hi",
+    "domain": "education",
+    "schemes": [
+      "pm_poshan"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2082346&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi official PM POSHAN school meal safety and guidelines",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
   }
 ]

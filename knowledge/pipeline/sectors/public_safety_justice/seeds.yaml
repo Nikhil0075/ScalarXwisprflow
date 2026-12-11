@@ -3,7 +3,8 @@
     "id": "src_nalsa_legal_aid",
     "domain": "public_safety_justice",
     "schemes": [
-      "nalsa_legal_aid"
+      "nalsa_legal_aid",
+      "hp_legal_aid"
     ],
     "categories": [
       "general"
@@ -289,6 +290,76 @@
     "local_example": true,
     "index_pages": [
       5
+    ]
+  },
+  {
+    "id": "src_r3_hp_nalsa_help_hindi",
+    "domain": "public_safety_justice",
+    "schemes": [
+      "hp_legal_aid"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://himachalpradesh.nalsa.gov.in/hi/%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BF%E0%A4%95-%E0%A4%B8%E0%A4%B9%E0%A4%BE%E0%A4%AF%E0%A4%A4%E0%A4%BE/",
+    "publisher": "Himachal Pradesh State Legal Services Authority",
+    "title": "Hindi legal aid application and eligibility",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-HP",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_pages": [
+      2
+    ]
+  },
+  {
+    "id": "src_r3_pib_legal_aid_applicant_or",
+    "domain": "public_safety_justice",
+    "schemes": [
+      "nalsa_legal_aid"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=155950&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Odia free legal aid eligibility and ways to apply",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "alternate_of": "src_r3_pib_legal_aid_applicant_hi"
+  },
+  {
+    "id": "src_r3_pib_legal_aid_applicant_hi",
+    "domain": "public_safety_justice",
+    "schemes": [
+      "nalsa_legal_aid"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2187756&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi national legal aid access and applicant guidance",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "index_pages": [
+      2
     ]
   }
 ]

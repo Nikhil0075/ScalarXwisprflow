@@ -932,5 +932,101 @@
     "jurisdiction": "central",
     "native_only": true,
     "index_only": true
+  },
+  {
+    "id": "src_r3_labour_codes_explainer_hi",
+    "domain": "labour",
+    "schemes": [
+      "eshram"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160662&id=160662&lang=2&reg=6",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi worker registration and protection under the labour codes",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      3
+    ]
+  },
+  {
+    "id": "src_r3_labour_codes_claims_hi",
+    "domain": "labour",
+    "schemes": [
+      "eshram",
+      "bocw"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2224027&lang=2&reg=3",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi official labour code worker and social-security protections",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_bocw_jk_board_apply",
+    "domain": "labour",
+    "schemes": [
+      "bocw"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://jkbocw.gov.in/StaticPages/WorkerInformation.aspx",
+    "publisher": "Jammu and Kashmir Building and Other Construction Workers Welfare Board",
+    "title": "Jammu and Kashmir construction worker registration documents",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-JK",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_pages": [
+      9,
+      11,
+      12,
+      13
+    ]
+  },
+  {
+    "id": "src_r3_eshram_gig_help_2026_hi",
+    "domain": "labour",
+    "schemes": [
+      "eshram"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2303647&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi e-Shram registration and assistance for platform workers",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "index_pages": [
+      2
+    ]
   }
 ]
