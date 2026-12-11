@@ -739,5 +739,58 @@
     "index_pages": [
       1
     ]
+  },
+  {
+    "id": "src_r3_pib_finance_claims_process_hi",
+    "domain": "banking_insurance",
+    "schemes": [
+      "pmjjby"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2237694&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi government response on insurance claim settlement and assistance",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_pib_apy_dfs_factsheet_hi",
+    "domain": "banking_insurance",
+    "schemes": [
+      "apy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=150833&lang=2&reg=3",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi Atal Pension Yojana contribution and account guidance",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "sections": {
+      "2": [
+        [
+          "अटल पेंशन योजना (एपीवाई)",
+          "कुल उपभोक्ता | पुरुष उपभोक्ता | महिला उपभोक्ता | ट्रांसेजेंड"
+        ]
+      ]
+    }
   }
 ]

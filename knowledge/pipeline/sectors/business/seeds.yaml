@@ -950,5 +950,77 @@
       2
     ],
     "alternate_of": "src_r3_supi_continuation_en"
+  },
+  {
+    "id": "src_r3_pib_jansamarth_applicant_hi",
+    "domain": "business",
+    "schemes": [
+      "mudra",
+      "pmegp",
+      "pm_svanidhi"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247079&lang=2&reg=3",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi JanSamarth application steps for credit-linked schemes",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_mudra_tg_local_papers",
+    "domain": "business",
+    "schemes": [
+      "mudra"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://peddapalli.telangana.gov.in/mudra/",
+    "publisher": "Peddapalli District Administration",
+    "title": "Peddapalli Mudra eligibility and indicative applicant documents",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-TG",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_only": true
+  },
+  {
+    "id": "src_r3_pib_pm_vishwakarma_application_guide_hi",
+    "domain": "business",
+    "schemes": [
+      "pm_vishwakarma"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=153531&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi Vishwakarma official scheme overview and enrolment",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true
   }
 ]

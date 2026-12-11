@@ -41,7 +41,17 @@
         5,
         "official website: https://www.digilocker.gov.in/"
       ]
-    }
+    },
+    "documents": [
+      {
+        "doc_id": "digilocker_verification_gov_id",
+        "evidence": [
+          "src_digilocker",
+          6,
+          "verifying your account using Aadhaar or another supported Government ID"
+        ]
+      }
+    ]
   },
   "common_service_centres": {
     "where_to_apply": {

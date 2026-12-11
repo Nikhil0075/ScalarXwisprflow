@@ -629,5 +629,29 @@
         "The 29th December, 2025 Guideline on SWEEKRUTI"
       ]
     }
+  },
+  "rj_old_age_pension": {
+    "documents": [
+      {
+        "doc_id": "rj_old_age_pension_form",
+        "evidence": [
+          "src_r3_rj_sje_pension_hindi_service",
+          1,
+          "पेंशन हेतु पात्र ग्रामीण व्‍यक्ति निर्धारित प्रपत्र में विकास अधिकारी"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "In Rajasthan, the department directs rural applicants to the Panchayat Samiti development officer and urban applicants to the Subdivision Officer’s office.",
+        "ग्रामीण आवेदक पंचायत समिति के विकास अधिकारी और शहरी आवेदक उपखण्ड अधिकारी कार्यालय में आवेदन दें।",
+        "ରାଜସ୍ଥାନରେ ଗ୍ରାମୀଣ ଆବେଦକ ପଞ୍ଚାୟତ ସମିତିର ବିକାଶ ଅଧିକାରୀଙ୍କୁ ଏବଂ ସହରାଞ୍ଚଳ ଆବେଦକ ଉପଖଣ୍ଡ ଅଧିକାରୀଙ୍କ କାର୍ଯ୍ୟାଳୟରେ ଆବେଦନ ଦିଅନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r3_rj_sje_pension_hindi_service",
+        1,
+        "पेंशन हेतु पात्र ग्रामीण व्‍यक्ति निर्धारित प्रपत्र में विकास अधिकारी, पंचायत समिति (जिसमें आवेदन निवास कर रहा है) एवं शहरी क्षेत्र का आवेदन उपखण्‍ड अधिकारी कार्यालय में आवेदन पत्र प्रस्‍तुत कर सकता है"
+      ]
+    }
   }
 }

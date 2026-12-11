@@ -2608,5 +2608,83 @@
       3,
       12
     ]
+  },
+  {
+    "id": "src_r3_rj_sje_pension_hindi_service",
+    "domain": "social_welfare",
+    "schemes": [
+      "rj_old_age_pension"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://sje.rajasthan.gov.in/schemes/Pension.html",
+    "publisher": "Rajasthan Social Justice and Empowerment Department",
+    "title": "Rajasthan pension application guidance",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-RJ",
+    "jurisdiction": "state",
+    "native_only": true,
+    "index_pages": [
+      1
+    ]
+  },
+  {
+    "id": "src_r3_or_subarnapur_pension_forms_or",
+    "domain": "social_welfare",
+    "schemes": [
+      "nsap_family",
+      "nsap_widow",
+      "nsap_old_age"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://subarnapur.odisha.gov.in/more/forms",
+    "publisher": "Subarnapur District Administration",
+    "title": "Odia pension and family benefit official application forms index",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_only": true
+  },
+  {
+    "id": "src_r3_pib_nsap_worker_pension_hi",
+    "domain": "social_welfare",
+    "schemes": [
+      "nsap_old_age",
+      "nsap_widow",
+      "nsap_family"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2330729&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi social security coverage and revised NSAP retirement and family benefits",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "sections": {
+      "2": [
+        [
+          "प्रधानमंत्री सामाजिक सहायता योजना",
+          "सामाजिक सुरक्षा संहिता, 2020"
+        ]
+      ]
+    }
   }
 ]

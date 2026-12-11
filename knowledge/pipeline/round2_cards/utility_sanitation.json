@@ -272,6 +272,32 @@
         12,
         "व्यक्तिगत घरेलू शौचालय निर्माण के लिए प्रोत्साहन हेतु नागरिक पोर्टल के माध्यम से ऑनलाइन आवेदन"
       ]
-    }
+    },
+    "documents": [
+      {
+        "doc_id": "thane_sbm_house_record",
+        "evidence": [
+          "src_r3_mh_thane_toilet_checklist",
+          27,
+          "Gram Panchayat certificate with House Record (Form 8)"
+        ]
+      },
+      {
+        "doc_id": "thane_sbm_no_toilet_declaration",
+        "evidence": [
+          "src_r3_mh_thane_toilet_checklist",
+          27,
+          "Declaration stating no toilet exists and name not in previous list"
+        ]
+      },
+      {
+        "doc_id": "thane_sbm_bank_passbook",
+        "evidence": [
+          "src_r3_mh_thane_toilet_checklist",
+          27,
+          "6) Bank Passbook"
+        ]
+      }
+    ]
   }
 }

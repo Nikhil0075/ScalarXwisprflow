@@ -133,5 +133,39 @@
       ]
     },
     "match_language": true
+  },
+  {
+    "id": "src_r3_pib_digital_literacy_delivery_or",
+    "domain": "science_it",
+    "schemes": [
+      "pmgdisha",
+      "common_service_centres"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2136521&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Odia digital literacy programme closure and DigiLocker access",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "sections": {
+      "2": [
+        [
+          "ଜନ ସେବା କେନ୍ଦ୍ର (ସିଏସସି) କାର୍ଯ୍ୟକ୍ରମ ଭାରତ ସରକାରଙ୍କ ଏକ ପଦକ୍ଷେ",
+          "ଭାରତର ଡିଜିଟାଲ୍ପରିବର୍ତ୍ତନ କେବଳ ଉପଲବ୍ଧତା ଉପରେ ଆଧାରିତ ନୁହେଁ; ଏହ"
+        ],
+        [
+          "ପ୍ରଧାନମନ୍ତ୍ରୀ ଗ୍ରାମୀଣ ଡିଜିଟାଲ୍ସାକ୍ଷରତା ଅଭିଯାନ ଗ୍ରାମୀଣ ନାଗରିକ",
+          "ସେହିପରି କର୍ମଯୋଗୀ ଆଇଗଟ୍‌ ପ୍ଲାଟଫର୍ମରେ ମଇ 2025 ସୁଦ୍ଧା, 1.07 କୋଟ"
+        ]
+      ]
+    }
   }
 ]

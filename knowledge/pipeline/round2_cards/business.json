@@ -218,7 +218,33 @@
         3,
         "Commercial Banks (SCBs), Non-Banking Financial Companies (NBFCs) and Micro Finance Institutions (MFIs)"
       ]
-    }
+    },
+    "documents": [
+      {
+        "doc_id": "mudra_peddapalli_kyc",
+        "evidence": [
+          "src_r3_mudra_tg_local_papers",
+          5,
+          "Aadhaar & PAN"
+        ]
+      },
+      {
+        "doc_id": "mudra_peddapalli_passbook",
+        "evidence": [
+          "src_r3_mudra_tg_local_papers",
+          5,
+          "Bank account details & passbook copy"
+        ]
+      },
+      {
+        "doc_id": "mudra_peddapalli_plan",
+        "evidence": [
+          "src_r3_mudra_tg_local_papers",
+          5,
+          "Simple business plan/project report"
+        ]
+      }
+    ]
   },
   "pmegp": {
     "eligibility": [
@@ -311,18 +337,42 @@
           4,
           "The applicant should be a native of Uttar Pradesh and their age should be between 18 years to 40 years"
         ]
+      },
+      {
+        "text_en": "The applicant must be from Uttar Pradesh and aged 18 to 40.",
+        "evidence": [
+          "src_up_yuva_swarojgar",
+          4,
+          "The applicant should be a native of Uttar Pradesh and their age should be between 18 years to 40 years"
+        ]
+      },
+      {
+        "text_en": "Applicants must have passed high school or an equivalent qualification.",
+        "evidence": [
+          "src_up_yuva_swarojgar",
+          4,
+          "minimum educational qualification of the applicant should be passing high school or equivalent"
+        ]
       }
     ],
     "where_to_apply": {
       "value": [
-        "Apply through the Uttar Pradesh Directorate of Industries portal.",
-        "उत्तर प्रदेश उद्योग निदेशालय के पोर्टल पर आवेदन करें।",
-        "ଉତ୍ତର ପ୍ରଦେଶ ଶିଳ୍ପ ନିର୍ଦ୍ଦେଶାଳୟ ପୋର୍ଟାଲରେ ଆବେଦନ କରନ୍ତୁ।"
+        "Apply through the Uttar Pradesh Directorate of Industries UPMSME portal.",
+        "उत्तर प्रदेश उद्योग निदेशालय के यूपीएमएसएमई पोर्टल से आवेदन करें।",
+        "ଉତ୍ତର ପ୍ରଦେଶ ଶିଳ୍ପ ନିର୍ଦ୍ଦେଶାଳୟର ୟୁପିଏମ୍‌ଏସ୍‌ଏମ୍‌ଇ ପୋର୍ଟାଲରେ ଆବେଦନ କରନ୍ତୁ।"
       ],
       "evidence": [
         "src_up_yuva_swarojgar",
         5,
         "Applicants applies directly from Directorate of Industries UPMSME portal"
+      ]
+    },
+    "portal": {
+      "value": "https://msme1connect.up.gov.in/scheme-list/mukhyamantri-yuva-swarojgar-yojana",
+      "evidence": [
+        "src_up_yuva_swarojgar",
+        2,
+        "Mukhyamantri Yuva Swarojgar Yojana"
       ]
     }
   },

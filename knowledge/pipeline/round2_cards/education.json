@@ -82,6 +82,14 @@
           2,
           "Scheduled Caste students studying in Classes IX and X, whose annual family income does not exceed ₹2.50 lakh, are eligible"
         ]
+      },
+      {
+        "text_en": "For Component 1, eligible Scheduled Caste students attend class IX or X at a recognized school. Annual parent or guardian income must be at most ₹2.50 lakh under the cited Tamil Nadu guidance.",
+        "evidence": [
+          "src_r3_tn_sc_pre_matric_papers",
+          5,
+          "SC students studying IX and X Std in recognized schools, parent/guardian annual income up to Rs.2.50 lakh"
+        ]
       }
     ],
     "department": {
@@ -111,7 +119,41 @@
         18,
         "Pre Matric Scholarship for SC Student - Apply on NSP Portal"
       ]
-    }
+    },
+    "documents": [
+      {
+        "doc_id": "pre_matric_tn_community",
+        "evidence": [
+          "src_r3_tn_sc_pre_matric_papers",
+          6,
+          "Community Certificate"
+        ]
+      },
+      {
+        "doc_id": "pre_matric_tn_income_component1",
+        "evidence": [
+          "src_r3_tn_sc_pre_matric_papers",
+          6,
+          "Income Certificate (Component-1)"
+        ]
+      },
+      {
+        "doc_id": "pre_matric_tn_parent_occupation_component2",
+        "evidence": [
+          "src_r3_tn_sc_pre_matric_papers",
+          6,
+          "Parent occupation proof (Component-2)"
+        ]
+      },
+      {
+        "doc_id": "pre_matric_tn_marks",
+        "evidence": [
+          "src_r3_tn_sc_pre_matric_papers",
+          6,
+          "Previous year mark sheet"
+        ]
+      }
+    ]
   },
   "sc_post_matric": {
     "eligibility": [
@@ -341,5 +383,71 @@
         "The PM-USP – Central Sector Scheme Of Scholarship For College And University Students (CSSS) scheme is now open for fresh applications"
       ]
     }
+  },
+  "jh_guruji_credit_card": {
+    "documents": [
+      {
+        "doc_id": "gscc_student_aadhaar",
+        "evidence": [
+          "src_r3_jh_gscc_official_faq",
+          6,
+          "Student’s AADHAR Card"
+        ]
+      },
+      {
+        "doc_id": "gscc_class_10",
+        "evidence": [
+          "src_r3_jh_gscc_official_faq",
+          6,
+          "Class 10TH Certificate of the Applicant"
+        ]
+      },
+      {
+        "doc_id": "gscc_admission_receipt",
+        "evidence": [
+          "src_r3_jh_gscc_official_faq",
+          6,
+          "Admission Receipt"
+        ]
+      },
+      {
+        "doc_id": "gscc_institute_fees",
+        "evidence": [
+          "src_r3_jh_gscc_official_faq",
+          6,
+          "Prospectus/Certificate (from the competent authority of the institution)"
+        ]
+      }
+    ],
+    "portal": {
+      "value": "https://gscc.jharkhand.gov.in/",
+      "evidence": [
+        "src_r3_jh_gscc_official_faq",
+        4,
+        "https://gscc.jharkhand.gov.in"
+      ]
+    },
+    "where_to_apply": {
+      "value": [
+        "Apply on the Jharkhand Guruji Student Credit Card portal.",
+        "झारखंड गुरुजी स्टूडेंट क्रेडिट कार्ड पोर्टल पर आवेदन करें।",
+        "ଝାଡ଼ଖଣ୍ଡ ଗୁରୁଜୀ ଛାତ୍ର କ୍ରେଡିଟ୍ କାର୍ଡ ପୋର୍ଟାଲରେ ଆବେଦନ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r3_jh_gscc_official_faq",
+        4,
+        "Visit official website for the GSCC Scheme on https://gscc.jharkhand.gov.in"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "Students in integrated undergraduate or postgraduate courses can apply if they meet the other scheme requirements.",
+        "evidence": [
+          "src_r3_jh_gscc_official_faq",
+          31,
+          "students enrolled in integrated UG/PG courses are eligible to apply under GSCC scheme"
+        ]
+      }
+    ]
   }
 }

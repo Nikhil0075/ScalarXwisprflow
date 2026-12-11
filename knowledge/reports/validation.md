@@ -9,30 +9,30 @@
 | PASS | Record citations resolve to source and hash |  |
 | PASS | Glossary, catalog, and disability cross-references |  |
 | PASS | Closed taxonomies, scheme and page IDs |  |
-| PASS | Chunk word limits and documented short clauses | 3,056 short page/section exceptions |
+| PASS | Chunk word limits and documented short clauses | 3,068 short page/section exceptions |
 | PASS | Duplicate and near-duplicate chunks | 0 duplicates |
 | PASS | Chunk script agrees with language | 0 mismatches |
 | PASS | Verbatim chunk, eligibility and conflict quotes |  |
 | PASS | Verbatim scheme card field and document quotes |  |
-| GAP | scheme card completeness · social_welfare | eligibility 11/14 (79%), documents 8/14 (57%), where_to_apply 9/14 (64%), portal 11/14 (79%), helpline 1/14 (7%), department 8/14 (57%), benefit_summary 10/14 (71%) |
-| GAP | scheme card completeness | eligibility 78/107 (73%), documents 65/107 (61%), where_to_apply 78/107 (73%), portal 90/107 (84%), helpline 21/107 (20%), department 37/107 (35%), benefit_summary 66/107 (62%) |
+| GAP | scheme card completeness · social_welfare | eligibility 11/14 (79%), documents 9/14 (64%), where_to_apply 10/14 (71%), portal 11/14 (79%), helpline 1/14 (7%), department 8/14 (57%), benefit_summary 10/14 (71%) |
+| GAP | scheme card completeness | eligibility 79/107 (74%), documents 76/107 (71%), where_to_apply 81/107 (76%), portal 90/107 (84%), helpline 22/107 (21%), department 37/107 (35%), benefit_summary 66/107 (62%) |
 | GAP | scheme card completeness · health | eligibility 8/10 (80%), documents 6/10 (60%), where_to_apply 7/10 (70%), portal 10/10 (100%), helpline 3/10 (30%), department 1/10 (10%), benefit_summary 8/10 (80%) |
-| GAP | scheme card completeness · food_security | eligibility 5/7 (71%), documents 3/7 (43%), where_to_apply 6/7 (86%), portal 6/7 (86%), helpline 0/7 (0%), department 1/7 (14%), benefit_summary 5/7 (71%) |
-| GAP | scheme card completeness · housing | eligibility 3/4 (75%), documents 2/4 (50%), where_to_apply 3/4 (75%), portal 4/4 (100%), helpline 0/4 (0%), department 3/4 (75%), benefit_summary 4/4 (100%) |
+| GAP | scheme card completeness · food_security | eligibility 5/7 (71%), documents 5/7 (71%), where_to_apply 6/7 (86%), portal 6/7 (86%), helpline 1/7 (14%), department 1/7 (14%), benefit_summary 5/7 (71%) |
+| GAP | scheme card completeness · housing | eligibility 3/4 (75%), documents 3/4 (75%), where_to_apply 3/4 (75%), portal 4/4 (100%), helpline 0/4 (0%), department 3/4 (75%), benefit_summary 4/4 (100%) |
 | GAP | scheme card completeness · labour | eligibility 9/11 (82%), documents 9/11 (82%), where_to_apply 10/11 (91%), portal 10/11 (91%), helpline 4/11 (36%), department 6/11 (55%), benefit_summary 6/11 (55%) |
 | GAP | scheme card completeness · banking_insurance | eligibility 4/5 (80%), documents 5/5 (100%), where_to_apply 5/5 (100%), portal 5/5 (100%), helpline 0/5 (0%), department 2/5 (40%), benefit_summary 2/5 (40%) |
-| GAP | scheme card completeness · women_child | eligibility 8/9 (89%), documents 4/9 (44%), where_to_apply 5/9 (56%), portal 7/9 (78%), helpline 7/9 (78%), department 4/9 (44%), benefit_summary 6/9 (67%) |
-| GAP | scheme card completeness · education | eligibility 6/10 (60%), documents 5/10 (50%), where_to_apply 5/10 (50%), portal 9/10 (90%), helpline 1/10 (10%), department 6/10 (60%), benefit_summary 5/10 (50%) |
+| GAP | scheme card completeness · women_child | eligibility 8/9 (89%), documents 6/9 (67%), where_to_apply 6/9 (67%), portal 7/9 (78%), helpline 7/9 (78%), department 4/9 (44%), benefit_summary 6/9 (67%) |
+| GAP | scheme card completeness · education | eligibility 7/10 (70%), documents 7/10 (70%), where_to_apply 6/10 (60%), portal 9/10 (90%), helpline 1/10 (10%), department 6/10 (60%), benefit_summary 5/10 (50%) |
 | GAP | scheme card completeness · skills_employment | eligibility 4/6 (67%), documents 4/6 (67%), where_to_apply 5/6 (83%), portal 5/6 (83%), helpline 1/6 (17%), department 1/6 (17%), benefit_summary 2/6 (33%) |
-| GAP | scheme card completeness · business | eligibility 8/9 (89%), documents 4/9 (44%), where_to_apply 6/9 (67%), portal 7/9 (78%), helpline 1/9 (11%), department 2/9 (22%), benefit_summary 5/9 (56%) |
-| GAP | scheme card completeness · utility_sanitation | eligibility 4/5 (80%), documents 2/5 (40%), where_to_apply 4/5 (80%), portal 5/5 (100%), helpline 1/5 (20%), department 1/5 (20%), benefit_summary 4/5 (80%) |
+| GAP | scheme card completeness · business | eligibility 8/9 (89%), documents 5/9 (56%), where_to_apply 6/9 (67%), portal 7/9 (78%), helpline 1/9 (11%), department 2/9 (22%), benefit_summary 5/9 (56%) |
+| GAP | scheme card completeness · utility_sanitation | eligibility 4/5 (80%), documents 3/5 (60%), where_to_apply 4/5 (80%), portal 5/5 (100%), helpline 1/5 (20%), department 1/5 (20%), benefit_summary 4/5 (80%) |
 | GAP | scheme card completeness · public_safety_justice | eligibility 1/3 (33%), documents 3/3 (100%), where_to_apply 3/3 (100%), portal 3/3 (100%), helpline 2/3 (67%), department 0/3 (0%), benefit_summary 3/3 (100%) |
 | GAP | scheme card completeness · transport | eligibility 2/4 (50%), documents 4/4 (100%), where_to_apply 3/4 (75%), portal 3/4 (75%), helpline 0/4 (0%), department 0/4 (0%), benefit_summary 0/4 (0%) |
 | GAP | scheme card completeness · sports_culture | eligibility 3/4 (75%), documents 4/4 (100%), where_to_apply 4/4 (100%), portal 3/4 (75%), helpline 0/4 (0%), department 2/4 (50%), benefit_summary 3/4 (75%) |
-| GAP | scheme card completeness · science_it | eligibility 1/3 (33%), documents 0/3 (0%), where_to_apply 2/3 (67%), portal 1/3 (33%), helpline 0/3 (0%), department 0/3 (0%), benefit_summary 2/3 (67%) |
+| GAP | scheme card completeness · science_it | eligibility 1/3 (33%), documents 1/3 (33%), where_to_apply 2/3 (67%), portal 1/3 (33%), helpline 0/3 (0%), department 0/3 (0%), benefit_summary 2/3 (67%) |
 | GAP | scheme card completeness · tourism | eligibility 1/3 (33%), documents 2/3 (67%), where_to_apply 1/3 (33%), portal 1/3 (33%), helpline 0/3 (0%), department 0/3 (0%), benefit_summary 1/3 (33%) |
-| GAP | Round 2 native passage growth · hi | +448 net native additions of 600 required; 712 in expanded sectors |
-| GAP | Round 2 native passage growth · or | +276 net native additions of 300 required; 281 in expanded sectors |
+| GAP | Round 2 native passage growth · hi | +494 net native additions of 600 required; 758 in expanded sectors |
+| GAP | Round 2 native passage growth · or | +278 net native additions of 300 required; 283 in expanded sectors |
 | GAP | Plain-language parent and translation flags |  |
 | PASS | Aadhaar-like identifiers or unapproved phone strings in extracted text |  |
 | PASS | Chunk usability gate and domain |  |
@@ -66,7 +66,7 @@
 | PASS | Requested record domains |  |
 | PASS | Welfare evaluation fixtures · banking_insurance | 40 questions with independent language rows |
 | PASS | Top-five source coverage · banking_insurance · en | 9/9 |
-| PASS | Top-five source coverage · banking_insurance · hi | 8/9 |
+| GAP | Top-five source coverage · banking_insurance · hi | 7/9 |
 | PASS | Top-five source coverage · banking_insurance · hinglish | 9/9 |
 | PASS | Top-five source coverage · banking_insurance · or | 9/9 |
 | PASS | Welfare evaluation fixtures · business | 40 questions with independent language rows |
@@ -111,7 +111,7 @@
 | PASS | Top-five source coverage · science_it · or | 8/9 |
 | PASS | Welfare evaluation fixtures · skills_employment | 40 questions with independent language rows |
 | PASS | Top-five source coverage · skills_employment · en | 9/9 |
-| PASS | Top-five source coverage · skills_employment · hi | 8/9 |
+| GAP | Top-five source coverage · skills_employment · hi | 7/9 |
 | PASS | Top-five source coverage · skills_employment · hinglish | 9/9 |
 | PASS | Top-five source coverage · skills_employment · or | 8/9 |
 | PASS | Welfare evaluation fixtures · social_welfare | 40 questions with independent language rows |
@@ -141,11 +141,11 @@
 | GAP | Top-five source coverage · utility_sanitation · or | 7/9 |
 | PASS | Welfare evaluation fixtures · women_child | 40 questions with independent language rows |
 | PASS | Top-five source coverage · women_child · en | 9/9 |
-| PASS | Top-five source coverage · women_child · hi | 8/9 |
+| GAP | Top-five source coverage · women_child · hi | 7/9 |
 | PASS | Top-five source coverage · women_child · hinglish | 8/9 |
 | PASS | Top-five source coverage · women_child · or | 8/9 |
 | PASS | 21 Schedule disability types | 21 verified labels |
 | PASS | 300 glossary concepts with all four language labels | 544 glossary concepts |
 | PASS | 120 questions, 30 per language, around 15 out of scope | 124 questions, 16 designed out of scope, 20 unanswerable in this build |
 | PASS | Answerable question references resolve |  |
-| PASS | Unpacked package size recorded | 399.90 MB |
+| PASS | Unpacked package size recorded | 402.25 MB |

@@ -972,5 +972,78 @@
       2
     ],
     "article_layout": true
+  },
+  {
+    "id": "src_r3_mh_thane_toilet_checklist",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "sbm_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://zpthane.maharashtra.gov.in/en/district-water-and-sanitation-department/",
+    "publisher": "Thane Zilla Parishad",
+    "title": "Thane household toilet incentive document checklist",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-MH",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_pages": [
+      27
+    ]
+  },
+  {
+    "id": "src_r3_pib_jjm_eligible_households_hi",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "jal_jeevan_mission"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290149&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi rural water supply coverage and household access",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_pib_jjm_odisha_governance_or",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "jal_jeevan_mission"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2245042&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Odia Odisha Jal Jeevan Mission 2.0 village governance agreement",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true
   }
 ]

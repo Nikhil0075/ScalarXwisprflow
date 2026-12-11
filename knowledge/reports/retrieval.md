@@ -10,7 +10,7 @@ Scores measure whether a cited source appears in the top five. They do not measu
 | agriculture | hinglish | — | 17/32 |
 | agriculture | or | — | 14/32 |
 | banking_insurance | en | — | 9/9 |
-| banking_insurance | hi | — | 8/9 |
+| banking_insurance | hi | — | 7/9 |
 | banking_insurance | hinglish | — | 9/9 |
 | banking_insurance | or | — | 9/9 |
 | business | en | — | 9/9 |
@@ -50,7 +50,7 @@ Scores measure whether a cited source appears in the top five. They do not measu
 | science_it | hinglish | — | 8/9 |
 | science_it | or | — | 8/9 |
 | skills_employment | en | — | 9/9 |
-| skills_employment | hi | — | 8/9 |
+| skills_employment | hi | — | 7/9 |
 | skills_employment | hinglish | — | 9/9 |
 | skills_employment | or | — | 8/9 |
 | social_welfare | en | — | 9/9 |
@@ -74,7 +74,7 @@ Scores measure whether a cited source appears in the top five. They do not measu
 | utility_sanitation | hinglish | — | 9/9 |
 | utility_sanitation | or | — | 7/9 |
 | women_child | en | — | 9/9 |
-| women_child | hi | — | 8/9 |
+| women_child | hi | — | 7/9 |
 | women_child | hinglish | — | 8/9 |
 | women_child | or | — | 8/9 |
 
@@ -220,9 +220,12 @@ Scores measure whether a cited source appears in the top five. They do not measu
 - or · ଆଧାରରେ ମୋବାଇଲ ନମ୍ବର ଯୋଡ଼ା ନାହିଁ। ଇ-ଶ୍ରମ ପାଇଁ କେଉଁ କେନ୍ଦ୍ରକୁ ଯିବି?
 - or · ଇ-ଶ୍ରମ ପୋର୍ଟାଲରେ ଲଗଇନ ହେଉନି। କେଉଁ ହେଲ୍ପଡେସ୍କ ସହ କଥା ହେବି?
 - hi · पहली बार खाता खोल रहा हूँ। जन धन खाते में न्यूनतम पैसे रखना अनिवार्य है?
+- hi · नया अटल पेंशन खाता खोलने के लिए उम्र और आयकर की शर्त क्या है?
 - hi · मिशन शक्ति सिर्फ आश्रय गृह चलाती है या काम करने वाली महिलाओं के लिए भी सेवाएँ हैं?
+- hi · संकट में किसी बच्चे के लिए मिशन वात्सल्य की चाइल्ड हेल्पलाइन कहाँ मिलेगी?
 - hinglish · mera toddler anganwadi nahi gaya tha, Poshan 2 me chhote bachche ka nutrition cover hai?
 - or · ପିଲାର ପୋଷଣ ପାଇଁ ସକ୍ଷମ ଅଙ୍ଗନବାଡ଼ିରେ କାହାକୁ ପଚାରିବି?
+- hi · गाँव में मजदूरी चाहिए। नई विकसित भारत रोजगार गारंटी में किस परिवार को काम माँगने का अधिकार है?
 - hi · मैं ग्रामीण परिवार से हूँ। दीनदयाल ग्रामीण कौशल्य योजना की उम्र की शर्त क्या है?
 - or · କୋରାପୁଟରେ କାମ ମାଗିବାକୁ ପଞ୍ଚାୟତରେ ଦରଖାସ୍ତ ଦେବି କି?
 - hi · विश्वकर्मा के लिए आधार के अलावा राशन कार्ड या परिवार का विवरण भी चाहिए?

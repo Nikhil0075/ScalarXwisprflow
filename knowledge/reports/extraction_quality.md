@@ -304,6 +304,9 @@ Repaired OCR figures remain visible in the page transcription and are omitted fr
 | [src_r2d_pm_ajay_hindi_details](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=154386&id=154386&lang=2&reg=3) | hi | 1 | 100% → 100% | official_html (1) |
 | [src_r3_nsap_manipur_form](https://socialwelfare.mn.gov.in/media/filer_public/08/23/08236136-ac0c-46b6-a34e-c48164f59061/nsapapplicationform.pdf) | en | 2 | 50% → 50% | pdf_text (2) |
 | [src_r3_or_mbp_gajapati_dept](https://gajapati.odisha.gov.in/departments/jailalaa-saamaajaika-saurakasaa-kaarayayaalaya) | or | 14 | 100% → 100% | official_html (14) |
+| [src_r3_rj_sje_pension_hindi_service](https://sje.rajasthan.gov.in/schemes/Pension.html) | hi | 1 | 100% → 100% | official_html (1) |
+| [src_r3_or_subarnapur_pension_forms_or](https://subarnapur.odisha.gov.in/more/forms) | or | 2 | 100% → 100% | official_html (2) |
+| [src_r3_pib_nsap_worker_pension_hi](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2330729&lang=2&reg=48) | hi | 1 | 100% → 100% | official_html (1) |
 | [src_directory_lucknow](https://lucknow.nic.in/schemes/) | en | 2 | 0% → 0% | official_html (2) |
 | [src_directory_bhopal](https://bhopal.nic.in/en/schemes/) | en | 2 | 0% → 0% | official_html (2) |
 | [src_directory_papumpare](https://papumpare.nic.in/schemes/) | en | 3 | 67% → 67% | official_html (3) |
@@ -451,6 +454,7 @@ Repaired OCR figures remain visible in the page transcription and are omitted fr
 | [src_r3_nfsa_odisha_one_apply](https://blogodishaone.odisha.gov.in/how-to-apply-for-a-new-ration-card-under-nfsa-through-odisha-one-portal/) | en | 42 | 81% → 81% | official_html (42) |
 | [src_r3_aay_mp_eligibility_documents](https://cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=109) | hi | 2 | 50% → 50% | official_html (2) |
 | [src_r3_pib_onorc_interstate_or](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1847597&lang=2&reg=48) | or | 2 | 50% → 50% | official_html (2) |
+| [src_r3_ga_new_ration_card_checklist](https://goacivilsupplies.gov.in/faq/) | en | 1 | 100% → 100% | official_html (1) |
 | [src_pmay_g](https://pmayg.dord.gov.in/netiayHome/Uploaded/Guidelines-English_Book_Final.pdf) | en | 152 | 97% → 97% | pdf_text (152) |
 | [src_pmay_urban_guidelines](https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf) | en | 53 | 100% → 100% | pdf_text (53) |
 | [src_pmay_u_guidance](https://pmay-urban.gov.in/index.php/guideline) | en | 2 | 100% → 100% | official_html (2) |
@@ -464,7 +468,7 @@ Repaired OCR figures remain visible in the page transcription and are omitted fr
 | [src_r2_pmayg_awaa_sop](https://pmayg.dord.gov.in/netiay/writereaddata/Circulars/SOP_AwaasPlus2024.pdf) | en | 5 | 80% → 80% | pdf_text (5) |
 | [src_r2_pmayu_faq](https://pmaymis.gov.in/pmaymis2_2024/faq.html) | en | 5 | 60% → 60% | official_html (5) |
 | [src_r2_pmayg_mp](https://www.cmhelpline.mp.gov.in/KnowYourEntitleDetail.aspx?Schemeid=556&pointvalue=1&status=BySchemeFor) | hi | 1 | 100% → 100% | official_html (1) |
-| [src_r2c_pmay_u_hindi](https://pmaymis.gov.in/PMAYMIS2_2024/Operational-Guidelines-of-PMAY-U-2-Hindi.pdf) | hi | 23 | 100% → 100% | pdf_kruti_dev_010 (23) |
+| [src_r2c_pmay_u_hindi](https://pmaymis.gov.in/PMAYMIS2_2024/Operational-Guidelines-of-PMAY-U-2-Hindi.pdf) | hi | 29 | 100% → 100% | pdf_kruti_dev_010 (29) |
 | [src_r2c_pmay_u_access_hi](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290109&lang=2&reg=48) | hi | 1 | 100% → 100% | official_html (1) |
 | [src_r2c_pmay_g_or](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2054777&lang=2&reg=3) | or | 2 | 100% → 100% | official_html (2) |
 | [src_r2c_pmay_g_revised_rules](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2080091&lang=2&reg=48) | en | 1 | 0% → 0% | official_html (1) |
@@ -484,6 +488,8 @@ Repaired OCR figures remain visible in the page transcription and are omitted fr
 | [src_r3_pib_rural_housing_survey_2026_hi](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2226427&lang=2&reg=3) | hi | 1 | 100% → 100% | official_html (1) |
 | [src_r3_pib_urban_2_housing_apply_hi](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2179839&lang=2&reg=48) | hi | 2 | 100% → 100% | official_html (2) |
 | [src_r3_pib_janman_pvtg_cabinet_or](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1980865&lang=2&reg=48) | or | 1 | 100% → 100% | official_html (1) |
+| [src_r3_jh_abua_panchayat_schemes](https://cdnbbsr.s3waas.gov.in/s3ec052151b4c76b4dcb048d06a5c32942/uploads/2025/07/2025071047.pdf) | en | 1 | 100% → 100% | pdf_text (1) |
+| [src_r3_uk_pmay_u_apply_hindi](https://udd.uk.gov.in/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A7%E0%A4%BE%E0%A4%A8-%E0%A4%AE%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80-%E0%A4%86%E0%A4%B5%E0%A4%BE%E0%A4%B8-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE/) | hi | 4 | 75% → 75% | official_html (4) |
 | [src_pmay_u_guidance_87cb32e2bb](https://pmay-urban.gov.in/uploads/guidelines/AHP-SOP.pdf) | en | 39 | 90% → 92% | pdf_text (38), pdfminer (1) |
 | [src_eshram](https://eshram.gov.in/faqs) | en | 46 | 52% → 52% | official_html (46) |
 | [src_pm_sym](https://www.labour.gov.in/static/uploads/2025/07/cdc13db52c1398b561576094a81b7b7d.pdf) | en | 6 | 83% → 83% | pdf_text (6) |
@@ -553,6 +559,8 @@ Repaired OCR figures remain visible in the page transcription and are omitted fr
 | [src_r2c_dbt_identity_hi](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2330416&lang=2&reg=48) | hi | 2 | 50% → 50% | official_html (2) |
 | [src_r2d_jandhan_annual_or](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2161510&lang=2&reg=3) | or | 1 | 100% → 100% | official_html (1) |
 | [src_r3_apy_india_post_scheme](https://www.indiapost.gov.in/insurance-services/apy) | en | 2 | 50% → 50% | official_html (2) |
+| [src_r3_pib_finance_claims_process_hi](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2237694&lang=2&reg=48) | hi | 2 | 100% → 100% | official_html (2) |
+| [src_r3_pib_apy_dfs_factsheet_hi](https://www.pib.gov.in/FactsheetDetails.aspx?Id=150833&lang=2&reg=3) | hi | 1 | 100% → 100% | official_html (1) |
 | [src_pmmvy](https://wcd.gov.in/offerings/pradhan-mantri-matru-vandana-yojana) | en | 64 | 95% → 95% | official_html (64) |
 | [src_poshan_2](https://www.spniwcd.wcd.gov.in/uploads/pdf/Revision_in_Mission_Saksham_Anganwadi_Poshan2.0_Guidelines.pdf) | en | 3 | 100% → 100% | pdf_text (3) |
 | [src_sukanya_samriddhi](https://www.nsiindia.gov.in/writereaddata/SchemeRules/SukanyaSamriddhiAccountSchemeRule.pdf) | en | 4 | 100% → 100% | pdf_text (4) |
@@ -598,6 +606,12 @@ Repaired OCR figures remain visible in the page transcription and are omitted fr
 | [src_r3_pib_poshan_helpline_2026_or](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2281103&lang=2&reg=48) | or | 1 | 100% → 100% | official_html (1) |
 | [src_r3_pib_anganwadi_early_support_or](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1980968&lang=2&reg=48) | or | 2 | 100% → 100% | official_html (2) |
 | [src_r3_pib_shakti_component_hi](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2119131&lang=2&reg=48) | hi | 1 | 100% → 100% | official_html (1) |
+| [src_r3_mn_vatsalya_sponsorship_form](https://socialwelfare.mn.gov.in/media/filer_public/3c/01/3c01c51a-e240-46ea-9aa6-5714cd5f9d41/sponsorship__form_under_mission_vatsalya.pdf) | en | 1 | 100% → 100% | pdf_text (1) |
+| [src_r3_or_malkangiri_sakhi_niwas_documents](https://malkangiri.odisha.gov.in/sites/default/files/2026-03/Regarding%20revised%20uploading%20of%20Notice%20Publication%20for%20Sakhi%20Niwas%20%28Working%20Women%20Hostel%29%2C%20Malkangiri%20in%20the%20District%20portal..pdf) | en | 6 | 100% → 100% | pdf_text (6) |
+| [src_r3_pib_vatsalya_child_services_hi](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2245952&lang=2&reg=48) | hi | 2 | 100% → 100% | official_html (2) |
+| [src_r3_pib_vatsalya_sponsorship_services_hi](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2239965&lang=2&reg=3) | hi | 2 | 100% → 100% | official_html (2) |
+| [src_r3_hp_nalsa_child_support_hi](https://himachalpradesh.nalsa.gov.in/hi/%E0%A4%AC%E0%A4%BE%E0%A4%B2%E0%A4%95-%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A5%80-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE%E0%A4%8F%E0%A4%81/) | hi | 3 | 67% → 67% | official_html (3) |
+| [src_r3_pib_vatsalya_service_access_hi](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238510&lang=1&reg=3) | hi | 1 | 100% → 100% | official_html (1) |
 | [src_nsp](https://scholarships.gov.in/Students) | en | 10 | 60% → 60% | official_html (10) |
 | [src_nsp_scholarships_current](https://scholarships.gov.in/All-Scholarships) | en | 32 | 56% → 56% | official_html (32) |
 | [src_poshan_school_reply](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290055&lang=2&reg=48) | en | 1 | 100% → 100% | official_html (1) |
@@ -627,6 +641,8 @@ Repaired OCR figures remain visible in the page transcription and are omitted fr
 | [src_r3_tn_post_matric](https://tnadw.tn.gov.in/scholarships/postmatric) | en | 9 | 56% → 56% | official_html (9) |
 | [src_r3_goa_scholarship_checklist](https://cmscholarship.goa.gov.in/flogin.aspx) | en | 44 | 43% → 43% | official_html (44) |
 | [src_r3_poshan_school_safe_meals_hi](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2082346&lang=2&reg=48) | hi | 2 | 100% → 100% | official_html (2) |
+| [src_r3_tn_sc_pre_matric_papers](https://tnadw.tn.gov.in/scholarships/prematric) | en | 10 | 30% → 30% | official_html (10) |
+| [src_r3_jh_gscc_official_faq](https://gscc.jharkhand.gov.in/Home/FAQViewAll) | en | 54 | 87% → 87% | official_html (54) |
 | [src_nsp_scholarships_current_26465be093](https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_3039_G.pdf) | en | 6 | 100% → 100% | pdf_text (6) |
 | [src_nsp_scholarships_current_d93d7bd84d](https://scholarships.gov.in/public/schemeGuidelines/AICTE/PM_USPY(SSSJKL)SchemeSpecifications.pdf) | en | 5 | 100% → 100% | pdf_text (5) |
 | [src_nsp_scholarships_current_2d29dd0cbc](https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2010_G.pdf) | en | 3 | 100% → 100% | pdf_text (3) |
@@ -669,6 +685,8 @@ Repaired OCR figures remain visible in the page transcription and are omitted fr
 | [src_r3_ram_worker_faq_public](https://www.pib.gov.in/FaqDetails.aspx?ModuleId=4&NoteId=158511&lang=2&reg=48) | en | 2 | 50% → 50% | official_html (2) |
 | [src_r3_ram_registration_guide_hi](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2331400&lang=2&reg=48) | hi | 2 | 100% → 100% | official_html (2) |
 | [src_r3_ram_job_card_background_hi](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=158526&lang=2&reg=3) | hi | 3 | 33% → 33% | official_html (3) |
+| [src_r3_naps_skill_cabinet_eligibility_hi](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2149468&lang=2&reg=48) | hi | 1 | 100% → 100% | official_html (1) |
+| [src_r3_pib_rural_jobs_transition_hi](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259707&lang=2&reg=3) | hi | 2 | 100% → 100% | official_html (2) |
 | [src_pm_svanidhi](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2338250&lang=1&reg=3) | en | 1 | 100% → 100% | official_html (1) |
 | [src_stand_up_india](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/apr/doc202544534501.pdf) | en | 3 | 100% → 100% | pdf_text (3) |
 | [src_pm_vishwakarma](https://www.dcmsme.gov.in/PMV-Ebook/PMV.pdf) | en | 52 | 96% → 96% | pdf_text (52) |
@@ -701,6 +719,9 @@ Repaired OCR figures remain visible in the page transcription and are omitted fr
 | [src_r3_supi_continuation_en](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2334978&lang=1&reg=48) | en | 2 | 50% → 50% | official_html (2) |
 | [src_r3_supi_continuation_hi](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335024&lang=2&reg=48) | hi | 2 | 50% → 50% | official_html (2) |
 | [src_r3_supi_continuation_or](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335249&lang=2&reg=48) | or | 2 | 50% → 50% | official_html (2) |
+| [src_r3_pib_jansamarth_applicant_hi](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247079&lang=2&reg=3) | hi | 2 | 100% → 100% | official_html (2) |
+| [src_r3_mudra_tg_local_papers](https://peddapalli.telangana.gov.in/mudra/) | en | 6 | 50% → 50% | official_html (6) |
+| [src_r3_pib_pm_vishwakarma_application_guide_hi](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=153531&lang=2&reg=48) | hi | 2 | 50% → 50% | official_html (2) |
 | [src_pmuy](https://pmuy.gov.in/faq.html) | en | 52 | 81% → 81% | official_html (52) |
 | [src_pm_surya_ghar](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/mar/doc2025313520001.pdf) | en | 7 | 86% → 86% | pdf_text (7) |
 | [src_sbm_g](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc202611750301.pdf) | en | 58 | 97% → 97% | pdf_text (58) |
@@ -740,6 +761,9 @@ Repaired OCR figures remain visible in the page transcription and are omitted fr
 | [src_r3_pm_janman_responses_hi](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2318753&lang=1&reg=3) | hi | 2 | 100% → 100% | official_html (2) |
 | [src_r3_pib_jjm_water_quality_or](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1954921&lang=2&reg=48) | or | 1 | 100% → 100% | official_html (1) |
 | [src_r3_pib_water_2_0_status_hi](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2243592&lang=2&reg=48) | hi | 2 | 100% → 100% | official_html (2) |
+| [src_r3_mh_thane_toilet_checklist](https://zpthane.maharashtra.gov.in/en/district-water-and-sanitation-department/) | en | 28 | 61% → 61% | official_html (28) |
+| [src_r3_pib_jjm_eligible_households_hi](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290149&lang=2&reg=48) | hi | 2 | 50% → 50% | official_html (2) |
+| [src_r3_pib_jjm_odisha_governance_or](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2245042&lang=2&reg=48) | or | 2 | 50% → 50% | official_html (2) |
 | [src_jjm_hindi_rules_9ddb614a2c](https://jaljeevanmission.gov.in/sites/default/files/guideline/JJM-Guideline-Hindi.pdf) | hi | 194 | 0% → 92% | pdf_text (16), pdfminer (1), mupdf_ligatures (156), ocr_300_psm6 (21) |
 | [src_nalsa_legal_aid](https://nalsa.gov.in/legal-aid/) | en | 2 | 50% → 50% | official_html (2) |
 | [src_nalsa_victim_compensation](https://nalsa.gov.in/victim-compensation/) | en | 2 | 50% → 50% | official_html (2) |
@@ -769,6 +793,7 @@ Repaired OCR figures remain visible in the page transcription and are omitted fr
 | [src_pmgdisha](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2037600&lang=2&reg=48) | en | 1 | 100% → 100% | official_html (1) |
 | [src_digilocker](https://wb.digilocker.gov.in/web/about/faq) | en | 97 | 90% → 90% | official_html (97) |
 | [src_common_service_centres](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2202905&lang=1&reg=1) | en | 2 | 100% → 100% | official_html (2) |
+| [src_r3_pib_digital_literacy_delivery_or](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2136521&lang=2&reg=48) | or | 1 | 100% → 100% | official_html (1) |
 | [src_rj_senior_pilgrimage](https://janaadhaar.rajasthan.gov.in/content/dam/doitassets/janaadhaar/PDF/State_Schemes_Notified_under_Aadhaar/37.Devasthan%20varishath%20nagrik%20Tirth%20Yatra.pdf) | en | 3 | 100% → 100% | pdf_text (3) |
 | [src_or_bntyy_revised](https://dot.odisha.gov.in/sites/default/files/2022-06/Baristha%20Nagarika%20Tirtha%20Yatra%20Yojana%20%28BNTYY%29%20Revised%20Guideline%202018.pdf) | en | 11 | 91% → 91% | pdf_text (11) |
 | [src_or_yatra_portal](https://yatra.odisha.gov.in/) | en | 1 | 100% → 100% | official_html (1) |
@@ -2388,6 +2413,7 @@ Repaired OCR figures remain visible in the page transcription and are omitted fr
 - [src_r2_pmayu_faq_p0002](https://pmaymis.gov.in/pmaymis2_2024/faq.html) · too_short
 - [src_r2_pmayu_faq_p0003](https://pmaymis.gov.in/pmaymis2_2024/faq.html) · too_short
 - [src_r2c_pmay_g_revised_rules_p0001](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2080091&lang=2&reg=48#Titleh2) · low_letter_density, low_script_token_share
+- [src_r3_uk_pmay_u_apply_hindi_p0001](https://udd.uk.gov.in/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A7%E0%A4%BE%E0%A4%A8-%E0%A4%AE%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80-%E0%A4%86%E0%A4%B5%E0%A4%BE%E0%A4%B8-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE/) · too_short, low_script_token_share
 - [src_pmay_u_guidance_87cb32e2bb_p0003](https://pmay-urban.gov.in/uploads/guidelines/AHP-SOP.pdf#page=3) · low_letter_density, low_script_token_share
 - [src_pmay_u_guidance_87cb32e2bb_p0013](https://pmay-urban.gov.in/uploads/guidelines/AHP-SOP.pdf#page=13) · too_short, low_letter_density, low_script_token_share
 - [src_pmay_u_guidance_87cb32e2bb_p0038](https://pmay-urban.gov.in/uploads/guidelines/AHP-SOP.pdf#page=38) · low_letter_density, low_script_token_share
@@ -2528,6 +2554,7 @@ Repaired OCR figures remain visible in the page transcription and are omitted fr
 - [src_r2d_mamata_contact_or_p0011](https://mamata-pmmvy.odisha.gov.in/menuInternalPage/contactDtls) · too_short
 - [src_r2d_mamata_contact_or_p0012](https://mamata-pmmvy.odisha.gov.in/menuInternalPage/contactDtls) · too_short
 - [src_r2d_maternity_benefits_feature_or_p0001](https://www.pib.gov.in/FeaturesDeatils.aspx?ModuleId=2&NoteId=154827&id=154827&lang=2&reg=48) · too_short, low_script_token_share
+- [src_r3_hp_nalsa_child_support_hi_p0006](https://himachalpradesh.nalsa.gov.in/hi/%E0%A4%AC%E0%A4%BE%E0%A4%B2%E0%A4%95-%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A5%80-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE%E0%A4%8F%E0%A4%81/) · too_short
 - [src_nsp_p0001](https://scholarships.gov.in/Students) · too_short
 - [src_nsp_p0006](https://scholarships.gov.in/Students) · too_short
 - [src_nsp_p0007](https://scholarships.gov.in/Students) · too_short
@@ -2600,6 +2627,20 @@ Repaired OCR figures remain visible in the page transcription and are omitted fr
 - [src_r3_goa_scholarship_checklist_p0040](https://cmscholarship.goa.gov.in/flogin.aspx#nestedHeading11_new) · too_short
 - [src_r3_goa_scholarship_checklist_p0042](https://cmscholarship.goa.gov.in/flogin.aspx#nestedHeading13_new) · too_short
 - [src_r3_goa_scholarship_checklist_p0043](https://cmscholarship.goa.gov.in/flogin.aspx#nestedHeading16_new) · too_short
+- [src_r3_tn_sc_pre_matric_papers_p0001](https://tnadw.tn.gov.in/scholarships/prematric) · too_short
+- [src_r3_tn_sc_pre_matric_papers_p0002](https://tnadw.tn.gov.in/scholarships/prematric) · too_short
+- [src_r3_tn_sc_pre_matric_papers_p0003](https://tnadw.tn.gov.in/scholarships/prematric) · too_short
+- [src_r3_tn_sc_pre_matric_papers_p0007](https://tnadw.tn.gov.in/scholarships/prematric) · too_short
+- [src_r3_tn_sc_pre_matric_papers_p0008](https://tnadw.tn.gov.in/scholarships/prematric) · too_short
+- [src_r3_tn_sc_pre_matric_papers_p0009](https://tnadw.tn.gov.in/scholarships/prematric) · too_short
+- [src_r3_tn_sc_pre_matric_papers_p0010](https://tnadw.tn.gov.in/scholarships/prematric) · too_short
+- [src_r3_jh_gscc_official_faq_p0001](https://gscc.jharkhand.gov.in/Home/FAQViewAll) · too_short
+- [src_r3_jh_gscc_official_faq_p0003](https://gscc.jharkhand.gov.in/Home/FAQViewAll#faq-panel-register) · too_short
+- [src_r3_jh_gscc_official_faq_p0011](https://gscc.jharkhand.gov.in/Home/FAQViewAll#faq-panel-loan) · too_short
+- [src_r3_jh_gscc_official_faq_p0017](https://gscc.jharkhand.gov.in/Home/FAQViewAll#faq-panel-eligibility) · too_short
+- [src_r3_jh_gscc_official_faq_p0035](https://gscc.jharkhand.gov.in/Home/FAQViewAll#faq-panel-bank) · too_short
+- [src_r3_jh_gscc_official_faq_p0048](https://gscc.jharkhand.gov.in/Home/FAQViewAll#heading-faq-58) · too_short
+- [src_r3_jh_gscc_official_faq_p0051](https://gscc.jharkhand.gov.in/Home/FAQViewAll#faq-panel-portal) · too_short
 - [src_vb_g_ram_g_p0001](https://www.pib.gov.in/FaqDetails.aspx?ModuleId=4&NoteId=158511&lang=1&reg=48) · too_short
 - [src_pmkvy_p0001](https://www.msde.gov.in/static/uploads/2025/09/20d9aac4ce972a765e83f28682536ee0.pdf#page=1) · too_short
 - [src_pmkvy_p0002](https://www.msde.gov.in/static/uploads/2025/09/20d9aac4ce972a765e83f28682536ee0.pdf#page=2) · low_letter_density, too_many_long_tokens
@@ -2683,6 +2724,10 @@ Repaired OCR figures remain visible in the page transcription and are omitted fr
 - [src_r3_supi_continuation_en_p0001](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2334978&lang=1&reg=48#Titleh2) · too_short
 - [src_r3_supi_continuation_hi_p0001](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335024&lang=2&reg=48#Titleh2) · too_short
 - [src_r3_supi_continuation_or_p0001](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335249&lang=2&reg=48#Titleh2) · too_short
+- [src_r3_mudra_tg_local_papers_p0001](https://peddapalli.telangana.gov.in/mudra/) · too_short
+- [src_r3_mudra_tg_local_papers_p0003](https://peddapalli.telangana.gov.in/mudra/) · low_letter_density, low_script_token_share
+- [src_r3_mudra_tg_local_papers_p0004](https://peddapalli.telangana.gov.in/mudra/) · too_many_long_tokens
+- [src_r3_pib_pm_vishwakarma_application_guide_hi_p0001](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=153531&lang=2&reg=48) · too_short, low_script_token_share
 - [src_pmuy_p0001](https://pmuy.gov.in/faq.html) · too_short
 - [src_pmuy_p0037](https://pmuy.gov.in/faq.html) · too_short
 - [src_pmuy_p0041](https://pmuy.gov.in/faq.html) · too_short
@@ -2721,6 +2766,19 @@ Repaired OCR figures remain visible in the page transcription and are omitted fr
 - [src_r3_sbm_uk_application_hi_p0003](https://swajal.uk.gov.in/hi/scheme/%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%9A%E0%A5%8D%E0%A4%9B-%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4-%E0%A4%AE%E0%A4%BF%E0%A4%B6%E0%A4%A8-%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A5%80%E0%A4%A3/) · too_short
 - [src_r3_sbm_uk_application_hi_p0007](https://swajal.uk.gov.in/hi/scheme/%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%9A%E0%A5%8D%E0%A4%9B-%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4-%E0%A4%AE%E0%A4%BF%E0%A4%B6%E0%A4%A8-%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A5%80%E0%A4%A3/) · too_short
 - [src_r3_sbm_uk_application_hi_p0010](https://swajal.uk.gov.in/hi/scheme/%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%9A%E0%A5%8D%E0%A4%9B-%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4-%E0%A4%AE%E0%A4%BF%E0%A4%B6%E0%A4%A8-%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A5%80%E0%A4%A3/) · too_short
+- [src_r3_mh_thane_toilet_checklist_p0001](https://zpthane.maharashtra.gov.in/en/district-water-and-sanitation-department/) · too_short
+- [src_r3_mh_thane_toilet_checklist_p0005](https://zpthane.maharashtra.gov.in/en/district-water-and-sanitation-department/) · too_short
+- [src_r3_mh_thane_toilet_checklist_p0008](https://zpthane.maharashtra.gov.in/en/district-water-and-sanitation-department/) · low_script_token_share
+- [src_r3_mh_thane_toilet_checklist_p0009](https://zpthane.maharashtra.gov.in/en/district-water-and-sanitation-department/) · low_script_token_share
+- [src_r3_mh_thane_toilet_checklist_p0010](https://zpthane.maharashtra.gov.in/en/district-water-and-sanitation-department/) · low_script_token_share
+- [src_r3_mh_thane_toilet_checklist_p0011](https://zpthane.maharashtra.gov.in/en/district-water-and-sanitation-department/) · too_short
+- [src_r3_mh_thane_toilet_checklist_p0012](https://zpthane.maharashtra.gov.in/en/district-water-and-sanitation-department/) · too_short
+- [src_r3_mh_thane_toilet_checklist_p0021](https://zpthane.maharashtra.gov.in/en/district-water-and-sanitation-department/) · too_short
+- [src_r3_mh_thane_toilet_checklist_p0022](https://zpthane.maharashtra.gov.in/en/district-water-and-sanitation-department/) · too_short
+- [src_r3_mh_thane_toilet_checklist_p0024](https://zpthane.maharashtra.gov.in/en/district-water-and-sanitation-department/) · too_short
+- [src_r3_mh_thane_toilet_checklist_p0026](https://zpthane.maharashtra.gov.in/en/district-water-and-sanitation-department/) · too_short
+- [src_r3_pib_jjm_eligible_households_hi_p0001](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290149&lang=2&reg=48#Titleh2) · too_short
+- [src_r3_pib_jjm_odisha_governance_or_p0001](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2245042&lang=2&reg=48#Titleh2) · too_short
 - [src_jjm_hindi_rules_9ddb614a2c_p0001](https://jaljeevanmission.gov.in/sites/default/files/guideline/JJM-Guideline-Hindi.pdf#page=1) · No source extraction passed the Indic quality gate
 - [src_jjm_hindi_rules_9ddb614a2c_p0004](https://jaljeevanmission.gov.in/sites/default/files/guideline/JJM-Guideline-Hindi.pdf#page=4) · No source extraction passed the Indic quality gate
 - [src_jjm_hindi_rules_9ddb614a2c_p0017](https://jaljeevanmission.gov.in/sites/default/files/guideline/JJM-Guideline-Hindi.pdf#page=17) · No source extraction passed the Indic quality gate

@@ -159,7 +159,65 @@
         4,
         "To avail the benefits of the scheme, contact the Mukhiya of the Panchayat or the block office"
       ]
-    }
+    },
+    "documents": [
+      {
+        "doc_id": "abua_dhanbad_form",
+        "evidence": [
+          "src_r3_jh_abua_panchayat_schemes",
+          7,
+          "Filled Application Form"
+        ]
+      },
+      {
+        "doc_id": "abua_dhanbad_land",
+        "evidence": [
+          "src_r3_jh_abua_panchayat_schemes",
+          7,
+          "Copy of Own Land"
+        ]
+      },
+      {
+        "doc_id": "abua_dhanbad_aadhaar",
+        "evidence": [
+          "src_r3_jh_abua_panchayat_schemes",
+          7,
+          "Copy of Aadhaar Card"
+        ]
+      },
+      {
+        "doc_id": "abua_dhanbad_job_card",
+        "evidence": [
+          "src_r3_jh_abua_panchayat_schemes",
+          7,
+          "Copy of MGNREGA Job Card"
+        ]
+      },
+      {
+        "doc_id": "abua_dhanbad_bank",
+        "evidence": [
+          "src_r3_jh_abua_panchayat_schemes",
+          7,
+          "Copy of Bank Account Details"
+        ]
+      },
+      {
+        "doc_id": "abua_dhanbad_consent",
+        "evidence": [
+          "src_r3_jh_abua_panchayat_schemes",
+          7,
+          "Beneficiary Consent Form"
+        ]
+      },
+      {
+        "doc_id": "abua_dhanbad_photo",
+        "evidence": [
+          "src_r3_jh_abua_panchayat_schemes",
+          7,
+          "Photograph of Old House with Beneficiary"
+        ]
+      }
+    ]
   },
   "pm_janman_housing": {
     "eligibility": [

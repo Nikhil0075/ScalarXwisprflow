@@ -180,6 +180,30 @@
           2,
           "to deliver various services for children in difficult circumstances including orphan children"
         ]
+      },
+      {
+        "text_en": "Children in need of care and protection can be considered for non-institutional services including sponsorship and foster care.",
+        "evidence": [
+          "src_r3_pib_vatsalya_sponsorship_services_hi",
+          2,
+          "देखभाल और संरक्षण की आवश्यकता वाले बच्चों को प्रायोजन, पालक देखभाल और देखभाल के बाद की सहायता"
+        ]
+      },
+      {
+        "text_en": "Children living on the street, in child labour, or rescued from trafficking or abuse are among the groups covered in Himachal Pradesh guidance.",
+        "evidence": [
+          "src_r3_hp_nalsa_child_support_hi",
+          8,
+          "सड़क पर रहने वाले बच्चे, बाल मजदूर, तथा तस्करी या दुर्व्यवहार से बचाए गए बच्चे"
+        ]
+      },
+      {
+        "text_en": "Orphaned, abandoned and surrendered children are among the groups covered in Himachal Pradesh guidance.",
+        "evidence": [
+          "src_r3_hp_nalsa_child_support_hi",
+          8,
+          "वे बच्चे जो अनाथ, परित्यक्त या आत्मसमर्पित हैं।"
+        ]
       }
     ],
     "helpline": {
@@ -188,9 +212,9 @@
         "label": "Child Helpline"
       },
       "evidence": [
-        "src_mission_vatsalya",
-        2,
-        "Toll-free Child Helpline (#1098)"
+        "src_r3_hp_nalsa_child_support_hi",
+        8,
+        "चाइल्ड हेल्पलाइन (1098)"
       ]
     },
     "portal": {
@@ -220,7 +244,33 @@
         2,
         "The Ministry of Women and Child Development"
       ]
-    }
+    },
+    "documents": [
+      {
+        "doc_id": "vatsalya_mn_child_age",
+        "evidence": [
+          "src_r3_mn_vatsalya_sponsorship_form",
+          1,
+          "Age proof Certificate from Municipality/High School Leaving Certificate/BDO/PHC"
+        ]
+      },
+      {
+        "doc_id": "vatsalya_mn_residence",
+        "evidence": [
+          "src_r3_mn_vatsalya_sponsorship_form",
+          1,
+          "Domicile Certificate/Residential Proof Certificate"
+        ]
+      },
+      {
+        "doc_id": "vatsalya_mn_income",
+        "evidence": [
+          "src_r3_mn_vatsalya_sponsorship_form",
+          1,
+          "Income Certificate of the Parent/Guardian"
+        ]
+      }
+    ]
   },
   "or_mamata_pmmvy": {
     "eligibility": [
@@ -383,7 +433,53 @@
           "कामकाजी महिलाओं और उच्च शिक्षा एवं प्रशिक्षण प्राप्त कर रही महिलाओं के लिए सुरक्षित और सुविधाजनक आवास"
         ]
       }
-    ]
+    ],
+    "documents": [
+      {
+        "doc_id": "sakhi_malkangiri_form",
+        "evidence": [
+          "src_r3_or_malkangiri_sakhi_niwas_documents",
+          7,
+          "Application Form with passport photograph"
+        ]
+      },
+      {
+        "doc_id": "sakhi_malkangiri_medical",
+        "evidence": [
+          "src_r3_or_malkangiri_sakhi_niwas_documents",
+          7,
+          "Medical Fitness Certificate"
+        ]
+      },
+      {
+        "doc_id": "sakhi_malkangiri_identity",
+        "evidence": [
+          "src_r3_or_malkangiri_sakhi_niwas_documents",
+          7,
+          "Identity Proof"
+        ]
+      },
+      {
+        "doc_id": "sakhi_malkangiri_income",
+        "evidence": [
+          "src_r3_or_malkangiri_sakhi_niwas_documents",
+          7,
+          "Employer’s Certification with Salary Statement"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "For the Malkangiri Sakhi Niwas hostel, apply to the District Social Welfare Office or hostel manager.",
+        "मलकानगिरी सखी निवास के लिए जिला समाज कल्याण कार्यालय या छात्रावास प्रबंधक के पास आवेदन दें।",
+        "ମାଲକାନଗିରି ସଖୀ ନିବାସ ପାଇଁ ଜିଲ୍ଲା ସମାଜ କଲ୍ୟାଣ କାର୍ଯ୍ୟାଳୟ ବା ହଷ୍ଟେଲ୍ ପରିଚାଳକଙ୍କୁ ଆବେଦନ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r3_or_malkangiri_sakhi_niwas_documents",
+        7,
+        "Eligible Applicants may apply in the Office of DSWO or Manger Sakti Niwas"
+      ]
+    }
   },
   "one_stop_centre": {
     "helpline": {

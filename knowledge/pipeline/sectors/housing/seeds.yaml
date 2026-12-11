@@ -538,11 +538,15 @@
       19,
       20,
       21,
+      22,
       23,
       24,
+      25,
       28,
+      29,
       30,
       31,
+      32,
       33,
       34,
       35,
@@ -553,6 +557,8 @@
       40,
       41,
       42,
+      45,
+      47,
       57,
       58
     ],
@@ -1108,5 +1114,56 @@
       1
     ],
     "article_layout": true
+  },
+  {
+    "id": "src_r3_jh_abua_panchayat_schemes",
+    "domain": "housing",
+    "schemes": [
+      "jh_abua_awas"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3ec052151b4c76b4dcb048d06a5c32942/uploads/2025/07/2025071047.pdf",
+    "publisher": "National Informatics Centre S3WaaS",
+    "title": "Jharkhand district list of housing application documents",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN-JH",
+    "jurisdiction": "state",
+    "native_only": true,
+    "page_allowlist": [
+      7
+    ],
+    "local_example": true,
+    "index_only": true,
+    "district": "Dhanbad"
+  },
+  {
+    "id": "src_r3_uk_pmay_u_apply_hindi",
+    "domain": "housing",
+    "schemes": [
+      "pmay_u"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://udd.uk.gov.in/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A7%E0%A4%BE%E0%A4%A8-%E0%A4%AE%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80-%E0%A4%86%E0%A4%B5%E0%A4%BE%E0%A4%B8-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE/",
+    "publisher": "Uttarakhand Urban Development Directorate",
+    "title": "Hindi Uttarakhand urban housing application and beneficiary process",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-UK",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_pages": [
+      3,
+      4
+    ]
   }
 ]

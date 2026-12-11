@@ -894,5 +894,53 @@
     "jurisdiction": "central",
     "native_only": true,
     "article_layout": true
+  },
+  {
+    "id": "src_r3_naps_skill_cabinet_eligibility_hi",
+    "domain": "skills_employment",
+    "schemes": [
+      "naps"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2149468&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi official apprenticeship participation and allowance guidance",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      1
+    ],
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_pib_rural_jobs_transition_hi",
+    "domain": "skills_employment",
+    "schemes": [
+      "vb_g_ram_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259707&lang=2&reg=3",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi rural employment transition and application procedures",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true
   }
 ]

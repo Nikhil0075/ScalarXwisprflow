@@ -90,14 +90,14 @@
     ],
     "benefit_summary": {
       "value": [
-        "Subscribers pay contributions for a fixed monthly pension when they reach the pension age.",
-        "अंशदान करने वाले सदस्य तय उम्र पर हर महीने तय पेंशन पाते हैं।",
-        "ଅଂଶଦାନ କରୁଥିବା ସଦସ୍ୟ ନିର୍ଦ୍ଧାରିତ ବୟସରେ ମାସିକ ପେନସନ ପାଆନ୍ତି।"
+        "Contributions depend on your age at enrolment and the pension amount you choose.",
+        "अंशदान नामांकन के समय आपकी उम्र और चुनी गई पेंशन राशि पर निर्भर करता है।",
+        "ଅଂଶଦାନ ନାମଲେଖା ବେଳର ବୟସ ଏବଂ ଆପଣ ବାଛିଥିବା ପେନସନ ରାଶି ଉପରେ ନିର୍ଭର କରେ।"
       ],
       "evidence": [
-        "src_wave1_official_19",
+        "src_r3_pib_apy_dfs_factsheet_hi",
         2,
-        "Provides subscribers with a fixed monthly pension at the age of 60 years, based on their contributions"
+        "अंशदान नामांकन के समय ग्राहक की आयु और चुनी गई पेंशन राशि पर आधारित होते हैं।"
       ]
     },
     "documents": [

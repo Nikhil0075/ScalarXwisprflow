@@ -85,7 +85,44 @@
           "AAY households, which constitute poorest of the poor"
         ]
       }
-    ]
+    ],
+    "documents": [
+      {
+        "doc_id": "aay_goa_aadhaar_family",
+        "evidence": [
+          "src_r3_ga_new_ration_card_checklist",
+          1,
+          "Aadhaar cards of all family members"
+        ]
+      },
+      {
+        "doc_id": "aay_goa_income",
+        "evidence": [
+          "src_r3_ga_new_ration_card_checklist",
+          1,
+          "Income certificate"
+        ]
+      },
+      {
+        "doc_id": "aay_goa_household_head_photo",
+        "evidence": [
+          "src_r3_ga_new_ration_card_checklist",
+          1,
+          "Passport-sized photograph of the head of the family"
+        ]
+      }
+    ],
+    "helpline": {
+      "value": {
+        "number": "1967",
+        "label": "Goa ration card and PDS helpline"
+      },
+      "evidence": [
+        "src_r3_ga_new_ration_card_checklist",
+        1,
+        "toll-free number 1967"
+      ]
+    }
   },
   "onorc": {
     "documents": [
@@ -235,6 +272,16 @@
           "src_r2c_pmgkay_categories_hi",
           1,
           "अंत्योदय अन्न योजना (एएवाई) परिवारों और प्राथमिक परिवारों (पीएचएच) लाभार्थियों को मुफ्त खाद्यान्न"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "doc_id": "pmgkay_existing_nfsa_card",
+        "evidence": [
+          "src_wave1_official_17",
+          5,
+          "using their existing ration card/Aadhaar card"
         ]
       }
     ]

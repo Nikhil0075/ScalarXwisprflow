@@ -1756,5 +1756,35 @@
       2
     ],
     "article_layout": true
+  },
+  {
+    "id": "src_r3_ga_new_ration_card_checklist",
+    "domain": "food_security",
+    "schemes": [
+      "aay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://goacivilsupplies.gov.in/faq/",
+    "publisher": "Goa Department of Civil Supplies and Consumer Affairs",
+    "title": "Goa ration card and Antyodaya applicant FAQ",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-GA",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_only": true,
+    "sections": {
+      "1": [
+        [
+          "The department ensures food security through efficient imple",
+          "A person who buys any goods or services for a consideration,"
+        ]
+      ]
+    }
   }
 ]
