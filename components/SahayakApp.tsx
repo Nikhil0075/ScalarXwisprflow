@@ -10,7 +10,7 @@ import { udidBand } from "@/lib/ui/doc-visuals";
 import { applyInput, applyScan, defaultRegion, newSession, nextStep, promptFor, type Input, type ScanFacts, type Session } from "@/lib/core/session";
 import type { Lang, Need } from "@/lib/core/types";
 import { askAgent, askSummary, detectAgent, LOCAL_ONLY_NEEDS, looksLikeQuestion, searchLocal, warmAgent, type HistoryItem } from "@/lib/agent/client";
-import { detectOpenScheme, isOpenSector, MINOR_SECTORS, OPEN_SECTORS } from "@/lib/core/open";
+import { detectOpenScheme, isOpenSector, MINOR_SECTORS, OPEN_SECTORS, schemeJump } from "@/lib/core/open";
 import { cardQuestions, cardsFor, cardSpeech, loadOpenCatalog, useOpenCatalog, type OpenCatalog } from "@/lib/ui/open-catalog";
 import TopicPanel, { SchemeTiles } from "./TopicPanel";
 import { cue } from "@/lib/feedback";
@@ -94,11 +94,30 @@ export default function SahayakApp() {
   const [shakeKey, setShakeKey] = useState(0);
   const [showScan, setShowScan] = useState(false);
   const [showLangs, setShowLangs] = useState(false);
+  /** Short phones (most budget Androids are under 800 px tall): a smaller mic so the choices show without scrolling. */
+  const [shortScreen, setShortScreen] = useState(false);
+  useEffect(() => {
+    const mq = window.matchMedia("(max-height: 799px) and (max-width: 1023px)");
+    const sync = () => setShortScreen(mq.matches);
+    sync();
+    mq.addEventListener("change", sync);
+    return () => mq.removeEventListener("change", sync);
+  }, []);
+  /** When the big mic scrolls out of view, a small one stays in reach at the bottom of the screen. */
+  const orbRef = useRef<HTMLDivElement>(null);
+  const [orbVisible, setOrbVisible] = useState(true);
+  useEffect(() => {
+    const el = orbRef.current;
+    if (!el || typeof IntersectionObserver === "undefined") return;
+    const io = new IntersectionObserver(([e]) => setOrbVisible(e.isIntersecting), { threshold: 0.25 });
+    io.observe(el);
+    return () => io.disconnect();
+  });
   const [sectorTab, setSectorTab] = useState<string>("disability");
   const [moreTime, setMoreTime] = useState(false);
   const [showConsent, setShowConsent] = useState(false);
   const [agentOn, setAgentOn] = useState(false);
-  const [agentReply, setAgentReply] = useState<{ text: string; key: string; sources: { title: string; url: string }[] } | null>(null);
+  const [agentReply, setAgentReply] = useState<{ text: string; key: string; sources: { title: string; url: string }[]; suggest?: string[] } | null>(null);
 
   const sarvam = useRef(false);
   const slowRef = useRef(false);
@@ -128,7 +147,37 @@ export default function SahayakApp() {
     if (session.topic) setSectorTab(session.topic.sector);
   }, [session.topic]);
   /** Scheme cards of the new sectors: fetched only once such a screen is needed. */
-  const catalog = useOpenCatalog(isOpenSector(sectorTab) || !!session.topic);
+  const catalog = useOpenCatalog(started || isOpenSector(sectorTab) || !!session.topic);
+
+  // Phone/browser Back: each screen (home, a sector's schemes, a scheme card, the questions, the results)
+  // gets one history entry, and Back steps through them instead of leaving the app.
+  const screen = (() => {
+    const st = nextStep(session);
+    if (st.kind === "need") return "home";
+    if (st.kind === "topic") return `topic:${session.topic?.sector}:${session.topic?.scheme ?? ""}`;
+    return st.kind === "done" ? "done" : "flow";
+  })();
+  const lastScreen = useRef("home");
+  const popping = useRef(false);
+  const goBackRef = useRef(goBack);
+  goBackRef.current = goBack;
+  useEffect(() => {
+    if (screen === lastScreen.current) return;
+    // After Back lands on an inner screen (a sector's list), one entry is put back so the next Back goes home.
+    const wasPop = popping.current;
+    popping.current = false;
+    if (screen !== "home" && (!wasPop || lastScreen.current !== "home")) window.history.pushState({ sahayak: screen }, "");
+    lastScreen.current = screen;
+  }, [screen]);
+  useEffect(() => {
+    const onPop = () => {
+      if (lastScreen.current === "home") return;
+      popping.current = true;
+      goBackRef.current();
+    };
+    window.addEventListener("popstate", onPop);
+    return () => window.removeEventListener("popstate", onPop);
+  }, []);
 
   useEffect(() => {
     if (thread.length) document.getElementById("thread-end")?.scrollIntoView({ block: "center", behavior: "smooth" });
@@ -247,6 +296,8 @@ export default function SahayakApp() {
   /** "फिर से बोलिए" / "धीरे बोलिए" / "मुझे समय दो" — handled instantly, no AI call. */
   function runCommand(cmd: VoiceCommand) {
     const L2 = sessionRef.current.lang;
+    if (cmd === "back") return navBack();
+    if (cmd === "home") return goHome();
     cue("heard");
     setHint(null);
     if (cmd === "slow") {
@@ -321,6 +372,12 @@ export default function SahayakApp() {
     if (input.type === "text" && !isDemo) {
       const cmd = voiceCommand(input.text);
       if (cmd) return runCommand(cmd);
+      // "Ujjwala yojana" / "ration card" said anywhere outside a check: open that card at once, no AI needed.
+      const jump = catalog ? schemeJump(sessionRef.current, input.text, catalog.schemes) : undefined;
+      if (jump) {
+        setSectorTab(jump.sector);
+        return handle({ type: "topic", sector: jump.sector, scheme: jump.scheme }, isDemo);
+      }
     }
     if (input.type === "text" && agent.current && !isDemo) {
       // Fast path: a short, unambiguous answer the parser fully understood needs no AI round trip.
@@ -359,8 +416,18 @@ export default function SahayakApp() {
     }
     agentFailures.current = 0;
     history.current = [...history.current, { role: "user" as const, text }, { role: "assistant" as const, text: res.reply }].slice(-10);
+    const prevScheme = sessionRef.current.topic?.scheme;
     setSession(res.session);
     const st = nextStep(res.session);
+    if (st.kind === "topic" && res.session.topic?.scheme && res.session.topic.scheme !== prevScheme) {
+      // The agent opened a scheme's card: show it and read it after the agent's short words.
+      misses.current = 0;
+      setSectorTab(res.session.topic.sector);
+      setAgentReply(null);
+      const card = catalog?.schemes.find((x) => x.id === res.session.topic?.scheme);
+      say(card ? [res.reply, ...cardSpeech(card, res.session.lang)] : res.reply);
+      return;
+    }
     if ((st.kind === "done" || (st.kind === "topic" && res.session.topic?.scheme === sessionRef.current.topic?.scheme)) && wasDone) {
       // A question asked on the results screen: show and speak the answer, keep the results.
       setAgentReply(null);
@@ -379,7 +446,7 @@ export default function SahayakApp() {
       cue("error");
       setShakeKey((k) => k + 1);
     }
-    setAgentReply({ text: res.reply, key: stepKeyOf(res.session), sources: res.sources });
+    setAgentReply({ text: res.reply, key: stepKeyOf(res.session), sources: res.sources, suggest: res.suggest });
     say(res.reply);
   }
 
@@ -634,7 +701,7 @@ export default function SahayakApp() {
   }
 
   /** Household offer: check the other sector, keeping facts that belong to the whole family. */
-  function startOtherSector(target: Sector) {
+  function startOtherSector(target: string) {
     cue("tap");
     runId.current++;
     stopSpeaking();
@@ -644,6 +711,7 @@ export default function SahayakApp() {
     fresh.autoLang = false;
     fresh.name = prev.name;
     fresh.place = prev.place;
+    fresh.region = prev.region;
     for (const f of ["inOdisha", "bpl", "monthlyIncome"] as const) if (prev.facts[f]?.confirmed) fresh.facts[f] = prev.facts[f];
     setSession(fresh);
     setSectorTab(target);
@@ -657,6 +725,39 @@ export default function SahayakApp() {
     setStarted(true);
     window.scrollTo({ top: 0, behavior: "smooth" });
     say(T.askNeed[fresh.lang]);
+  }
+
+  /** Home screen with the same sector open; name, state, language and household facts are kept. */
+  function goHome() {
+    const s = sessionRef.current;
+    startOtherSector(s.topic?.sector ?? sectorOf(s.needs) ?? sectorTab);
+  }
+
+  /** One step back: a scheme card goes to that sector's schemes; anything else goes home. */
+  function goBack() {
+    const s = sessionRef.current;
+    const st = nextStep(s);
+    if (st.kind === "topic" && s.topic?.scheme) {
+      cue("tap");
+      runId.current++;
+      stopSpeaking();
+      stopListening();
+      const next: Session = { ...s, topic: { sector: s.topic.sector } };
+      setSession(next);
+      setHeard(null);
+      setAgentReply(null);
+      setStatus("idle");
+      say(promptFor(next, nextStep(next)));
+      return;
+    }
+    if (st.kind === "need" && !summary) return;
+    goHome();
+  }
+
+  /** The on-screen back button and "वापस जाओ" use the browser history, so the phone's Back key agrees with them. */
+  function navBack() {
+    if (typeof window !== "undefined" && (window.history.state as { sahayak?: string } | null)?.sahayak) window.history.back();
+    else goBack();
   }
 
   function openScan() {
@@ -814,7 +915,7 @@ export default function SahayakApp() {
   );
 
   return (
-    <div className="relative mx-auto flex min-h-dvh max-w-md flex-col overflow-x-hidden">
+    <div className="relative mx-auto flex min-h-dvh max-w-md flex-col overflow-x-hidden md:max-w-2xl lg:max-w-6xl lg:px-6">
       {/* Header */}
       <header className="no-print flex items-center gap-2 px-4 pt-4">
         <Logo size={40} />
@@ -871,9 +972,48 @@ export default function SahayakApp() {
         </div>
       )}
 
+      {screen !== "home" && (
+        <nav className="no-print relative z-20 mx-4 mt-2 flex items-center gap-2" aria-label={L("आप कहाँ हैं", "Where you are", "ଆପଣ କେଉଁଠି ଅଛନ୍ତି")}>
+          <button onClick={() => { cue("tap"); navBack(); }} className="press flex h-10 shrink-0 items-center gap-1 rounded-full bg-white px-3 text-[16px] font-bold text-ink shadow-sm">
+            <span aria-hidden>‹</span> {L("वापस", "Back", "ପଛକୁ")}
+          </button>
+          <ol className="flex min-w-0 flex-1 items-center gap-1 overflow-x-auto whitespace-nowrap text-[14px] font-semibold text-ink-soft">
+            <li>
+              <button onClick={goHome} className="press rounded-full px-2 py-1 underline-offset-2 hover:underline" aria-label={L("मुख्य पेज", "Home", "ମୁଖ୍ୟ ପୃଷ୍ଠା")}>
+                🏠
+              </button>
+            </li>
+            {(() => {
+              const sector = session.topic?.sector ?? sectorOf(session.needs);
+              const tab = SECTOR_TABS.find((t) => t.id === sector);
+              const card = session.topic?.scheme ? catalog?.schemes.find((x) => x.id === session.topic?.scheme) : undefined;
+              const need = !session.topic && session.needs[0] ? NEED_TILES.find((n) => n.id === session.needs[0]) : undefined;
+              const items: { label: string; onClick?: () => void }[] = [];
+              if (tab) items.push({ label: L(tab.hi, tab.en, tab.or), onClick: card ? navBack : undefined });
+              if (card) items.push({ label: card.name[lang] || card.name.en });
+              if (need) items.push({ label: L(need.hi, need.en, need.or) });
+              return items.map((it, i) => (
+                <li key={i} className="flex min-w-0 items-center gap-1">
+                  <span aria-hidden>›</span>
+                  {it.onClick ? (
+                    <button onClick={() => { cue("tap"); it.onClick!(); }} className="press truncate rounded-full px-1.5 py-1 underline underline-offset-2">
+                      {it.label}
+                    </button>
+                  ) : (
+                    <span className="truncate px-1 text-ink" aria-current="page">{it.label}</span>
+                  )}
+                </li>
+              ));
+            })()}
+          </ol>
+        </nav>
+      )}
+
       <main className="relative z-10 flex flex-1 flex-col px-4 pb-40">
-        {summary && agentOn && askSection}
         {summary ? (
+          <div className="flex flex-col lg:grid lg:grid-cols-2 lg:items-start lg:gap-10">
+          {agentOn && <div className="lg:sticky lg:top-4 lg:order-2">{askSection}</div>}
+          <div className="lg:order-1">
           <ResultsPanel
             summary={summary}
             lang={lang}
@@ -890,17 +1030,20 @@ export default function SahayakApp() {
             onRestart={restart}
             speaking={status === "speaking"}
           />
+          </div>
+          </div>
         ) : (
-          <>
+          <div className="flex flex-col lg:grid lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:grid-rows-[auto_auto_1fr] lg:gap-x-10">
+            <div className="lg:col-start-1 lg:row-start-1">
             {/* Greeting or the current question */}
             {home ? (
               <section className="rise-in mt-4 text-center">
-                <p className="text-[44px] font-extrabold leading-none text-ink">
+                <p className="text-[36px] font-extrabold leading-none text-ink [@media(min-height:800px)]:text-[44px]">
                   <span className="mr-2 text-saffron">›</span>
                   {session.name ? L(`नमस्ते ${session.name} जी!`, `Namaste ${session.name}!`, `ନମସ୍କାର ${session.name}!`) : L("नमस्ते!", "Namaste!", "ନମସ୍କାର!")}
                   <span className="ml-2 text-saffron">‹</span>
                 </p>
-                <p className="mx-auto mt-2 max-w-xs text-[22px] font-semibold leading-snug text-ink">
+                <p className="mx-auto mt-2 max-w-xs text-[19px] font-semibold leading-snug text-ink [@media(min-height:800px)]:text-[22px]">
                   {L("मैं आपकी मदद के लिए यहाँ हूँ। बोलिए या तस्वीर दबाइए।", "I'm here to help. Speak, or tap a picture.", "ମୁଁ ଆପଣଙ୍କ ସାହାଯ୍ୟ ପାଇଁ ଅଛି। କୁହନ୍ତୁ ବା ଛବି ଦବାନ୍ତୁ।")}
                 </p>
               </section>
@@ -942,6 +1085,25 @@ export default function SahayakApp() {
                     </button>
                   </div>
                 )}
+                {currentQuestion && agentReply && agentReply.text === currentQuestion && !!agentReply.suggest?.length && catalog && (
+                  <div className="pop-in ml-[60px] flex flex-wrap gap-2" aria-label={L("योजनाएँ", "Schemes", "ଯୋଜନା")}>
+                    {agentReply.suggest
+                      .map((id) => catalog.schemes.find((x) => x.id === id))
+                      .filter((x): x is NonNullable<typeof x> => !!x)
+                      .map((c) => (
+                        <button
+                          key={c.id}
+                          onClick={() => {
+                            setSectorTab(c.sector);
+                            tap({ type: "topic", sector: c.sector, scheme: c.id });
+                          }}
+                          className="press rounded-full bg-white px-3.5 py-2 text-left text-[15px] font-bold text-ink shadow-sm"
+                        >
+                          {c.name[lang] || c.name.en} ›
+                        </button>
+                      ))}
+                  </div>
+                )}
                 {currentQuestion && agentReply && agentReply.text === currentQuestion && agentReply.sources.length > 0 && (
                   <p className="pop-in -mt-1 ml-[60px] flex flex-wrap gap-1.5 text-xs">
                     {agentReply.sources.map((src) => (
@@ -961,8 +1123,8 @@ export default function SahayakApp() {
             )}
 
             {/* Orb */}
-            <div className="mt-2 flex flex-col items-center">
-              <Orb status={status} level={level} size={home ? "lg" : "md"} onClick={onOrb} onPressStart={onPressStart} onPressEnd={onPressEnd} label={statusText} />
+            <div ref={orbRef} className="mt-2 flex flex-col items-center">
+              <Orb status={status} level={level} size={home && !shortScreen ? "lg" : "md"} onClick={onOrb} onPressStart={onPressStart} onPressEnd={onPressEnd} label={statusText} />
               <p className="-mt-4 text-[19px] font-bold text-ink" aria-live="polite">
                 {canListen || status !== "idle" ? statusText : L("लिखकर या बटन से बताइए", "Type or tap to answer", "ଲେଖି ବା ବଟନରେ ଜଣାନ୍ତୁ")}
               </p>
@@ -982,10 +1144,12 @@ export default function SahayakApp() {
               )}
             </div>
 
+            </div>
+
             {/* Tap answers */}
-            <div className="no-print mt-4">
+            <div className="no-print mt-4 lg:col-start-2 lg:row-span-3 lg:row-start-1 lg:mt-6">
               {step.kind === "need" && (
-                <div className="-mx-4 mb-3 flex gap-2 overflow-x-auto px-4 pb-1.5" role="tablist" aria-label={L("मदद का प्रकार", "Kind of help", "ସାହାଯ୍ୟର ପ୍ରକାର")}>
+                <div className="-mx-4 mb-3 flex snap-x gap-2 overflow-x-auto px-4 pb-1.5 md:mx-0 md:flex-wrap md:overflow-visible md:px-0" role="tablist" aria-label={L("मदद का प्रकार", "Kind of help", "ସାହାଯ୍ୟର ପ୍ରକାର")}>
                   {SECTOR_TABS.map((t) => (
                     <button
                       key={t.id}
@@ -995,7 +1159,7 @@ export default function SahayakApp() {
                         cue("tap");
                         setSectorTab(t.id);
                       }}
-                      className={`press flex w-[92px] shrink-0 flex-col items-center gap-1 rounded-[20px] px-1.5 py-2 text-center text-[13px] font-bold leading-tight ${sectorTab === t.id ? "bg-gradient-to-b from-saffron to-coral text-white shadow-md" : "bg-white/80 text-ink shadow-sm"}`}
+                      className={`press flex w-[92px] shrink-0 snap-start flex-col items-center gap-1 rounded-[20px] px-1.5 py-2 text-center text-[13px] font-bold leading-tight ${sectorTab === t.id ? "bg-gradient-to-b from-saffron to-coral text-white shadow-md" : "bg-white/80 text-ink shadow-sm"}`}
                     >
                       <img src={t.img} alt="" className="h-12 w-12 rounded-xl bg-white/90 object-contain p-0.5" />
                       {L(t.hi, t.en, t.or)}
@@ -1032,7 +1196,7 @@ export default function SahayakApp() {
                 </>
               )}
               {step.kind === "need" && !isOpenSector(sectorTab) && (
-                <div className="grid grid-cols-2 gap-3">
+                <div className="grid grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-2 xl:grid-cols-3">
                   {NEED_TILES.filter((c) => c.sector === sectorTab).map((c, i) => (
                     <button
                       key={c.id}
@@ -1103,6 +1267,7 @@ export default function SahayakApp() {
               )}
             </div>
 
+            <div className="lg:col-start-1 lg:row-start-2">
             {/* What I understood */}
             {chips.length > 0 && (
               <section className="mt-5" aria-label={L("मैंने यह समझा", "What I understood", "ମୁଁ ଏହା ବୁଝିଲି")}>
@@ -1131,6 +1296,8 @@ export default function SahayakApp() {
               </div>
             )}
 
+            </div>
+            <div className="lg:col-start-1 lg:row-start-3">
             {/* Typing + demo */}
             <div className="no-print mt-6 flex items-center justify-center gap-3">
               <button
@@ -1171,10 +1338,22 @@ export default function SahayakApp() {
                 🤖 {L("बोली गई बात समझने के लिए Google Gemini AI को भेजी जाती है", "What you say is sent to Google Gemini AI to understand it", "ଆପଣ କହିଥିବା କଥା ବୁଝିବା ପାଇଁ Google Gemini AI କୁ ପଠାଯାଏ")}
               </p>
             )}
-          </>
+            </div>
+          </div>
         )}
         {bubble && <span className="sr-only" aria-live="polite">{bubble}</span>}
       </main>
+
+      {!summary && !orbVisible && (canListen || status !== "idle") && (
+        <button
+          type="button"
+          onClick={onOrb}
+          aria-label={statusText}
+          className={`press no-print fixed bottom-5 right-5 z-30 grid h-16 w-16 place-items-center rounded-full text-2xl text-white shadow-[0_12px_28px_-8px_rgba(255,90,60,0.8)] lg:hidden ${status === "listening" ? "bg-coral" : "bg-gradient-to-br from-saffron to-coral"}`}
+        >
+          <span aria-hidden>{status === "listening" ? "●" : status === "speaking" ? "🔊" : status === "thinking" ? "…" : "🎤"}</span>
+        </button>
+      )}
 
       {showConsent && (
         <div className="fixed inset-0 z-50 flex items-end justify-center bg-ink/50 backdrop-blur-sm" role="dialog" aria-modal aria-label={L("आवाज़ की अनुमति", "Voice permission", "ସ୍ୱର ଅନୁମତି")}>
@@ -1202,7 +1381,7 @@ export default function SahayakApp() {
         src="/illustrations/village.svg"
         alt=""
         aria-hidden
-        className="no-print pointer-events-none fixed bottom-0 left-1/2 z-0 w-full max-w-md -translate-x-1/2 opacity-90"
+        className="no-print pointer-events-none fixed bottom-0 left-1/2 z-0 w-full max-w-md -translate-x-1/2 opacity-90 md:max-w-2xl lg:h-[30vh] lg:max-w-6xl lg:object-cover lg:object-bottom lg:opacity-60"
         onError={(e) => (e.currentTarget.style.display = "none")}
       />
     </div>

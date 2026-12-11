@@ -109,3 +109,20 @@ export function detectOpenScheme(text: string, schemes: SchemeNames[], sector?: 
   }
   return best?.id;
 }
+
+/**
+ * A scheme the person named that should open now: on the home screen or a scheme screen (never in the
+ * middle of an eligibility check), and not the card already open. The open sector is searched first, so
+ * "gas connection" on the gas screen means that sector's scheme; any other sector after that.
+ */
+export function schemeJump(
+  s: { needs: readonly string[]; topic?: { sector: string; scheme?: string } },
+  text: string,
+  schemes: SchemeNames[],
+): { sector: string; scheme: string } | undefined {
+  if (s.needs.length) return undefined;
+  const id = (s.topic && detectOpenScheme(text, schemes, s.topic.sector)) || detectOpenScheme(text, schemes);
+  if (!id || id === s.topic?.scheme) return undefined;
+  const hit = schemes.find((x) => x.id === id);
+  return hit ? { sector: hit.sector, scheme: hit.id } : undefined;
+}
