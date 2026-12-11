@@ -4,6 +4,8 @@ import re
 import unicodedata
 from collections import Counter
 
+from .sector import LEGACY as LEGACY_DOMAINS
+
 SCRIPT = {
     "en": re.compile(r"[A-Za-z]"),
     "hi": re.compile(r"[\u0900-\u097f]"),
@@ -13,6 +15,11 @@ LEGACY = re.compile(r"(^|[\s(])दद|[क-ह]जज|ाजज|अजध|जन
 STRAY = re.compile(r"[\u1b00-\u1cff\ua8e0-\ua8ff]")
 LEADING_VOWEL = re.compile(r"(^|\s)[\u093e-\u094c]")
 OCR_REPAIRS = {"ocr_300_psm6", "ocr_300_mupdf"}
+
+# Round 1 counts before reviewing the expanded sectors. A draft explanation or
+# non-English OCR is not a new native source passage for the serving corpus.
+NATIVE_BASELINE = {"hi": 264, "or": 5}
+NATIVE_ADDITIONS = {"hi": 600, "or": 300}
 EDITORIAL_NOISE = {
     "gazette_routing": re.compile(r"^\W*(?:memo.{0,45}\s+)?copy along with (?:its|the) soft copy forwarded to (?:the )?(?:director|superintendent)", re.I),
     "tender_notice": re.compile(r"^\W*(?:notice inviting (?:e[- ]?)?tenders?|invitation for bids|request for proposals)\b", re.I),
@@ -77,6 +84,14 @@ def measure_page(text, lang, ocr=False, method=None):
     row = {"text": text, "lang": lang, "trust": "official", "ocr": ocr, "extraction_method": method}
     bad = reasons(row)
     return len(bad), bad
+
+
+def native_welfare_counts(rows):
+    return Counter(row["lang"] for row in rows
+                   if row["domain"] not in LEGACY_DOMAINS and row["lang"] in NATIVE_BASELINE
+                   and row["level"] in {"L0", "L2", "L3"}
+                   and not row.get("machine_translated") and not row.get("ocr")
+                   and usable(row, allow_repaired_ocr=False))
 
 
 def distribution(rows):

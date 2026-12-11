@@ -355,10 +355,18 @@ def fetch_expansion(fetcher, seed, path):
     from .extract import ExtractionError
 
     signature = {k: seed.get(k) for k in ("url", "language", "page_allowlist", "discover", "scheme_directory")}
-    if seed.get("content_pattern"):
-        signature["content_pattern"] = seed["content_pattern"]
+    for key in ("content_pattern", "sections"):
+        if seed.get(key):
+            signature[key] = seed[key]
     if seed.get("ocr_discovery"):
         signature["ocr_discovery"] = True
+    for flag in ("match_language", "decode_kruti_dev_010"):
+        if seed.get(flag):
+            signature[flag] = True
+    from .public_contacts import toll_free_numbers
+
+    if numbers := toll_free_numbers(seed["id"]):
+        signature["public_toll_free"] = {"extractor": 2, "numbers": numbers}
     cached = read_json(path, {})
     if cached.get("request") != signature:
         cached = {}

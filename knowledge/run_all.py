@@ -110,7 +110,7 @@ def stable_sources(entries):
                 "fetched_at": meta["fetched_at"], "sha256": digest, "bytes": meta["bytes"],
                 "district_office": seed.get("district_office"),
                 "domain": seed.get("domain", "disability"),
-                **{k: seed[k] for k in ("alternate_of",) if k in seed},
+                **{k: seed[k] for k in ("alternate_of", "local_example") if k in seed},
                 **{k: meta[k] for k in ("fetched_via", "robots_note") if k in meta},
                 **({"excluded_pages": meta["excluded_pages"]} if meta.get("excluded_pages") else {}),
                 "pages": len(fragments), "ocr": any(p["ocr"] for p in fragments),

@@ -3,3 +3,4 @@ pdfminer.six==20260107
 opencv-python-headless==5.1.0.95
 tesserocr==2.13.0
 truststore==0.10.4
+krutidev-unicode==1.0.1

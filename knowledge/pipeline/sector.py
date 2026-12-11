@@ -84,7 +84,7 @@ def apply_routing(sources, pages, schemes, chunks, offices):
         source = sources[office["source_id"]]
         office["state"] = state_code(office.get("state")) if office.get("state") is not None else source["state"]
         for key in source["scheme_ids"]:
-            if office["state"] != "IN":
+            if office["state"] != "IN" and not source.get("local_example"):
                 states[key].add(office["state"])
     by_scheme = {s["scheme_id"]: s for s in schemes}
     for scheme in schemes:
@@ -93,7 +93,7 @@ def apply_routing(sources, pages, schemes, chunks, offices):
         scheme["state"] = source["state"]
         scheme["jurisdiction"] = source["jurisdiction"]
         scheme["languages_available"] = sorted(set().union(*(languages[s["source_id"]] for s in refs[key])))
-        local = states[key] | {s["state"] for s in refs[key] if s["state"] != "IN"}
+        local = states[key] | {s["state"] for s in refs[key] if s["state"] != "IN" and not s.get("local_example")}
         scheme["states_applicable"] = (sorted(local) or ["IN"]) if source["state"] == "IN" else [source["state"]]
     for chunk in chunks:
         source = sources[chunk["source_id"]]

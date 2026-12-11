@@ -1174,5 +1174,513 @@
     "jurisdiction": "central",
     "native_only": true,
     "alternate_of": "src_r2_onorc_factsheet"
+  },
+  {
+    "id": "src_r2c_nfsa_bihar_hi_form",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://egazette.bihar.gov.in/GazettePrinting/GazettePublished/2_2_2017.pdf",
+    "publisher": "Bihar Department of Food and Consumer Protection",
+    "title": "Bihar NFSA ration-card application and service notification in Hindi",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN-BR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "page_allowlist": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "match_language": true,
+    "local_example": true
+  },
+  {
+    "id": "src_r2c_dfpd_nfsa_hi",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "pmgkay",
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://dfpd.gov.in/distribution-of-food-grains/hi",
+    "publisher": "Department of Food and Public Distribution",
+    "title": "PDS, NFSA and ONORC official distribution information in Hindi",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2c_or_food_rights",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "aay",
+      "pmgkay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=155590&lang=2&reg=3",
+    "publisher": "Press Information Bureau",
+    "title": "Food security entitlements and Antyodaya eligibility in Odia",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_onorc_usage_or",
+    "domain": "food_security",
+    "schemes": [
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1626433&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "One Nation One Ration Card biometric access, official Odia release",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_fortified_rice_or",
+    "domain": "food_security",
+    "schemes": [
+      "pmgkay",
+      "nfsa"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=155590&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Fortified rice distribution under food security programmes, official Odia backgrounder",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_food_access_or_details",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "pmgkay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=155591&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Odia backgrounder on national food distribution",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_nfsa_bg_hi",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "pmgkay",
+      "aay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/oct/doc20251015667701.pdf",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "National Food Security Act, PMGKAY and Antyodaya citizen food entitlements in Hindi",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "page_allowlist": [
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "match_language": true
+  },
+  {
+    "id": "src_r2c_ration_app_hi",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "pmgkay",
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2179520&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Mera Ration 2.0 and public food service access in Hindi",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_pmgkay_categories_hi",
+    "domain": "food_security",
+    "schemes": [
+      "pmgkay",
+      "aay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1986040&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Free foodgrain eligibility for Antyodaya and priority households in Hindi",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "sections": {
+      "1": [
+        [
+          "सरकार ने गरीब लाभार्थियों के वित्तीय बोझ को दूर करने और रा",
+          "नीति आयोग ने जुलाई 2023 में ‘राष्ट्रीय बहुआयामी गरीबी सूचक"
+        ]
+      ]
+    },
+    "match_language": true
+  },
+  {
+    "id": "src_r2c_or_ration_change_form",
+    "domain": "food_security",
+    "schemes": [
+      "or_sfss",
+      "nfsa"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://khordha.odisha.gov.in/sites/default/files/2023-06/2021082658.pdf",
+    "publisher": "Khordha District, Government of Odisha",
+    "title": "District public instructions for correction of food security card information",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "page_allowlist": [
+      3
+    ],
+    "local_example": true,
+    "match_language": true
+  },
+  {
+    "id": "src_r2c_or_food_security_ganjam",
+    "domain": "food_security",
+    "schemes": [
+      "or_sfss"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://ganjam.odisha.gov.in/taxonomy/term/355",
+    "publisher": "Ganjam District, Government of Odisha",
+    "title": "Odisha State Food Security Scheme eligibility and service overview in Odia",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true
+  },
+  {
+    "id": "src_r2c_rj_rasoi_official_portal",
+    "domain": "food_security",
+    "schemes": [
+      "rj_annapurna_rasoi"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.shreeannapurnarasoi.rajasthan.gov.in/Home.aspx",
+    "publisher": "Government of Rajasthan",
+    "title": "Rajasthan Shree Annapurna Rasoi public programme portal",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-RJ",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true
+  },
+  {
+    "id": "src_r2c_or_ganjam_aahar_provision",
+    "domain": "food_security",
+    "schemes": [
+      "or_aahaar_overview"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://ganjam.odisha.gov.in/departments/jailalaa-nagara-unanayana-samsathaa",
+    "publisher": "Ganjam district, Government of Odisha",
+    "title": "Aahaar cooked meal centres and local citizen services in Odia",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true
+  },
+  {
+    "id": "src_r2c_antyodaya_food_refined_or",
+    "domain": "food_security",
+    "schemes": [
+      "aay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2001512&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Antyodaya eligibility and food distribution entitlements in Odia",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_onorc_countrywide_hi",
+    "domain": "food_security",
+    "schemes": [
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1847529&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "One Nation One Ration Card nationwide benefit portability and FPS access, official Hindi",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_onorc_phh_fps_hi",
+    "domain": "food_security",
+    "schemes": [
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2087143&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Hindi source on using an existing ration card away from home",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_cg_nfsa_applicant_faq_hi",
+    "domain": "food_security",
+    "schemes": [
+      "aay",
+      "nfsa"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://fcs.cg.gov.in/sfc/docs/faq/CGNFSA_FAQ_hi.pdf",
+    "publisher": "Chhattisgarh State Food Commission",
+    "title": "Chhattisgarh official Hindi food security category and application FAQ",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN-CT",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true
+  },
+  {
+    "id": "src_r2d_or_nfsa_citizen_access",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "or_sfss"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://food.odisha.gov.in/en/citizen-information/citizen-services",
+    "publisher": "Food Supplies and Consumer Welfare Department, Odisha",
+    "title": "Odia citizen services for ration card application and changes",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_only": true
+  },
+  {
+    "id": "src_r2d_onorc_portable_public",
+    "domain": "food_security",
+    "schemes": [
+      "onorc"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://nfsa.gov.in/portal/know_your_ration_card",
+    "publisher": "Department of Food and Public Distribution, Government of India",
+    "title": "National food programme ration card help and public portability support",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_only": true
+  },
+  {
+    "id": "src_r2d_or_pds_balangir",
+    "domain": "food_security",
+    "schemes": [
+      "nfsa",
+      "or_sfss"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://balangir.odisha.gov.in/departments/khaadaya-yaogaana-ebam-khaautai-kalayaana",
+    "publisher": "District Food Supply Office, Balangir",
+    "title": "Odia district information on ration card and grievance access",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true
+  },
+  {
+    "id": "src_r2d_rj_annapurna_public_faq",
+    "domain": "food_security",
+    "schemes": [
+      "rj_annapurna_rasoi"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://shreeannapurnarasoi.rajasthan.gov.in/fAQs.aspx",
+    "publisher": "Government of Rajasthan",
+    "title": "Rajasthan Annapurna Rasoi official FAQ and meal access",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-RJ",
+    "jurisdiction": "state",
+    "native_only": true
+  },
+  {
+    "id": "src_r2d_puri_aahar_services",
+    "domain": "food_security",
+    "schemes": [
+      "or_aahaar_overview"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://pmcpuri.odisha.gov.in/ProgrammeScheme.htm",
+    "publisher": "Puri Municipality, Odisha",
+    "title": "Aahaar service availability in Puri municipality",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "page_allowlist": [
+      4
+    ],
+    "local_example": true,
+    "index_only": true
   }
 ]

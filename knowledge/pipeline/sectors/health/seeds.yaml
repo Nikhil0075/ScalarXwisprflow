@@ -342,7 +342,10 @@
     "jurisdiction": "central",
     "publisher": "static.pib.gov.in",
     "pdf": true,
-    "doc_type": "guideline"
+    "doc_type": "guideline",
+    "page_allowlist": [
+      8
+    ]
   },
   {
     "id": "src_or_niramaya_medicines",
@@ -602,5 +605,609 @@
     "jurisdiction": "state",
     "native_only": true,
     "alternate_of": "src_ct_slum_health"
+  },
+  {
+    "id": "src_r2c_nha_seniors_faq",
+    "domain": "health",
+    "schemes": [
+      "pmjay_vay_vandana"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://nha.gov.in/img/resources/English_FAQs_related_to_the_benefits_for_senior_citizens.pdf",
+    "publisher": "National Health Authority",
+    "title": "Ayushman Bharat PM-JAY senior citizen registration FAQ",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2c_nhm_jsy",
+    "domain": "health",
+    "schemes": [
+      "jsy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://nhm.gov.in/nhm_live/index1.php?lang=1&level=3&lid=309&sublinkid=841",
+    "publisher": "National Health Mission",
+    "title": "Janani Suraksha Yojana official eligibility and ASHA support",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2c_nhm_jssk",
+    "domain": "health",
+    "schemes": [
+      "jssk"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.nhm.gov.in/index1.php?lang=1&level=3&lid=308&sublinkid=842",
+    "publisher": "National Health Mission",
+    "title": "Janani Shishu Suraksha Karyakram official entitlements",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2c_ayushman_hi_access",
+    "domain": "health",
+    "schemes": [
+      "pmjay",
+      "pmjay_vay_vandana"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346196&lang=2&reg=48",
+    "publisher": "Ministry of Health and Family Welfare",
+    "title": "Current Ayushman card and Vay Vandana application process in Hindi",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_nhm_benefit_access",
+    "domain": "health",
+    "schemes": [
+      "jsy",
+      "jssk",
+      "pmsma"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=158832&lang=1&reg=48",
+    "publisher": "Ministry of Health and Family Welfare",
+    "title": "Hindi public maternal health access and entitlements",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_scb_dental_niramaya",
+    "domain": "health",
+    "schemes": [
+      "or_niramaya_medicines"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://scbdental.odisha.gov.in/daily-report-opd-ipd/",
+    "publisher": "SCB Dental College and Hospital, Odisha",
+    "title": "Niramaya prescription and free medicine access at SCB Dental",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true
+  },
+  {
+    "id": "src_r2c_buldhana_jsy_documents",
+    "domain": "health",
+    "schemes": [
+      "jsy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://zpbuldhana.maharashtra.gov.in/en/scheme/janani-suraksha-yojana/",
+    "publisher": "Zilla Parishad Buldhana, Maharashtra",
+    "title": "Janani Suraksha Yojana eligibility and Buldhana document requirements",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-MH",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true
+  },
+  {
+    "id": "src_r2c_pmjay_vay_or",
+    "domain": "health",
+    "schemes": [
+      "pmjay",
+      "pmjay_vay_vandana"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2053954&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Ayushman Bharat expansion to people aged 70 years and older, official Odia release",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_tb_nutrition_or",
+    "domain": "health",
+    "schemes": [
+      "nikshay_poshan"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2082019&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "National TB services and nutrition support, official Odia release",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_rml_pmjay_hi",
+    "domain": "health",
+    "schemes": [
+      "pmjay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.rmlh.mohfw.gov.in/index1.aspx?langid=2&lev=1&lid=1&lsid=5220",
+    "publisher": "Dr. Ram Manohar Lohia Hospital, Ministry of Health",
+    "title": "PMJAY citizen counter and services at RML Hospital",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2c_maternal_programme_hi",
+    "domain": "health",
+    "schemes": [
+      "jsy",
+      "jssk",
+      "pmsma"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=158832&id=158832&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Maternal health programme access and entitlements, official Hindi backgrounder",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_maternal_nhm_services_hi",
+    "domain": "health",
+    "schemes": [
+      "jsy",
+      "jssk"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=158750&lang=1&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "National Health Mission maternal and child access, official Hindi backgrounder",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "sections": {
+      "2": [
+        [
+          "जननी सुरक्षा योजना (जेएसवाई)",
+          "• वित्तीय वर्ष 2024-25 में जेएसएसके के लाभार्थी: 1.99 करोड"
+        ]
+      ]
+    },
+    "match_language": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_rmncah_service_hi",
+    "domain": "health",
+    "schemes": [
+      "jsy",
+      "jssk",
+      "pmsma"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=154007&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Hindi access guide to National Health Mission maternal and neonatal services",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_nhm_up_training_hi",
+    "domain": "health",
+    "schemes": [
+      "jsy",
+      "jssk",
+      "pmsma"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://nhm.up.gov.in/StaffNurseTraining/ANMInductionModuleFY2025.pdf",
+    "publisher": "Uttar Pradesh National Health Mission",
+    "title": "Hindi ANM induction manual, maternal scheme access and care pages",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN-UP",
+    "jurisdiction": "state",
+    "native_only": true,
+    "page_allowlist": [
+      91,
+      92,
+      93,
+      94,
+      95,
+      96
+    ],
+    "local_example": true
+  },
+  {
+    "id": "src_r2c_mcp_card_india_hi",
+    "domain": "health",
+    "schemes": [
+      "jsy",
+      "jssk"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.nhm.gov.in/images/pdf/programmes/child-health/Manual-Formats-CH/India-MCP-Card-Hindi.pdf",
+    "publisher": "National Health Mission",
+    "title": "Hindi Mother and Child Protection Card, printed public service and entitlements pages",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "page_allowlist": [
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "id": "src_r2c_odia_health_access_state",
+    "domain": "health",
+    "schemes": [
+      "pmjay",
+      "pmjay_vay_vandana",
+      "or_gjay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2121064&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Odia release on Ayushman Bharat, Vay Vandana and Odisha health access",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_jssk_public_entitlements_hi",
+    "domain": "health",
+    "schemes": [
+      "jssk",
+      "jsy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2119021&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Hindi public health services, free delivery and infant care",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_jssk_complications_hi",
+    "domain": "health",
+    "schemes": [
+      "jssk"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2269702&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Hindi JSSK eligibility and care for complications",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "sections": {
+      "1": [
+        [
+          "जननी शिशु सुरक्षा कार्यक्रम (जेएसएसके) : वर्ष 2014 में इस ",
+          "इन सभी कार्यक्रमों ने मिलकर मातृ मृत्यु दर में उल्लेखनीय क"
+        ]
+      ]
+    },
+    "match_language": true
+  },
+  {
+    "id": "src_r2c_or_niramaya_state_hp",
+    "domain": "health",
+    "schemes": [
+      "or_niramaya_medicines"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://mentalhealthinstitute-scb.odisha.gov.in/en/light/subpage/oreVwqm0R8jMY3YAD13FM29lbAyjBZ",
+    "publisher": "Mental Health Institute, SCB Medical College, Government of Odisha",
+    "title": "Official Niramaya free medicine access at the SCB facility",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true
+  },
+  {
+    "id": "src_r2c_or_subarnapur_nhm_public",
+    "domain": "health",
+    "schemes": [
+      "jsy",
+      "jssk",
+      "pmsma",
+      "rbsk"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://subarnapur.odisha.gov.in/or/departments/health",
+    "publisher": "Health Department, Subarnapur District",
+    "title": "Subarnapur official Odia maternal and child health programme access",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true
+  },
+  {
+    "id": "src_r2c_or_nayagarh_nhm_public",
+    "domain": "health",
+    "schemes": [
+      "jsy",
+      "jssk",
+      "pmsma",
+      "rbsk"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://nayagarh.odisha.gov.in/or/departments/health",
+    "publisher": "Health Department, Nayagarh District",
+    "title": "District maternal, infant and child care guidance in Odia",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true
+  },
+  {
+    "id": "src_r2c_pmsma_odia_public_magazine",
+    "domain": "health",
+    "schemes": [
+      "pmsma"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://newindiasamachar.pib.gov.in/archive/pdf/NIS%20Odiya%20June1-15.pdf",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Odia public information on safe antenatal care",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "page_allowlist": [
+      25,
+      26
+    ]
+  },
+  {
+    "id": "src_r2d_jay_benefit_or",
+    "domain": "health",
+    "schemes": [
+      "pmjay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2185349&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Odia Ayushman Bharat treatment and hospital access information",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2d_jay_enrolment_or",
+    "domain": "health",
+    "schemes": [
+      "pmjay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1996094&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Odia health card enrolment information",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2d_odisha_gjay_claims_or",
+    "domain": "health",
+    "schemes": [
+      "or_gjay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://cm.odisha.gov.in/or/latest-news/ayausamaana-bhaarata-gaopabanadhau-jana-araogaya-yaojanaa-o-ayausamaana-bayao-banadanaa",
+    "publisher": "Chief Minister's Office, Odisha",
+    "title": "Odia government announcement on GJAY and Ayushman Bharat joint coverage",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "page_allowlist": [
+      1
+    ]
+  },
+  {
+    "id": "src_r2d_pmjay_odia_sept_mag",
+    "domain": "health",
+    "schemes": [
+      "pmjay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://newindiasamachar.pib.gov.in/archive/pdf/NIS%20Odia%20September%2016-30.pdf",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Odia public information on Ayushman Bharat health coverage",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "page_allowlist": [
+      15,
+      16
+    ],
+    "policy_state": "historical"
   }
 ]

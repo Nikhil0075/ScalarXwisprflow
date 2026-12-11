@@ -58,6 +58,18 @@
         2,
         "Workers can register by visiting the e-Shram Portal (https://register.eshram.gov.in/#/user/self). They can also register through the nearest Common Service Centre (CSC) or State Seva Kendra"
       ]
+    },
+    "benefit_summary": {
+      "value": [
+        "Registered workers receive a Universal Account Number.",
+        "पंजीकृत कामगारों को एक यूनिवर्सल अकाउंट नंबर मिलता है।",
+        "ପଞ୍ଜୀକୃତ ଶ୍ରମିକଙ୍କୁ ଏକ ୟୁନିଭର୍ସାଲ୍ ଆକାଉଣ୍ଟ ନମ୍ବର ମିଳେ।"
+      ],
+      "evidence": [
+        "src_eshram_2026_oss",
+        2,
+        "unique Universal Account Number"
+      ]
     }
   },
   "pm_sym": {
@@ -110,9 +122,9 @@
     "portal": {
       "value": "https://maandhan.in/",
       "evidence": [
-        "src_r2_pm_sym_enrolment",
-        1,
-        "Maandhan portal (https://maandhan.in/)"
+        "src_r2d_maandhan_official_scheme_hi",
+        2,
+        "वैकल्पिक रूप से, पात्र श्रमिक मानधन पोर्टल ( https://maandhan.in/ ) के माध्यम से पंजीकरण कर सकते हैं।"
       ]
     },
     "eligibility": [
@@ -131,6 +143,17 @@
         "src_pm_sym",
         2,
         "Easy Enrolment: Eligible workers can register at Common Service Centres"
+      ]
+    },
+    "helpline": {
+      "value": {
+        "number": "1800 2676 888",
+        "label": "PM-SYM grievance helpline"
+      },
+      "evidence": [
+        "src_r2c_pmsym_faq",
+        5,
+        "toll free number 1800 2676 888"
       ]
     }
   },
@@ -365,6 +388,200 @@
         "src_mp_labour_exgratia",
         2,
         "विभाग | श्रम विभाग"
+      ]
+    }
+  },
+  "or_construction_welfare": {
+    "eligibility": [
+      {
+        "text_en": "The Rayagada Labour Office describes a 90-day construction work requirement in the preceding 12 months.",
+        "evidence": [
+          "src_r2_or_rayagada_workers_current",
+          4,
+          "ଯଦି ଜଣେ ଶ୍ରମିକ ବିଗତ ୧୨ ମାସ ମଧ୍ୟରେ ୯୦ ଦିନ ପାଇଁ ନିର୍ମାଣ କ୍ଷେତ୍ରରେ କାର୍ଯ୍ୟ କରିଛନ୍ତି"
+        ]
+      },
+      {
+        "text_en": "Applicants must be at least 18 and under 60.",
+        "evidence": [
+          "src_r2_odisha_worker_enrolment",
+          22,
+          "Completed 18 years of age, but not completed 60 years of age"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "doc_id": "employment_certificate",
+        "evidence": [
+          "src_r2_odisha_worker_enrolment",
+          22,
+          "Employment certificate Completed 18 years of age"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Contact your local Labour Department registration officer.",
+        "अपने श्रम विभाग के स्थानीय पंजीकरण अधिकारी से संपर्क करें।",
+        "ନିଜ ଅଞ୍ଚଳର ଶ୍ରମ ବିଭାଗର ପଞ୍ଜୀକରଣ ଅଧିକାରୀଙ୍କୁ ଯୋଗାଯୋଗ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r2_or_rayagada_workers_current",
+        4,
+        "ପଞ୍ଜୀକରଣ ଅଧିକାରୀଙ୍କ ନିକଟରେ ନିଜର ନାମ ପଞ୍ଜୀକରଣ କରାଇନେବେ"
+      ]
+    },
+    "helpline": {
+      "value": {
+        "number": "155368",
+        "label": "Shramik Sahayata for workers inside Odisha"
+      },
+      "evidence": [
+        "src_r2d_od_labor_public_helpline",
+        2,
+        "155368 for workers inside Odisha"
+      ]
+    }
+  },
+  "bocw": {
+    "where_to_apply": {
+      "value": [
+        "Register with your state Building and Other Construction Workers Welfare Board.",
+        "अपने राज्य के भवन और अन्य निर्माण श्रमिक कल्याण बोर्ड में पंजीकरण करें।",
+        "ନିଜ ରାଜ୍ୟର କୋଠାବାଡ଼ି ଓ ଅନ୍ୟାନ୍ୟ ନିର୍ମାଣ ଶ୍ରମିକ କଲ୍ୟାଣ ବୋର୍ଡରେ ପଞ୍ଜୀକରଣ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r2_bocw_eligibility",
+        1,
+        "eligible for registration as a beneficiary in the State Welfare Boards"
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "Construction worker welfare support can include medical care, education for workers’ children, and financial help after an accident or death.",
+        "निर्माण श्रमिकों को इलाज, बच्चों की पढ़ाई और दुर्घटना या मृत्यु पर आर्थिक मदद मिल सकती है।",
+        "ନିର୍ମାଣ ଶ୍ରମିକଙ୍କ ପାଇଁ ଚିକିତ୍ସା, ପିଲାଙ୍କ ପଢ଼ା ଓ ଦୁର୍ଘଟଣା କିମ୍ବା ମୃତ୍ୟୁ ପରେ ଆର୍ଥିକ ସହାୟତା ମିଳିପାରେ।"
+      ],
+      "evidence": [
+        "src_bocw",
+        4,
+        "providing them with social security benefits, including medical assistance, education for their children, and financial support in case of accidents or death"
+      ]
+    }
+  },
+  "esic_abvky": {
+    "status": {
+      "value": "active",
+      "evidence": [
+        "src_r2c_esic_abvky_update_en",
+        1,
+        "2026 to 30.06.2027"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "The official guidance requires at least 78 contribution days in one completed contribution period during the 12 months immediately before unemployment.",
+        "evidence": [
+          "src_r2c_esic_abvky_update_en",
+          1,
+          "should have contributed for not less than 78 days in one completed contribution period in 12 months immediately preceding to unemployment"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Submit the unemployment-relief claim online through ESIC.",
+        "बेरोज़गारी राहत का दावा ईएसआईसी के माध्यम से ऑनलाइन जमा करें।",
+        "ବେକାରି ସହାୟତା ଦାବି ଇଏସ୍‌ଆଇସି ମାଧ୍ୟମରେ ଅନଲାଇନ୍ ଦାଖଲ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r2c_esic_abvky_update_en",
+        1,
+        "online submission and processing of the claims"
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "Eligible ESIC unemployment relief is paid directly to beneficiaries’ bank accounts.",
+        "ईएसआईसी की पात्र बेरोज़गारी राहत लाभार्थियों के बैंक खातों में सीधे आती है।",
+        "ଯୋଗ୍ୟ ଇଏସ୍‌ଆଇସି ବେକାରି ସହାୟତା ସିଧାସଳଖ ହିତାଧିକାରୀଙ୍କ ବ୍ୟାଙ୍କ ଖାତାକୁ ଯାଏ।"
+      ],
+      "evidence": [
+        "src_r2c_esic_abvky_update_en",
+        1,
+        "direct benefit transfer (DBT) to the bank accounts of beneficiaries"
+      ]
+    },
+    "documents": [
+      {
+        "doc_id": "cancelled_cheque",
+        "evidence": [
+          "src_r2d_abvky_odisha_brochure",
+          1,
+          "(Calcelled cheque enclosed)"
+        ]
+      }
+    ]
+  },
+  "or_worker_death_funeral": {
+    "helpline": {
+      "value": {
+        "number": "155368",
+        "label": "Odisha labour department support for workers inside Odisha"
+      },
+      "evidence": [
+        "src_r2d_od_labor_public_helpline",
+        2,
+        "155368 for workers inside Odisha"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "The nominee or legal heir of a deceased registered beneficiary can receive funeral assistance.",
+        "evidence": [
+          "src_r2d_odisha_bocw_gazette",
+          9,
+          "as funeral assistance to the nominee / legal heir of the deceased beneficiary, in case of death of a registered beneficiary"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "doc_id": "legal_heir_certificate",
+        "evidence": [
+          "src_r2d_odisha_bocw_gazette",
+          5,
+          "on production of legal heir certificate from the Competent Authority"
+        ]
+      },
+      {
+        "doc_id": "death_certificate",
+        "evidence": [
+          "src_r2d_odisha_bocw_gazette",
+          5,
+          "A certificate regarding the natural or accidental death issued by a Government Doctor not below the rank of an Assistant Surgeon shall be produced along with the application"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "For the death benefit, submit Form XXXV to the Board Secretary or authorised officer.",
+        "मृत्यु लाभ के लिए फॉर्म XXXV बोर्ड सचिव या अधिकृत अधिकारी को दें।",
+        "ମୃତ୍ୟୁ ସହାୟତା ପାଇଁ ଫର୍ମ XXXV ବୋର୍ଡ ସଚିବ କିମ୍ବା ଅଧିକୃତ ଅଧିକାରୀଙ୍କୁ ଦିଅନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r2d_odisha_bocw_gazette",
+        5,
+        "A nominee who is entitled to Death Benefit under this rule shall submit to the Secretary or any other Officer authorized by him an application in Form XXXV."
+      ]
+    },
+    "department": {
+      "value": "Labour and Employees’ State Insurance Department, Government of Odisha",
+      "evidence": [
+        "src_r2d_odisha_bocw_gazette",
+        1,
+        "LABOUR & E.S.I. DEPARTMENT"
       ]
     }
   }

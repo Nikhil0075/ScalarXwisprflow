@@ -3,6 +3,7 @@ from pipeline.chunk import DuplicateCheck
 from pipeline.common import official
 from pipeline.expansion_intake import NAME_LIST, clear_pages, redact, route_candidate, safe_link
 from pipeline.fetch import Fetcher
+from pipeline.public_contacts import extract_public_quotes
 from pipeline.scheme_cards import CardEvidence, is_portal
 from pipeline.sector import STATE_CODES, metadata, routing
 
@@ -83,3 +84,82 @@ def test_card_portals_exclude_downloads_and_press_releases():
     assert is_portal("https://example.gov.in/apply")
     assert not is_portal("https://example.gov.in/guide.pdf#page=4")
     assert not is_portal("https://www.pib.gov.in/PressReleasePage.aspx?PRID=123")
+
+
+def test_only_source_approved_public_number_is_retained_as_separate_evidence():
+    quote = "National Toll Free:- 1800 11 0001"
+    text = f"{quote} / 1800 222 2222. Applicant phone: 9876543210."
+    assert extract_public_quotes(text, ["1800110001", "9876543210"]) == [quote]
+    assert extract_public_quotes("Mobile 1800 11 0001", ["1800110001"]) == []
+    page = {"source_id": "src_example", "page": 1, "page_id": "p1",
+            "url": "https://example.gov.in/help", "ocr": False,
+            "evidence": "National Toll Free:- [contact omitted]",
+            "public_contact_evidence": [quote]}
+    source = {"source_id": "src_example", "sha256": "digest", "fetched_at": "2026-12-11"}
+    cards = CardEvidence({"src_example": source}, [page])
+    assert cards.proof(["src_example", 1, quote], {"src_example"}, field="helpline")["quote"] == quote
+    assert cards.proof(["src_example", 1, quote], {"src_example"}, field="eligibility") is None
+
+
+def test_section_selection_requires_both_heading_boundaries():
+    from pipeline.expansion_intake import select_sections
+
+    blocks = [
+        {"kind": "paragraph", "text": "Unrelated text"},
+        {"kind": "heading", "text": "Eligibility and applications"},
+        {"kind": "paragraph", "text": "Apply at the public desk"},
+        {"kind": "heading", "text": "Case studies"},
+        {"kind": "paragraph", "text": "Unrelated private example"},
+    ]
+    page = {"page": 4, "blocks": blocks, "links": [{"url": "unrelated"}], "media": [{"kind": "image"}]}
+    [excerpt] = select_sections([page], {"4": [["Eligibility", "Case studies"]]})
+    assert excerpt["blocks"] == blocks[1:3]
+    assert excerpt["links"] == excerpt["media"] == []
+    assert select_sections([page], {"4": [["Eligibility", "Missing heading"]]}) == []
+    assert page["blocks"] == blocks
+
+
+def test_article_layout_indexes_text_once_and_keeps_data_rows():
+    from pipeline.chunk import page_fragments
+
+    first = "Eligible households can apply at the service desk and obtain assistance during published office hours."
+    second = "Applicants should retain their registration acknowledgment for any subsequent change or complaint."
+    data_row = "Households with a ration card | Any participating fair price shop"
+    page = {
+        "title": "Public scheme guidance",
+        "blocks": [
+            {"kind": "paragraph", "text": first},
+            {"kind": "paragraph", "text": second},
+            {"kind": "row", "text": " ".join([first, second] * 6)},
+            {"kind": "row", "text": data_row},
+        ],
+    }
+    seed = {"domain": "food_security", "language": "en", "doc_type": "portal_page", "article_layout": True}
+    text = " ".join(row[1] for row in page_fragments(page, seed))
+    assert text.count(first) == text.count(second) == 1
+    assert "Any participating fair price shop" in text
+
+
+def test_reviewed_kruti_font_decodes_hindi_instead_of_latin():
+    import pytest
+
+    from pipeline import repair
+    from pipeline.legacy_hindi import decoded_blocks
+
+    pytest.importorskip("krutidev_unicode")
+
+    class Page:
+        def get_text(self, *args, **kwargs):
+            bbox = (0, 0, 10, 20)
+            return {"blocks": [
+                {"bbox": bbox, "lines": [{"spans": [
+                    {"font": "KrutiDev010Condensed", "text": "ns’k Hkj ds fiNys dqN o”kks± esa"},
+                ]}]},
+                {"bbox": bbox, "lines": [{"spans": [
+                    {"font": "KrutiDev240", "text": "unsupported"},
+                ]}]},
+            ]}
+
+    blocks, converter_used = decoded_blocks(Page())
+    assert converter_used
+    assert [block[-1] for block in blocks] == ["देश भर के पिछले कुछ वर्षों में"]

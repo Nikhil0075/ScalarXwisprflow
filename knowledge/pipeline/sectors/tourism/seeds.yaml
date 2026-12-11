@@ -159,5 +159,57 @@
     "jurisdiction": "state",
     "native_only": true,
     "alternate_of": "src_or_bntyy_revised"
+  },
+  {
+    "id": "src_r2c_odisha_pilgrimage_form_or",
+    "domain": "tourism",
+    "schemes": [
+      "or_senior_pilgrimage"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://khordha.odisha.gov.in/sites/default/files/2024-02/2023110638.pdf",
+    "publisher": "Khordha District, Government of Odisha",
+    "title": "Senior citizen pilgrimage requirements and Odia applicant forms",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "page_allowlist": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "local_example": true,
+    "match_language": true
+  },
+  {
+    "id": "src_r2c_or_koraput_pilgrimage_service",
+    "domain": "tourism",
+    "schemes": [
+      "or_senior_pilgrimage"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://koraput.odisha.gov.in/or/tourism/tourist--packages",
+    "publisher": "Koraput District Tourism Office, Odisha",
+    "title": "Odisha senior citizen pilgrimage programme public guidance in Odia",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true
   }
 ]

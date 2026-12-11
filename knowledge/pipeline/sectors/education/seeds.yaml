@@ -555,5 +555,443 @@
       3,
       4
     ]
+  },
+  {
+    "id": "src_r2c_yasasvi_school_sop",
+    "domain": "education",
+    "schemes": [
+      "pm_yasasvi"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://socialjustice.gov.in/writereaddata/UploadFile/84741700556379.pdf",
+    "publisher": "Department of Social Justice and Empowerment",
+    "title": "PM YASASVI Top Class School documents and NSP application",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2c_usp_citizen_charter",
+    "domain": "education",
+    "schemes": [
+      "pm_usp_csss"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.education.gov.in/sites/upload_files/mhrd/files/upload_document/Citizen_Charter_HE_2025.pdf",
+    "publisher": "Ministry of Education, Department of Higher Education",
+    "title": "PM-USP CSSS application and required documents",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "page_allowlist": [
+      16
+    ]
+  },
+  {
+    "id": "src_r2c_odisha_nmms_rules",
+    "domain": "education",
+    "schemes": [
+      "nmms"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://nmms.odisha.gov.in/public/assets/guidlines/GUIDELINES_NMMS_E_2025.pdf",
+    "publisher": "Directorate of Teacher Education and SCERT, Odisha",
+    "title": "Odisha NMMS state examination application guidance",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "page_allowlist": [
+      1,
+      2
+    ],
+    "local_example": true
+  },
+  {
+    "id": "src_r2c_nsp_or_workers",
+    "domain": "education",
+    "schemes": [
+      "nsp"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298558&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "National Scholarship Portal access for eligible dependants of workers, official Odia release",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_moe_annual_hi",
+    "domain": "education",
+    "schemes": [
+      "nsp",
+      "pm_usp_csss"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.education.gov.in/sites/upload_files/mhrd/files/document-reports/MoE_AR_Hi.pdf",
+    "publisher": "Ministry of Education",
+    "title": "Ministry Annual Report 2024–25, Hindi PM-USP and scholarship pages",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "page_allowlist": [
+      225,
+      226,
+      227,
+      228,
+      229,
+      230
+    ]
+  },
+  {
+    "id": "src_r2c_nic_nsp_hi",
+    "domain": "education",
+    "schemes": [
+      "nsp"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.nic.gov.in/project/national-scholarships-portal/",
+    "publisher": "National Informatics Centre",
+    "title": "National Scholarships Portal operations and access",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2c_rj_nsp_otr_hi",
+    "domain": "education",
+    "schemes": [
+      "nsp",
+      "sc_pre_matric",
+      "sc_post_matric"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202512091745585843.pdf",
+    "publisher": "Rajasthan Social Justice and Empowerment Department",
+    "title": "Rajasthan scholarship one-time registration and identity instructions",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN-RJ",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true
+  },
+  {
+    "id": "src_r2c_workers_scholarship_hi",
+    "domain": "education",
+    "schemes": [
+      "nsp"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2268950&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "National Scholarship Portal access for eligible dependants of workers, official Hindi release",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_yasasvi_update_hi",
+    "domain": "education",
+    "schemes": [
+      "pm_yasasvi"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2086762&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Social justice scholarships and assistance, official Hindi release",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "sections": {
+      "1": [
+        [
+          "अन्य पिछड़ा वर्ग (ओबीसी), आर्थिक रूप से पिछड़ा वर्ग (ईबीसी",
+          "ओबीसी/ईबीसी विद्यार्थियों के लिए विदेश में अध्ययन के लिए ड"
+        ]
+      ]
+    },
+    "match_language": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r2c_usp_faq_official",
+    "domain": "education",
+    "schemes": [
+      "pm_usp_csss"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.education.gov.in/sites/upload_files/mhrd/files/upload_document/FAQs_PM_USP2526.pdf",
+    "publisher": "Ministry of Education",
+    "title": "PM-USP CSSS official 2025–26 applicant FAQ",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2c_yasasvi_elig_official",
+    "domain": "education",
+    "schemes": [
+      "pm_yasasvi"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.indiascienceandtechnology.gov.in/announcementsopportunity/pm-yasasvi",
+    "publisher": "Ministry of Science and Technology",
+    "title": "YASASVI scholarship applicant and eligibility overview",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2c_or_scholarship_apply",
+    "domain": "education",
+    "schemes": [
+      "or_state_scholarships"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://scholarship.odisha.gov.in/website/how-to-apply",
+    "publisher": "Government of Odisha",
+    "title": "Odisha State Scholarship Portal official application and eligibility documents",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true
+  },
+  {
+    "id": "src_r2c_or_laptop_dbt_latest",
+    "domain": "education",
+    "schemes": [
+      "or_laptop_dbt"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://dhe.odisha.gov.in/sites/default/files/2026-01/Laptop%20Guideline_0.pdf",
+    "publisher": "Odisha Department of Higher Education",
+    "title": "Latest available Laptop DBT official guidelines, applicant eligibility and process",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true
+  },
+  {
+    "id": "src_r2c_or_st_sc_scholarship_faq",
+    "domain": "education",
+    "schemes": [
+      "or_state_scholarships"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://scholarship.odisha.gov.in/Admin/storage/uploads/FAQ/FAQ%20student_ST%26SC%20DEPT_OSSP.pdf",
+    "publisher": "Government of Odisha, ST and SC Development Department",
+    "title": "Odisha State Scholarship Portal official FAQ for students",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true
+  },
+  {
+    "id": "src_r2c_yasasvi_ministry_central",
+    "domain": "education",
+    "schemes": [
+      "pm_yasasvi"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://socialjustice.gov.in/schemes/101",
+    "publisher": "Ministry of Social Justice and Empowerment",
+    "title": "Official YASASVI scheme page and programme links",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2d_nsp_public_docs",
+    "domain": "education",
+    "schemes": [
+      "nsp",
+      "pm_usp_csss",
+      "nmms"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://scholarships.gov.in/All-Scholarships",
+    "publisher": "National Scholarship Portal, Government of India",
+    "title": "Published scholarship application site and official links",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_only": true
+  },
+  {
+    "id": "src_r2d_nsp_helpdesk",
+    "domain": "education",
+    "schemes": [
+      "nsp"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://scholarships.gov.in/nsphelpdesk",
+    "publisher": "Ministry of Education, Government of India",
+    "title": "Official public National Scholarship Portal helpdesk",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_only": true
+  },
+  {
+    "id": "src_r2d_pm_poshan_guidelines_hi",
+    "domain": "education",
+    "schemes": [
+      "pm_poshan"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1887890&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Hindi PM POSHAN revised guidelines for school meals",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "sections": {
+      "2": [
+        [
+          "पीएम पोषण योजना",
+          "स्कूली शिक्षा एवं साक्षरता विभाग ने स्कूल न्यूट्रीशन (किचन) गार्डन स्थापित"
+        ]
+      ]
+    },
+    "policy_state": "dated_source"
+  },
+  {
+    "id": "src_r2d_pm_poshan_current_hi",
+    "domain": "education",
+    "schemes": [
+      "pm_poshan"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290166&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Hindi PM POSHAN school meals update",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "sections": {
+      "1": [
+        [
+          "इसके अतिरिक्त, केंद्र प्रायोजित प्रधानमंत्री पोषण शक्ति निर्माण (पीएम पोषण",
+          "आज लोकसभा में शिक्षा राज्य मंत्री श्री जयंत चौधरी ने एक लिखित उत्तर में यह"
+        ]
+      ]
+    }
   }
 ]

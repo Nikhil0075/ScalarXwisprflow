@@ -7,6 +7,7 @@ from lxml import html
 
 from .clean import AADHAAR, PHONE
 from .common import official, sha
+from .public_contacts import extract_public_quotes, toll_free_numbers
 from .sector import LEGACY, slug
 
 NAME_LIST = re.compile(
@@ -46,6 +47,25 @@ def html_parser(data):
     return html.HTMLParser(encoding="utf-8")
 
 
+def select_sections(pages, sections):
+    """Keep complete blocks between verified section headings on a source page."""
+    selected = []
+    for page in pages:
+        blocks = page["blocks"]
+        kept = set()
+        for start, stop in sections.get(str(page["page"]), []):
+            opening = next((i for i, block in enumerate(blocks) if block["text"].startswith(start)), None)
+            if opening is None:
+                continue
+            closing = next((i for i in range(opening + 1, len(blocks)) if blocks[i]["text"].startswith(stop)), None)
+            if closing is not None:
+                kept.update(range(opening, closing))
+        if kept:
+            selected.append({**page, "blocks": [block for i, block in enumerate(blocks) if i in kept],
+                             "links": [], "media": []})
+    return selected
+
+
 def clear_pages(data, seed, url, pdf):
     # Unlike the legacy extractor, this does not save unscreened extraction output.
     from .extract import ExtractionError, html_content, pdf_content
@@ -59,8 +79,12 @@ def clear_pages(data, seed, url, pdf):
         pages, _ = pdf_content(data, settings, url)
     else:
         pages, _ = html_content(data, settings, url, parser=html_parser(data))
-    safe = []
     excluded = []
+    if sections := seed.get("sections"):
+        selected = select_sections(pages, sections)
+        excluded = sorted({page["page"] for page in pages} - {page["page"] for page in selected})
+        pages = selected
+    safe = []
     for page in pages:
         text = "\n".join(block["text"] for block in page["blocks"])
         if NAME_LIST.search(page["title"] + "\n" + text):
@@ -71,14 +95,22 @@ def clear_pages(data, seed, url, pdf):
     repaired = repair_pages(seed, {"sha256": sha(data)}, data, safe, "pdf" if pdf else "html",
                             cache=False, allow_repair=not native_only)
     output = []
+    allowed_numbers = toll_free_numbers(seed.get('id'))
     for page in repaired:
         text = "\n".join(block["text"] for block in page["blocks"])
         if NAME_LIST.search(text) or not text.strip() or (pdf and not page["ocr"] and
             not re.search(r"[\w\u0900-\u097F\u0B00-\u0B7F]{3,}", text)):
             excluded.append(page["page"])
             continue
+        if seed.get("match_language") and (page["extraction_lang"] != seed["language"] or page["garble_score"]):
+            excluded.append(page["page"])
+            continue
         if not safe_link(page["url"]):
             page["url"] = url
+        if allowed_numbers and not page["ocr"]:
+            quotes = extract_public_quotes(text, allowed_numbers)
+            if quotes:
+                page["public_contact_evidence"] = quotes
         page["title"] = redact(page["title"])
         page["blocks"] = [{**block, "text": redact(block["text"])} for block in page["blocks"]]
         page["links"] = [{**link, "text": redact(link["text"])} for link in page["links"] if safe_link(link["url"])
@@ -87,6 +119,8 @@ def clear_pages(data, seed, url, pdf):
                          if safe_link(asset.get("url", url)) and not NAME_LIST.search(asset["caption"])]
         output.append(page)
     if not output:
+        if seed.get("match_language"):
+            raise ExtractionError("no public scheme text passed the language and privacy checks")
         raise ExtractionError("no public scheme text passed the privacy screen")
     if seed.get("content_pattern") and not any(
         re.search(seed["content_pattern"], "\n".join(block["text"] for block in page["blocks"]), re.I)

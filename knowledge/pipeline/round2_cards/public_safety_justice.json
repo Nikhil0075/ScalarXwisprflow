@@ -18,18 +18,26 @@
           2,
           "submit the completed application form to the authority"
         ]
+      },
+      {
+        "doc_id": "income_affidavit",
+        "evidence": [
+          "src_nalsa_public_faq",
+          37,
+          "Affidavit sworn by the person seeking grant of legal aid (when a person is claiming free legal aid based on annual income criteria)"
+        ]
       }
     ],
     "where_to_apply": {
       "value": [
-        "Submit the form to the relevant legal services authority.",
-        "फ़ॉर्म संबंधित विधिक सेवा प्राधिकरण को दें।",
-        "ଫର୍ମଟି ସମ୍ପୃକ୍ତ ଆଇନ ସେବା ପ୍ରାଧିକରଣକୁ ଦିଅନ୍ତୁ।"
+        "Ask the nearest Legal Services Institution for the free legal aid application form.",
+        "निःशुल्क कानूनी सहायता का आवेदन पत्र नज़दीकी विधिक सेवा संस्था से लें।",
+        "ମାଗଣା ଆଇନ ସହାୟତାର ଆବେଦନ ଫର୍ମ ନିକଟସ୍ଥ ଆଇନ ସେବା ସଂସ୍ଥାରୁ ନିଅନ୍ତୁ।"
       ],
       "evidence": [
-        "src_nalsa_legal_aid",
-        2,
-        "submit the completed application form to the authority"
+        "src_nalsa_public_faq",
+        16,
+        "ready-made form/application form that is available at the nearest Legal Services Institution"
       ]
     },
     "helpline": {
@@ -47,14 +55,14 @@
   "hp_legal_aid": {
     "where_to_apply": {
       "value": [
-        "Ask at a court or police station legal aid clinic, or use the online legal services form.",
-        "अदालत या थाने के कानूनी सहायता केंद्र से पूछें या ऑनलाइन फ़ॉर्म भरें।",
-        "କୋର୍ଟ ବା ଥାନାର ଆଇନ ସହାୟତା କେନ୍ଦ୍ରରେ ପଚାରନ୍ତୁ ବା ଅନଲାଇନ୍ ଫର୍ମ ଭରନ୍ତୁ।"
+        "Eligible people can apply using the online legal services form.",
+        "पात्र व्यक्ति कानूनी सेवा पोर्टल का ऑनलाइन आवेदन पत्र भर सकते हैं।",
+        "ଯୋଗ୍ୟ ବ୍ୟକ୍ତି ଆଇନ ସେବା ପୋର୍ଟାଲର ଅନଲାଇନ୍ ଫର୍ମ ଭରି ଆବେଦନ କରିପାରିବେ।"
       ],
       "evidence": [
-        "src_hp_legal_aid",
+        "src_r2c_hp_nalsa_citizen_hi",
         2,
-        "people can approach Front Offices and Legal Aid Clinics functional at Courts and Police Stations"
+        "योग्य व्यक्ति ऑनलाइन भी आवेदन कर सकते हैं और आधिकारिक कानूनी सेवा पोर्टल के माध्यम से ई-फॉर्म"
       ]
     },
     "benefit_summary": {

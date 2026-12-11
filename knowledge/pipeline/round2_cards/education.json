@@ -45,7 +45,17 @@
         1,
         "academic year 2026-27"
       ]
-    }
+    },
+    "documents": [
+      {
+        "doc_id": "nsp_otr",
+        "evidence": [
+          "src_r2_nmms_eligibility",
+          1,
+          "students have to do a one-time registration (OTR) on the NSP, after which they have to apply for the scholarship scheme"
+        ]
+      }
+    ]
   },
   "sc_pre_matric": {
     "eligibility": [
@@ -124,6 +134,149 @@
         "src_poshan_school_reply",
         1,
         "one hot cooked meal is provided to all eligible children on all school working days"
+      ]
+    }
+  },
+  "nsp": {
+    "where_to_apply": {
+      "value": [
+        "Sign in to the National Scholarship Portal using your OTR ID to submit or check a fresh or renewal application.",
+        "नया आवेदन देने, नवीनीकरण करने या स्थिति देखने के लिए राष्ट्रीय छात्रवृत्ति पोर्टल पर अपने ओटीआर आईडी से लॉगिन करें।",
+        "ନୂଆ ଆବେଦନ, ନବୀକରଣ କିମ୍ବା ସ୍ଥିତି ଦେଖିବା ପାଇଁ ଜାତୀୟ ଛାତ୍ରବୃତ୍ତି ପୋର୍ଟାଲରେ ନିଜ OTR ID ଦେଇ ଲଗ୍‌ଇନ୍ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_nsp",
+        3,
+        "Login with your OTR ID and PASSWORD to fill and check status of your Fresh and Renewal Scholarship application"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "Eligibility depends on the particular scholarship scheme listed on the National Scholarship Portal.",
+        "evidence": [
+          "src_nsp",
+          5,
+          "Know your eligibility for different scholarship schemes available on National Scholarship Portal."
+        ]
+      }
+    ],
+    "helpline": {
+      "value": {
+        "number": "0120 - 6619540",
+        "label": "National Scholarship Portal helpdesk"
+      },
+      "evidence": [
+        "src_r2d_nsp_helpdesk",
+        1,
+        "helpdesk[at]nsp[dot]gov[dot]in 0120 - 6619540"
+      ]
+    },
+    "documents": [
+      {
+        "doc_id": "aadhaar_or_enrolment_id",
+        "evidence": [
+          "src_nsp",
+          2,
+          "One Time Registration (OTR) is a unique 14-digit number issued based on the Aadhaar/Aadhaar Enrolment ID (EID)"
+        ]
+      }
+    ]
+  },
+  "pm_yasasvi": {
+    "eligibility": [
+      {
+        "text_en": "PM YASASVI serves students from the OBC, EBC and DNT categories. Eligibility varies by component.",
+        "evidence": [
+          "src_r2c_yasasvi_update_hi",
+          1,
+          "अन्य पिछड़ा वर्ग (ओबीसी), आर्थिक रूप से पिछड़ा वर्ग (ईबीसी) और विमुक्त जनजाति (डीएनटी) विद्यार्थियों के कल्याण के लिए पीएम-यशस्वी"
+        ]
+      }
+    ],
+    "department": {
+      "value": "Ministry of Social Justice and Empowerment",
+      "evidence": [
+        "src_r2c_yasasvi_update_hi",
+        1,
+        "सामाजिक न्याय और अधिकारिता"
+      ]
+    },
+    "where_to_apply": {
+      "value": [
+        "Apply for the Top Class School Education component on the National Scholarship Portal when applications open.",
+        "टॉप क्लास स्कूली शिक्षा घटक के लिए आवेदन खुलने पर राष्ट्रीय छात्रवृत्ति पोर्टल पर आवेदन करें।",
+        "ଟପ୍ କ୍ଲାସ୍ ସ୍କୁଲ୍ ଶିକ୍ଷା ଅଂଶ ପାଇଁ ଆବେଦନ ଖୋଲିଲେ ଜାତୀୟ ଛାତ୍ରବୃତ୍ତି ପୋର୍ଟାଲରେ ଆବେଦନ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r2_nsp_current",
+        1,
+        "The PM YASASVI Central Sector Scheme Of Top Class Education In Schools For OBC, EBC And DNT Students is now open for receiving Fresh applications"
+      ]
+    },
+    "portal": {
+      "value": "https://scholarships.gov.in/",
+      "evidence": [
+        "src_r2_nsp_current",
+        1,
+        "The PM YASASVI Central Sector Scheme Of Top Class Education In Schools For OBC, EBC And DNT Students is now open for receiving Fresh applications"
+      ]
+    },
+    "documents": [
+      {
+        "doc_id": "nsp_otr",
+        "evidence": [
+          "src_r2_nsp_current",
+          1,
+          "OTR is required to apply for the scholarships on National Scholarship Portal"
+        ]
+      }
+    ],
+    "status": {
+      "value": "active",
+      "evidence": [
+        "src_r2_nsp_current",
+        1,
+        "The PM YASASVI Central Sector Scheme Of Top Class Education In Schools For OBC, EBC And DNT Students is now open for receiving Fresh applications"
+      ]
+    }
+  },
+  "pm_usp_csss": {
+    "documents": [
+      {
+        "doc_id": "nsp_otr",
+        "evidence": [
+          "src_r2_nsp_current",
+          1,
+          "OTR is required to apply for the scholarships on National Scholarship Portal"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Apply for the PM-USP CSSS scholarship on the National Scholarship Portal during the application window.",
+        "आवेदन की अवधि में पीएम-यूएसपी सीएसएसएस छात्रवृत्ति के लिए राष्ट्रीय छात्रवृत्ति पोर्टल पर आवेदन करें।",
+        "ଆବେଦନ ଅବଧି ମଧ୍ୟରେ ପିଏମ୍-ୟୁଏସ୍‌ପି ସିଏସ୍‌ଏସ୍‌ଏସ୍ ଛାତ୍ରବୃତ୍ତି ପାଇଁ ଜାତୀୟ ଛାତ୍ରବୃତ୍ତି ପୋର୍ଟାଲରେ ଆବେଦନ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r2_nsp_current",
+        1,
+        "The PM-USP – Central Sector Scheme Of Scholarship For College And University Students (CSSS) scheme is now open for fresh applications"
+      ]
+    },
+    "portal": {
+      "value": "https://scholarships.gov.in/",
+      "evidence": [
+        "src_r2_nsp_current",
+        1,
+        "The PM-USP – Central Sector Scheme Of Scholarship For College And University Students (CSSS) scheme is now open for fresh applications"
+      ]
+    },
+    "status": {
+      "value": "active",
+      "evidence": [
+        "src_r2_nsp_current",
+        1,
+        "The PM-USP – Central Sector Scheme Of Scholarship For College And University Students (CSSS) scheme is now open for fresh applications"
       ]
     }
   }

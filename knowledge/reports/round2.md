@@ -2,7 +2,24 @@
 
 Built on the local `data-expansion` branch on 11 December 2026.
 
-## Delivery and outstanding targets
+## Latest evidence and language coverage
+
+The latest checkpoint records 369 net new Hindi passages, 246 net new Odia passages and 72 passing retrieval groups. It includes the current card gaps and verification output. [Round 2 evidence and language coverage](round2-evidence-follow-up.md)
+
+## Continuation checkpoint
+
+The continuation added 151 official sources. It reached 354 net new Hindi passages and 191 net new Odia passages over Round 1. All 72 retrieval groups reached the 85% floor, with 87.5% as the lowest result. The card and native-language targets remain open. State expansion is on hold.
+
+| Check | Result |
+| --- | --- |
+| `python -m pytest -q knowledge/tests` | 33 passed |
+| `python knowledge/run_all.py --offline --allow-partial` | 644 sources, 7,733 passages. Coverage gaps remain. |
+| `npx vitest run tests/knowledge.eval.test.ts` | 3 passed |
+| `npx vitest run` | 164 passed, 15 skipped |
+
+The continuation report has the updated card table, per-language retrieval results, source reachability, and missing evidence. [Round 2 continuation report](round2-continuation.md)
+
+## Previous checkpoint
 
 - Page-pinned card evidence and field-level validation are in place. The card completeness gate still reports gaps. The report lists the schemes and fields that need evidence. [Card gaps](expansion.md#scheme-card-fields)
 - The original question set passed the untouched application retrieval suite after the corpus and source repairs. The comparison and miss audit below use the application loader and search functions.

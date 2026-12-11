@@ -204,5 +204,67 @@
     "url": "https://nyayasetu.doj.gov.in/",
     "title": "Department of Justice unified legal service access",
     "pdf": false
+  },
+  {
+    "id": "src_r2c_nalsa_guide_hi",
+    "domain": "public_safety_justice",
+    "schemes": [
+      "nalsa_legal_aid"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3ec0487f7ee4fdb57bdfd52179947211b/uploads/2024/09/2024092466.pdf",
+    "publisher": "National Legal Services Authority, official public mirror",
+    "title": "National Legal Services Authority Hindi citizen guidance",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
+  },
+  {
+    "id": "src_r2c_hp_nalsa_citizen_hi",
+    "domain": "public_safety_justice",
+    "schemes": [
+      "nalsa_legal_aid",
+      "hp_legal_aid"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://himachalpradesh.nalsa.gov.in/hi/विधिक-सहायता/",
+    "publisher": "Himachal Pradesh State Legal Services Authority",
+    "title": "Hindi legal aid public service procedures and free helpline",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-HP",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true
+  },
+  {
+    "id": "src_r2c_nalsa_latest_faq_en",
+    "domain": "public_safety_justice",
+    "schemes": [
+      "nalsa_legal_aid"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://nalsa.gov.in/faqs/",
+    "publisher": "National Legal Services Authority",
+    "title": "Official public legal aid eligibility, supporting documents and process FAQs",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true
   }
 ]

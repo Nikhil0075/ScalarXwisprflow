@@ -163,6 +163,17 @@
         3,
         "by submitting a request through Online Portal"
       ]
+    },
+    "helpline": {
+      "value": {
+        "number": "1800-266-6696",
+        "label": "PM Ujjwala public helpline"
+      },
+      "evidence": [
+        "src_pmuy",
+        34,
+        "toll free number – 1800 266 6696"
+      ]
     }
   },
   "pm_surya_ghar": {
@@ -193,6 +204,18 @@
           "src_r2_solar_eligibility",
           1,
           "all residential consumers in the country including the rural households, having a grid-connected electricity connection with the local DISCOM, can avail the benefits of the scheme"
+        ]
+      }
+    ]
+  },
+  "sbm_g": {
+    "eligibility": [
+      {
+        "text_en": "The rural household toilet incentive covers eligible below-poverty-line households and certain above-poverty-line groups, including SC/ST households, small and marginal farmers, and landless labourers with a homestead.",
+        "evidence": [
+          "src_r2d_sbm_delivery_hi",
+          2,
+          "बीपीएल परिवार के पात्र परिवारों और गरीबी रेखा से ऊपर (एपीएल) वाले परिवारों (एससी/एसटी, छोटे और सीमांत किसान, वासभूमि वाले भूमिहीन मजदूर, शारीरिक रूप से दिव्‍यांग, और महिला मुखिया वाले घर)] को व्‍यक्तिगत घरेलू शौचालय (आईएचएचएल) के निर्माण के लिए 12000 रुपए का प्रोत्‍साहन उपलब्‍ध कराया जाता है"
         ]
       }
     ]

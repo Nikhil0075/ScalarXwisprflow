@@ -173,9 +173,9 @@
     "status": {
       "value": "revised",
       "evidence": [
-        "src_nsap_family",
-        3,
-        "The old age pension, the widow pension and the family benefit scheme continue in their existing form"
+        "src_r2c_nsap_cabinet_revised_hi",
+        1,
+        "प्रधानमंत्री वृद्धावस्था पेंशन योजना"
       ]
     },
     "department": {
@@ -229,9 +229,9 @@
     "status": {
       "value": "revised",
       "evidence": [
-        "src_nsap_family",
-        3,
-        "The old age pension, the widow pension and the family benefit scheme continue in their existing form"
+        "src_r2c_nsap_cabinet_revised_hi",
+        1,
+        "प्रधानमंत्री विधवा पेंशन योजना"
       ]
     },
     "department": {
@@ -285,9 +285,9 @@
     "status": {
       "value": "revised",
       "evidence": [
-        "src_nsap_family",
-        3,
-        "The old age pension, the widow pension and the family benefit scheme continue in their existing form"
+        "src_r2c_nsap_cabinet_revised_hi",
+        1,
+        "राष्ट्रीय परिवार लाभ योजना | प्रधानमंत्री परिवार लाभ योजना"
       ]
     },
     "department": {
@@ -335,6 +335,16 @@
           "The death of such a breadwinner should have occurred whilst he/she is more than 18 years of age and less than 60 years of age"
         ]
       }
+    ],
+    "documents": [
+      {
+        "doc_id": "death_certificate",
+        "evidence": [
+          "src_r2c_gajapati_services_or",
+          3,
+          "କ୍ଷମତାପନ୍ନ ଅଧିକାରୀଙ୍କ ଦ୍ୱାରା ପ୍ରଦତ୍ତ ମୃତ୍ୟୁ ପ୍ରମାଣପତ୍ର"
+        ]
+      }
     ]
   },
   "or_mbp_pension": {
@@ -379,9 +389,206 @@
     "status": {
       "value": "revised",
       "evidence": [
-        "src_r2_mbp_cm",
+        "src_r2c_or_mbp_cmo_changes",
         1,
-        "launched the saturation drive for social security pensions under the Madhubabu Pension Yojana (MBPY)"
+        "କୋଟା ବ୍ୟବସ୍ଥାର ଅବସାନ, ସମସ୍ତ ଯୋଗ୍ୟଙ୍କୁ ମିଳିବ ନିୟମିତ ସାମାଜିକ"
+      ]
+    }
+  },
+  "or_abadana": {
+    "benefit_summary": {
+      "value": [
+        "One component supports day centres that offer care, recreation and companionship to older people.",
+        "योजना का एक घटक बुज़ुर्गों के लिए दिन में देखभाल, मनोरंजन और साथ मिलने वाले केंद्रों का समर्थन करता है।",
+        "ଯୋଜନାର ଏକ ଅଂଶ ବରିଷ୍ଠ ନାଗରିକଙ୍କ ଦିନବେଳା ଯତ୍ନ, ମନୋରଞ୍ଜନ ଓ ସାଙ୍ଗସାଥୀ ପାଇଁ ସେବା କେନ୍ଦ୍ରକୁ ସହାୟତା ଦିଏ।"
+      ],
+      "evidence": [
+        "src_r2_abadana_guidelines",
+        4,
+        "provides for promoting specialized day service centres for senior citizens with facilities of day-care, healthcare, library, recreation, peer interaction, entertainment, and companionship"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "Supported old-age homes consider applications without discrimination on the basis of religion, caste, sex or disability.",
+        "evidence": [
+          "src_r2_abadana_guidelines",
+          4,
+          "The homes while considering applications or cases for admission, no distinction shall be made on the basis of religion, caste, sex, disability"
+        ]
+      }
+    ]
+  },
+  "avyay": {
+    "helpline": {
+      "value": {
+        "number": "14567",
+        "label": "Elderline for senior citizens in participating states and UTs"
+      },
+      "evidence": [
+        "src_r2c_avyay_tele_assist_en",
+        2,
+        "TOLL-FREE ELDERLINE NUMBER 14567"
+      ]
+    },
+    "where_to_apply": {
+      "value": [
+        "Call Elderline 14567 for programme information and referrals where the service operates.",
+        "जहाँ यह सेवा चलती है, वहाँ योजना की जानकारी और संबंधित सेवा से जुड़ने के लिए एल्डरलाइन 14567 पर कॉल करें।",
+        "ଯେଉଁଠି ସେବା ଚାଲୁଛି, ସେଠାରେ ଯୋଜନା ସୂଚନା ଓ ସମ୍ପର୍କିତ ସେବା ପାଇଁ ଏଲ୍ଡରଲାଇନ୍ 14567କୁ ଫୋନ୍ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r2c_avyay_tele_assist_en",
+        2,
+        "can call the TOLL-FREE ELDERLINE NUMBER 14567"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "Elderline, a component of AVYAY, serves senior citizens.",
+        "evidence": [
+          "src_r2c_avyay_tele_assist_en",
+          2,
+          "ELDERLINE 14567, the National Helpline for Senior Citizens"
+        ]
+      }
+    ],
+    "benefit_summary": {
+      "value": [
+        "AVYAY’s Elderline offers senior citizens information, guidance, and referrals.",
+        "अव्यय की एल्डरलाइन वरिष्ठ नागरिकों को जानकारी, मार्गदर्शन और संबंधित सेवाओं तक पहुँच देती है।",
+        "ଅଟଳ ବୟୋ ଅଭ୍ୟୁଦୟ ଯୋଜନାର ଏଲ୍ଡରଲାଇନ୍ ବରିଷ୍ଠ ନାଗରିକଙ୍କୁ ସୂଚନା, ମାର୍ଗଦର୍ଶନ ଓ ସମ୍ପର୍କିତ ସେବାର ସହାୟତା ଦେଇଥାଏ।"
+      ],
+      "evidence": [
+        "src_r2c_avyay_tele_assist_en",
+        1,
+        "Provides Information, Guidance and Support to Senior Citizens Across India"
+      ]
+    }
+  },
+  "pm_ajay": {
+    "eligibility": [
+      {
+        "text_en": "Scheduled Caste people living below the poverty line are eligible for the income-generation and skills programmes described in the scheme.",
+        "evidence": [
+          "src_r2d_pm_ajay_hindi_details",
+          3,
+          "गरीबी रेखा से नीचे वाले अनुसूचित जाति के व्यक्ति विभिन्न आय सृजन योजनाओं और कौशल विकास कार्यक्रमों के अंतर्गत लाभ पाने के पात्र हैं।"
+        ]
+      }
+    ],
+    "portal": {
+      "value": "https://pmajay.dosje.gov.in/",
+      "evidence": [
+        "src_r2d_pm_ajay_hindi_details",
+        3,
+        "https://pmajay.dosje.gov.in/"
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "PM-AJAY supports the social and economic development of Scheduled Caste communities.",
+        "पीएम-अजय का उद्देश्य अनुसूचित जातियों का सामाजिक और आर्थिक उत्थान करना है।",
+        "ପିଏମ୍-ଅଜୟ ଅନୁସୂଚିତ ଜାତି ସମ୍ପ୍ରଦାୟର ସାମାଜିକ ଓ ଆର୍ଥିକ ବିକାଶକୁ ସହାୟତା କରେ।"
+      ],
+      "evidence": [
+        "src_r2d_pm_ajay_hindi_details",
+        3,
+        "इस योजना का उद्देश्य अनुसूचित जातियों (एससी) का सामाजिक-आर्थिक उत्थान करना है।"
+      ]
+    }
+  },
+  "or_sweekruti": {
+    "eligibility": [
+      {
+        "text_en": "Applicants must be registered on the National Transgender Portal and have a valid Aadhaar-linked bank account.",
+        "evidence": [
+          "src_or_sweekruti",
+          3,
+          "To be eligible for all the above mentioned components, the applicant must be registered on the National Transgender Portal and must have a valid Aadhaar linked bank account."
+        ]
+      },
+      {
+        "text_en": "Applicants under 18 must have a valid Aadhaar-linked joint bank account.",
+        "evidence": [
+          "src_or_sweekruti",
+          3,
+          "Minor applicants must have a valid Aadhaar linked joint bank account."
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "doc_id": "transgender_certificate",
+        "evidence": [
+          "src_or_sweekruti",
+          6,
+          "submit the following documents: i. TG certificate issued through National portal."
+        ]
+      },
+      {
+        "doc_id": "income_certificate",
+        "evidence": [
+          "src_or_sweekruti",
+          6,
+          "ii. Income certificate."
+        ]
+      },
+      {
+        "doc_id": "course_enrolment_proof",
+        "evidence": [
+          "src_or_sweekruti",
+          6,
+          "iii. Course enrolment certificate/ proof of admission"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Apply for the scholarship through the Odisha State Scholarship Portal or the Sweekruti portal.",
+        "छात्रवृत्ति के लिए ओडिशा राज्य छात्रवृत्ति पोर्टल या स्वीकृति पोर्टल पर आवेदन करें।",
+        "ଛାତ୍ରବୃତ୍ତି ପାଇଁ ଓଡ଼ିଶା ରାଜ୍ୟ ଛାତ୍ରବୃତ୍ତି ପୋର୍ଟାଲ୍ କିମ୍ବା ସ୍ୱୀକୃତି ପୋର୍ଟାଲ୍‌ରେ ଆବେଦନ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_or_sweekruti",
+        5,
+        "the scholarship must submit an application with a TG certificate (issued via the national portal) in the prescribed format through the State Scholarship portal (https://scholarship.odisha.gov.in)/ SWEEKRUTI Portal."
+      ]
+    },
+    "portal": {
+      "value": "https://scholarship.odisha.gov.in/",
+      "evidence": [
+        "src_or_sweekruti",
+        5,
+        "State Scholarship portal (https://scholarship.odisha.gov.in)/ SWEEKRUTI Portal"
+      ]
+    },
+    "department": {
+      "value": "Social Security and Empowerment of Persons with Disabilities Department, Government of Odisha",
+      "evidence": [
+        "src_or_sweekruti",
+        1,
+        "DEPARTMENT OF SOCIAL SECURITY & EMPOWERMENT OF PERSONS WITH DISABILITIES"
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "The programme includes pre-matric and post-matric scholarships for eligible transgender students.",
+        "इस कार्यक्रम में पात्र ट्रांसजेंडर विद्यार्थियों के लिए प्री-मैट्रिक और पोस्ट-मैट्रिक छात्रवृत्तियाँ शामिल हैं।",
+        "ଏହି କାର୍ଯ୍ୟକ୍ରମରେ ଯୋଗ୍ୟ ଟ୍ରାନ୍ସଜେଣ୍ଡର ଶିକ୍ଷାର୍ଥୀଙ୍କ ପାଇଁ ପ୍ରି-ମାଟ୍ରିକ୍ ଓ ପୋଷ୍ଟ-ମାଟ୍ରିକ୍ ଛାତ୍ରବୃତ୍ତି ରହିଛି।"
+      ],
+      "evidence": [
+        "src_or_sweekruti",
+        3,
+        "provision of pre- and postmatric scholarship for all transgender children pursuing education."
+      ]
+    },
+    "status": {
+      "value": "revised",
+      "evidence": [
+        "src_or_sweekruti",
+        1,
+        "The 29th December, 2025 Guideline on SWEEKRUTI"
       ]
     }
   }
