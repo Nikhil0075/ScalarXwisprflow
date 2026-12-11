@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T05:43:49.622081+00:00",
+ "generated_at": "2026-12-11T06:05:41.425026+00:00",
  "project_region": "asia-south1",
  "sectors": [
   {
@@ -383,12 +383,12 @@
    "trigger": "round2",
    "mode": "offline",
    "tiers": "all",
-   "status": "running",
+   "status": "cancelled",
    "stage": "silver",
    "started_at": "2026-12-11T05:22:57.440698+00:00",
-   "finished_at": null,
+   "finished_at": "2026-12-11T06:05:32.035499+00:00",
    "counts": "{\"bronze\":{\"archived_new_versions\":0,\"archived_total\":491,\"fetch\":{\"cached\":440,\"changed\":51,\"error\":0,\"new\":0,\"unchanged\":0},\"not_in_cache\":0},\"extract\":{\"seconds\":124,\"summary\":\"491 sources, 7324 chunks, 330.45 MB unpacked. Validation: coverage gaps remain.\"},\"silver\":{\"chunks\":{\"new_versions\":228,\"replaced\":0},\"documents\":{\"new_versions\":15,\"replaced\":4},\"glossary_terms\":{\"new_versions\":140,\"replaced\":140},\"links\":{\"new_versions\":0,\"replaced\":0},\"media\":{\"new_versions\":0,\"replaced\":0},\"offices\":{\"new_versions\":6,\"replaced\":6},\"pages\":{\"new_versions\":0,\"replaced\":0},\"schemes\":{\"new_versions\":73,\"replaced\":73},\"sources\":{\"new_versions\":53,\"replaced\":53}},\"silver_staged\":{\"chunks\":7324,\"documents\":51,\"glossary_terms\":1081,\"links\":2327,\"media\":400,\"offices\":61,\"pages\":7435,\"schemes\":142,\"sources\":491}}",
-   "message": null
+   "message": "Stopped by hand: re-extract lacked part of the download cache; reloaded from committed data in run 20261211T053326Z-9acb."
   },
   {
    "run_id": "20261210T210022Z-c157",
@@ -23436,27 +23436,8 @@
    "gold_passages": 8776
   }
  ],
- "glossary_location": "asia-south1",
- "rag_corpora": {
-  "agriculture": "projects/gen-lang-client-0499798740/locations/asia-south1/ragCorpora/6917529027641081856",
-  "disability": "projects/gen-lang-client-0499798740/locations/asia-south1/ragCorpora/4611686018427387904",
-  "social_welfare": "projects/gen-lang-client-0499798740/locations/asia-south1/ragCorpora/7991637538768945152",
-  "labour": "projects/gen-lang-client-0499798740/locations/asia-south1/ragCorpora/4532873024948404224",
-  "science_it": "projects/gen-lang-client-0499798740/locations/asia-south1/ragCorpora/4749045807062188032",
-  "banking_insurance": "projects/gen-lang-client-0499798740/locations/asia-south1/ragCorpora/1290281293241647104",
-  "skills_employment": "projects/gen-lang-client-0499798740/locations/asia-south1/ragCorpora/8207810320882728960",
-  "utility_sanitation": "projects/gen-lang-client-0499798740/locations/asia-south1/ragCorpora/3019663550151917568",
-  "sports_culture": "projects/gen-lang-client-0499798740/locations/asia-south1/ragCorpora/6478428063972458496",
-  "women_child": "projects/gen-lang-client-0499798740/locations/asia-south1/ragCorpora/425590164786511872",
-  "business": "projects/gen-lang-client-0499798740/locations/asia-south1/ragCorpora/7343119192427593728",
-  "public_safety_justice": "projects/gen-lang-client-0499798740/locations/asia-south1/ragCorpora/3884354678607052800",
-  "food_security": "projects/gen-lang-client-0499798740/locations/asia-south1/ragCorpora/5613736935517323264",
-  "education": "projects/gen-lang-client-0499798740/locations/asia-south1/ragCorpora/2154972421696782336",
-  "housing": "projects/gen-lang-client-0499798740/locations/asia-south1/ragCorpora/9072501449337864192",
-  "health": "projects/gen-lang-client-0499798740/locations/asia-south1/ragCorpora/2587317985924349952",
-  "transport": "projects/gen-lang-client-0499798740/locations/asia-south1/ragCorpora/6046082499744890880",
-  "tourism": "projects/gen-lang-client-0499798740/locations/asia-south1/ragCorpora/857935729014079488"
- },
+ "glossary_location": null,
+ "rag_corpora": {},
  "links": {
   "bigquery": "https://console.cloud.google.com/bigquery?project=gen-lang-client-0499798740",
   "catalog": "https://console.cloud.google.com/dataplex/glossaries?project=gen-lang-client-0499798740",
