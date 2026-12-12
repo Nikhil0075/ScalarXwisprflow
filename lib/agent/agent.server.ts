@@ -26,6 +26,9 @@ import { parseLand } from "../core/farm";
 import { sectorOf } from "../core/sectors";
 import { needsOnTopic } from "../core/extract";
 import { checkClaims, isClean, UNSURE } from "../safety/claims";
+import { unsupportedPapers } from "../safety/papers";
+import { statesNamed } from "../knowledge/states";
+import { looksLikeQuestion } from "../conversation/fast-path";
 import { relationForPrompt } from "../core/relation";
 import { accessToken, ensureCredentials, gcpProject, geminiVertexLocation, vertexGeminiEnabled } from "../gcp.server";
 import { searchVertexRag, vertexRagEnabled } from "../knowledge/vertex-rag.server";
@@ -104,7 +107,7 @@ How to reply:
 
 Rules you must never break:
 - Never say or hint whether someone will get help ("mil sakti hai", "milegi", "you can get", "eligible"), and never promise money. Only the check_eligibility tool decides, and the screen shows its result. Just acknowledge what they said.
-- Never state a fact, amount, office, phone number or website that is not in a tool result. If they name a scheme you cannot find, say you could not find it in the official information you have — never say it does not exist. If search_knowledge returns nothing useful, say you don't know and suggest the helpline or the office shown on screen.
+- Never state a fact, amount, paper, office, phone number or website that is not in a tool result. If they name a scheme you cannot find, say you could not find it in the official information you have — never say it does not exist. If search_knowledge returns nothing useful, say you don't know and suggest the helpline or the office shown on screen.
 - "••••" in SAID is a private number (Aadhaar, bank or phone) the app has hidden. Say kindly that such numbers need not be told here, then go on.
 - Never ask for Aadhaar number, bank account, phone number or address.
 - Stay on government schemes and benefits. For anything else, politely bring the person back.
@@ -159,6 +162,11 @@ type TurnState = {
 };
 
 const SCRIPT: Record<Lang, RegExp> = { hi: /[\u0900-\u097F]/, or: /[\u0B00-\u0B7F]/, en: /^[^\u0900-\u097F\u0B00-\u0B7F]*$/ };
+/** Not in the session's script, or one word mixes scripts ("नजदीki"), or a letter from another alphabet ("माف"). */
+export const wrongScript = (t: string, lang: Lang) =>
+  !SCRIPT[lang].test(t) ||
+  /[\u0900-\u097F\u0B00-\u0B7F][a-z]|[a-z][\u0900-\u097F\u0B00-\u0B7F]/i.test(t) ||
+  /(?![\p{Script=Latin}\p{Script=Devanagari}\p{Script=Oriya}])\p{L}/u.test(t);
 
 function makeTools(state: TurnState, askedConfirm: FieldId | null) {
   const lang = () => state.session.lang;
@@ -272,6 +280,8 @@ function makeTools(state: TurnState, askedConfirm: FieldId | null) {
         }
       }
       for (const h of hits) if (!state.sources.some((x) => x.id === h.id)) state.sources.push(h);
+      const gap = stateGap(state.session, query, hits);
+      if (gap) return { results: hits.map((h) => ({ text: h.text, source: h.source_url })), note: "None of these pages is from the state they asked about. Say you do not have that state's official information. Do not name papers, offices or amounts for it." };
       return hits.length ? { results: hits.map((h) => ({ text: h.text, source: h.source_url })) } : { results: [], note: "nothing found" };
     },
   });
@@ -346,6 +356,15 @@ function makeTools(state: TurnState, askedConfirm: FieldId | null) {
   });
 
   return [setFacts, answerConfirmation, search, eligibility, phrase, findSchemes, openSchemeCard];
+}
+
+/**
+ * They asked about a state by name ("Delhi ka bus pass"), no scheme card is open, and nothing found is from
+ * that state. National pages on a nearby subject must then not pass as that state's rules.
+ */
+export function stateGap(s: Session, text: string, hits: Pick<Hit, "state">[]): boolean {
+  const named = statesNamed(text);
+  return named.length > 0 && !s.topic?.scheme && !s.needs.length && !hits.some((h) => h.state && named.includes(h.state));
 }
 
 /** The sector a search should use: named in the question, else the conversation's, else undefined. */
@@ -474,7 +493,7 @@ export async function runAgentTurn(input: { session: Session; text: string; hist
   let said = await withTimeout(run(), Number(process.env.AGENT_TIMEOUT_MS) || 9000);
   // Wrong script (e.g. Roman Hindi for a Hindi session) → one retry with an explicit reminder.
   // …also when one word mixes scripts ("नजदीki"), which speech cannot read.
-  const badScript = (t: string) => !SCRIPT[lang].test(t) || /[\u0900-\u097F\u0B00-\u0B7F][a-z]|[a-z][\u0900-\u097F\u0B00-\u0B7F]/i.test(t);
+  const badScript = (t: string) => wrongScript(t, lang);
   if (lang !== "en" && said && badScript(said)) {
     const script = lang === "hi" ? "Devanagari (Hindi)" : "Odia";
     const retry = await withTimeout(
@@ -495,16 +514,26 @@ export async function runAgentTurn(input: { session: Session; text: string; hist
   // Claim check: numbers and time periods must come from the person, the facts, the rules engine or the
   // retrieved official passages. One retry with the offending claims named; then an honest "I don't know".
   const backing = () => [input.text, ...(input.history ?? []).map((h) => h.text), describeFacts(state.session), nextQuestionText(state.session), ...state.ruleLines, ...state.sources.map((h) => h.text)];
+  // Papers need an official source: a question ("Aadhaar lagega kya?") does not back its own answer.
+  const paperBacking = () => [
+    ...[input.text, ...(input.history ?? []).filter((h) => h.role === "user").map((h) => h.text)].filter((t) => !looksLikeQuestion(t)),
+    describeFacts(state.session),
+    nextQuestionText(state.session),
+    ...state.ruleLines,
+    ...(stateGap(state.session, input.text, state.sources) ? [] : state.sources.map((h) => h.text)),
+  ];
   let claims = checkClaims(said, backing());
-  if (!isClean(claims)) {
-    const what = [...claims.numbers.map(String), ...claims.durations.map((d) => `a time period in ${d}s`)].join(", ");
+  let papers = unsupportedPapers(said, paperBacking());
+  if (!isClean(claims) || papers.length) {
+    const what = [...papers.map((p) => p.replace("_", " ")), ...claims.numbers.map(String), ...claims.durations.map((d) => `a time period in ${d}s`)].join(", ");
     const retry = await withTimeout(
-      run(`${message}\n\nIMPORTANT: your previous answer mentioned ${what}, which is NOT in the tool results. Answer again using ONLY numbers and time periods that appear in the results. If the results don't say, say you don't have the exact information and suggest the office or helpline on the screen.`),
+      run(`${message}\n\nIMPORTANT: your previous answer mentioned ${what}, which is NOT in the tool results. Answer again using ONLY numbers, time periods and papers that appear in the results. If the results don't say, say you don't have the exact information and suggest the office or helpline on the screen.`),
       6000,
     ).catch(() => "");
     const cleaned = retry.replace(/[*_#`]/g, "").replace(/\s+/g, " ").trim().replace(/[^।.!?]*\?\s*$/, "").trim();
     claims = checkClaims(cleaned, backing());
-    said = cleaned && isClean(claims) && (lang === "en" || SCRIPT[lang].test(cleaned)) ? cleaned : UNSURE[lang];
+    papers = unsupportedPapers(cleaned, paperBacking());
+    said = cleaned && isClean(claims) && !papers.length && (lang === "en" || !badScript(cleaned)) ? cleaned : UNSURE[lang];
     state.used.push(said === UNSURE[lang] ? "claims:unsure" : "claims:retried");
   }
   // …and the app appends its own next question (exact read-back included), so nothing can be skipped or invented.

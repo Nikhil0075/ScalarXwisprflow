@@ -32,6 +32,8 @@ export interface Hit {
   score: number;
   /** Sector the passage belongs to (corpus passages). */
   domain?: string;
+  /** State the passage holds for; "IN" or undefined = all India. */
+  state?: string;
 }
 
 const SCHEMES = data.schemes as unknown as Scheme[];
@@ -451,6 +453,7 @@ export function searchKnowledge(query: string, opts: { lang: Lang; scheme?: stri
         last_verified: p.verified,
         score: Math.round(s * 100) / 100,
         domain: p.domain,
+        state: p.state,
       };
     });
 }
