@@ -206,31 +206,33 @@ If anything fails (no key, timeout, quota, bad network), the same turn goes to t
 
 ### 3. Who handles a turn: rules, fast path or AI
 
+**First, the checks that never use AI.** A tap or a demo line skips them and goes straight to the local flow.
+
 ```mermaid
 flowchart TD
-    IN["Input"] --> T{"Tap or demo?"}
-    T -- yes --> LOCAL["Local flow<br/>applyInput → state machine → rules"]
-    T -- "no, speech or typing" --> NUM["Hide Aadhaar-length numbers"]
-    NUM --> U{"Someone in danger?"}
-    U -- yes --> HELP["Official helplines with call buttons<br/>no AI, no question"]
-    U -- no --> CMD{"Voice command?<br/>'फिर से बोलिए' · 'धीरे बोलिए' · 'मुझे समय दो'"}
+    IN["Speech or typing<br/>Aadhaar-length numbers hidden"] --> U{"Someone in danger?"}
+    U -- yes --> HELP["Official helplines<br/>with call buttons"]
+    U -- no --> CMD{"Voice command?<br/>'फिर से बोलिए'"}
     CMD -- yes --> RUN["Run the command"]
-    CMD -- no --> FAKE{"Fake papers, or a tout<br/>asking for money or an OTP?"}
-    FAKE -- yes --> WARN["Fixed warning + 1947"]
-    FAKE -- no --> PLAN{"Question planner<br/>which scheme · which state · what is asked"}
-    PLAN -- "papers, amount, condition, where to go" --> CARD["Answer read from the official card<br/>no AI"]
-    PLAN -- "pension depends on the state" --> STATE["Ask the state once,<br/>then answer the same question"]
-    PLAN -- "anything else" --> AG{"Agent switched on?"}
-    AG -- no --> LOCAL
-    AG -- yes --> EDU{"Scholarship or child scheme?"}
-    EDU -- yes --> LOCAL
-    EDU -- no --> FAST{"Short answer the parser fully understood?<br/>'हाँ' · 'पचास साल' · 'बटाई पर'"}
-    FAST -- yes --> LOCAL
-    FAST -- no --> AGENT["Agent turn<br/>/api/agent"]
-    AGENT -- "fails / times out" --> LOCAL
-    AGENT -- ok --> DONE{"Results or a card already shown?"}
-    DONE -- yes --> QA["Answer added below<br/>with sources, results kept"]
-    DONE -- no --> NEXT["Reply + next question"]
+    CMD -- no --> FAKE{"Fake papers<br/>or a tout?"}
+    FAKE -- yes --> WARN["Fixed warning<br/>+ helpline 1947"]
+    FAKE -- no --> PLAN{"Can the official<br/>card answer it?"}
+    PLAN -- "yes: papers, amount,<br/>condition, where to go" --> CARD["Read from the card"]
+    PLAN -- "depends on the state" --> STATE["Ask the state once,<br/>then answer"]
+    PLAN -- no --> NEXT["Next diagram"]
+```
+
+**Then, who answers the rest.**
+
+```mermaid
+flowchart TD
+    Q["Not answered yet"] --> AG{"AI allowed and needed?"}
+    AG -- "no: agent off, a scholarship or child<br/>scheme, or a short clear answer ('हाँ')" --> LOCAL["Local flow on the phone<br/>state machine → rules"]
+    AG -- yes --> AGENT["Agent turn<br/>/api/agent"]
+    AGENT -- "fails or times out" --> LOCAL
+    AGENT -- ok --> DONE{"Results or a card<br/>already shown?"}
+    DONE -- yes --> QA["Answer added below,<br/>results kept"]
+    DONE -- no --> ASK["Reply + next question"]
 ```
 
 - **Safety runs first, in code.** The phone and the server use the same checks, so the AI never sees an emergency or a whole Aadhaar number.
@@ -351,31 +353,28 @@ flowchart LR
 
 ### 8. Knowledge base: from official PDFs to answers
 
+**Building it** (offline, Python, `knowledge/pipeline`):
+
 ```mermaid
-flowchart LR
-    subgraph Build["Offline build · knowledge/pipeline (Python)"]
-        direction TB
-        SEED["Seeds<br/>official URLs, publisher,<br/>jurisdiction, dates"] --> FETCH["Fetch<br/>robots rules, per-host limits, SHA-256"]
-        FETCH --> EXTRACT["Extract + OCR<br/>English · Hindi · Odia"]
-        EXTRACT --> CLEAN["Clean + repair Indic text"]
-        CLEAN --> CHUNK["Chunk with page links"]
-        CHUNK --> CAT["Scheme catalog<br/>rules need an exact quote"]
-        CHUNK --> GLOSS["Glossary<br/>1,104 concepts en / hi / Hinglish / or"]
-        CAT & GLOSS --> EVAL["Validation + retrieval eval"]
-    end
+flowchart TD
+    SEED["Official URLs<br/>publisher, state, dates"] --> FETCH["Fetch<br/>robots rules, per-host limits, SHA-256"]
+    FETCH --> EXTRACT["Extract, OCR and repair<br/>English · Hindi · Odia"]
+    EXTRACT --> CHUNK["Passages with page links"]
+    CHUNK --> CAT["Scheme catalog<br/>rules need an exact quote"]
+    CHUNK --> GLOSS["Glossary: 1,104 concepts<br/>en / hi / Hinglish / or"]
+    CAT & GLOSS --> EVAL["Validation + search eval"]
+    EVAL --> FILES["829 sources · 8,235 passages"]
+```
 
-    EVAL --> FILES["processed/chunks.jsonl<br/>glossary/terms.jsonl<br/>829 sources · 8,235 passages"]
+**Answering from it** (server, `lib/knowledge`):
 
-    subgraph Serve["Server · lib/knowledge"]
-        direction TB
-        GATE["Quality gate<br/>rejects OCR noise and legacy-font Hindi"] --> INDEX["BM25 index<br/>+ scheme seed passages"]
-        REG["State filter<br/>the person's or the named state first,<br/>never another state's rules"]
-        Q["Question in Hindi / Odia / English"] --> EXP["Glossary expansion<br/>to English official terms"]
-        EXP --> INDEX
-        INDEX --> REG --> HITS["Top passages, filtered by sector<br/>with source link"]
-    end
-
-    FILES --> GATE
+```mermaid
+flowchart TD
+    Q["Question in Hindi / Odia / English"] --> EXP["Glossary expansion<br/>to official English terms"]
+    FILES["Passages"] --> GATE["Quality gate<br/>rejects OCR noise and legacy-font Hindi"]
+    EXP & GATE --> INDEX["BM25 index<br/>+ scheme seed passages"]
+    INDEX --> REG["Filter by sector and state<br/>never another state's rules"]
+    REG --> HITS["Top passages with source link"]
     HITS --> AG["search_knowledge tool<br/>and /api/search"]
 ```
 
