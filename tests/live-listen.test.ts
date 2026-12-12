@@ -1,0 +1,186 @@
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+
+/** A browser just real enough for the live listening path: one mic, one worklet, one socket we drive by hand. */
+let socket: FakeSocket;
+let node: { port: { onmessage: ((e: unknown) => void) | null } };
+let micOpens: () => void;
+let uploads: Blob[];
+let transcript: string;
+
+class FakeSocket {
+  static OPEN = 1;
+  static CONNECTING = 0;
+  readyState = 0;
+  sent: unknown[] = [];
+  onopen?: () => void;
+  onmessage?: (e: { data: string }) => void;
+  onclose?: () => void;
+  constructor() {
+    socket = this; // eslint-disable-line @typescript-eslint/no-this-alias
+  }
+  open() {
+    this.readyState = 1;
+    this.onopen?.();
+  }
+  say(msg: object) {
+    this.onmessage?.({ data: JSON.stringify(msg) });
+  }
+  send(x: unknown) {
+    this.sent.push(x);
+  }
+  close() {
+    this.readyState = 3;
+  }
+  audio() {
+    return this.sent.filter((x) => x instanceof ArrayBuffer).length;
+  }
+}
+
+const speak = (chunks: number, level = 8000) => {
+  for (let i = 0; i < chunks; i++) {
+    node.port.onmessage?.({ data: { level: level / 32768 } });
+    node.port.onmessage?.({ data: { pcm: new Int16Array(1600).fill(level).buffer } });
+  }
+};
+const tick = (ms = 0) => vi.advanceTimersByTimeAsync(ms);
+
+async function start(manual = true) {
+  const { listen } = await import("../lib/speech");
+  const interim: string[] = [];
+  let out: string | undefined;
+  let err: { code?: string } | undefined;
+  listen("hi", { sarvam: true, onInterim: (t) => interim.push(t), endpoint: { silenceMs: manual ? 4000 : 1800, graceMs: manual ? 4000 : 1200, maxMs: 30_000, startTimeoutMs: 6_000, manual } }).then(
+    (t) => (out = t),
+    (e) => (err = e),
+  );
+  await tick();
+  return { interim, out: () => out, err: () => err };
+}
+
+beforeEach(() => {
+  vi.resetModules();
+  vi.useFakeTimers();
+  uploads = [];
+  transcript = "पूरा वाक्य";
+  const stream = { getAudioTracks: () => [{ readyState: "live", enabled: true }], getTracks: () => [{ stop() {} }] };
+  const g: Record<string, unknown> = {
+    window: { MediaSource: undefined },
+    location: { protocol: "https:", host: "x" },
+    WebSocket: FakeSocket,
+    MediaRecorder: class {},
+    navigator: { mediaDevices: { getUserMedia: () => new Promise((r) => (micOpens = () => r(stream))) } },
+    AudioContext: class {
+      state = "running";
+      sampleRate = 48000;
+      destination = {};
+      audioWorklet = { addModule: async () => {} };
+      createMediaStreamSource = () => ({ connect() {}, disconnect() {} });
+      createGain = () => ({ gain: {}, connect() {} });
+      close = async () => {};
+    },
+    AudioWorkletNode: class {
+      port = { onmessage: null };
+      constructor() {
+        node = this; // eslint-disable-line @typescript-eslint/no-this-alias
+      }
+      connect() {}
+      disconnect() {}
+    },
+    fetch: async (url: string, init?: { body: FormData }) => {
+      if (String(url).includes("/api/stt")) {
+        uploads.push(init!.body.get("file") as Blob);
+        return { ok: true, json: async () => ({ transcript }) };
+      }
+      return { ok: true, json: async () => ({ entries: [] }) };
+    },
+  };
+  for (const [k, v] of Object.entries(g)) vi.stubGlobal(k, v);
+  vi.stubEnv("NEXT_PUBLIC_STT_LIVE", "1");
+});
+afterEach(() => {
+  vi.useRealTimers();
+  vi.unstubAllGlobals();
+  vi.unstubAllEnvs();
+});
+
+describe("live listening never loses what was said", () => {
+  it("26–31: 'ready' arriving before the mic opens does not end the turn after four seconds", async () => {
+    const t = await start();
+    socket.open();
+    socket.say({ type: "ready" });
+    micOpens();
+    await tick();
+    speak(10);
+    await tick(3000);
+    socket.say({ type: "final", text: "मैं UP से हूँ।" });
+    await tick(1500); // well past the old cut-off
+    expect(t.out()).toBeUndefined();
+    expect(t.err()).toBeUndefined();
+    socket.say({ type: "speech_start" });
+    speak(10);
+    socket.say({ type: "final", text: "विधवा पेंशन के लिए कौन से कागज़ चाहिए?" });
+    for (let i = 0; i < 45; i++) {
+      speak(1, 0.01);
+      await tick(100);
+    }
+    await tick(3000);
+    expect(t.out()).toBe("मैं UP से हूँ। विधवा पेंशन के लिए कौन से कागज़ चाहिए?");
+    expect(uploads).toHaveLength(0);
+  });
+
+  it("27: what is said while the service is still connecting is sent once it is there", async () => {
+    await start();
+    micOpens();
+    await tick();
+    speak(8);
+    expect(socket.audio()).toBe(0);
+    socket.open();
+    expect(socket.audio()).toBe(8);
+  });
+
+  it("the service dropping out mid-sentence: the whole recording is uploaded", async () => {
+    const t = await start(false);
+    socket.open();
+    socket.say({ type: "ready" });
+    micOpens();
+    await tick();
+    speak(10);
+    socket.say({ type: "final", text: "मैं UP से हूँ।" });
+    socket.onclose?.();
+    speak(10);
+    for (let i = 0; i < 25; i++) {
+      speak(1, 10);
+      await tick(100);
+    }
+    expect(uploads).toHaveLength(1);
+    expect(uploads[0].size).toBeGreaterThan(20 * 3200);
+    expect(t.out()).toBe("पूरा वाक्य");
+  });
+
+  it("28/29: an empty final keeps the words that were already heard", async () => {
+    const t = await start(false);
+    socket.open();
+    socket.say({ type: "ready" });
+    micOpens();
+    await tick();
+    speak(5);
+    socket.say({ type: "partial", text: "फिर से बोलो" });
+    socket.say({ type: "final", text: "" });
+    await tick(1300);
+    expect(t.out()).toBe("फिर से बोलो");
+  });
+
+  it("25: a silent mic ends as silence and uploads nothing", async () => {
+    const t = await start();
+    socket.open();
+    socket.say({ type: "ready" });
+    micOpens();
+    await tick();
+    for (let i = 0; i < 30; i++) {
+      speak(1, 0);
+      await tick(100);
+    }
+    expect(t.err()?.code).toBe("mic-silent");
+    expect(uploads).toHaveLength(0);
+  });
+});

@@ -48,7 +48,7 @@ export function regionOf(stateName: string | undefined): string | undefined {
   return REGIONS.find((r) => r.id !== "IN" && r.en.toLowerCase().replace(/[^a-z]/g, "") === n)?.id ?? "IN";
 }
 
-const LIVES = /रहत|रहने\s+वाल|से\s+(हूँ|हूं|हैं|है)|\b(rehta|rehti|rehte|rahta|rahti|rahte|rehne\s+wal|rahne\s+wal)|\bse\s+(hoon|hun|hu|hain|hai)\b|\b(live|lives|living|resident|from)\b|ରହୁ|ରହନ୍ତି|ରହେ/i;
+export const LIVES = /रहत|रहने\s+वाल|से\s+(हूँ|हूं|हैं|है)|\b(rehta|rehti|rehte|rahta|rahti|rahte|rehne\s+wal|rahne\s+wal)|\bse\s+(hoon|hun|hu|hain|hai)\b|\b(live|lives|living|resident|from)\b|ରହୁ|ରହନ୍ତି|ରହେ/i;
 
 /**
  * The state the person says they (or the one needing help) live in, as a picker value. A state they only
@@ -167,6 +167,8 @@ const PLAIN_PENSION: [string, RegExp][] = [
 /** Does this national pension differ by state? With `stateScheme`: is that one of its state versions? */
 export const defaultsByState = (id: string, stateScheme?: string): boolean =>
   !!OWN_STATE[id] && (!stateScheme || Object.values(OWN_STATE[id]).includes(stateScheme));
+/** The national scheme a state's own card stands in for ("br_laxmibai_pension" → "nsap_widow"). */
+export const nationalOf = (id: string | undefined): string | undefined => Object.keys(OWN_STATE).find((k) => k === id || (id && Object.values(OWN_STATE[k]).includes(id)));
 /** They asked for the national one by name. */
 export const namesNational = (text: string): boolean => NATIONAL_SAID.test(text.normalize("NFC"));
 /** The pension said in plain words ("widow pension", "विधवा pension"), as its national scheme. */

@@ -39,6 +39,8 @@ export interface Session {
   regionKnown?: boolean;
   /** Waiting for "which state?": the question to answer once they say it (see workflow.ts). */
   pending?: { question: string; scheme: string };
+  /** The last question answered from a scheme's card: asked again when they correct their state (see workflow.ts). */
+  lastAsked?: string;
 }
 
 /** What a confirmed Aadhaar scan contributes. See lib/aadhaar. */

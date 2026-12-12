@@ -124,7 +124,7 @@ export function relayToSarvam(client: Client, key: string | null) {
     const pcm = Buffer.isBuffer(data) ? data : Buffer.from(data as ArrayBuffer);
     if (!pcm.length || pcm.length > 64_000) return;
     if (upstream?.readyState === WebSocket.OPEN) forward(pcm);
-    else if (pending.length < 30) pending.push(pcm); // ~3 s while Sarvam connects
+    else if (pending.length < 120) pending.push(pcm); // ~12 s while Sarvam connects
   });
   client.on("close", () => finish());
   client.on("error", () => finish());

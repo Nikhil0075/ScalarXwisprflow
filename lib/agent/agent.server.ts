@@ -522,6 +522,9 @@ export async function runAgentTurn(input: { session: Session; text: string; hist
     }
   }
   said = said.replace(/[*_#`]/g, "").replace(/\s+/g, " ").trim();
+  // It sometimes copies the app's next question into its answer; the app adds that itself, once, when it fits.
+  const copied = nextQuestionText(state.session);
+  if (copied !== "DONE") said = said.split(copied).join(" ").replace(/\s+/g, " ").trim();
   // The model never asks questions: drop any trailing question it wrote anyway…
   for (let i = 0; i < 3 && /\?\s*$/.test(said); i++) said = said.replace(/[^।.!?]*\?\s*$/, "").trim();
 
@@ -571,7 +574,9 @@ export async function runAgentTurn(input: { session: Session; text: string; hist
     said = open ? `${open.name[lang] || open.name.en}${benefit ? `: ${benefit}` : ""}` : UNSURE[lang];
     state.used.push("reply:card");
   }
-  const reply = next === "DONE" ? said : `${said} ${next}`.trim();
+  // Reading a fact back in Odia: our own sentence only. The model's Odia lead-in to it came out garbled at times.
+  const readBack = lang === "or" && st.kind === "confirm";
+  const reply = next === "DONE" ? said : readBack ? next : `${said} ${next}`.trim();
   // Finished the questions this turn → a personal spoken summary (falls back to the template on any doubt).
   const summary = st.kind === "done" && !wasDone ? await summarizeForSpeech(state.session, [...(input.history ?? []).filter((h) => h.role === "user").map((h) => h.text), input.text]).catch(() => undefined) : undefined;
 
