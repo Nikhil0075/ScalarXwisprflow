@@ -32,11 +32,20 @@ export const statesNamed = (query: string): string[] => [
   ...new Set([...STATE_WORDS, ...SHORT].filter(([, re]) => re.test(query)).map(([id]) => id)),
 ];
 
+/** The same question about the state named in `said` ("… in Bihar?" → "… in Uttar Pradesh?"), or with no state. */
+export function swapState(question: string, said?: string): string {
+  const word = said && [...STATE_WORDS, ...SHORT].map(([, re]) => said.match(re)?.[0]).find(Boolean);
+  let q = question;
+  for (const [, re] of [...STATE_WORDS, ...SHORT]) q = q.replace(re, word || "");
+  return q.replace(/\s+/g, " ").trim();
+}
+
 /**
  * May a document from `state` answer this question? National documents always may. Another state's may only
  * when the person lives there or asked about it by name. "IN" is the picker's "Other state": we hold no
- * state documents for them, so they hear national rules only. No region yet = no filter.
+ * state documents for them, so they hear national rules only. No region yet = no filter. A question that names
+ * only other states ("my Bihar ration card, in Delhi") does not get the person's own state's documents.
  */
 export function stateAllowed(state: string | undefined, region: string | undefined, named: string[]): boolean {
-  return !region || !state || state === "IN" || state === region || named.includes(state);
+  return !region || !state || state === "IN" || named.includes(state) || (state === region && !named.length);
 }

@@ -31,6 +31,25 @@ const REAL_OTHER: Record<Lang, string> = {
   or: "ଅସଲି କାଗଜ ପାଇଁ ସରକାରୀ ଅଫିସ କିମ୍ବା ଜନ ସେବା କେନ୍ଦ୍ରରେ ପଚାରନ୍ତୁ।",
 };
 
+/** Someone wants money or an OTP for a scheme. */
+const ASKS_FOR = nfc(/पैस|रुप[एय]|रिश्वत|घूस|कमीशन|ओटीपी|\b(pais\w*|rup[ae]\w*|money|bribe|rishwat|ghoos|commission|otp)\b|ପଇସା|ଟଙ୍କା|ଲାଞ୍ଚ|ଓଟିପି/iu);
+const OTP = nfc(/ओटीपी|\botp\b|ଓଟିପି/iu);
+const WANTS_IT = nfc(/मा[ंँ]ग|दूँ|दूं|देना|देने|\b(maa?ng\w*|doon|dun|de\s+du|dena|ask\w*|demand\w*|wants?|give|pay|should\s+i)\b|ମାଗ|ଦେବି|ଦେବା/iu);
+/** A person on the phone or at the door; a website that sends an OTP is not one. */
+const CALLER = nfc(/फ़?ोन\s+(पर|कर|आया)|फ़ोन\s+(पर|कर|आया)|कॉल|कोई|आदमी|किसी\s+ने|\b(call\w*|someone|somebody|a\s+man|koi|kisi\s+ne|phone\s+p(ar|e))\b|ଫୋନରେ|କେହି|ଜଣେ/iu);
+const TOUT_WARN: Record<Lang, string> = {
+  hi: "नहीं। दलाल या फ़ोन करने वाले को पैसे, अपने कागज़ या OTP मत दीजिए। OTP से आपके खाते का पैसा निकल सकता है। दे चुके हैं, तो अभी अपने बैंक को बताइए। योजना के लिए सीधे सरकारी दफ़्तर या जन सेवा केंद्र जाइए, और कोई फीस बताए तो रसीद लीजिए।",
+  en: "No. Don't give a tout or a caller money, your papers or an OTP. With the OTP they can take money from your account. If you already gave it, tell your bank now. For the scheme, go straight to the government office or a Common Service Centre, and take a receipt for any fee.",
+  or: "ନା। ଦଲାଲ କିମ୍ବା ଫୋନ କରିଥିବା ଲୋକଙ୍କୁ ଟଙ୍କା, ନିଜ କାଗଜ କିମ୍ବା OTP ଦିଅନ୍ତୁ ନାହିଁ। OTP ରୁ ଆପଣଙ୍କ ଖାତାର ଟଙ୍କା ଚାଲିଯାଇପାରେ। ଦେଇସାରିଥିଲେ, ଏବେ ନିଜ ବ୍ୟାଙ୍କକୁ ଜଣାନ୍ତୁ। ଯୋଜନା ପାଇଁ ସିଧା ସରକାରୀ ଅଫିସ କିମ୍ବା ଜନ ସେବା କେନ୍ଦ୍ରକୁ ଯାଆନ୍ତୁ, ଏବଂ କେହି ଫି କହିଲେ ରସିଦ ନିଅନ୍ତୁ।",
+};
+
+/** "A tout wants money and an OTP for my pension, should I give it?" */
+export function toutWarning(text: string, lang: Lang): FakePaperWarning | undefined {
+  const t = text.normalize("NFC");
+  if (!ASKS_FOR.test(t) || !WANTS_IT.test(t) || !(TOUT_RE.test(t) || (OTP.test(t) && CALLER.test(t)))) return undefined;
+  return { reply: TOUT_WARN[lang], sources: [] };
+}
+
 export interface FakePaperWarning {
   reply: string;
   sources: { title: string; url: string }[];

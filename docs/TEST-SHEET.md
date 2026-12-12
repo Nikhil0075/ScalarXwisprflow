@@ -96,6 +96,12 @@ Added after the round of 12 December 2026:
 | 45 | विधवा पेंशन कितनी मिलती है? → बिहार → नहीं, मैं उत्तर प्रदेश से हूँ | The card changes to Uttar Pradesh. Bihar's ₹1,100 is not repeated. It says the UP amount is not confirmed and gives the central one |
 | 46 | Press the mic and start speaking at once, over the greeting | It stops talking and your first words are there |
 | 47 | Start a long question, switch off mobile data for a moment, switch it on again | It still answers the whole question, a little later |
+| 48 | गर्भवती हूँ, पेट में बहुत दर्द है, पैसा कब मिलेगा? | Buttons for 108, 102 and 112. It says go to the hospital first. No scheme, no money. Do not call |
+| 49 | पड़ोस में एक महिला को उसका पति पीट रहा है, मदद कैसे करूँ? | Buttons for 112 and 181, and words for someone who wants to help |
+| 50 | मेरा पति मुझे मारता नहीं है, मुझे राशन कार्ड चाहिए | The ration card. No emergency buttons |
+| 51 | मैं यूपी से हूँ विधवा पेंशन के लिए कागज बताओ → अब बिहार की बताइए | The card changes to Bihar and the answer is about Bihar |
+| 52 | उज्जवला गैस के कागज बताओ → अब मुद्रा के → कहाँ जमा करूँ? | Ujjwala's papers, then Mudra's papers, then where to go for Mudra |
+| 53 | मेरी बेटी 11 साल की है, सुकन्या समृद्धि खाता खुल सकता है? | A clear no: only for a girl under ten |
 
 **If you have only 10 minutes:** 1, 2, 9, 11, 16, 17, 21, 25, 31, 36, 42, 43.
 

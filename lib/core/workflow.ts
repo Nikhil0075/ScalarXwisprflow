@@ -9,9 +9,10 @@
  *   3. answer  - papers, amounts and where to go are read from the card's official lines; anything else goes to the agent
  * Shared by the phone and the server, so both answer the same way.
  */
-import { statesNamed } from "../knowledge/states";
+import { statesNamed, swapState } from "../knowledge/states";
 import { looksLikeQuestion } from "../conversation/fast-path";
 import { asksPapers, cardInRegion, defaultsByState, LIVES, namesNational, nationalOf, papersReply, papersSources, pensionSaid, REGIONS, schemeJump, type LocalLines, type SchemeNames } from "./open";
+import { conditionReply, housingSaid, shortName } from "./conditions";
 import { detectLang, isUnknown, tokenize } from "./normalize";
 import { applyInput, type Session } from "./session";
 import type { Lang } from "./types";
@@ -38,18 +39,21 @@ export interface Plan {
   /** Say this: complete, from official card lines only. Absent = open the card, or let the agent answer. */
   reply?: string;
   sources: { title: string; url: string }[];
-  kind: "papers" | "amount" | "where" | "ask_state" | "open" | "resume";
+  kind: "papers" | "amount" | "where" | "condition" | "ask_state" | "open" | "resume";
 }
 
-const HOW_MUCH = /\bkitn[aeiy]+\b|\bhow\s+much\b|\bamount\b|कितन[ाेीि]|कितने|राशि|କେତେ/i;
+const HOW_MUCH = /\bkitn[aeiy]+\b|\bhow\s+much\b|\bamount\b|\bwhat\s+is\s+the\s+(?:\w+\s+)?monthly\b|कितन[ाेीि]|कितने|राशि|କେତେ/i;
 const MONEY = /\bpais[aeoy]\w*|\brup[aei]y?\w*|\brs\b|\bmoney\b|\bamount\b|\brashi\b|\bmil[a-z]*\b|\bget\b|\bpension\b|\bloan\b|₹|पैस|रुप[एयै]|रूप[एयै]|राशि|मिल|पेंशन|लोन|ऋण|ଟଙ୍କା|ପଇସା|ମିଳ|ପେନସନ|ଭତ୍ତା|ରାଶି/i;
 /** "How many days / how old / how many papers": a how-much question that is not about the money they get. */
 const NOT_MONEY =
   /\b(umar|umr|age|old|aay|income|kamai|din|days?|mahine\s+(me|mein)\s+kab|time|samay|fees?|byaj|interest|kagaz|documents?|log|people|late)\b|उम्र|उमर|आयु(?!ष)|आय(?![ऀ-ॿ])|आमदनी|कमाई|दिन|समय|फीस|ब्याज|कागज|काग़ज|दस्तावेज|लोग|ବୟସ|ଆୟ(?![଀-୿])|ଦିନ|ସମୟ|ଫି|ସୁଧ|କାଗଜ/i;
 
+/** "…at age 80", "80 साल की उम्र में": part of a question about the money, not a question about age. */
+const AT_AGE = /\b(?:at|from|after)\s+(?:the\s+)?age\s+(?:of\s+)?\d{2,3}\b|\d{2,3}\s*(?:साल|वर्ष|saal|years?|ବର୍ଷ)(?:\s*(?:की|ki|old|of\s+age))?(?:\s*(?:उम्र|आयु|umar|umr|age|ବୟସ))?/gi;
+
 /** "How much will I get?" and nothing else. */
 export function asksAmount(text: string): boolean {
-  const t = text.normalize("NFC");
+  const t = text.normalize("NFC").replace(AT_AGE, " ");
   return HOW_MUCH.test(t) && MONEY.test(t) && !NOT_MONEY.test(t);
 }
 
@@ -114,14 +118,19 @@ export function stateAnswer(text: string): string | undefined {
 }
 
 const WHERE_TO = /कहाँ|कहां|कहा\s+(जा|आवेदन)|किधर|\bkah?an?\b|\bwhere\b|କେଉଁଠି|କେଉଁଠାରେ|କୋଉଠି|କୁଆଡ଼େ/i;
-const GO_APPLY = /जान[ाीे]|जाऊ|जाए|आवेदन|अप्लाई|अप्लाय|फॉर्म\s+भर|बनेगा|बनवा|\bja(na|ana|un|au|ye|aye|aun)\w*|\bapply\b|\baavedan|\bgo\b|ଯିବ|ଯାଆ|ଆବେଦନ/i;
+const GO_APPLY = /जान[ाीे]|जाऊ|जाए|आवेदन|अप्लाई|अप्लाय|फॉर्म\s+भर|बनेगा|बनवा|जमा|\bjama\b|\bsubmit|ଜମା|\bja(na|ana|un|au|ye|aye|aun)\w*|\bapply\b|\baavedan|\bgo\b|ଯିବ|ଯାଆ|ଆବେଦନ/i;
 /** "Where do I get the certificate / is the money stuck?" is not "where do I apply". */
 const NOT_APPLY = /कागज|काग़ज|दस्तावेज|प्रमाण|पैस|अटक|शिकायत|\bkagaz|\bdocument|\bcertificate|\bmoney|\bpais|\bcomplain|କାଗଜ|ପ୍ରମାଣ|ଟଙ୍କା|ଅଭିଯୋଗ/i;
 
-/** "Where do I go / apply?" and nothing else: the card's own line. */
-export function whereReply(card: PlanCard, text: string, region: string | undefined, lang: Lang): string | undefined {
+/** "Where do I go / apply?" and nothing else. */
+function asksWhere(text: string): boolean {
   const t = text.normalize("NFC");
-  if (!card.where || !WHERE_TO.test(t) || !GO_APPLY.test(t) || NOT_APPLY.test(t)) return undefined;
+  return WHERE_TO.test(t) && GO_APPLY.test(t) && !NOT_APPLY.test(t);
+}
+
+/** …answered with the card's own line. */
+export function whereReply(card: PlanCard, text: string, region: string | undefined, lang: Lang): string | undefined {
+  if (!card.where || !asksWhere(text)) return undefined;
   if (statesNamed(text).some((st) => st !== card.state && st !== region)) return undefined;
   return `${card.name[lang] || card.name.en}: ${card.where[lang] || card.where.en}`;
 }
@@ -133,20 +142,46 @@ const URBAN = /शहर|नगर|\bshah(a)?r|\burban|\bcity|ସହର/i;
 /** The person said or picked their state (not the app's starting guess). */
 export const stateKnown = (s: Session) => !!s.regionKnown || !!s.place?.state || !!s.facts.inOdisha?.confirmed;
 
-/**
- * "No, I'm from Uttar Pradesh" / "Bihar nahi, UP": a short sentence that only changes the state. A question
- * about another state ("what is the rule in Bihar?") is not one.
- */
-function correctedState(prev: Session, text: string): string | undefined {
+type Asked = "papers" | "amount" | "where";
+const SHORT_PAPERS = /^(?:(?!नहीं|नही|\bnahi|\bnot?\b|ନାହିଁ|कहाँ|कहां|\bwhere).)*(?:कागज|काग़ज|दस्तावेज|\bkaa?ga[jz]|\bdocuments?|\bpapers?|କାଗଜ)\S*[\s?।.]*$/i;
+/** Which of the three questions this is. `short`: "बिहार में कितनी?", said while a pension is open. */
+function askedWhat(text: string | undefined, short = false): Asked | undefined {
+  if (!text) return undefined;
   const t = text.normalize("NFC");
-  const prevState = prev.region;
-  const named = statesNamed(t).filter((id) => id !== prevState);
-  if (prev.pending || named.length !== 1 || pensionSaid(t) || looksLikeQuestion(t) || asksPapers(t)) return undefined;
-  const words = tokenize(t).length;
-  if (words > 9 || !(words <= 2 || LIVES.test(t) || NOT_THAT.test(t))) return undefined;
-  const state = REGIONS.some((r) => r.id === named[0]) ? named[0] : "IN";
-  return state === prevState ? undefined : state;
+  if (asksPapers(t) || (short && SHORT_PAPERS.test(t))) return "papers";
+  if (asksAmount(t) || (short && HOW_MUCH.test(t) && !NOT_MONEY.test(t))) return "amount";
+  return asksWhere(t) ? "where" : undefined;
 }
+/** The same three questions in full, for when only a state or a scheme was said. */
+const IN_FULL: Record<Asked, Record<Lang, string>> = {
+  papers: { hi: "कौन से कागज चाहिए?", en: "Which papers are needed?", or: "କେଉଁ କାଗଜ ଦରକାର?" },
+  amount: { hi: "कितना पैसा मिलता है?", en: "How much money will I get?", or: "କେତେ ଟଙ୍କା ମିଳେ?" },
+  where: { hi: "कहाँ आवेदन करूँ?", en: "Where do I apply?", or: "କେଉଁଠି ଆବେଦନ କରିବି?" },
+};
+/** "अब बिहार की बताइए", "और मुद्रा के", "what about Bihar?": the same question, about something else. */
+const NOW_THIS = /^\s*(?:अच्छा\s+|achh?a\s+|ok\s+|okay\s+)?(?:अब|और|फिर|ab|aur|now|and|what\s+about|how\s+about|ଏବେ|ଆଉ)(?=\s)/i;
+const ONLY_OF = /\s(?:का|के|की|ka|ke|ki)\s*[?।.]*\s*$/i;
+
+/**
+ * The state they switch to while a pension is open: "No, I'm from Uttar Pradesh", "Bihar nahi, UP", "now tell me
+ * about Bihar", "how much in Bihar?". Any other question about a state ("what is the rule in Bihar?") is not one.
+ */
+function correctedState(prev: Session, text: string, cardState: string | undefined): string | undefined {
+  const t = text.normalize("NFC");
+  const named = statesNamed(t).filter((id) => id !== prev.region || (cardState !== "IN" && cardState !== id));
+  if (prev.pending || named.length !== 1 || pensionSaid(t)) return undefined;
+  const words = tokenize(t).length;
+  const asks = askedWhat(t, true);
+  const corrects = !looksLikeQuestion(t) && !asks && (words <= 2 || LIVES.test(t) || NOT_THAT.test(t));
+  if (words > 9 || !(corrects || asks || (words <= 6 && NOW_THIS.test(t)))) return undefined;
+  return REGIONS.some((r) => r.id === named[0]) ? named[0] : "IN";
+}
+
+const NO_LIST: Record<Lang, (name: string) => string> = {
+  hi: (n) => `${n} के कागज़ों की सूची मेरे पास सरकारी स्रोत से पक्की नहीं है, दफ़्तर से पूछ लीजिए।`,
+  en: (n) => `I don't have a confirmed official list of papers for ${n}. Please ask at the office.`,
+  or: (n) => `${n}ର କାଗଜ ତାଲିକା ମୋ ପାଖରେ ସରକାରୀ ଉତ୍ସରୁ ନିଶ୍ଚିତ ନାହିଁ, ଅଫିସରେ ପଚାରି ନିଅନ୍ତୁ।`,
+};
 const NOT_THAT = /नहीं|नही|गलत|ग़लत|\b(nahi|nahin|nai|galat|no|not|wrong)\b|ନାହିଁ|ନୁହେଁ|ଭୁଲ/i;
 
 export function planTurn(prev: Session, text: string, schemes: PlanCard[]): Plan | undefined {
@@ -163,11 +198,13 @@ export function planTurn(prev: Session, text: string, schemes: PlanCard[]): Plan
     }
   }
   // "No, I'm from UP" on Bihar's card: the right state's card, and the same question answered from it.
-  const corrected = resumed ? undefined : correctedState(prev, text);
   const kindOpen = nationalOf(prev.topic?.scheme);
+  const corrected = resumed || !kindOpen ? undefined : correctedState(prev, text, schemes.find((x) => x.id === prev.topic?.scheme)?.state);
   if (corrected && kindOpen) {
     s = { ...s, region: corrected, regionKnown: true, place: undefined };
-    question = prev.lastAsked ?? text;
+    // What they ask now ("बिहार में कितनी?"), else what they asked before, about the new state.
+    const asked = askedWhat(text, true) ?? askedWhat(prev.lastAsked);
+    question = asked ? IN_FULL[asked][s.lang] : prev.lastAsked ? swapState(prev.lastAsked, corrected === "IN" ? undefined : text) : text;
   }
   // Who it is for and which state, exactly as the rest of the app reads them.
   if (!resumed && !(corrected && kindOpen)) {
@@ -181,19 +218,34 @@ export function planTurn(prev: Session, text: string, schemes: PlanCard[]): Plan
     const card = schemes.find((x) => x.id === id);
     if (!card) return undefined;
     const shown = cardInRegion(card, corrected);
-    const session: Session = { ...s, topic: { sector: card.sector, scheme: id }, sector: undefined };
+    const session: Session = { ...s, topic: { sector: card.sector, scheme: id }, sector: undefined, lastAsked: question };
     const opened = id !== open?.scheme;
     const amount = amountReply(shown, question, corrected, s.lang);
     const papers = papersReply(shown, question, corrected, s.lang);
     const where = whereReply(shown, question, corrected, s.lang);
     if (papers) return { session, question, opened, reply: papers, sources: papersSources(shown), kind: "papers" };
+    if (asksPapers(question) && !shown.docs.length) {
+      const line = benefitLine(shown, s.lang);
+      return { session, question, opened, reply: [NO_LIST[s.lang](shown.name[s.lang] || shown.name.en), line].filter(Boolean).join(" "), sources: line ? [pageOf(card)] : [], kind: "papers" };
+    }
     if (amount) return { session, question, opened, reply: amount, sources: [pageOf(card)], kind: "amount" };
     const central = centralAmount(shown, question, schemes, s.lang);
     if (central) return { session, question, opened, ...central, kind: "amount" };
     if (where) return { session, question, opened, reply: where, sources: [{ title: card.source_url, url: card.source_url }], kind: "where" };
     if (opened) return { session, question, opened, sources: [], kind: "open" };
   }
-  const named = resumed ? undefined : schemeJump(s, question, schemes);
+  let named = resumed ? undefined : schemeJump(s, question, schemes);
+  if (!resumed && !named) {
+    const id = shortName(question);
+    const card = id && id !== open?.scheme ? schemes.find((x) => x.id === id) : undefined;
+    const meant = card && (askedWhat(question) || conditionReply(card.id, question, s.lang) || (prev.lastAsked && NOW_THIS.test(question)));
+    if (card && meant) named = { sector: card.sector, scheme: card.id };
+  }
+  // "Ujjwala's papers?" then "now Mudra's": the papers again, for the new scheme.
+  if (named && !askedWhat(question) && tokenize(question).length <= 6 && (NOW_THIS.test(question) || ONLY_OF.test(question))) {
+    const before = askedWhat(prev.lastAsked);
+    if (before) question = IN_FULL[before][s.lang];
+  }
   const plain = resumed ? undefined : pensionSaid(question);
   let target = resumed ? prev.pending!.scheme : (named?.scheme ?? open?.scheme ?? undefined);
   // "Old age pension" is no card's name; it still means one kind of pension.
@@ -204,6 +256,10 @@ export function planTurn(prev: Session, text: string, schemes: PlanCard[]): Plan
   const maternity = away("women_child", "health") && asksMaternityHelp(question);
   if (maternity) target = stateKnown(s) && s.region === "IN-OR" ? "or_mamata_pmmvy" : "pmmvy";
   if (away("housing") && asksAmount(question) && HOUSING.test(question.normalize("NFC"))) target = URBAN.test(question) ? "pmay_u" : "pmay_g";
+  // "A house in the city, not the village": of the two housing schemes, the right one.
+  const house = resumed || named ? undefined : housingSaid(question);
+  const housed = !!house && (open?.sector === "housing" || away("housing")) && house !== open?.scheme;
+  if (housed) target = house;
   if (!target) return undefined;
 
   const changesCard = target !== open?.scheme;
@@ -215,7 +271,7 @@ export function planTurn(prev: Session, text: string, schemes: PlanCard[]): Plan
   const shown = cardInRegion(card, s.region);
   const opened = target !== open?.scheme;
   const session: Session = { ...s, topic: { sector: card.sector, scheme: card.id }, sector: undefined, region: s.region ?? "IN-OR", lastAsked: question };
-  const amount = amountReply(shown, question, s.region, s.lang) ?? (maternity ? benefitLine(shown, s.lang) : undefined);
+  const amount = amountReply(shown, question, s.region, s.lang) ?? (maternity || housed ? benefitLine(shown, s.lang) : undefined);
 
   const where = whereReply(shown, question, s.region, s.lang);
   if (unsureState && !resumed && (asksAmount(question) || asksPapers(question) || where || changesCard)) {
@@ -230,6 +286,10 @@ export function planTurn(prev: Session, text: string, schemes: PlanCard[]): Plan
   }
   const papers = papersReply(shown, question, s.region, s.lang);
   if (papers) return { session, question, opened, reply: papers, sources: papersSources(shown), kind: "papers" };
+  // A condition on the card decides it: say yes or no, not the general line.
+  const decided = where ? undefined : conditionReply(card.id, question, s.lang);
+  const ageRule = card.id === "sukanya_samriddhi" || card.id === "pm_sym"; // written on the rules page, not the benefit page
+  if (decided) return { session, question, opened, reply: decided, sources: [ageRule ? { title: card.source_url, url: card.source_url } : pageOf(card)], kind: "condition" };
   if (amount) return { session, question, opened, reply: amount, sources: [pageOf(card)], kind: "amount" };
   const central = centralAmount(shown, question, schemes, s.lang);
   if (central) return { session, question, opened, ...central, kind: "amount" };

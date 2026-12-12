@@ -235,6 +235,9 @@ export function cardInRegion<T extends { docs: { en: string; hi: string; or: str
 
 const PAPER_WORD = /kaa?ga[jz]|kaa?gz|dastave[jz]|\bdocuments?\b|\bpapers?\b|कागज|काग़ज|दस्तावेज|डॉक्यूमेंट|କାଗଜ|ଦଲିଲ|ଡକ୍ୟୁମେଣ୍ଟ/i;
 const WHICH = /\bkaun|\bkon\b|\bwhich\b|\bwhat\b|\bkya[\s-]+kya\b|chahiy?e|\blag(e|enge|ega|te|ta|ti)\b|zaruri|jaruri|\bneed(ed)?\b|\brequired?\b|\bbring\b|कौन|क्या-?\s*क्या|चाहिए|चाहिये|लगेंगे|लगेगा|लगते|लगता|ज़?रूरी|ज़?रूरत|କେଉଁ|ଦରକାର|ଲାଗିବ|ଆବଶ୍ୟକ/i;
+/** "Ujjwala ke kagaz batao", "tell me the papers". */
+const TELL_PAPERS =
+  /(?:kaa?ga[jz]\w*|kaa?gz\w*|dastave[jz]\w*|documents?|papers?|कागज\S*|काग़ज\S*|दस्तावेज\S*|डॉक्यूमेंट\S*|କାଗଜ\S*|ଦଲିଲ\S*)\s+(?:(?:की|के|ki|ke|ର)\s+)?(?:(?:लिस्ट|सूची|नाम|बारे\s+में|list|soochi|suchi|naam|bare\s+me(?:in)?)\s+)?(?:बता|बोल|batao|bata\s|bataiye|bataye|bataen|bolo|boliye|କୁହ)|\b(?:tell|list|show|give)\b(?:\s+\w+){0,3}\s+(?:documents?|papers?)\b/i;
 /** Papers are the subject, but the question is another one (lost, missing, where, why, how much…). */
 const OTHER_QUESTION =
   /\bnah?ii?n?\b|\bnot?\b|n't\b|\bwithout\b|\bbina\b|\blost\b|\bkho\b|\bonline\b|\bjama\b|\bsubmit|\bwhere\b|\bkah?aa?n?\b|\bwhy\b|\bkyu|\bkyo|\bwho\b|\bhow\b|\bkitn|\bkise\b|नहीं|बिना|खो|गुम|ऑनलाइन|जमा|कहाँ|कहां|क्यों|कितन|किसे|कैसे|ନାହିଁ|ବିନା|ହଜି|ଅନଲାଇନ|ଜମା|କେଉଁଠି|କାହିଁକି|କେତେ|କିଏ|କେମିତି/i;
@@ -250,7 +253,7 @@ const CONDITION =
 export function asksPapers(text: string): boolean {
   const t = text.normalize("NFC");
   if (OTHER_QUESTION.test(t)) return false;
-  return (PAPER_WORD.test(t) && WHICH.test(t)) || (WHAT_NEEDED.test(t) && !CONDITION.test(t));
+  return (PAPER_WORD.test(t) && (WHICH.test(t) || TELL_PAPERS.test(`${t} `))) || (WHAT_NEEDED.test(t) && !CONDITION.test(t));
 }
 
 /** The official pages the card's papers were read from (at most two), for the link under the answer. */
