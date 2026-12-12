@@ -53,4 +53,10 @@ describe("which states' documents a question may use", () => {
     expect(other.length).toBeGreaterThan(0);
     expect(other.filter((h) => /^(or|od|up|br|mp|rj|jh|ct|hp|tn)_/.test(h.scheme))).toEqual([]);
   });
+
+  it("puts the person's own state's scheme before the national one", () => {
+    ensureCorpus();
+    const hits = searchKnowledge("विधवा पेंशन के कागज", { lang: "hi", region: "IN-UP", domain: "social_welfare" });
+    expect(hits[0].scheme).toBe("up_widow_pension");
+  });
 });

@@ -10,6 +10,9 @@ import { udidBand } from "@/lib/ui/doc-visuals";
 import { applyInput, applyScan, defaultRegion, newSession, nextStep, promptFor, type Input, type ScanFacts, type Session } from "@/lib/core/session";
 import type { Lang, Need } from "@/lib/core/types";
 import { askAgent, askSummary, detectAgent, LOCAL_ONLY_NEEDS, looksLikeQuestion, searchLocal, warmAgent, type HistoryItem } from "@/lib/agent/client";
+import { detectLang } from "@/lib/core/normalize";
+import { detectUrgent, URGENT_HELP, type Urgent } from "@/lib/safety/urgent";
+import { hidePrivateNumbers } from "@/lib/safety/private-numbers";
 import { detectOpenScheme, isOpenSector, MINOR_SECTORS, OPEN_SECTORS, schemeJump } from "@/lib/core/open";
 import { cardFor, cardQuestions, cardsFor, cardSpeech, loadOpenCatalog, useOpenCatalog, type OpenCatalog } from "@/lib/ui/open-catalog";
 import TopicPanel, { SchemeTiles } from "./TopicPanel";
@@ -117,6 +120,7 @@ export default function SahayakApp() {
   const [moreTime, setMoreTime] = useState(false);
   const [showConsent, setShowConsent] = useState(false);
   const [agentOn, setAgentOn] = useState(false);
+  const [urgent, setUrgent] = useState<Urgent | null>(null);
   const [agentReply, setAgentReply] = useState<{ text: string; key: string; sources: { title: string; url: string }[]; suggest?: string[] } | null>(null);
 
   const sarvam = useRef(false);
@@ -367,9 +371,29 @@ export default function SahayakApp() {
     return pick(lng)(input.yes ? "हाँ" : "नहीं", input.yes ? "Yes" : "No", input.yes ? "ହଁ" : "ନାହିଁ");
   }
 
+  /** Someone in danger: official helplines at once, with call buttons. No AI, and nothing else changes. */
+  function showUrgent(kind: Urgent, text: string) {
+    runId.current++;
+    stopSpeaking();
+    demo.current = null;
+    voiceMode.current = false; // don't push for an answer; they can tap the mic whenever they want
+    if (sessionRef.current.autoLang) setSession({ ...sessionRef.current, lang: detectLang(text) });
+    // What they said is not put on the screen: someone else may be looking at the phone.
+    setHint(null);
+    setAgentReply(null);
+    setUrgent(kind);
+    window.scrollTo({ top: 0, behavior: "smooth" });
+    void say(URGENT_HELP[kind].say[sessionRef.current.lang], { record: false });
+  }
+
   /** Speech/typing goes through the agent when it is on; taps and demos stay deterministic. */
   function handle(input: Input, isDemo = false) {
+    setUrgent(null);
     if (input.type === "text" && !isDemo) {
+      // Aadhaar, bank and phone numbers are never shown, sent or given to the AI.
+      input = { ...input, text: hidePrivateNumbers(input.text) };
+      const danger = detectUrgent(input.text);
+      if (danger) return showUrgent(danger, input.text);
       const cmd = voiceCommand(input.text);
       if (cmd) return runCommand(cmd);
       // "Ujjwala yojana" / "ration card" said anywhere outside a check: open that card at once, no AI needed.
@@ -663,6 +687,7 @@ export default function SahayakApp() {
   }
 
   function reset() {
+    setUrgent(null);
     runId.current++;
     stopSpeaking();
     stopListening();
@@ -706,6 +731,7 @@ export default function SahayakApp() {
     runId.current++;
     stopSpeaking();
     stopListening();
+    setUrgent(null);
     const prev = sessionRef.current;
     const fresh = newSession(prev.lang);
     fresh.autoLang = false;
@@ -1010,6 +1036,32 @@ export default function SahayakApp() {
       )}
 
       <main className="relative z-10 flex flex-1 flex-col px-4 pb-40">
+        {urgent && (
+          <section className="rise-in mx-auto mt-4 w-full max-w-xl rounded-[28px] bg-white p-4 shadow-lg" role="alert">
+            <p className="text-[19px] font-semibold leading-snug text-ink">{URGENT_HELP[urgent].say[lang].replace(/(\d) (?=\d)/g, "$1")}</p>
+            <div className="mt-3 flex flex-col gap-2">
+              {URGENT_HELP[urgent].calls.map((c) => (
+                <a key={c.number} href={`tel:${c.number}`} className="press flex items-center gap-3 rounded-2xl bg-ink px-4 py-3 text-white">
+                  <span aria-hidden className="text-[24px]">📞</span>
+                  <span className="text-[24px] font-extrabold">{c.number}</span>
+                  <span className="text-[17px] font-semibold">{c.label[lang]}</span>
+                </a>
+              ))}
+            </div>
+            <button
+              onClick={() => {
+                cue("tap");
+                runId.current++;
+                stopSpeaking();
+                setStatus("idle");
+                setUrgent(null);
+              }}
+              className="press mt-3 w-full rounded-full bg-cream-2 px-4 py-2.5 text-[16px] font-bold text-ink"
+            >
+              {L("बंद करें", "Close", "ବନ୍ଦ କରନ୍ତୁ")}
+            </button>
+          </section>
+        )}
         {summary ? (
           <div className="flex flex-col lg:grid lg:grid-cols-2 lg:items-start lg:gap-10">
           {agentOn && <div className="lg:sticky lg:top-4 lg:order-2">{askSection}</div>}

@@ -1,9 +1,12 @@
 import { agentKey, agentSkips, runAgentTurn, summarizeForSpeech, topicSkips, warmAgent } from "@/lib/agent/agent.server";
 import { applyInput, nextStep } from "@/lib/core/session";
 import type { Session } from "@/lib/core/session";
+import { detectLang } from "@/lib/core/normalize";
 
-import { isOpenSector, REGIONS } from "@/lib/core/open";
-import { openScheme } from "@/lib/knowledge/open-catalog.server";
+import { isOpenSector, REGIONS, schemeJump } from "@/lib/core/open";
+import { detectUrgent, URGENT_HELP } from "@/lib/safety/urgent";
+import { hidePrivateNumbers } from "@/lib/safety/private-numbers";
+import { isMinorScheme, openScheme, openSchemes } from "@/lib/knowledge/open-catalog.server";
 
 export const runtime = "nodejs";
 export const maxDuration = 30;
@@ -54,17 +57,24 @@ export async function POST(req: Request) {
     const summary = await summarizeForSpeech(body.session, said).catch(() => undefined);
     return summary ? Response.json({ summary }) : Response.json({ error: "no_summary" }, { status: 502 });
   }
-  const text = typeof body.text === "string" ? body.text.trim().slice(0, 500) : "";
+  const text = typeof body.text === "string" ? hidePrivateNumbers(body.text.trim()).slice(0, 500) : "";
   if (!text || !validSession(body.session)) return Response.json({ error: "bad_request" }, { status: 400 });
+  // Someone in danger: official helplines at once, no AI model and no question.
+  const urgent = detectUrgent(text);
+  if (urgent) {
+    const urgentLang = body.session.autoLang ? detectLang(text) : body.session.lang;
+    return Response.json({ reply: URGENT_HELP[urgent].say[urgentLang], session: { ...body.session, lang: urgentLang }, understood: true, sources: [], tools: [`urgent:${urgent}`], model: "none", ms: 0 });
+  }
   // Student (scholarship) journeys stay on the deterministic path — see agentSkippedNeeds().
   // …and so do scholarship and child-scheme screens of the open sectors.
   const after = applyInput(body.session, { type: "text", text }).session;
-  if (agentSkips(after.needs) || topicSkips(after) || topicSkips(body.session)) return Response.json({ error: "agent_skipped" }, { status: 409 });
+  const named = schemeJump(after, text, openSchemes());
+  if (isMinorScheme(named?.scheme) || agentSkips(after.needs) || topicSkips(after) || topicSkips(body.session)) return Response.json({ error: "agent_skipped" }, { status: 409 });
   const history = Array.isArray(body.history)
     ? body.history
         .filter((h): h is { role: "user" | "assistant"; text: string } => !!h && typeof h === "object" && (h.role === "user" || h.role === "assistant") && typeof h.text === "string")
         .slice(-10)
-        .map((h) => ({ role: h.role, text: h.text.slice(0, 400) }))
+        .map((h) => ({ role: h.role, text: hidePrivateNumbers(h.text).slice(0, 400) }))
     : [];
 
   try {
