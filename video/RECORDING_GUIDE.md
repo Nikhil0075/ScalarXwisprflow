@@ -1,5 +1,7 @@
 # Demo video — what to record
 
+> For the round 2 video (30 November 2026, version 0.1.0). The home screen has changed since: 18 kinds of help, and the words appear under the mic.
+
 Final video: **YouTube, 2:50 max (rule: ≤ 3:00)**, 1920×1080, 30 fps. I edit it in Remotion: phone clips go inside a phone frame, titles/diagrams/subtitles are made in code, your OpenArt voiceover goes on top.
 
 You record **7 clips**. Put them in `video/clips/` with exactly these names (any of .mp4/.mov/.webm is fine). Raw and long is OK — I cut them. Don't edit anything.

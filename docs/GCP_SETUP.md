@@ -5,8 +5,7 @@ still starts with no keys at all.
 
 With it:
 - **Gemini runs on Vertex AI**, billed to your Google Cloud project (and its credits).
-- **Knowledge search uses Vertex AI RAG Engine**: one corpus per sector (`disability`, `agriculture`,
-  and any sector you add), built from the official documents. If RAG Engine is slow or fails, the app
+- **Knowledge search uses Vertex AI RAG Engine**: one corpus per sector (18 today, and any sector you add), built from the official documents. If RAG Engine is slow or fails, the app
   falls back to the built-in search for that question.
 
 ## 1. Project (Google Cloud console)
@@ -63,7 +62,7 @@ and add these environment variables in Vercel (Settings → Environment Variable
 |---|---|
 | `GCP_PROJECT_ID` | your project ID |
 | `GCP_SERVICE_ACCOUNT_KEY` | the key file's JSON (or its base64) |
-| `RAG_CORPORA` | the line printed by `npm run rag:setup` |
+| `RAG_CORPORA` | the line printed by `npm run rag:setup`, with every sector (a sector that is missing here uses the built-in search) |
 | `GEMINI_VERTEX_LOCATION` | `asia-south1` |
 | `GEMINI_VERTEX_BACKUP_LOCATION` | leave unset (uses `global` when Mumbai is slow or failing; those requests may be processed outside India). `off` = Mumbai only |
 

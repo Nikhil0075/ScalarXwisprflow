@@ -56,7 +56,7 @@ Candidate channels (no partnership exists yet — say "will approach", not "part
 
 ### Estimate: cost of one conversation (our arithmetic)
 
-Assumptions: 6 spoken turns of ~5 s each; ~1,500 characters of *dynamic* speech (fixed questions are 168 pre-recorded clips, cost ₹0); 6 agent turns of ~4,000 input + ~300 output tokens; US$1 ≈ ₹88.
+Assumptions: 6 spoken turns of ~5 s each; ~1,500 characters of *dynamic* speech (fixed questions are pre-recorded clips (168 then, 177 in version 1.0.0), cost ₹0); 6 agent turns of ~4,000 input + ~300 output tokens; US$1 ≈ ₹88.
 
 - Speech-to-text: 30 s × ₹30/hour ≈ **₹0.25**
 - Text-to-speech: 1,500 chars × ₹30/10,000 ≈ **₹4.50**

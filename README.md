@@ -2,9 +2,9 @@
 
 [![Watch the 3-minute demo on YouTube](docs/images/cover.jpg)](https://youtu.be/06bWaGR5GQk)
 
-**▶ [Watch the demo (3 min)](https://youtu.be/06bWaGR5GQk)** · **🎤 [Try it live](https://sahayak-setu-six.vercel.app)** · **🔑 Runs with no API keys**
+**▶ [Watch the demo (3 min)](https://youtu.be/06bWaGR5GQk)** · **🎤 [Try it live](https://sahayak-setu-six.vercel.app)** · **🔑 Runs with no API keys** · **Version 1.0.0** ([what changed](CHANGELOG.md))
 
-**A voice-first guide to Indian government benefits**, for people who can't read forms, type, or find their way through English portals. Two sectors today: **persons with disabilities and their caregivers**, and **farmers, sharecroppers and farm labourers**. Any other scheme plugs in the same way (see [Adding a scheme or sector](#adding-a-scheme-or-a-whole-sector)).
+**A voice-first guide to Indian government benefits**, for people who can't read forms, type, or find their way through English portals. It covers **18 kinds of help**. Two have a full spoken eligibility check: **persons with disabilities and their caregivers**, and **farmers, sharecroppers and farm labourers**. Sixteen more (pensions, health, ration, housing, women and children, workers, loans…) have **123 official scheme cards** you can ask about. More plug in the same way (see [Adding a scheme or sector](#adding-a-scheme-or-a-whole-sector)).
 
 Open the link → tap the mic → speak in **Hindi, Hinglish, English or Odia (ଓଡ଼ିଆ)**. No signup, no login, no onboarding.
 
@@ -13,6 +13,12 @@ Open the link → tap the mic → speak in **Hindi, Hinglish, English or Odia (�
 > → 🟡 First get the disability certificate (UDID). It's free, at the district hospital.
 > → 🟡 Wheelchair scheme (ADIP): possible once the certificate is made; full cost covered at your income.
 > → 📄 Picture checklist of papers · 📍 Where to go · 🗣 What to say at the office · 🖨 Save/print
+
+> *"Main UP se hoon. Vidhwa pension ke liye kaun se kaagaz chahiye?"*
+>
+> → Opens Uttar Pradesh's own widow pension card, not the national one
+> → Reads out all 7 papers on the official list, with a sample picture of each
+> → 📍 Where to go · 📞 helpline · 📄 the government page it came from
 
 Built hands-free with **[Wispr Flow](https://wisprflow.ai)** for the Scaler × Wispr Flow *India Runs on Voice* hackathon.
 
@@ -37,6 +43,8 @@ Built hands-free with **[Wispr Flow](https://wisprflow.ai)** for the Scaler × W
   - [Adding a scheme or a whole sector](#adding-a-scheme-or-a-whole-sector)
 - [Optional AI layers](#optional-ai-layers)
 - [Schemes covered](#schemes-covered)
+- [Safety](#safety)
+- [Testing](#testing)
 - [Project layout](#project-layout)
 - [Design](#design)
 - [Demo video source](#demo-video-source)
@@ -49,7 +57,12 @@ Built hands-free with **[Wispr Flow](https://wisprflow.ai)** for the Scaler × W
 | Speak naturally | Results you can hear | A sample of every paper |
 |:---:|:---:|:---:|
 | <img src="docs/images/listening.jpg" width="250" alt="The app listening, showing the spoken Hindi words live under the mic"> | <img src="docs/images/results.jpg" width="250" alt="Result cards: first step UDID certificate, then the ADIP assistive devices scheme, each with an official source"> | <img src="docs/images/sample-paper.jpg" width="250" alt="A simplified sample passport photo stamped SAMPLE, with where to get it"> |
-| Live words appear while you talk (Hindi, Hinglish, English, Odia). | Every result says *why*, links its official source and can be replayed. | Each paper has a stamped sample picture and "where to get it". |
+| Your words appear under the mic while you talk (Hindi, Hinglish, English, Odia). ✕ stops it. | Every result says *why*, links its official source and can be replayed. | Each paper has a stamped sample picture and "where to get it". |
+
+| 18 kinds of help | The papers, as pictures | Danger comes first |
+|:---:|:---:|:---:|
+| <img src="docs/images/home.jpg" width="250" alt="Home screen: the mic, and below it a grid of picture tiles for disability, farming, pensions, health, ration, housing and workers"> | <img src="docs/images/state-papers.jpg" width="250" alt="Uttar Pradesh widow pension card: who gets it, seven papers each with a sample picture, where to go, helpline and official source"> | <img src="docs/images/urgent-help.jpg" width="250" alt="Help screen with call buttons for the 181 women's helpline and 112"> |
+| Speak, or tap a picture. | The state's own card, with the full official list. | Someone in danger gets official helplines at once, with no AI and no questions. |
 
 | Keep asking | Odia, for farmers | Honest when unsure |
 |:---:|:---:|:---:|
@@ -83,7 +96,7 @@ npm run dev
 To switch on the optional AI layers, copy `.env.example` to `.env` and fill in the keys. Docker Compose and Next.js both read it.
 
 - **Demo mode:** tap ▶ next to the mic (or open `/?demo=1`) and pick a sample journey. It plays fictional sentences through the *same* logic as real speech.
-- **Tests:** `npm test` (rules, Hindi number parsing, and all demo journeys end-to-end).
+- **Tests:** `npm test`. See [Testing](#testing).
 
 Optional keys (`SARVAM_API_KEY`, `GEMINI_API_KEY`) switch on natural voice and the conversational agent. See [Optional AI layers](#optional-ai-layers).
 
@@ -106,7 +119,7 @@ flowchart TB
         direction TB
         UI["One-screen UI<br/>mic orb · live word chips · picture tiles<br/>Haan / Nahi buttons · result cards · doc samples"]
         SPEECH["Speech layer<br/>lib/speech"]
-        ROUTER["Turn router<br/>voice commands · fast path · agent or local"]
+        ROUTER["Turn router<br/>safety · voice commands · question planner<br/>fast path · agent or local"]
         subgraph Core["Core logic · lib/core (pure TypeScript)"]
             SM["Session state machine<br/>session.ts"]
             NORM["Normaliser + extractor<br/>Hindi / Odia numbers, yes/no, land units"]
@@ -114,7 +127,7 @@ flowchart TB
             TPL["Reviewed templates<br/>hi · en · or"]
         end
         AAD["Aadhaar Secure QR<br/>decode + verify on device"]
-        ASSETS["Static assets<br/>168 pre-recorded clips · illustrations<br/>data/schemes.json · data/agriculture.json"]
+        ASSETS["Static assets<br/>177 pre-recorded clips · illustrations<br/>data/*.json rules · open-schemes.json cards"]
     end
 
     subgraph Server["☁️ Vercel functions · stateless, hold the keys"]
@@ -123,11 +136,13 @@ flowchart TB
         LIVE["/api/stt-live<br/>WebSocket relay"]
         TTS["/api/tts · /api/tts/stream"]
         AGENT["/api/agent<br/>Google ADK agent"]
-        KB["Knowledge index<br/>BM25 + glossary · 4,712 chunks"]
+        SEARCH["/api/search<br/>official passages, no AI"]
+        KB["Knowledge index<br/>BM25 + glossary · 8,235 passages"]
     end
 
     SARVAM["Sarvam AI<br/>Saaras STT (REST + realtime)<br/>Bulbul TTS"]
-    GEMINI["Google Gemini<br/>via ADK"]
+    GEMINI["Google Gemini via ADK<br/>API key, or Vertex AI in Mumbai"]
+    RAG["Vertex AI RAG Engine<br/>optional, one store per sector"]
     GOV["Official portals<br/>links shown to the person"]
 
     UI <--> SPEECH
@@ -142,7 +157,9 @@ flowchart TB
     SPEECH --> STT & LIVE & TTS
     STT & LIVE & TTS --> SARVAM
     ROUTER --> AGENT
+    ROUTER --> SEARCH --> KB
     AGENT --> KB
+    AGENT -. "if set up" .-> RAG
     AGENT --> GEMINI
     AGENT -. "same rules engine and state machine" .-> RULES
     UI -. "source links" .-> GOV
@@ -167,7 +184,9 @@ sequenceDiagram
     App->>Relay: 16 kHz PCM frames over WebSocket
     Relay->>S: realtime speech-to-text (key stays on server)
     S-->>App: partial words (shown live), then final text
-    App->>App: voice command? fast path? (short clear answers skip AI)
+    App->>App: hide long numbers · danger words? · voice command? · fake papers?
+    App->>App: question planner: can the official card answer it? (skips AI)
+    App->>App: fast path? (short clear answers skip AI)
     App->>App: plays a filler clip ("एक पल रुकिए…") so there is no dead air
     App->>A: { session, text, last turns }
     A->>G: instruction + tools
@@ -191,22 +210,32 @@ If anything fails (no key, timeout, quota, bad network), the same turn goes to t
 flowchart TD
     IN["Input"] --> T{"Tap or demo?"}
     T -- yes --> LOCAL["Local flow<br/>applyInput → state machine → rules"]
-    T -- "no, speech or typing" --> CMD{"Voice command?<br/>'फिर से बोलिए' · 'धीरे बोलिए' · 'मुझे समय दो'"}
+    T -- "no, speech or typing" --> NUM["Hide Aadhaar-length numbers"]
+    NUM --> U{"Someone in danger?"}
+    U -- yes --> HELP["Official helplines with call buttons<br/>no AI, no question"]
+    U -- no --> CMD{"Voice command?<br/>'फिर से बोलिए' · 'धीरे बोलिए' · 'मुझे समय दो'"}
     CMD -- yes --> RUN["Run the command"]
-    CMD -- no --> AG{"Agent switched on?<br/>(GEMINI key on server)"}
+    CMD -- no --> FAKE{"Fake papers, or a tout<br/>asking for money or an OTP?"}
+    FAKE -- yes --> WARN["Fixed warning + 1947"]
+    FAKE -- no --> PLAN{"Question planner<br/>which scheme · which state · what is asked"}
+    PLAN -- "papers, amount, condition, where to go" --> CARD["Answer read from the official card<br/>no AI"]
+    PLAN -- "pension depends on the state" --> STATE["Ask the state once,<br/>then answer the same question"]
+    PLAN -- "anything else" --> AG{"Agent switched on?"}
     AG -- no --> LOCAL
-    AG -- yes --> EDU{"Student / scholarship journey?"}
+    AG -- yes --> EDU{"Scholarship or child scheme?"}
     EDU -- yes --> LOCAL
     EDU -- no --> FAST{"Short answer the parser fully understood?<br/>'हाँ' · 'पचास साल' · 'बटाई पर'"}
     FAST -- yes --> LOCAL
     FAST -- no --> AGENT["Agent turn<br/>/api/agent"]
     AGENT -- "fails / times out" --> LOCAL
-    AGENT -- ok --> DONE{"Results already shown?"}
-    DONE -- yes --> QA["Answer appended under results<br/>with sources, results kept"]
+    AGENT -- ok --> DONE{"Results or a card already shown?"}
+    DONE -- yes --> QA["Answer added below<br/>with sources, results kept"]
     DONE -- no --> NEXT["Reply + next question"]
 ```
 
-- Scholarship (student) journeys never reach Gemini, because of Gemini's terms on under-18 users (enforced on the server too; see `docs/compliance/gemini-under-18.md`).
+- **Safety runs first, in code.** The phone and the server use the same checks, so the AI never sees an emergency or a whole Aadhaar number.
+- **The question planner** (`lib/core/workflow.ts`) matches scheme names by sound across scripts ("मुद्रा loan", "Mudra"), keeps the question while it asks for a state, and moves card, answer and source together when the person changes state or scheme.
+- Scholarship and child-scheme journeys never reach Gemini, because of Gemini's terms on under-18 users (enforced on the server too; see `docs/compliance/gemini-under-18.md`). Their side questions are answered from official passages by `/api/search`.
 - The fast path keeps simple answers instant (no AI round trip).
 
 ### 4. Speech layer: listening and speaking
@@ -219,7 +248,8 @@ flowchart LR
         L0 -- yes --> L1{"Live words on?<br/>NEXT_PUBLIC_STT_LIVE"}
         L1 -- yes --> LIVE["WebSocket relay → Sarvam realtime<br/>words appear in ~0.5–1 s<br/>turn ends on voice detection"]
         L1 -- no --> UP["Record → /api/stt<br/>adaptive end-of-speech timing"]
-        LIVE -- "any failure" --> UP
+        LIVE -- "slow or dropped: the recording<br/>made so far is uploaded" --> UP
+        LIVE & UP -- "mic delivered no sound" --> QUIET["Stop quietly<br/>nothing used, next press tries again"]
         L0 -- no --> BR{"Browser speech<br/>recognition?"}
         BR -- yes --> WEB["Browser recognition (Chrome)"]
         BR -- no --> TAP["Tap mode<br/>picture tiles + buttons"]
@@ -228,7 +258,7 @@ flowchart LR
     subgraph Speak["Speaking"]
         direction TB
         S0{"Fixed sentence?"}
-        S0 -- yes --> CLIP["Pre-recorded clip<br/>(168 MP3s, plays instantly, no key)"]
+        S0 -- yes --> CLIP["Pre-recorded clip<br/>(177 MP3s, plays instantly, no key)"]
         S0 -- "no, dynamic" --> SK{"Sarvam key?"}
         SK -- yes --> MS{"MediaSource MP3?"}
         MS -- yes --> STREAM["/api/tts/stream<br/>starts ~2 s sooner"]
@@ -241,6 +271,9 @@ flowchart LR
 
 - The relay (`lib/speech/realtime-relay.ts`) streams 16 kHz mono PCM and caps each session at 60 s: one utterance, never an open mic. Audio is relayed, never stored or logged.
 - Locally, `next dev` can't upgrade WebSockets, so `npm run stt:gateway` runs the same relay on port 3008.
+- **Nothing said is lost.** Recording starts with the mic, not with the connection. If live words are slow or drop out, the recording is uploaded instead.
+- **Nothing unsaid is invented.** If the mic delivered no sound at all, words from that turn are never shown or used, and no other recogniser is started: the browser's one opens an input of its own that nobody has checked. After two silent presses in a row the app says so. The browser's recogniser still steps in when the speech service is down.
+- A phone with a doubtful mic can be checked at `/mic`.
 - "⏳ I need more time" lengthens the end-of-speech wait for anyone who speaks slowly.
 
 ### 5. The AI agent and its guardrails
@@ -255,9 +288,11 @@ flowchart TB
         T3["search_knowledge<br/>official passages, filtered by sector"]
         T4["check_eligibility<br/>runs the rules engine"]
         T5["phrase_question<br/>warmer wording, same field only"]
+        T6["find_schemes · open_scheme<br/>official scheme cards"]
     end
 
-    AGENT --> T1 & T2 & T3 & T4 & T5
+    AGENT --> T1 & T2 & T3 & T4 & T5 & T6
+    T6 --> CARDS["Scheme cards<br/>123, quoted from official pages"]
     T1 & T2 --> SM["State machine"]
     T4 --> RULES["Rules engine"]
     T3 --> KB["Knowledge index"]
@@ -268,7 +303,9 @@ flowchart TB
     C1 -- ok --> C2{"Every number and time period<br/>backed by the person, facts,<br/>rules results or sources?"}
     C2 -- "no → 1 retry naming the claim" --> C2
     C2 -- "still no" --> UNSURE["Honest line:<br/>'इसकी पक्की जानकारी अभी मेरे पास नहीं है…'<br/>+ office / helpline"]
-    C2 -- yes --> STRIP["Drop any question it wrote"]
+    C2 -- yes --> C3{"Every paper it names<br/>listed by the card or a source?"}
+    C3 -- "no → 1 retry, then honest line" --> UNSURE
+    C3 -- yes --> STRIP["Drop any question it wrote"]
     STRIP --> APPEND["App appends its own next question<br/>(read-backs always exact app wording)"]
 ```
 
@@ -323,25 +360,26 @@ flowchart LR
         EXTRACT --> CLEAN["Clean + repair Indic text"]
         CLEAN --> CHUNK["Chunk with page links"]
         CHUNK --> CAT["Scheme catalog<br/>rules need an exact quote"]
-        CHUNK --> GLOSS["Glossary<br/>906 concepts en / hi / Hinglish / or"]
+        CHUNK --> GLOSS["Glossary<br/>1,104 concepts en / hi / Hinglish / or"]
         CAT & GLOSS --> EVAL["Validation + retrieval eval"]
     end
 
-    EVAL --> FILES["processed/chunks.jsonl<br/>glossary/terms.jsonl<br/>228 sources · 4,712 chunks"]
+    EVAL --> FILES["processed/chunks.jsonl<br/>glossary/terms.jsonl<br/>829 sources · 8,235 passages"]
 
     subgraph Serve["Server · lib/knowledge"]
         direction TB
         GATE["Quality gate<br/>rejects OCR noise and legacy-font Hindi"] --> INDEX["BM25 index<br/>+ scheme seed passages"]
+        REG["State filter<br/>the person's or the named state first,<br/>never another state's rules"]
         Q["Question in Hindi / Odia / English"] --> EXP["Glossary expansion<br/>to English official terms"]
         EXP --> INDEX
-        INDEX --> HITS["Top passages, filtered by sector<br/>with source link"]
+        INDEX --> REG --> HITS["Top passages, filtered by sector<br/>with source link"]
     end
 
     FILES --> GATE
-    HITS --> AG["search_knowledge tool"]
+    HITS --> AG["search_knowledge tool<br/>and /api/search"]
 ```
 
-Disability eval (right scheme or source in the top 5): **96% English, 88% Hindi, 96% Hinglish, 96% Odia** (`tests/knowledge.eval.test.ts`). Raw PDFs and zips (`knowledge/raw`, `knowledge/out`) are git-ignored. Details: [knowledge/pipeline/README.md](knowledge/pipeline/README.md).
+Search eval across all 18 sectors, 201 questions per language (right scheme or source in the top 5): **99% English, 98% Hindi, 98% Hinglish, 96% Odia**. The lowest single score is 88% (disability in Hindi, housing in Odia). It measures finding the source, not the final answer (`tests/knowledge.eval.test.ts`). Raw PDFs and zips (`knowledge/raw`, `knowledge/out`) are git-ignored. Details: [knowledge/pipeline/README.md](knowledge/pipeline/README.md).
 
 ### 9. Aadhaar QR quick start (on the phone)
 
@@ -383,6 +421,8 @@ flowchart LR
     Device -.-> NEVER
 ```
 
+Aadhaar, bank and phone numbers said by mistake are hidden before the words are shown or sent to the AI, in any script and with any separators. With live words on, audio still reaches Sarvam, which turns it into text.
+
 A short spoken notice on first mic use says not to say an Aadhaar number, bank details or an OTP, and the privacy line names Sarvam and Google as speech processors. On the free Gemini tier, Google may use prompts to improve its products; the app says so on screen when the agent is on.
 
 ### 11. Keyless by design: what works with which keys
@@ -394,6 +434,8 @@ A short spoken notice on first mic use says not to say an Aadhaar number, bank d
 | Listening | Chrome speech or tap | Sarvam STT, live words | same |
 | Speaking dynamic sentences | browser voice | Sarvam Bulbul, streamed | same |
 | Odia voice | text + taps | ✅ | ✅ |
+| Papers, amounts and where to go, read from 123 official scheme cards | ✅ | ✅ | ✅ |
+| Danger words → official helplines | ✅ | ✅ | ✅ |
 | Messy speech, side questions answered from official sources | basic parser | basic parser | ✅ agent |
 | Personal spoken summary | template | template | ✅ checked against results |
 | Aadhaar QR, demo mode, print/save | ✅ | ✅ | ✅ |
@@ -412,7 +454,13 @@ flowchart LR
     K --> APP
 ```
 
-Each scheme is data: **rules, questions, papers and sources**. Disability and farming are the first two packs; pensions, health cover, housing or state schemes follow the same path without touching the voice, agent or UI code.
+Each scheme is data: **rules, questions, papers and sources**. There are two depths:
+
+| | Interview sectors (disability, farming) | Open sectors (the other 16) |
+|---|---|---|
+| What the person gets | A few questions, then an eligibility result per scheme | The scheme's official card, and answers to questions about it |
+| Data | `data/schemes.json`, `data/agriculture.json` | `data/open-sectors.json`, `public/data/open-schemes.json` (built by `npm run catalog:build` from `knowledge/`) |
+| Rule for adding a line | A rule needs a source | Every line needs a word-for-word quote on an official page, or it stays empty |
 
 ### Data platform (Google Cloud, Mumbai)
 
@@ -457,20 +505,22 @@ The app wakes the server when it opens and when the mic is pressed, so a cold st
 
 Set `GEMINI_API_KEY` (free tier from Google AI Studio). Spoken or typed sentences then go through an agent built with **Google's Agent Development Kit (TypeScript)**: it understands messy speech, answers side questions ("certificate banwane mein paisa lagta hai?") from the official scheme data with a source link, and replies in Hindi, Odia or English. Taps and demo mode stay deterministic. If the agent is slow, out of quota or down, that turn silently uses the built-in parser.
 
-- **Tools only:** `set_facts`, `answer_confirmation`, `search_knowledge`, `check_eligibility`, `phrase_question`. Eligibility comes **only** from the rules engine; spoken numbers are always read back before use (enforced in code, not just the prompt).
+- **Tools only:** `set_facts`, `answer_confirmation`, `search_knowledge`, `check_eligibility`, `phrase_question`, `find_schemes`, `open_scheme`. Eligibility comes **only** from the rules engine; spoken numbers are always read back before use (enforced in code, not just the prompt).
 - **Feels like a person, stays safe:** the agent may word the next question for this person ("और आपकी माताजी की उम्र?"), but code checks it asks the same field; read-backs are always the exact app wording; it never asks its own questions (the app appends them). On the results screen people can keep asking by voice or text.
 - **No made-up numbers:** every number and time period must appear in the person's words, the rules results or the retrieved official sources (`lib/safety/claims.ts`). If not, one retry, then an honest "I don't know" pointing to the office or helpline.
-- **Under-18 users:** scholarship (student) journeys never reach Gemini (`AGENT_SKIP_NEEDS`, default `education`; enforced on the server), and the app states it is for adults and caregivers. See `docs/compliance/gemini-under-18.md`; get Google's written answer before a public launch.
-- **No dead air:** 168 pre-recorded clips in `public/audio/` (Sarvam Bulbul, same voice) play instantly, and natural fillers ("एक पल रुकिए…", "मैं सरकारी जानकारी देख रही हूँ…") cover agent time. Re-record after changing wording: `npm run audio:build` (`tests/audio.test.ts` fails until you do).
+- **No made-up papers:** a paper may be named only if the scheme card or an official passage of that turn lists it (`lib/safety/papers.ts`).
+- **Under-18 users:** scholarship (student) journeys and child-scheme cards never reach Gemini (`AGENT_SKIP_NEEDS`, default `education`; enforced on the server), and the app states it is for adults and caregivers. See `docs/compliance/gemini-under-18.md`; get Google's written answer before a public launch.
+- **No dead air:** 177 pre-recorded clips in `public/audio/` (Sarvam Bulbul, same voice) play instantly, and natural fillers ("एक पल रुकिए…", "मैं सरकारी जानकारी देख रही हूँ…") cover agent time. Re-record after changing wording: `npm run audio:build` (`tests/audio.test.ts` fails until you do).
 - **Meaningful acknowledgements** ("अच्छा, अभी प्रमाण पत्र नहीं बना है।") before the next question (`lib/conversation/acks.ts`).
 - **Adaptive end-of-speech timing** by expected answer, plus a "⏳ I need more time" mode (`lib/conversation/endpoint-policy.ts`).
 - **From results to action:** "दफ़्तर में यह बोलिए" (what to say at the office), a replayable 1-2-3 checklist, and a household offer to check the other sector (only on tap).
 - Model: `gemini-3.5-flash-lite` (≈1–3 s per turn). `gemini-3.8-flash` was tested and was slower (5–9 s) with truncated replies.
+- **On Google Cloud:** with a project set, Gemini runs on Vertex AI in Mumbai, with Google's global region as backup when Mumbai is slow or failing (see [Response time](#response-time) and [docs/GCP_SETUP.md](docs/GCP_SETUP.md)).
 - `npm run test:agent` runs live scenarios against Gemini (uses quota).
 
 ### Sarvam AI voice
 
-Copy `.env.example` → `.env.local` and set `SARVAM_API_KEY`. The app then uses Sarvam speech-to-text and Bulbul voices. Without it, it uses the browser's speech (Chrome) and tap mode. If Sarvam fails mid-conversation, it silently falls back.
+Copy `.env.example` → `.env.local` and set `SARVAM_API_KEY`. The app then uses Sarvam speech-to-text and Bulbul voices. Without it, it uses the browser's speech (Chrome) and tap mode. If Sarvam fails mid-conversation, it silently falls back. A microphone that delivers no sound is different: the turn just ends.
 
 - **Streaming speech:** new sentences play while Sarvam is still generating them (`/api/tts/stream`, MediaSource). Browsers without MediaSource for MP3 (some iOS) use the whole-file path.
 - **Talk over it:** in a voice conversation, speaking while the assistant talks stops it and starts listening (echo-cancelled mic level, nothing recorded). Off with `NEXT_PUBLIC_BARGE_IN=0`.
@@ -478,7 +528,7 @@ Copy `.env.example` → `.env.local` and set `SARVAM_API_KEY`. The app then uses
   - On Vercel (Fluid compute): set `NEXT_PUBLIC_STT_LIVE=1`.
   - Locally: `npm run stt:gateway`, then start the app with `NEXT_PUBLIC_STT_LIVE_URL=ws://localhost:3008`.
   - In Docker, live words are off; speech uses record-then-upload, which works the same.
-  - Off by default; any failure falls back to record-then-upload for the rest of the visit.
+  - Off by default. If the live service fails, the words said so far are uploaded, record-then-upload is used for a minute, then live is tried again.
 
 ### Optional: UIDAI signature check
 
@@ -514,7 +564,65 @@ Land is understood in acres, hectares, decimals, guntha and cents (sourced facto
 | 🎓 | Pre-matric scholarship | Class 9–10, ≥40%, family income ≤ ₹2.5 lakh/year |
 | 🎓 | Post-matric scholarship | Class 11 → college, ≥40%, ≤ ₹2.5 lakh/year |
 
+### Sixteen more sectors, as official cards
+
+123 cards: 70 national and 53 from nine states (Odisha 17, Madhya Pradesh 9, Bihar 6, Rajasthan 6, Uttar Pradesh 5, Chhattisgarh 5, Jharkhand 3, Himachal Pradesh 1, Tamil Nadu 1).
+
+| | Sector | Cards | For example |
+|---|---|:---:|---|
+| 👵 | Pensions & welfare | 21 | Old-age and widow pensions (national, UP, Bihar, Rajasthan), Mahtari Vandan |
+| 🏥 | Health & treatment | 10 | Ayushman Bharat, Janani Shishu Suraksha |
+| 🍚 | Ration & food | 7 | Ration card, Antyodaya |
+| 🏠 | Housing | 4 | PM Awas (village and city), Abua Awas |
+| 👷 | Workers | 13 | e-Shram, Shram Yogi Maandhan |
+| 🏦 | Bank & insurance | 5 | Jan Dhan, Jeevan Jyoti, Suraksha Bima |
+| 👩‍👧 | Women & children | 10 | Matru Vandana, Mamata, Subhadra, Sukanya Samriddhi |
+| 📚 | Study & scholarships | 11 | National Scholarship Portal (never uses Gemini) |
+| 🛠 | Jobs & skills | 7 | MGNREGA job card, Kaushal Vikas |
+| 🧵 | Small business | 11 | MUDRA, SVANidhi, Vishwakarma |
+| 🔥 | Gas, power, water | 5 | Ujjwala, Surya Ghar |
+| ⚖️ | Legal help | 5 | NALSA free legal aid, Tele-Law |
+| 🚌 | Bus & train pass | 4 | Railway Divyangjan card |
+| 🏅 | Sports & arts | 4 | Khelo India, Kalakar Sahayata |
+| 💻 | Digital services | 3 | DigiLocker, Common Service Centres |
+| 🛕 | Pilgrimage & travel | 3 | Baristha Nagarika Tirtha Yatra |
+
+A card shows only what an official page says. 77 cards have a papers list and 88 have a confirmed amount or benefit; where there is none, the app says to ask the office. A person's own state's card comes before the national one.
+
 Each result links to its official source and shows its last-verified date. **This is guidance, not government approval.**
+
+---
+
+## Safety
+
+All of this is fixed code and reviewed wording, on the phone and again on the server. No AI is involved.
+
+| When someone says… | The app |
+|---|---|
+| They don't want to live | Shows Tele MANAS 14416 and 112 |
+| They, or someone they know, are being hurt | Shows 181 and 112. Their words never appear on the screen |
+| Pain, bleeding or fits in pregnancy | Says "hospital first" and shows 108, 102 and 112. No scheme, no money talk |
+| "He does *not* hit me, I need a ration card" | Gives the ration card: a denial is not an emergency |
+| An Aadhaar, bank or phone number | Hides it, also while they are still speaking |
+| A tout offers fake papers or asks for money or an OTP | Warns them, and gives the Aadhaar helpline 1947 |
+| Nothing, because the mic is silent | Stops quietly. Never answers words nobody said |
+
+The helpline numbers come from official government pages. The Hindi and Odia wording still needs a native speaker's check.
+
+---
+
+## Testing
+
+```bash
+npm test             # 569 offline tests: rules, numbers, voice turns, safety, cards, search
+npm run typecheck
+npm run live:check -- https://your-deployment   # 17 checks against a running site, with real keys
+npm run test:agent   # live scenarios against Gemini (uses quota)
+```
+
+- **By hand:** [docs/TEST-SHEET.md](docs/TEST-SHEET.md) has 55 checks to say or tap on a phone.
+- **Silent microphone:** 54 turns with a fully silent mic in Chrome showed and sent nothing, where the version before had answered words nobody said in 7 of 34. "हाँ", "नहीं" and "बिहार" were understood at normal and at very low volume.
+- **Not yet tested:** physical Android phones after this change, and use by an older person without help.
 
 ---
 
@@ -524,44 +632,50 @@ Each result links to its official source and shows its last-verified date. **Thi
 app/                 page + API routes
   api/agent          ADK agent turn (stateless)
   api/capabilities   which optional layers are on
+  api/search         official passages without AI
   api/stt            record → Sarvam speech-to-text
   api/stt-live       WebSocket relay → Sarvam realtime STT
   api/tts            Sarvam Bulbul (whole file) · api/tts/stream (streamed)
-components/          SahayakApp (the one screen), ResultsPanel, AadhaarSheet, DocSheet, DocPicture, Orb
-lib/core/            session state machine, rules engine, normaliser, extractor, fields, sectors, templates
+  data/ · mic/       data status page · microphone check page
+components/          SahayakApp (the one screen), SectorGrid, TopicPanel (scheme card), ResultsPanel, AadhaarSheet, DocSheet, DocTiles, Orb
+lib/core/            session state machine, rules engine, question planner (workflow.ts), card conditions, name matching by sound, normaliser, fields
 lib/conversation/    fast path, acknowledgements, end-of-speech policy, next steps
 lib/speech/          listen / speak, live relay, barge-in, fallbacks
-lib/agent/           ADK agent (server) + client with fallback
-lib/knowledge/       BM25 + glossary search, corpus loader with quality gate
-lib/safety/          claim checks (no unbacked numbers)
+lib/agent/           ADK agent (server), backup region, client with fallback
+lib/knowledge/       BM25 + glossary search, state filter, scheme cards, Vertex RAG, quality gate
+lib/safety/          danger words, hidden numbers, fake-paper warning, claim and paper checks
 lib/aadhaar/         Secure QR decoder, signature check, camera scanner (all on-device)
-data/                schemes.json, agriculture.json (rules + documents), demo.json (sample journeys)
-knowledge/           official-source corpus + Python build pipeline
-public/audio/        168 pre-recorded clips · public/illustrations/ vector art
+data/                schemes.json, agriculture.json (rules + documents), open-sectors.json, demo.json (sample journeys)
+knowledge/           official-source corpus, Python build pipeline, Google Cloud data platform
+public/audio/        177 pre-recorded clips · public/data/ scheme cards · public/illustrations/
 tests/               vitest suites
 video/               the demo video: recording guide, voiceover script, Remotion edit
-docs/                design notes, compliance, images
+docs/                technical reference, test sheet, Google Cloud setup, compliance, images
 ```
 
 ---
 
 ## Design
 
-"Living Voice Orb" direction: a warm saffron→coral orb that ripples with your voice, live word chips while you speak, "what I understood" chips that pop in, progress dots, synthesized sound cues + haptics on every tap, and an illustrated result card stack.
+"Living Voice Orb" direction: a warm saffron→coral orb that ripples with your voice, live word chips under the mic while you speak, a picture grid for the 18 kinds of help, a sample picture for every paper, "what I understood" chips that pop in, progress dots, synthesized sound cues + haptics on every tap, and an illustrated result card stack.
 
-Illustrations in `public/illustrations/` were generated with OpenArt (Recraft V4.1, vector) and carry C2PA AI-provenance metadata. Font: Baloo 2 (Google Fonts, OFL). Early design notes: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+Illustrations are AI-generated: the first vector set with OpenArt (Recraft V4.1, with C2PA metadata), the 230 sector, scheme and paper pictures with OpenAI's image tool ([report](docs/codex/images-report.md)). Font: Baloo 2 (Google Fonts, OFL). Technical reference: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
 ---
 
 ## Demo video source
 
-The [3-minute demo](https://youtu.be/06bWaGR5GQk) is edited in code with [Remotion](https://www.remotion.dev): `video/remotion/` (one file per scene). Recording guide, voiceover script and YouTube text are in `video/`. Raw clips and voice files are git-ignored; see [video/remotion/README.md](video/remotion/README.md) to rebuild. The Aadhaar card in the video is a fictional sample (`npm run sample:qr`).
+The [3-minute demo](https://youtu.be/06bWaGR5GQk) was recorded on the first version (30 November 2026), before the 16 new sectors. It is edited in code with [Remotion](https://www.remotion.dev): `video/remotion/` (one file per scene). Recording guide, voiceover script and YouTube text are in `video/`. Raw clips and voice files are git-ignored; see [video/remotion/README.md](video/remotion/README.md) to rebuild. The Aadhaar card in the video is a fictional sample (`npm run sample:qr`).
 
 ---
 
 ## Limitations (honest)
 
-- Central schemes only (plus Odisha CM-KISAN); other state top-ups and local rules are not modelled.
+- Only disability and farming have an eligibility check. The other 16 sectors show official cards and answer questions.
+- State schemes are covered for some states only, and not completely. For other states the app uses national rules and says so.
+- 46 of the 123 cards have no confirmed papers list and 35 no confirmed benefit. The app does not guess them.
+- Some "who can get it" lines are still in English when Hindi or Odia is chosen.
+- With no server keys, speech comes from the browser's own recogniser, and the app cannot check that microphone.
 - Scheme rules are a screening seed and must be re-verified against current official guidelines.
 - Browser speech quality for Hindi varies by device; Sarvam is recommended for real use.
 - **Odia voice needs Sarvam** (`od-IN` speech-to-text and voice). Few browsers have an Odia voice, so without a key Odia works as on-screen text + taps, and the app stays silent rather than mispronounce.

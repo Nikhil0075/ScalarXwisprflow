@@ -92,6 +92,6 @@ check that the gold quality rule accepts exactly the same passages as the app's 
 
 ## Cost
 
-At the current size (about 230 sources, 4,700 passages, 900 glossary terms), BigQuery storage and queries,
+At the size of the first two sectors (about 230 sources, 4,700 passages, 900 glossary terms), this was the estimate. The platform now holds 829 registered sources, 8,235 passages and 1,104 glossary terms in 18 sectors, so check the billing page for the current figure. BigQuery storage and queries,
 Cloud Storage, and Cloud Run job minutes stay within a few US dollars a month. Vertex AI RAG Engine
 re-embeds only changed documents.

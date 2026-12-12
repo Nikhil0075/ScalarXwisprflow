@@ -1,5 +1,14 @@
 # Agent + RAG + Odia — plan
 
+> **This is the plan from 28 November 2026, kept for the reasoning. It is built, and has moved on since.** For how it works now see
+> [ARCHITECTURE.md](ARCHITECTURE.md). Main differences in version 1.0.0:
+> - Gemini through ADK TypeScript was chosen (option B/C), not Claude. With Google Cloud set up it runs on Vertex AI in Mumbai, with a
+>   backup region.
+> - The tools are `set_facts`, `answer_confirmation`, `search_knowledge`, `check_eligibility`, `phrase_question`, `find_schemes` and
+>   `open_scheme`.
+> - Papers, amounts and where to go are read from the official card before the agent is asked.
+> - The corpus is in place: 8,235 passages in 18 sectors. Meaning-based search uses Vertex AI RAG Engine; the keyless search is BM25.
+
 Status: **agent built 28 Nov 2026** (ADK TypeScript 2.5 + Gemini `gemini-3.5-flash-lite`, ~1–2 s per turn, live tests in `tests/agent.live.test.ts`). Knowledge search uses a seed built from `data/schemes.json` until the Codex corpus lands. Researched 28 Nov 2026. Round 2 build window ends ~1 Dec 2026, so this is ordered to ship something real in 3 days.
 
 ## Principles that don't change
