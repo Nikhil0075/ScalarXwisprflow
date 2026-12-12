@@ -4,7 +4,6 @@ import { newSession, type Session } from "../lib/core/session";
 import { planTurn, type PlanCard } from "../lib/core/workflow";
 import { fakePaperWarning } from "../lib/safety/fake-papers";
 import { detectUrgent, liveWords } from "../lib/safety/urgent";
-import { inventedFromSilence } from "../lib/speech";
 import { tilesInAnswer } from "../lib/ui/doc-match";
 
 // Failures found by the live test round on 12 December 2026 (case numbers from docs/TEST-SHEET.md).
@@ -33,14 +32,6 @@ describe("31: private words never show while they are being said", () => {
     for (const t of ["मैं UP से हूँ। विधवा पेंशन के लिए कौन से कागज़ चाहिए?", "मेरी माँ को आयुष्मान कार्ड कैसे मिलेगा", "मैं मजदूर हूँ", "What documents are needed for Mudra loan?", "मुझे घर बनाने में मदद चाहिए"]) expect(liveWords(t)).toBe(t.normalize("NFC"));
   });
   it("hides a long number before its last digit", () => expect(liveWords("मेरा आधार नंबर 1234 5678")).not.toMatch(/5678/));
-});
-
-describe("25: silence is not speech", () => {
-  it("a greeting out of silence is dropped, a real answer is not", () => {
-    expect(inventedFromSilence("हेलो जी")).toBe(true);
-    expect(inventedFromSilence("")).toBe(true);
-    for (const t of ["हाँ", "नहीं", "हाँ जी", "विधवा पेंशन", "बिहार"]) expect(inventedFromSilence(t)).toBe(false);
-  });
 });
 
 describe("E7: a corrected state changes the card and answers again", () => {

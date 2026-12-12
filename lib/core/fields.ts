@@ -206,6 +206,11 @@ export const T = {
     en: "I couldn't hear clearly. Hold the phone closer and try again.",
     or: "ସ୍ୱର ସ୍ପଷ୍ଟ ଶୁଭିଲା ନାହିଁ। ଫୋନକୁ ପାଖରେ ରଖି ପୁଣି କୁହନ୍ତୁ।",
   },
+  micSilent: {
+    hi: "माइक से कोई आवाज़ नहीं आई। माइक दबाकर फिर बोलिए, या स्क्रीन पर बटन दबाइए।",
+    en: "No sound came from the microphone. Press the mic and speak again, or use the buttons on the screen.",
+    or: "ମାଇକରୁ କୌଣସି ସ୍ୱର ଆସିଲା ନାହିଁ। ମାଇକ ଦବାଇ ପୁଣି କୁହନ୍ତୁ, କିମ୍ବା ସ୍କ୍ରିନରେ ଥିବା ବଟନ ଦବାନ୍ତୁ।",
+  },
   isCorrect: { hi: "— सही है?", en: "— is that right?", or: "— ଠିକ୍ ତ?" },
   resultsIntro: { hi: "आपके लिए यह जानकारी है।", en: "Here is what I found for you.", or: "ଆପଣଙ୍କ ପାଇଁ ଏହି ତଥ୍ୟ ଅଛି।" },
   privacy: {
