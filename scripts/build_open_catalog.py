@@ -100,7 +100,11 @@ def main() -> None:
             if not label or x.get("doc_id") in NOT_FOR_APPLICANTS:
                 continue
             at = scope(label["en"], x.get("source_id"), x.get("doc_id") or "")
-            (local.setdefault(at, {}).setdefault("docs", []) if at else docs).append(label)
+            into = local.setdefault(at, {}).setdefault("docs", []) if at else docs
+            # Two official pages can list the same paper. The page is kept when it is not the card's own source.
+            if not any(have["en"] == label["en"] for have in into):
+                url = x.get("url") or ""
+                into.append({**label, **({"url": url} if url and url != c.get("url") else {})})
         # Eligibility is shown as the plain paraphrase of a verbatim official quote (English only for now).
         who = []
         for r in c.get("eligibility") or []:

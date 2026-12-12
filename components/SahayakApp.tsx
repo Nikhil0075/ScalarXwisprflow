@@ -13,7 +13,7 @@ import { askAgent, askSummary, detectAgent, LOCAL_ONLY_NEEDS, looksLikeQuestion,
 import { detectLang } from "@/lib/core/normalize";
 import { detectUrgent, URGENT_HELP, type Urgent } from "@/lib/safety/urgent";
 import { hidePrivateNumbers } from "@/lib/safety/private-numbers";
-import { detectOpenScheme, isOpenSector, MINOR_SECTORS, OPEN_SECTORS, schemeJump } from "@/lib/core/open";
+import { detectOpenScheme, isOpenSector, MINOR_SECTORS, OPEN_SECTORS, papersReply, papersSources, regionSaid, schemeJump } from "@/lib/core/open";
 import { cardFor, cardQuestions, cardsFor, cardSpeech, loadOpenCatalog, useOpenCatalog, type OpenCatalog } from "@/lib/ui/open-catalog";
 import TopicPanel, { SchemeTiles } from "./TopicPanel";
 import { cue } from "@/lib/feedback";
@@ -398,6 +398,15 @@ export default function SahayakApp() {
       if (cmd) return runCommand(cmd);
       // "Ujjwala yojana" / "ration card" said anywhere outside a check: open that card at once, no AI needed.
       const jump = catalog ? schemeJump(sessionRef.current, input.text, catalog.schemes) : undefined;
+      // "UP se hoon, vidhwa pension": keep the state too, so the card and the list are for UP.
+      const from = jump && regionSaid(input.text, sessionRef.current.region);
+      if (from) setSession({ ...sessionRef.current, region: from });
+      // "Which papers?" about a card: say its official list in full (many people cannot read the screen).
+      const about = jump ?? (nextStep(sessionRef.current).kind === "topic" ? sessionRef.current.topic : undefined);
+      const card = cardFor(catalog, about?.scheme, sessionRef.current.region);
+      const speak = sessionRef.current.autoLang ? detectLang(input.text) : sessionRef.current.lang;
+      const papers = card && papersReply(card, input.text, sessionRef.current.region, speak);
+      if (about && card && papers) return answerPapers(input.text, about, papers, papersSources(card), speak);
       if (jump) {
         setSectorTab(jump.sector);
         return handle({ type: "topic", sector: jump.sector, scheme: jump.scheme }, isDemo);
@@ -415,6 +424,25 @@ export default function SahayakApp() {
       }
     }
     handleLocal(input, isDemo);
+  }
+
+  /** The card's own papers list, shown under the card with its source and spoken in full. No AI. */
+  function answerPapers(text: string, topic: { sector: string; scheme?: string }, reply: string, sources: { title: string; url: string }[], lang: Lang) {
+    stopSpeaking();
+    if (!started) setStarted(true);
+    setHeard({ text });
+    setHint(null);
+    setAgentReply(null);
+    misses.current = 0;
+    setSession({ ...sessionRef.current, lang });
+    if (topic.scheme !== sessionRef.current.topic?.scheme) {
+      setSectorTab(topic.sector);
+      setSession(applyInput(sessionRef.current, { type: "topic", sector: topic.sector, scheme: topic.scheme }).session);
+    }
+    const line = { q: text, a: reply, sources };
+    setThread((t) => [...t, line].slice(-12));
+    history.current = [...history.current, { role: "user" as const, text }, { role: "assistant" as const, text: reply }].slice(-10);
+    say(reply);
   }
 
   async function handleWithAgent(text: string) {

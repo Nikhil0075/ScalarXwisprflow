@@ -15,6 +15,7 @@ DOCUMENT_LABELS = {
     "passport_photo": ("Passport-size photo", "पासपोर्ट साइज़ फोटो", "ପାସପୋର୍ଟ ସାଇଜ୍ ଫଟୋ"),
     "identity_proof": ("Identity proof", "पहचान प्रमाण", "ପରିଚୟ ପ୍ରମାଣ"),
     "address_proof": ("Address proof", "पते का प्रमाण", "ଠିକଣା ପ୍ରମାଣ"),
+    "mobile_number": ("Mobile number", "मोबाइल नंबर", "ମୋବାଇଲ୍ ନମ୍ବର"),
     "bank_statement": ("Bank statement for the period asked", "मांगी गई अवधि का बैंक स्टेटमेंट", "ମଗାଯାଇଥିବା ସମୟର ବ୍ୟାଙ୍କ ଷ୍ଟେଟମେଣ୍ଟ"),
     "child_aadhaar": ("The child’s Aadhaar card", "बच्चे का आधार कार्ड", "ପିଲାର ଆଧାର କାର୍ଡ"),
     "child_enrolment_proof": ("Proof that the child is enrolled at an anganwadi or school", "बच्चे के आंगनवाड़ी या स्कूल में होने का प्रमाण", "ପିଲା ଅଙ୍ଗନୱାଡ଼ି ବା ସ୍କୁଲରେ ଥିବାର ପ୍ରମାଣ"),

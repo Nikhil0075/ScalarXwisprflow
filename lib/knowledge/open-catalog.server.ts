@@ -15,7 +15,8 @@ export interface OpenScheme extends SchemeNames {
   status: string;
   benefit: { en: string; hi: string; or: string } | null;
   where: { en: string; hi: string; or: string } | null;
-  docs: { en: string; hi: string; or: string }[];
+  /** url: the official page this paper is listed on, when it is not source_url. */
+  docs: { en: string; hi: string; or: string; url?: string }[];
   who_en: string[];
   portal: string;
   helpline: { number: string; label: string } | null;

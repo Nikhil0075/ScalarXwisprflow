@@ -1055,6 +1055,14 @@
         ]
       },
       {
+        "doc_id": "mobile_number",
+        "evidence": [
+          "src_r3c_up_widow_jaunpur",
+          3,
+          "mobile number"
+        ]
+      },
+      {
         "doc_id": "passport_photo",
         "evidence": [
           "src_r3c_up_widow_jaunpur",
