@@ -8,7 +8,8 @@
       ],
       "sources": [
         "src_pm_svanidhi",
-        "src_svanidhi_guidelines"
+        "src_svanidhi_guidelines",
+        "src_r3c_svanidhi_help"
       ],
       "portal": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2338250&lang=1&reg=3",
       "status": "active",
@@ -32,7 +33,8 @@
       ],
       "sources": [
         "src_pmegp",
-        "src_pmegp_pib_eligibility"
+        "src_pmegp_pib_eligibility",
+        "src_r3c_up_pmegp_guide"
       ],
       "portal": "https://www.common-pmegp.msme.gov.in/Home/FAQ",
       "status": "active",
@@ -56,7 +58,8 @@
         "ପ୍ରଧାନମନ୍ତ୍ରୀ ମୁଦ୍ରା ଯୋଜନା"
       ],
       "sources": [
-        "src_mudra"
+        "src_mudra",
+        "src_r3c_mudra_faq_2021"
       ],
       "portal": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=4&NoteId=158727&lang=1&reg=3",
       "status": "active",
@@ -74,10 +77,11 @@
         "ଷ୍ଟାଣ୍ଡ ଅପ୍ ଇଣ୍ଡିଆ ଉଦ୍ୟୋଗ ଋଣ"
       ],
       "sources": [
-        "src_stand_up_india"
+        "src_stand_up_india",
+        "src_r3c_standup_faq_2022"
       ],
       "portal": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/apr/doc202544534501.pdf",
-      "status": "unverified",
+      "status": "revised",
       "audience": [
         "woman",
         "sc",
@@ -119,6 +123,7 @@
         "ଓଡ଼ିଶା ମିଶନ ଶକ୍ତି ଋଣ"
       ],
       "sources": [
+        "src_r3c_or_shakti_loan_blis",
         "src_or_mission_shakti_loan"
       ],
       "portal": "https://missionshakti.odisha.gov.in/en/programme/mission-shakti-loan-state-interest-subvention",
@@ -137,7 +142,8 @@
         "ଉତ୍ତରପ୍ରଦେଶ ମୁଖ୍ୟମନ୍ତ୍ରୀ ଯୁବ ଉଦ୍ୟୋଗୀ ବିକାଶ"
       ],
       "sources": [
-        "src_up_cm_yuva"
+        "src_up_cm_yuva",
+        "src_r3c_up_help"
       ],
       "portal": "https://msme1connect.up.gov.in/scheme-list/-mukhyamantri-yuva-udyami-vikas-abhiyan-yojana-%28cm-yuva%29",
       "status": "unverified",
@@ -155,7 +161,8 @@
         "ଉତ୍ତରପ୍ରଦେଶ ଯୁବ ସ୍ୱରୋଜଗାର ଯୋଜନା"
       ],
       "sources": [
-        "src_up_yuva_swarojgar"
+        "src_up_yuva_swarojgar",
+        "src_r3c_up_help"
       ],
       "portal": "https://msme1connect.up.gov.in/scheme-list/mukhyamantri-yuva-swarojgar-yojana",
       "status": "unverified",
@@ -173,7 +180,8 @@
         "ଛତିଶଗଡ଼ ମୁଖ୍ୟମନ୍ତ୍ରୀ ସକ୍ଷମ ସୁରକ୍ଷା ଯୋଜନା"
       ],
       "sources": [
-        "src_ct_saksham_suraksha"
+        "src_ct_saksham_suraksha",
+        "src_r3c_ct_help"
       ],
       "portal": "https://mohla-manpur-ambagarhchowki.cg.gov.in/en/scheme/chief-minister-saksham-suraksha-yojana/",
       "status": "unverified",
@@ -191,12 +199,30 @@
         "ଛତିଶଗଡ଼ ପୌନୀ ପସାରୀ ଯୋଜନା"
       ],
       "sources": [
-        "src_ct_pauni_pasari"
+        "src_ct_pauni_pasari",
+        "src_r3c_ct_help"
       ],
       "portal": "https://mohla-manpur-ambagarhchowki.cg.gov.in/en/scheme/chhattisgarh-pauni-pasari-scheme/",
       "status": "unverified",
       "audience": [
         "artisan"
+      ],
+      "life_events": [
+        "employment"
+      ]
+    },
+    "br_mahila_rojgar": {
+      "name": [
+        "Bihar Mukhyamantri Mahila Rojgar Yojana",
+        "बिहार मुख्यमंत्री महिला रोजगार योजना",
+        "ବିହାର ମୁଖ୍ୟମନ୍ତ୍ରୀ ମହିଳା ରୋଜଗାର ଯୋଜନା"
+      ],
+      "sources": [
+        "src_r3c_br_mahila_rojgar_launch"
+      ],
+      "status": "unverified",
+      "audience": [
+        "woman"
       ],
       "life_events": [
         "employment"

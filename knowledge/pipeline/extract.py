@@ -254,10 +254,15 @@ def extract(seed, meta, data, is_pdf, compare_only=False):
         return BUILD / "extracted" / (key + ".json")
 
     path = cache_path(relevant)
-    cached = read_json(path)
-    if not cached and not seed.get("skip_initial_ocr"):
-        cached = read_json(cache_path({**relevant, "skip_initial_ocr": seed.get("skip_initial_ocr")}))
+    portable = RAW / "tooling" / "extracted" / path.name
+    cached = read_json(portable) if is_pdf else None
+    if not cached:
+        cached = read_json(path)
+        if not cached and not seed.get("skip_initial_ocr"):
+            cached = read_json(cache_path({**relevant, "skip_initial_ocr": seed.get("skip_initial_ocr")}))
     if cached and not compare_only:
+        if is_pdf and not portable.is_file():
+            json_file(portable, cached)
         return cached["pages"], cached["format"]
     pages, fmt = (pdf_content if is_pdf else html_content)(data, seed, meta["url"])
     if is_pdf and seed.get("page_allowlist"):
@@ -269,5 +274,5 @@ def extract(seed, meta, data, is_pdf, compare_only=False):
         raise ExtractionError("potential per-person record; excluded for privacy review")
     if is_pdf and not any(p["blocks"] for p in pages):
         raise ExtractionError("PDF has no extracted text")
-    json_file(path, {"pages": pages, "format": fmt})
+    json_file(portable if is_pdf and not compare_only else path, {"pages": pages, "format": fmt})
     return pages, fmt

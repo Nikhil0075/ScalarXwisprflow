@@ -32,6 +32,7 @@
         "ମଧ୍ୟପ୍ରଦେଶ ମୁଖ୍ୟମନ୍ତ୍ରୀ ତୀର୍ଥ ଦର୍ଶନ"
       ],
       "sources": [
+        "src_r3c_mp_teerth_chhatarpur",
         "src_mp_senior_pilgrimage"
       ],
       "portal": "https://dharmasva.mp.gov.in/schemes/view/Z1cwQVVEeE5ZSEg1T3ZrTnV6S0FsZz09",
@@ -50,7 +51,8 @@
         "ରାଜସ୍ଥାନ ବରିଷ୍ଠ ନାଗରିକ ତୀର୍ଥଯାତ୍ରା"
       ],
       "sources": [
-        "src_rj_senior_pilgrimage"
+        "src_rj_senior_pilgrimage",
+        "src_r3c_rj_help"
       ],
       "portal": "https://janaadhaar.rajasthan.gov.in/content/dam/doitassets/janaadhaar/PDF/State_Schemes_Notified_under_Aadhaar/37.Devasthan%20varishath%20nagrik%20Tirth%20Yatra.pdf",
       "status": "unverified",

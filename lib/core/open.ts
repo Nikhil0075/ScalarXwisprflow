@@ -126,3 +126,27 @@ export function schemeJump(
   const hit = schemes.find((x) => x.id === id);
   return hit ? { sector: hit.sector, scheme: hit.id } : undefined;
 }
+
+/** Lines of a national card that hold in one state only (a state's own papers list, office or helpline). */
+export interface LocalLines {
+  docs?: { en: string; hi: string; or: string }[];
+  where?: { en: string; hi: string; or: string };
+  who_en?: string[];
+  helpline?: { number: string; label: string };
+}
+
+/** The card as a person from `region` should see it: what holds across India plus their own state's lines. */
+export function cardInRegion<T extends { docs: { en: string; hi: string; or: string }[]; where: { en: string; hi: string; or: string } | null; who_en: string[]; helpline: { number: string; label: string } | null; local?: Record<string, LocalLines> }>(
+  card: T,
+  region: string | undefined,
+): T {
+  const own = region ? card.local?.[region] : undefined;
+  if (!own) return card;
+  return {
+    ...card,
+    docs: [...card.docs, ...(own.docs ?? [])],
+    who_en: [...card.who_en, ...(own.who_en ?? [])],
+    where: own.where ?? card.where,
+    helpline: own.helpline ?? card.helpline,
+  };
+}

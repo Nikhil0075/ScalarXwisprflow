@@ -2552,5 +2552,591 @@
         ]
       ]
     }
+  },
+  {
+    "id": "src_r3_nsap_manipur_form",
+    "domain": "social_welfare",
+    "schemes": [
+      "nsap_old_age",
+      "nsap_widow"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://socialwelfare.mn.gov.in/media/filer_public/08/23/08236136-ac0c-46b6-a34e-c48164f59061/nsapapplicationform.pdf",
+    "publisher": "Social Welfare Department, Government of Manipur",
+    "title": "NSAP official blank form and supporting papers for Manipur",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN-MN",
+    "jurisdiction": "state",
+    "native_only": true,
+    "page_allowlist": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "index_only": true,
+    "local_example": true
+  },
+  {
+    "id": "src_r3_or_mbp_gajapati_dept",
+    "domain": "social_welfare",
+    "schemes": [
+      "or_mbp_pension",
+      "or_abadana",
+      "nsap_family"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://gajapati.odisha.gov.in/departments/jailalaa-saamaajaika-saurakasaa-kaarayayaalaya",
+    "publisher": "District Social Security Office, Gajapati",
+    "title": "Gajapati Odia pension and senior citizen service guidance",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "page_allowlist": [
+      3,
+      12
+    ]
+  },
+  {
+    "id": "src_r3_rj_sje_pension_hindi_service",
+    "domain": "social_welfare",
+    "schemes": [
+      "rj_old_age_pension"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://sje.rajasthan.gov.in/schemes/Pension.html",
+    "publisher": "Rajasthan Social Justice and Empowerment Department",
+    "title": "Rajasthan pension application guidance",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-RJ",
+    "jurisdiction": "state",
+    "native_only": true,
+    "index_pages": [
+      1
+    ]
+  },
+  {
+    "id": "src_r3_or_subarnapur_pension_forms_or",
+    "domain": "social_welfare",
+    "schemes": [
+      "nsap_family",
+      "nsap_widow",
+      "nsap_old_age"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://subarnapur.odisha.gov.in/more/forms",
+    "publisher": "Subarnapur District Administration",
+    "title": "Odia pension and family benefit official application forms index",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_only": true
+  },
+  {
+    "id": "src_r3_pib_nsap_worker_pension_hi",
+    "domain": "social_welfare",
+    "schemes": [
+      "nsap_old_age",
+      "nsap_widow",
+      "nsap_family"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2330729&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi social security coverage and revised NSAP retirement and family benefits",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "sections": {
+      "2": [
+        [
+          "प्रधानमंत्री सामाजिक सहायता योजना",
+          "सामाजिक सुरक्षा संहिता, 2020"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "src_r3_jh_social_security_application_checklist",
+    "domain": "social_welfare",
+    "schemes": [
+      "jh_sarvajan_pension"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://jharsewa.jharkhand.gov.in/getServiceDesc.html?grievDefined=1&serviceId=3590001&state=20",
+    "publisher": "Jharkhand JharSewa",
+    "title": "Jharkhand social security pension application enclosures",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-JH",
+    "jurisdiction": "state",
+    "native_only": true,
+    "index_pages": [
+      2
+    ]
+  },
+  {
+    "id": "src_r3_jh_seraikela_pension_update_hi",
+    "domain": "social_welfare",
+    "schemes": [
+      "jh_sarvajan_pension"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://seraikela.nic.in/%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE-%E0%A4%AD%E0%A4%B5%E0%A4%A8-%E0%A4%B8%E0%A4%B0%E0%A4%BE%E0%A4%AF%E0%A4%95%E0%A5%87%E0%A4%B2%E0%A4%BE-%E0%A4%96%E0%A4%B0%E0%A4%B8%E0%A4%BE-33/",
+    "publisher": "Seraikela Kharsawan District Administration",
+    "title": "Hindi implementation review of Jharkhand Sarvajan pensions",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-JH",
+    "jurisdiction": "state",
+    "native_only": true,
+    "index_pages": [
+      1
+    ],
+    "district": "Seraikela Kharsawan",
+    "sections": {
+      "1": [
+        [
+          "समाज कल्याण एवं सामाजिक सुरक्षा से संबंधित योजनाओं की समीक्षा के ",
+          "बैठक के अंत में उपायुक्त ने कहा कि सभी विभाग आपसी समन्वय के साथ क"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "src_r3_pib_ajay_expansion_application_hi",
+    "domain": "social_welfare",
+    "schemes": [
+      "pm_ajay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2312627&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi PM-AJAY guidance for livelihoods and education components",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_pib_ajay_local_project_support_hi",
+    "domain": "social_welfare",
+    "schemes": [
+      "pm_ajay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2285928&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi PM-AJAY scheme and district beneficiary access",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_avyay_documentary_identity_guidelines",
+    "domain": "social_welfare",
+    "schemes": [
+      "avyay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://ssepd.odisha.gov.in/sites/default/files/2024-04/Guideline%20on%20Atal%20Vayo%20Abhyuday%20Yojana%20%28AVYAY%29.pdf",
+    "publisher": "Ministry of Social Justice and Empowerment via Odisha SSEPD",
+    "title": "AVYAY guideline pages on identity evidence for senior citizen support",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "page_allowlist": [
+      55,
+      56,
+      57,
+      58
+    ],
+    "index_only": true
+  },
+  {
+    "id": "src_r3_dosje_samavesh_citizen_services",
+    "domain": "social_welfare",
+    "schemes": [
+      "avyay",
+      "smile"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.dosje.gov.in/samavesh-citizen-portals/",
+    "publisher": "Ministry of Social Justice and Empowerment",
+    "title": "SAMAVESH official public access to senior welfare services",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_only": true
+  },
+  {
+    "id": "src_r3c_bihar_pension_rate",
+    "domain": "social_welfare",
+    "schemes": [
+      "br_old_age_pension",
+      "br_laxmibai_pension"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.newsonair.gov.in/bihar-govt-hikes-social-security-pensions-by-%E2%82%B9700/",
+    "title": "Bihar raises social security pensions",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-BR",
+    "publisher": "Akashvani News",
+    "pdf": false,
+    "content_pattern": "1,100",
+    "index_pages": [
+      2
+    ]
+  },
+  {
+    "id": "src_r3c_bihar_saran_pensions",
+    "domain": "social_welfare",
+    "schemes": [
+      "br_laxmibai_pension"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://saran.nic.in/social-welfare-department/",
+    "title": "Social security pensions in Saran, Bihar",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-BR",
+    "publisher": "Saran District Administration",
+    "pdf": false,
+    "content_pattern": "Lakshmi Bai|LAXMI BAI",
+    "index_pages": [
+      9999
+    ]
+  },
+  {
+    "id": "src_r3c_bihar_family_benefit_hi",
+    "domain": "social_welfare",
+    "schemes": [
+      "br_family_benefit"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://darbhangadivision.bih.nic.in/hi/scheme/%E0%A4%AC%E0%A4%BF%E0%A4%B9%E0%A4%BE%E0%A4%B0-%E0%A4%AE%E0%A5%81%E0%A4%96%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80-%E0%A4%B0%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A5%8D/",
+    "title": "बिहार मुख्यमंत्री परिवार लाभ योजना",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-BR",
+    "publisher": "Darbhanga Division, Bihar",
+    "pdf": false,
+    "content_pattern": "लाभ योजना"
+  },
+  {
+    "id": "src_r3c_up_old_age_lalitpur_hi",
+    "domain": "social_welfare",
+    "schemes": [
+      "up_old_age_pension"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://lalitpur.nic.in/scheme/%E0%A4%B5%E0%A5%83%E0%A4%A6%E0%A5%8D%E0%A4%A7%E0%A4%BE%E0%A4%B5%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A4%BE-%E0%A4%AA%E0%A5%87%E0%A4%82%E0%A4%B6%E0%A4%A8-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE/",
+    "title": "उत्तर प्रदेश वृद्धावस्था पेंशन योजना",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-UP",
+    "publisher": "Lalitpur District Administration",
+    "pdf": false,
+    "content_pattern": "पेंशन",
+    "index_pages": [
+      2,
+      4
+    ]
+  },
+  {
+    "id": "src_r3c_up_widow_jaunpur",
+    "domain": "social_welfare",
+    "schemes": [
+      "up_widow_pension"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://jaunpur.nic.in/scheme/assistant-grant-scheme-for-destitute-women-after-husbands-death/",
+    "title": "Uttar Pradesh pension for women after husband’s death",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-UP",
+    "publisher": "Jaunpur District Administration",
+    "pdf": false,
+    "content_pattern": "destitute",
+    "index_pages": [
+      2,
+      3,
+      6
+    ]
+  },
+  {
+    "id": "src_r3c_up_widow_ambedkarnagar_hi",
+    "domain": "social_welfare",
+    "schemes": [
+      "up_widow_pension"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://ambedkarnagar.nic.in/hi/%E0%A4%AE%E0%A4%B9%E0%A4%BF%E0%A4%B2%E0%A4%BE-%E0%A4%95%E0%A4%B2%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A3/",
+    "title": "पति की मृत्यु के बाद निराश्रित महिला पेंशन",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-UP",
+    "publisher": "Ambedkar Nagar District Administration",
+    "pdf": false,
+    "content_pattern": "निराश्रित"
+  },
+  {
+    "id": "src_r3c_up_help",
+    "domain": "social_welfare",
+    "schemes": [
+      "up_old_age_pension",
+      "up_widow_pension",
+      "up_migrant_support",
+      "up_cm_yuva",
+      "up_yuva_swarojgar"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://saharanpur.nic.in/helpline/",
+    "title": "Uttar Pradesh public helpline numbers",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-UP",
+    "publisher": "Saharanpur District Administration",
+    "pdf": false,
+    "index_pages": [
+      9999
+    ]
+  },
+  {
+    "id": "src_r3c_rj_help",
+    "domain": "social_welfare",
+    "schemes": [
+      "rj_old_age_pension",
+      "rj_vishwakarma_pension",
+      "rj_palanhar",
+      "rj_maa_arogya",
+      "rj_annapurna_rasoi",
+      "rj_senior_pilgrimage"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://home.rajasthan.gov.in/content/homeportal/en/homedepartment/contact-us/Helpline.html",
+    "title": "Rajasthan public helpline numbers",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-RJ",
+    "publisher": "Home Department, Rajasthan",
+    "pdf": false,
+    "index_pages": [
+      9999
+    ]
+  },
+  {
+    "id": "src_r3c_ct_help",
+    "domain": "social_welfare",
+    "schemes": [
+      "ct_mahtari_vandan",
+      "ct_kanya_marriage",
+      "ct_slum_health",
+      "ct_saksham_suraksha",
+      "ct_pauni_pasari"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://cmhelpline.cg.gov.in/",
+    "title": "Chhattisgarh Chief Minister’s helpline",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-CT",
+    "publisher": "Government of Chhattisgarh",
+    "pdf": false,
+    "index_pages": [
+      9999
+    ]
+  },
+  {
+    "id": "src_r3c_jh_help",
+    "domain": "social_welfare",
+    "schemes": [
+      "jh_sarvajan_pension",
+      "jh_abua_awas"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://dhanbad.nic.in/helpline/",
+    "title": "Jharkhand public helpline numbers",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-JH",
+    "publisher": "Dhanbad District Administration",
+    "pdf": false,
+    "index_pages": [
+      9999
+    ]
+  },
+  {
+    "id": "src_r3c_smile_factsheet_2026",
+    "domain": "social_welfare",
+    "schemes": [
+      "smile"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc2026420851801.pdf",
+    "title": "SMILE scheme support for transgender persons",
+    "doc_type": "guideline",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "Press Information Bureau",
+    "pdf": true,
+    "content_pattern": "SMILE",
+    "native_only": true
+  },
+  {
+    "id": "src_r3c_smile_certificate",
+    "domain": "social_welfare",
+    "schemes": [
+      "smile"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/jun/doc202263068801.pdf",
+    "title": "SMILE scheme and the transgender certificate",
+    "doc_type": "guideline",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "Press Information Bureau",
+    "pdf": true,
+    "content_pattern": "SMILE",
+    "native_only": true
+  },
+  {
+    "id": "src_r3c_pm_ajay_page",
+    "domain": "social_welfare",
+    "schemes": [
+      "pm_ajay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.dosje.gov.in/organisation/pradhan-mantri-anusuchit-jaati-abhyuday-yojnapm-ajay/",
+    "title": "PM-AJAY scheme page",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "Department of Social Justice and Empowerment",
+    "pdf": false,
+    "content_pattern": "PM-AJAY"
   }
 ]

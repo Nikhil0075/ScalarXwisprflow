@@ -10,7 +10,7 @@ Scores measure whether a cited source appears in the top five. They do not measu
 | agriculture | hinglish | — | 17/32 |
 | agriculture | or | — | 14/32 |
 | banking_insurance | en | — | 9/9 |
-| banking_insurance | hi | — | 8/9 |
+| banking_insurance | hi | — | 7/9 |
 | banking_insurance | hinglish | — | 9/9 |
 | banking_insurance | or | — | 9/9 |
 | business | en | — | 9/9 |
@@ -25,8 +25,8 @@ Scores measure whether a cited source appears in the top five. They do not measu
 | education | hi | — | 9/9 |
 | education | hinglish | — | 9/9 |
 | education | or | — | 9/9 |
-| food_security | en | — | 9/9 |
-| food_security | hi | — | 6/9 |
+| food_security | en | — | 8/9 |
+| food_security | hi | — | 5/9 |
 | food_security | hinglish | — | 9/9 |
 | food_security | or | — | 8/9 |
 | health | en | — | 9/9 |
@@ -38,43 +38,43 @@ Scores measure whether a cited source appears in the top five. They do not measu
 | housing | hinglish | — | 8/8 |
 | housing | or | — | 5/8 |
 | labour | en | — | 9/9 |
-| labour | hi | — | 4/9 |
+| labour | hi | — | 3/9 |
 | labour | hinglish | — | 9/9 |
 | labour | or | — | 7/9 |
-| public_safety_justice | en | — | 9/9 |
+| public_safety_justice | en | — | 8/9 |
 | public_safety_justice | hi | — | 9/9 |
 | public_safety_justice | hinglish | — | 9/9 |
-| public_safety_justice | or | — | 8/9 |
+| public_safety_justice | or | — | 9/9 |
 | science_it | en | — | 9/9 |
 | science_it | hi | — | 9/9 |
-| science_it | hinglish | — | 8/9 |
+| science_it | hinglish | — | 9/9 |
 | science_it | or | — | 8/9 |
-| skills_employment | en | — | 9/9 |
-| skills_employment | hi | — | 8/9 |
+| skills_employment | en | — | 8/9 |
+| skills_employment | hi | — | 7/9 |
 | skills_employment | hinglish | — | 9/9 |
 | skills_employment | or | — | 8/9 |
 | social_welfare | en | — | 9/9 |
 | social_welfare | hi | — | 8/9 |
-| social_welfare | hinglish | — | 8/8 |
+| social_welfare | hinglish | — | 9/9 |
 | social_welfare | or | — | 8/9 |
 | sports_culture | en | — | 9/9 |
 | sports_culture | hi | — | 9/9 |
 | sports_culture | hinglish | — | 9/9 |
 | sports_culture | or | — | 9/9 |
-| tourism | en | — | 8/8 |
-| tourism | hi | — | 8/8 |
-| tourism | hinglish | — | 8/8 |
+| tourism | en | — | 9/9 |
+| tourism | hi | — | 9/9 |
+| tourism | hinglish | — | 9/9 |
 | tourism | or | — | 9/9 |
 | transport | en | — | 8/8 |
 | transport | hi | — | 8/8 |
 | transport | hinglish | — | 9/9 |
 | transport | or | — | 9/9 |
 | utility_sanitation | en | — | 8/9 |
-| utility_sanitation | hi | — | 9/9 |
+| utility_sanitation | hi | — | 7/9 |
 | utility_sanitation | hinglish | — | 9/9 |
 | utility_sanitation | or | — | 7/9 |
 | women_child | en | — | 9/9 |
-| women_child | hi | — | 9/9 |
+| women_child | hi | — | 7/9 |
 | women_child | hinglish | — | 8/9 |
 | women_child | or | — | 8/9 |
 
@@ -197,7 +197,9 @@ Scores measure whether a cited source appears in the top five. They do not measu
 - or · ବନ୍ୟାରେ ଫସଲ ନଷ୍ଟ। ରିଲିଫ ବିଷୟରେ କେଉଁଠି ଜାଣିବି?
 - hi · जिसकी कमाई से घर चलता था, उनका देहांत हो गया। परिवार लाभ योजना में किसे मदद मिलती है?
 - or · ମଧୁ ବାବୁ ଭତ୍ତା ପାଇଁ ବୟସ ପ୍ରମାଣ କେଉଁଟା ଦେବି?
+- en · We have no steady income and my father is elderly. What’s the Antyodaya category meant for?
 - hi · मुफ्त अनाज वाली गरीब कल्याण योजना क्या एनएफएसए कार्ड वालों के लिए है?
+- hi · अंत्योदय राशन की श्रेणी बदलवाने के लिए किस दफ्तर में पूछना चाहिए?
 - hi · दुकानदार कह रहा है अनाज उठा लिया है, हमें मिला नहीं। शिकायत का नंबर कहाँ है?
 - hi · भुवनेश्वर के आहार केंद्र में पका भोजन लेने के लिए कोई कार्ड दिखाना पड़ता है क्या?
 - or · ଦୋକାନୀ ଚାଉଳ ଦେଲେନି, ରାସନ ଅଭିଯୋଗ ପାଇଁ କାହାକୁ ଫୋନ କରିବି?
@@ -208,6 +210,7 @@ Scores measure whether a cited source appears in the top five. They do not measu
 - or · ସହରରେ ଭଡ଼ା ଘରେ ରହୁଛୁ ଆଉ ପକ୍କା ଘର ନାହିଁ। ପିଏମ୍ ଆବାସ ସହରୀ ପାଇଁ ଯୋଗ୍ୟ କି?
 - or · ନିଜ ଜମିରେ ଘର କରିବାକୁ ପିଏମ୍ ଆବାସ ସହରୀରେ ଜମି କାଗଜ ଦରକାର କି?
 - or · ସହରୀ ଆବାସର ଫର୍ମ ଦେଇଛି। ପିଏମ୍ ଆବାସ ପୋର୍ଟାଲରେ ତା ସ୍ଥିତି ଦେଖିପାରିବି କି?
+- hi · मैं घरों में काम करती हूँ। ई-श्रम कार्ड असंगठित कामगारों के लिए है क्या?
 - hi · निर्माण मज़दूर बोर्ड में नाम लिखाने के लिए साल भर में कितने दिन काम किया होना चाहिए?
 - hi · ई-श्रम पंजीकरण में आधार देना है। फ़ोन आधार से जुड़ा न हो तो कहाँ जाऊँ?
 - hi · मानधन के लिए बैंक की कौन-सी जानकारी लेकर सेवा केंद्र जाना चाहिए?
@@ -216,17 +219,23 @@ Scores measure whether a cited source appears in the top five. They do not measu
 - or · ଆଧାରରେ ମୋବାଇଲ ନମ୍ବର ଯୋଡ଼ା ନାହିଁ। ଇ-ଶ୍ରମ ପାଇଁ କେଉଁ କେନ୍ଦ୍ରକୁ ଯିବି?
 - or · ଇ-ଶ୍ରମ ପୋର୍ଟାଲରେ ଲଗଇନ ହେଉନି। କେଉଁ ହେଲ୍ପଡେସ୍କ ସହ କଥା ହେବି?
 - hi · पहली बार खाता खोल रहा हूँ। जन धन खाते में न्यूनतम पैसे रखना अनिवार्य है?
+- hi · नया अटल पेंशन खाता खोलने के लिए उम्र और आयकर की शर्त क्या है?
+- hi · मिशन शक्ति सिर्फ आश्रय गृह चलाती है या काम करने वाली महिलाओं के लिए भी सेवाएँ हैं?
+- hi · संकट में किसी बच्चे के लिए मिशन वात्सल्य की चाइल्ड हेल्पलाइन कहाँ मिलेगी?
 - hinglish · mera toddler anganwadi nahi gaya tha, Poshan 2 me chhote bachche ka nutrition cover hai?
 - or · ପିଲାର ପୋଷଣ ପାଇଁ ସକ୍ଷମ ଅଙ୍ଗନବାଡ଼ିରେ କାହାକୁ ପଚାରିବି?
+- en · Where does a school leaver look for official apprenticeship listings?
+- hi · गाँव में मजदूरी चाहिए। नई विकसित भारत रोजगार गारंटी में किस परिवार को काम माँगने का अधिकार है?
 - hi · मैं ग्रामीण परिवार से हूँ। दीनदयाल ग्रामीण कौशल्य योजना की उम्र की शर्त क्या है?
 - or · କୋରାପୁଟରେ କାମ ମାଗିବାକୁ ପଞ୍ଚାୟତରେ ଦରଖାସ୍ତ ଦେବି କି?
 - hi · विश्वकर्मा के लिए आधार के अलावा राशन कार्ड या परिवार का विवरण भी चाहिए?
 - or · ସ୍ୱନିଧିର ଆବେଦନ ଅନଲାଇନରେ ନ ପାରିଲେ ପୌର କାର୍ଯ୍ୟାଳୟକୁ ଯିବି କି?
 - en · Where can a Ujjwala consumer in Madhya Pradesh find the state’s separate refill subsidy conditions?
+- hi · गाँव के घर में शौचालय नहीं है। स्वच्छ भारत ग्रामीण में पात्रता किसे मिलती है?
+- hi · ग्रामीण शौचालय की सहायता के लिए आवेदन पंचायत में दूँ या अलग पोर्टल है?
 - or · ଗାଁର ଛୋଟ ପଡ଼ାର ଘରକୁ ମଧ୍ୟ ଜଳ ଜୀବନ ମିଶନରେ ନଳ ଆସିବ କି?
 - or · ହର ଘର ଜଳ ନଳରେ ପାଣି ଆସୁନି। କେଉଁଠି ଅଭିଯୋଗ କରିବି?
-- or · ନାଲସାରେ ଦରଖାସ୍ତ ଦେଇଛି, ଉତ୍ତର ଆସିନି। ସରକାରୀ ହେଲ୍ପଲାଇନ କେଉଁଟା?
-- hinglish · Odisha ke block me CSC location official tareeke se kaise check karu?
+- en · Which Himachal desk should someone in Shimla ask about a pending free legal aid application?
 - or · ପିଏମଜିଦିଶା ତାଲିମର ପ୍ରମାଣପତ୍ର ମିଳିନି। ସରକାରୀ ରେକର୍ଡଟା କେଉଁଠି ଦେଖିବି?
 
 ## Unanswerable in-scope queries
@@ -235,11 +244,7 @@ Scores measure whether a cited source appears in the top five. They do not measu
 - disability · hi · पेंशन के आवेदन के बारे में कहाँ पूछूँ?
 - disability · hinglish · Pension ka application puchhne kahan jaun?
 - disability · or · ପେନସନ ଆବେଦନ ବିଷୟରେ କେଉଁଠି ପଚାରିବି?
-- social_welfare · hinglish · Bihar me vridhjan pension ke naye registration mein voter ID bhi verify karna padega?
 - housing · hinglish · Odisha me antyodaya gruha yojana ke original eligibility rules kahan milenge?
 - housing · or · ଓଡ଼ିଶାର ନିର୍ମାଣ ଶ୍ରମିକ ପକ୍କା ଘର ପାଇଁ ଶ୍ରମିକ କାର୍ଡ ଦରକାର କି?
 - transport · en · Is there a DTC student bus concession in Delhi and where do I find its rules?
 - transport · hi · दिल्ली में डीटीसी छात्र पास की शर्तें किस सरकारी साइट पर हैं?
-- tourism · en · What age condition applies to MP’s Mukhyamantri Tirth Darshan?
-- tourism · hi · मध्य प्रदेश मुख्यमंत्री तीर्थ दर्शन का आवेदन कहाँ मिलता है?
-- tourism · hinglish · MP tirth darshan mein Sehore ke resident ka form kahan jama hota hai?

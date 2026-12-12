@@ -538,11 +538,15 @@
       19,
       20,
       21,
+      22,
       23,
       24,
+      25,
       28,
+      29,
       30,
       31,
+      32,
       33,
       34,
       35,
@@ -553,6 +557,8 @@
       40,
       41,
       42,
+      45,
+      47,
       57,
       58
     ],
@@ -1016,5 +1022,212 @@
         ]
       ]
     }
+  },
+  {
+    "id": "src_r3_jh_abua_status_portal_hi",
+    "domain": "housing",
+    "schemes": [
+      "jh_abua_awas"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://cm.jharkhand.gov.in/node/13624",
+    "publisher": "Chief Minister of Jharkhand",
+    "title": "Abua Awas verification and household status notifications",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-JH",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_pib_rural_housing_survey_2026_hi",
+    "domain": "housing",
+    "schemes": [
+      "pmay_g",
+      "pm_janman_housing"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2226427&lang=2&reg=3",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi ministry guidance on rural household survey and eligibility",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_pib_urban_2_housing_apply_hi",
+    "domain": "housing",
+    "schemes": [
+      "pmay_u"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2179839&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi urban housing scheme options and application route",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "index_pages": [
+      2
+    ]
+  },
+  {
+    "id": "src_r3_pib_janman_pvtg_cabinet_or",
+    "domain": "housing",
+    "schemes": [
+      "pm_janman_housing"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1980865&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Odia national tribal housing and public services programme",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      1
+    ],
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_jh_abua_panchayat_schemes",
+    "domain": "housing",
+    "schemes": [
+      "jh_abua_awas"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3ec052151b4c76b4dcb048d06a5c32942/uploads/2025/07/2025071047.pdf",
+    "publisher": "National Informatics Centre S3WaaS",
+    "title": "Jharkhand district list of housing application documents",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN-JH",
+    "jurisdiction": "state",
+    "native_only": true,
+    "page_allowlist": [
+      7
+    ],
+    "local_example": true,
+    "index_only": true,
+    "district": "Dhanbad"
+  },
+  {
+    "id": "src_r3_uk_pmay_u_apply_hindi",
+    "domain": "housing",
+    "schemes": [
+      "pmay_u"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://udd.uk.gov.in/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A7%E0%A4%BE%E0%A4%A8-%E0%A4%AE%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80-%E0%A4%86%E0%A4%B5%E0%A4%BE%E0%A4%B8-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE/",
+    "publisher": "Uttarakhand Urban Development Directorate",
+    "title": "Hindi Uttarakhand urban housing application and beneficiary process",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-UK",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_pages": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "src_r3c_pmayg_help",
+    "domain": "housing",
+    "schemes": [
+      "pmay_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://pmayg.dord.gov.in/netiayHome/contact.aspx",
+    "title": "PMAY-G helpdesk",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "Ministry of Rural Development",
+    "pdf": false,
+    "index_pages": [
+      9999
+    ]
+  },
+  {
+    "id": "src_r3c_pmayu2_faq",
+    "domain": "housing",
+    "schemes": [
+      "pmay_u"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://pmaymis.gov.in/pmaymis2_2024/PmayFAQ.aspx",
+    "title": "PMAY-U 2.0 questions and answers",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "Ministry of Housing and Urban Affairs",
+    "pdf": false,
+    "content_pattern": "BLC"
+  },
+  {
+    "id": "src_r3c_tr_janman_guidelines",
+    "domain": "housing",
+    "schemes": [
+      "pm_janman_housing"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://panchayat.tripura.gov.in/sites/default/files/2024-09/JANMAN.pdf",
+    "title": "PM-JANMAN rural housing guidelines",
+    "doc_type": "guideline",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-TR",
+    "publisher": "Panchayat Department, Tripura",
+    "pdf": true,
+    "content_pattern": "JANMAN",
+    "local_example": true,
+    "native_only": true
   }
 ]

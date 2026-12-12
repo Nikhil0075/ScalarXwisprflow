@@ -178,7 +178,8 @@
       "sources": [
         "src_or_gjay",
         "src_or_gjay_info",
-        "src_or_gjay_pib"
+        "src_or_gjay_pib",
+        "src_r3_or_state_health_eligibility_report"
       ],
       "portal": "https://gjaydashboard.odisha.gov.in/About",
       "status": "active",
@@ -215,6 +216,8 @@
         "ରାଜସ୍ଥାନ ମୁଖ୍ୟମନ୍ତ୍ରୀ ଆୟୁଷ୍ମାନ ଆରୋଗ୍ୟ ଯୋଜନା"
       ],
       "sources": [
+        "src_r3c_rj_help",
+        "src_r3c_rj_maa_cover_2024",
         "src_rj_maa_arogya"
       ],
       "portal": "https://maayojana.rajasthan.gov.in/",
@@ -233,7 +236,8 @@
         "ଛତିଶଗଡ଼ ମୁଖ୍ୟମନ୍ତ୍ରୀ ବସ୍ତି ସ୍ୱାସ୍ଥ୍ୟ ଯୋଜନା"
       ],
       "sources": [
-        "src_ct_slum_health"
+        "src_ct_slum_health",
+        "src_r3c_ct_help"
       ],
       "portal": "https://mohla-manpur-ambagarhchowki.cg.gov.in/en/scheme/chief-minister-slum-health-scheme/",
       "status": "unverified",

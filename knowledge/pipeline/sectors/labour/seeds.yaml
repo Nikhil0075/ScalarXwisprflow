@@ -335,7 +335,7 @@
     "categories": [
       "general"
     ],
-    "content_pattern": "विश्वकर्मा",
+    "content_pattern": "वकर्मा पेंशन",
     "language": "hi",
     "url": "https://vishwakarmapension.rajasthan.gov.in/Home/About",
     "title": "Rajasthan Vishwakarma unorganised worker pension",
@@ -907,7 +907,10 @@
       9
     ],
     "issue_date": "2019-05-30",
-    "index_only": true
+    "index_pages": [
+      5
+    ],
+    "procedural": true
   },
   {
     "id": "src_r2d_abvky_odisha_brochure",
@@ -929,5 +932,204 @@
     "jurisdiction": "central",
     "native_only": true,
     "index_only": true
+  },
+  {
+    "id": "src_r3_labour_codes_explainer_hi",
+    "domain": "labour",
+    "schemes": [
+      "eshram"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160662&id=160662&lang=2&reg=6",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi worker registration and protection under the labour codes",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      3
+    ]
+  },
+  {
+    "id": "src_r3_labour_codes_claims_hi",
+    "domain": "labour",
+    "schemes": [
+      "eshram",
+      "bocw"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2224027&lang=2&reg=3",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi official labour code worker and social-security protections",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_bocw_jk_board_apply",
+    "domain": "labour",
+    "schemes": [
+      "bocw"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://jkbocw.gov.in/StaticPages/WorkerInformation.aspx",
+    "publisher": "Jammu and Kashmir Building and Other Construction Workers Welfare Board",
+    "title": "Jammu and Kashmir construction worker registration documents",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-JK",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_pages": [
+      9,
+      11,
+      12,
+      13
+    ]
+  },
+  {
+    "id": "src_r3_eshram_gig_help_2026_hi",
+    "domain": "labour",
+    "schemes": [
+      "eshram"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2303647&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi e-Shram registration and assistance for platform workers",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "index_pages": [
+      2
+    ]
+  },
+  {
+    "id": "src_r3c_esic_help",
+    "domain": "labour",
+    "schemes": [
+      "esic_abvky"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://esic.gov.in/contact-us",
+    "title": "ESIC contact page",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "Employees’ State Insurance Corporation",
+    "pdf": false,
+    "index_pages": [
+      9999
+    ]
+  },
+  {
+    "id": "src_r3c_bonded_scheme_rules",
+    "domain": "labour",
+    "schemes": [
+      "bonded_labour_rehab"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.labour.gov.in/static/uploads/2025/07/7226a7261c4387fb57c7c8f7116a13e8.pdf",
+    "title": "Central Sector Scheme for Rehabilitation of Bonded Labourer 2021",
+    "doc_type": "guideline",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "Ministry of Labour and Employment",
+    "pdf": true,
+    "content_pattern": "[Bb]onded",
+    "native_only": true
+  },
+  {
+    "id": "src_r3c_bonded_pib_2025",
+    "domain": "labour",
+    "schemes": [
+      "bonded_labour_rehab"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2149348&reg=48&lang=2",
+    "title": "Rehabilitation of bonded labourers",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "Press Information Bureau",
+    "pdf": false,
+    "content_pattern": "[Bb]onded"
+  },
+  {
+    "id": "src_r3c_rj_vishwakarma_rules_hi",
+    "domain": "labour",
+    "schemes": [
+      "rj_vishwakarma_pension"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://vishwakarmapension.rajasthan.gov.in/Home/AboutMore",
+    "title": "मुख्यमंत्री विश्वकर्मा पेंशन योजना के नियम",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-RJ",
+    "publisher": "State Insurance and Provident Fund Department, Rajasthan",
+    "pdf": false,
+    "content_pattern": "पेंशन"
+  },
+  {
+    "id": "src_r3c_rj_vishwakarma_faq_hi",
+    "domain": "labour",
+    "schemes": [
+      "rj_vishwakarma_pension"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://vishwakarmapension.rajasthan.gov.in/Home/faq",
+    "title": "मुख्यमंत्री विश्वकर्मा पेंशन के सवाल",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-RJ",
+    "publisher": "State Insurance and Provident Fund Department, Rajasthan",
+    "pdf": false,
+    "content_pattern": "पेंशन"
   }
 ]

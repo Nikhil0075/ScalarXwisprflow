@@ -169,6 +169,17 @@
         2,
         "सुकन्या समृद्धि खाता खोलने का फॉर्म, जो बैंकों/डाकघरों में उपलब्ध है"
       ]
+    },
+    "helpline": {
+      "value": {
+        "number": "18002666868",
+        "label": "India Post helpline"
+      },
+      "evidence": [
+        "src_r3c_sukanya_help",
+        17,
+        "Helpline: 18002666868"
+      ]
     }
   },
   "mission_vatsalya": {
@@ -180,6 +191,30 @@
           2,
           "to deliver various services for children in difficult circumstances including orphan children"
         ]
+      },
+      {
+        "text_en": "Children in need of care and protection can be considered for non-institutional services including sponsorship and foster care.",
+        "evidence": [
+          "src_r3_pib_vatsalya_sponsorship_services_hi",
+          2,
+          "देखभाल और संरक्षण की आवश्यकता वाले बच्चों को प्रायोजन, पालक देखभाल और देखभाल के बाद की सहायता"
+        ]
+      },
+      {
+        "text_en": "Children living on the street, in child labour, or rescued from trafficking or abuse are among the groups covered in Himachal Pradesh guidance.",
+        "evidence": [
+          "src_r3_hp_nalsa_child_support_hi",
+          8,
+          "सड़क पर रहने वाले बच्चे, बाल मजदूर, तथा तस्करी या दुर्व्यवहार से बचाए गए बच्चे"
+        ]
+      },
+      {
+        "text_en": "Orphaned, abandoned and surrendered children are among the groups covered in Himachal Pradesh guidance.",
+        "evidence": [
+          "src_r3_hp_nalsa_child_support_hi",
+          8,
+          "वे बच्चे जो अनाथ, परित्यक्त या आत्मसमर्पित हैं।"
+        ]
       }
     ],
     "helpline": {
@@ -188,9 +223,9 @@
         "label": "Child Helpline"
       },
       "evidence": [
-        "src_mission_vatsalya",
-        2,
-        "Toll-free Child Helpline (#1098)"
+        "src_r3_hp_nalsa_child_support_hi",
+        8,
+        "चाइल्ड हेल्पलाइन (1098)"
       ]
     },
     "portal": {
@@ -220,7 +255,33 @@
         2,
         "The Ministry of Women and Child Development"
       ]
-    }
+    },
+    "documents": [
+      {
+        "doc_id": "vatsalya_mn_child_age",
+        "evidence": [
+          "src_r3_mn_vatsalya_sponsorship_form",
+          1,
+          "Age proof Certificate from Municipality/High School Leaving Certificate/BDO/PHC"
+        ]
+      },
+      {
+        "doc_id": "vatsalya_mn_residence",
+        "evidence": [
+          "src_r3_mn_vatsalya_sponsorship_form",
+          1,
+          "Domicile Certificate/Residential Proof Certificate"
+        ]
+      },
+      {
+        "doc_id": "vatsalya_mn_income",
+        "evidence": [
+          "src_r3_mn_vatsalya_sponsorship_form",
+          1,
+          "Income Certificate of the Parent/Guardian"
+        ]
+      }
+    ]
   },
   "or_mamata_pmmvy": {
     "eligibility": [
@@ -340,6 +401,36 @@
         2,
         "New helpline number 1515 will be live from 1st November 2025"
       ]
+    },
+    "documents": [
+      {
+        "doc_id": "poshan_thr_kyc_identity",
+        "evidence": [
+          "src_r3_wcd_poshan_kyc_frs_faq_b",
+          2,
+          "Anganwadi Worker enters the Aadhaar number and registered mobile number in the Poshan Tracker application"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Ask the Anganwadi worker to complete take-home ration e-KYC.",
+        "आंगनवाड़ी कार्यकर्ता पोषण ट्रैकर ऐप में लाभार्थी का आधार नंबर और पंजीकृत मोबाइल नंबर दर्ज करती हैं।",
+        "ଘରକୁ ନେବା ରାସନର ଇ-କେୱାଇସି ପାଇଁ ଅଙ୍ଗନବାଡ଼ି କର୍ମୀଙ୍କୁ କୁହନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r3_wcd_poshan_kyc_frs_faq_b",
+        6,
+        "आंगनवाड़ी कार्यकर्ता पोषण ट्रैकर ऐप में लाभार्थी का आधार नंबर और पंजीकृत मोबाइल नंबर दर्ज करती हैं।"
+      ]
+    },
+    "department": {
+      "value": "Ministry of Women and Child Development",
+      "evidence": [
+        "src_r3_wcd_poshan_kyc_frs_faq_b",
+        2,
+        "Ministry of Women and Child Development"
+      ]
     }
   },
   "mission_shakti": {
@@ -383,7 +474,53 @@
           "कामकाजी महिलाओं और उच्च शिक्षा एवं प्रशिक्षण प्राप्त कर रही महिलाओं के लिए सुरक्षित और सुविधाजनक आवास"
         ]
       }
-    ]
+    ],
+    "documents": [
+      {
+        "doc_id": "sakhi_malkangiri_form",
+        "evidence": [
+          "src_r3_or_malkangiri_sakhi_niwas_documents",
+          7,
+          "Application Form with passport photograph"
+        ]
+      },
+      {
+        "doc_id": "sakhi_malkangiri_medical",
+        "evidence": [
+          "src_r3_or_malkangiri_sakhi_niwas_documents",
+          7,
+          "Medical Fitness Certificate"
+        ]
+      },
+      {
+        "doc_id": "sakhi_malkangiri_identity",
+        "evidence": [
+          "src_r3_or_malkangiri_sakhi_niwas_documents",
+          7,
+          "Identity Proof"
+        ]
+      },
+      {
+        "doc_id": "sakhi_malkangiri_income",
+        "evidence": [
+          "src_r3_or_malkangiri_sakhi_niwas_documents",
+          7,
+          "Employer’s Certification with Salary Statement"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "For the Malkangiri Sakhi Niwas hostel, apply to the District Social Welfare Office or hostel manager.",
+        "मलकानगिरी सखी निवास के लिए जिला समाज कल्याण कार्यालय या छात्रावास प्रबंधक के पास आवेदन दें।",
+        "ମାଲକାନଗିରି ସଖୀ ନିବାସ ପାଇଁ ଜିଲ୍ଲା ସମାଜ କଲ୍ୟାଣ କାର୍ଯ୍ୟାଳୟ ବା ହଷ୍ଟେଲ୍ ପରିଚାଳକଙ୍କୁ ଆବେଦନ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r3_or_malkangiri_sakhi_niwas_documents",
+        7,
+        "Eligible Applicants may apply in the Office of DSWO or Manger Sakti Niwas"
+      ]
+    }
   },
   "one_stop_centre": {
     "helpline": {
@@ -417,6 +554,205 @@
         "src_mission_shakti_pib_centres",
         2,
         "One Stop Centre (OSC) provides integrated and immediate support and assistance under one roof to women affected by violence and those in distress"
+      ]
+    }
+  },
+  "rj_palanhar": {
+    "where_to_apply": {
+      "value": [
+        "Apply at an e-Mitra kiosk.",
+        "ई-मित्र कियोस्क पर आवेदन करें।",
+        "ଇ-ମିତ୍ର କିଓସ୍କରେ ଆବେଦନ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_rj_palanhar",
+        2,
+        "ई-मित्र कियोस्क केन्द्र पर संपर्क करें"
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "Monthly help for a relative or known person who brings up a child in need of special care. Check the current amount at e-Mitra.",
+        "विशेष देखभाल वाले बच्चे को पालने वाले रिश्तेदार या परिचित को हर महीने मदद। अभी की राशि ई-मित्र पर पूछें।",
+        "ବିଶେଷ ଯତ୍ନ ଦରକାର ଥିବା ପିଲାକୁ ପାଳୁଥିବା ସମ୍ପର୍କୀୟ ବା ପରିଚିତଙ୍କୁ ମାସିକ ସହାୟତା। ବର୍ତ୍ତମାନର ରାଶି ଇ-ମିତ୍ରରେ ପଚାରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_rj_palanhar",
+        1,
+        "द्वारा मासिक आर्थिक सहायता दी जाती है"
+      ]
+    },
+    "helpline": {
+      "value": {
+        "number": "181",
+        "label": "Rajasthan Sampark helpline"
+      },
+      "evidence": [
+        "src_r3c_rj_help",
+        2,
+        "Sampark 181 Helpline"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "The carer’s income must not be above ₹1.20 lakh a year.",
+        "evidence": [
+          "src_rj_palanhar",
+          2,
+          "पालनहार का वार्षिक आय रू. 1.20 लाख से अधिक नहीं होनी चाहिए"
+        ]
+      },
+      {
+        "text_en": "The carer and child must have lived in Rajasthan for at least 3 years.",
+        "evidence": [
+          "src_rj_palanhar",
+          2,
+          "पालनहार एवं बच्चे कम से कम 3 वर्ष से राजस्थान राज्य में निवासरत हो"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "doc_id": "income_certificate",
+        "evidence": [
+          "src_rj_palanhar",
+          1,
+          "‘‘आय प्रमाण पत्र‘‘"
+        ]
+      },
+      {
+        "doc_id": "domicile_certificate",
+        "evidence": [
+          "src_rj_palanhar",
+          1,
+          "‘‘मूल निवास प्रमाण पत्र‘‘ की प्रति"
+        ]
+      },
+      {
+        "doc_id": "child_aadhaar",
+        "evidence": [
+          "src_rj_palanhar",
+          1,
+          "बच्चे का ‘‘आधार कार्ड‘‘"
+        ]
+      },
+      {
+        "doc_id": "child_enrolment_proof",
+        "evidence": [
+          "src_rj_palanhar",
+          1,
+          "आंगनवाडी केन्द्र पर पंजीकरण"
+        ]
+      }
+    ]
+  },
+  "ct_mahtari_vandan": {
+    "where_to_apply": {
+      "value": [
+        "The 2024 forms were taken on the scheme portal and app until 20 February 2024. Ask on 1076 if new forms are open.",
+        "2024 के फॉर्म पोर्टल और ऐप पर 20 फरवरी 2024 तक लिए गए थे। नए फॉर्म खुले हैं या नहीं, 1076 पर पूछें।",
+        "2024ର ଫର୍ମ ପୋର୍ଟାଲ ଓ ଆପ୍‌ରେ 20 ଫେବୃଆରୀ 2024 ପର୍ଯ୍ୟନ୍ତ ନିଆଯାଇଥିଲା। ନୂଆ ଫର୍ମ ଖୋଲିଛି କି ନାହିଁ, 1076ରେ ପଚାରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r3c_ct_mahtari_form_hi",
+        1,
+        "आवेदन प्राप्त करने की अंतिम तिथि 20 फरवरी 2024 हैं"
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "₹1,000 a month into the woman’s bank account.",
+        "महिला के बैंक खाते में हर महीने ₹1,000।",
+        "ମହିଳାଙ୍କ ବ୍ୟାଙ୍କ ଖାତାକୁ ମାସକୁ ₹1,000।"
+      ],
+      "evidence": [
+        "src_r3c_ct_mahtari_apply_hi",
+        1,
+        "पात्र महिला को प्रतिमाह 1000 रूपए का भुगतान डीबीटी के माध्यम से किया जायेगा"
+      ]
+    },
+    "helpline": {
+      "value": {
+        "number": "1076",
+        "label": "Chhattisgarh CM Helpline"
+      },
+      "evidence": [
+        "src_r3c_ct_help",
+        1,
+        "The CM Helpline 1076"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "Married women living in Chhattisgarh.",
+        "evidence": [
+          "src_r3c_ct_mahtari_apply_hi",
+          1,
+          "छत्तीसगढ़ राज्य की स्थानीय निवासी एवं विवाहित महिला पात्र होगें"
+        ]
+      },
+      {
+        "text_en": "The woman must be at least 21 on 1 January of the year she applies.",
+        "evidence": [
+          "src_r3c_ct_mahtari_apply_hi",
+          1,
+          "उस वर्ष की 1 जनवरी को विवाहित महिला की आयु 21 वर्ष से कम नहीं होनी चाहिए"
+        ]
+      },
+      {
+        "text_en": "Widowed, divorced and deserted women can also apply.",
+        "evidence": [
+          "src_r3c_ct_mahtari_apply_hi",
+          1,
+          "विधवा, तलाकशुदा, परित्यक्ता महिला भी योजना के लिए पात्र होंगी"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "doc_id": "passport_photo",
+        "evidence": [
+          "src_r3c_ct_mahtari_apply_hi",
+          1,
+          "स्व सत्यापित स्वयं की पासपोर्ट साईज फोटो"
+        ]
+      },
+      {
+        "doc_id": "domicile_certificate",
+        "evidence": [
+          "src_r3c_ct_mahtari_apply_hi",
+          1,
+          "स्थानीय निवासी के संबंध में निवास प्रमाण पत्र"
+        ]
+      },
+      {
+        "doc_id": "aadhaar_self_husband",
+        "evidence": [
+          "src_r3c_ct_mahtari_apply_hi",
+          1,
+          "स्वयं का एवं पति का आधार कार्ड"
+        ]
+      },
+      {
+        "doc_id": "marriage_proof",
+        "evidence": [
+          "src_r3c_ct_mahtari_apply_hi",
+          1,
+          "विवाह का प्रमाण पत्र"
+        ]
+      }
+    ]
+  },
+  "ct_kanya_marriage": {
+    "helpline": {
+      "value": {
+        "number": "1076",
+        "label": "Chhattisgarh CM Helpline"
+      },
+      "evidence": [
+        "src_r3c_ct_help",
+        1,
+        "The CM Helpline 1076"
       ]
     }
   }

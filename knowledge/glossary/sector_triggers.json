@@ -4651,12 +4651,30 @@
       "Odisha ABADANA senior citizen support",
       "ABADANA",
       "Abadana scheme",
+      "Bihar Mukhyamantri Vridhjan Pension",
+      "MVPY",
+      "Vriddhjan Pension",
       "Rajasthan old age pension",
       "Madhya Pradesh social security pension",
+      "MP pension",
+      "MP social security pension",
+      "Bihar Lakshmi Bai Social Security Pension",
+      "Lakshmi Bai pension",
+      "Bihar widow pension",
       "Jharkhand Sarvajan Pension",
       "Sarvajan Pension",
+      "Uttar Pradesh old age pension",
+      "UP Old Age Pension",
+      "Uttar Pradesh widow pension",
+      "UP widow pension",
+      "destitute women pension UP",
       "Madhya Pradesh state relief for Scheduled Caste households in distress",
-      "Madhya Pradesh pension for unmarried women"
+      "MP SC atrocity relief",
+      "Madhya Pradesh pension for unmarried women",
+      "MP unmarried women pension",
+      "Bihar Mukhyamantri Parivar Labh Yojana",
+      "Bihar Parivar Labh",
+      "Bihar family benefit"
     ],
     "hi": [
       "बुढ़ापा पेंशन",
@@ -4692,12 +4710,30 @@
       "स्वीकृति योजना",
       "ओडिशा अबदाना वरिष्ठ नागरिक सहायता",
       "अबदाना योजना",
+      "बिहार मुख्यमंत्री वृद्धजन पेंशन",
+      "मुख्यमंत्री वृद्धजन पेंशन",
+      "बिहार की वृद्धा पेंशन",
       "राजस्थान वृद्धावस्था पेंशन",
+      "राजस्थान वृद्धजन सम्मान पेंशन",
       "मध्य प्रदेश सामाजिक सुरक्षा पेंशन",
+      "एमपी सामाजिक सुरक्षा पेंशन",
+      "बिहार लक्ष्मीबाई सामाजिक सुरक्षा पेंशन",
+      "लक्ष्मीबाई पेंशन",
+      "बिहार विधवा पेंशन",
       "झारखंड सर्वजन पेंशन",
       "सर्वजन पेंशन",
+      "उत्तर प्रदेश वृद्धावस्था पेंशन",
+      "यूपी वृद्धावस्था पेंशन",
+      "उत्तर प्रदेश विधवा पेंशन",
+      "यूपी विधवा पेंशन",
+      "निराश्रित महिला पेंशन",
       "मध्य प्रदेश अत्याचार निवारण अधिनियम आर्थिक सहायता",
-      "मध्य प्रदेश मुख्यमंत्री अविवाहिता पेंशन"
+      "एमपी अत्याचार निवारण राहत",
+      "मध्य प्रदेश मुख्यमंत्री अविवाहिता पेंशन",
+      "अविवाहिता पेंशन",
+      "बिहार मुख्यमंत्री परिवार लाभ योजना",
+      "बिहार पारिवारिक लाभ",
+      "परिवार लाभ योजना"
     ],
     "hinglish": [
       "budhapa pension",
@@ -4734,12 +4770,29 @@
       "Odisha Sweekruti",
       "abadana yojana",
       "Odisha ABADANA senior citizen support",
+      "bihar vridha pension",
+      "vriddhjan pension",
+      "Bihar Mukhyamantri Vridhjan Pension",
+      "rajasthan vridha pension",
       "Rajasthan old age pension",
+      "mp samajik suraksha pension",
       "Madhya Pradesh social security pension",
+      "laxmi bai pension",
+      "bihar vidhwa pension",
+      "Bihar Lakshmi Bai Social Security Pension",
       "sarvajan pension",
       "Jharkhand Sarvajan Pension",
+      "up vridhjan pension",
+      "Uttar Pradesh old age pension",
+      "up vidhwa pension",
+      "nirashrit mahila pension",
+      "Uttar Pradesh widow pension",
+      "mp atyachar nivaran rahat",
       "Madhya Pradesh state relief for Scheduled Caste households in distress",
-      "Madhya Pradesh pension for unmarried women"
+      "avivahita pension mp",
+      "Madhya Pradesh pension for unmarried women",
+      "bihar parivarik labh",
+      "Bihar Mukhyamantri Parivar Labh Yojana"
     ],
     "or": [
       "ବାର୍ଦ୍ଧକ୍ୟ ଭତ୍ତା",
@@ -4772,12 +4825,26 @@
       "ସ୍ୱୀକୃତି ଯୋଜନା",
       "ଓଡ଼ିଶା ଅବଦାନ ବରିଷ୍ଠ ନାଗରିକ ସହାୟତା",
       "ଅବଦାନ ଯୋଜନା",
+      "ବିହାର ମୁଖ୍ୟମନ୍ତ୍ରୀ ବୃଦ୍ଧଜନ ଭତ୍ତା",
+      "ବିହାର ବୃଦ୍ଧଜନ ଭତ୍ତା",
       "ରାଜସ୍ଥାନ ବାର୍ଦ୍ଧକ୍ୟ ଭତ୍ତା",
       "ମଧ୍ୟପ୍ରଦେଶ ସାମାଜିକ ସୁରକ୍ଷା ପେନସନ",
+      "ମଧ୍ୟପ୍ରଦେଶ ପେନସନ",
+      "ବିହାର ଲକ୍ଷ୍ମୀବାଇ ସାମାଜିକ ସୁରକ୍ଷା ଭତ୍ତା",
+      "ବିହାର ବିଧବା ଭତ୍ତା",
+      "ଲକ୍ଷ୍ମୀବାଇ ପେନସନ",
       "ଝାଡ଼ଖଣ୍ଡ ସର୍ବଜନ ପେନସନ",
       "ସର୍ବଜନ ଭତ୍ତା",
+      "ଉତ୍ତରପ୍ରଦେଶ ବାର୍ଦ୍ଧକ୍ୟ ଭତ୍ତା",
+      "ୟୁପି ବାର୍ଦ୍ଧକ୍ୟ ଭତ୍ତା",
+      "ଉତ୍ତରପ୍ରଦେଶ ବିଧବା ଭତ୍ତା",
+      "ୟୁପି ବିଧବା ଭତ୍ତା",
       "ମଧ୍ୟପ୍ରଦେଶ ଅନୁସୂଚିତ ଜାତି ପାଇଁ ଆର୍ଥିକ ସହାୟତା",
-      "ମଧ୍ୟପ୍ରଦେଶ ଅବିବାହିତ ମହିଳା ପେନସନ"
+      "ମଧ୍ୟପ୍ରଦେଶ ଅତ୍ୟାଚାର ନିବାରଣ ସହାୟତା",
+      "ମଧ୍ୟପ୍ରଦେଶ ଅବିବାହିତ ମହିଳା ପେନସନ",
+      "ଅବିବାହିତ ମହିଳା ପେନସନ",
+      "ବିହାର ମୁଖ୍ୟମନ୍ତ୍ରୀ ପରିବାର ଲାଭ ଯୋଜନା",
+      "ବିହାର ପରିବାର ଲାଭ"
     ],
     "review": {
       "or": "native_speaker_needed"
@@ -4813,6 +4880,11 @@
       "GJAY",
       "Gopabandhu Jan Arogya",
       "Odisha Niramaya free medicines",
+      "Niramaya",
+      "Odisha free medicine",
+      "Rajasthan Mukhyamantri Ayushman Arogya Yojana",
+      "MAA Yojana",
+      "Rajasthan MAA health cover",
       "Chhattisgarh Chief Minister Slum Health Scheme",
       "Mukhyamantri Slum Swasthya Yojana",
       "Slum mobile medical unit"
@@ -4849,6 +4921,11 @@
       "गोपबंधु कार्ड",
       "गोपबंधु जन आरोग्य",
       "ओडिशा निरामय मुफ्त दवाएँ",
+      "निरामय",
+      "ओडिशा मुफ्त दवा",
+      "राजस्थान मुख्यमंत्री आयुष्मान आरोग्य योजना",
+      "मां योजना राजस्थान",
+      "मुख्यमंत्री आयुष्मान आरोग्य",
       "छत्तीसगढ़ मुख्यमंत्री स्लम स्वास्थ्य योजना",
       "मुख्यमंत्री स्लम स्वास्थ्य योजना",
       "बस्ती मोबाइल स्वास्थ्य यूनिट"
@@ -4889,7 +4966,12 @@
       "gopabandhu card",
       "gjay card",
       "Odisha Gopabandhu Jan Arogya Yojana",
+      "niramaya yojana",
+      "odisha free dawai",
       "Odisha Niramaya free medicines",
+      "maa yojana rajasthan",
+      "mukhyamantri ayushman arogya",
+      "Rajasthan Mukhyamantri Ayushman Arogya Yojana",
       "slum swasthya yojana",
       "Chhattisgarh Chief Minister Slum Health Scheme"
     ],
@@ -4921,6 +5003,10 @@
       "ଗୋପବନ୍ଧୁ କାର୍ଡ",
       "ଗୋପବନ୍ଧୁ ଜନ ଆରୋଗ୍ୟ",
       "ଓଡ଼ିଶା ନିରାମୟ ମାଗଣା ଔଷଧ",
+      "ନିରାମୟ",
+      "ମାଗଣା ଔଷଧ",
+      "ରାଜସ୍ଥାନ ମୁଖ୍ୟମନ୍ତ୍ରୀ ଆୟୁଷ୍ମାନ ଆରୋଗ୍ୟ ଯୋଜନା",
+      "ମାଁ ଯୋଜନା ରାଜସ୍ଥାନ",
       "ଛତିଶଗଡ଼ ମୁଖ୍ୟମନ୍ତ୍ରୀ ବସ୍ତି ସ୍ୱାସ୍ଥ୍ୟ ଯୋଜନା",
       "ବସ୍ତି ସ୍ୱାସ୍ଥ୍ୟ ଯୋଜନା"
     ],
@@ -5159,6 +5245,9 @@
       "Construction Workers Welfare Boards",
       "BOCW",
       "Construction Workers Welfare Board",
+      "Bonded labour rehabilitation",
+      "bonded labour",
+      "bonded labour release",
       "Atal Beemit Vyakti Kalyan Yojana",
       "ABVKY",
       "ESIC unemployment relief",
@@ -5170,9 +5259,16 @@
       "Uttar Pradesh migrant worker support",
       "UP migrant worker",
       "Madhya Pradesh construction worker tools grant",
+      "MP construction worker tools",
       "Madhya Pradesh construction worker death and funeral assistance",
+      "MP construction worker death help",
       "Madhya Pradesh construction worker cycle grant",
-      "Madhya Pradesh Labour Welfare Board ex gratia assistance"
+      "MP construction worker cycle",
+      "Madhya Pradesh Labour Welfare Board ex gratia assistance",
+      "MP labour ex gratia",
+      "Rajasthan Vishwakarma unorganised worker pension",
+      "Rajasthan Vishwakarma Pension",
+      "MVPY Rajasthan"
     ],
     "hi": [
       "श्रम कार्ड",
@@ -5189,6 +5285,9 @@
       "निर्माण श्रमिक कल्याण बोर्ड",
       "निर्माण मजदूर बोर्ड",
       "भवन निर्माण श्रमिक बोर्ड",
+      "बंधुआ मज़दूर पुनर्वास",
+      "बंधुआ मजदूर",
+      "बंधुआ मजदूरी",
       "अटल बीमित व्यक्ति कल्याण योजना",
       "अटल बीमित व्यक्ति",
       "ईएसआईसी बेरोजगारी राहत",
@@ -5201,9 +5300,16 @@
       "यूपी प्रवासी मज़दूर",
       "प्रवासी श्रमिक उत्तर प्रदेश",
       "मध्य प्रदेश निर्माण श्रमिक औजार अनुदान",
+      "एमपी श्रमिक औजार अनुदान",
       "मध्य प्रदेश निर्माण श्रमिक मृत्यु और अंत्येष्टि सहायता",
+      "एमपी श्रमिक मृत्यु सहायता",
       "मध्य प्रदेश निर्माण श्रमिक साइकिल अनुदान",
-      "मध्य प्रदेश श्रम कल्याण मंडल अनुग्रह सहायता"
+      "एमपी श्रमिक साइकिल अनुदान",
+      "मध्य प्रदेश श्रम कल्याण मंडल अनुग्रह सहायता",
+      "एमपी श्रम कल्याण अनुग्रह राशि",
+      "राजस्थान मुख्यमंत्री विश्वकर्मा पेंशन",
+      "राजस्थान विश्वकर्मा पेंशन",
+      "मुख्यमंत्री विश्वकर्मा पेंशन"
     ],
     "hinglish": [
       "labour card",
@@ -5225,6 +5331,9 @@
       "nirman majdoor board",
       "bocw card",
       "Construction Workers Welfare Boards",
+      "bandhua mazdoor",
+      "bandhua majduri",
+      "Bonded labour rehabilitation",
       "atal beemit",
       "esic unemployment",
       "Atal Beemit Vyakti Kalyan Yojana",
@@ -5235,10 +5344,17 @@
       "Odisha construction worker death and funeral assistance",
       "up pravasi majdoor",
       "Uttar Pradesh migrant worker support",
+      "mp mazdoor auzar yojana",
       "Madhya Pradesh construction worker tools grant",
+      "mp mazdoor mrityu sahayata",
       "Madhya Pradesh construction worker death and funeral assistance",
+      "mp mazdoor cycle yojana",
       "Madhya Pradesh construction worker cycle grant",
-      "Madhya Pradesh Labour Welfare Board ex gratia assistance"
+      "mp shram kalyan anugrah",
+      "Madhya Pradesh Labour Welfare Board ex gratia assistance",
+      "rajasthan vishwakarma pension",
+      "mukhyamantri vishwakarma pension",
+      "Rajasthan Vishwakarma unorganised worker pension"
     ],
     "or": [
       "ଶ୍ରମ କାର୍ଡ",
@@ -5254,6 +5370,9 @@
       "ଶ୍ରମ ଯୋଗୀ ମାନଧନ",
       "ନିର୍ମାଣ ଶ୍ରମିକ କଲ୍ୟାଣ ବୋର୍ଡ",
       "ନିର୍ମାଣ ଶ୍ରମିକ ବୋର୍ଡ",
+      "ବନ୍ଧୁଆ ଶ୍ରମିକ ପୁନର୍ବାସ",
+      "ବନ୍ଧୁଆ ଶ୍ରମିକ",
+      "ଗୋତି ଶ୍ରମିକ",
       "ଅଟଳ ବୀମିତ ବ୍ୟକ୍ତି କଲ୍ୟାଣ ଯୋଜନା",
       "ଅଟଳ ବୀମିତ ବ୍ୟକ୍ତି",
       "ଓଡ଼ିଶା ନିର୍ମାଣ ଶ୍ରମିକ ପଞ୍ଜୀକରଣ",
@@ -5264,9 +5383,15 @@
       "ଉତ୍ତରପ୍ରଦେଶ ପ୍ରବାସୀ ଶ୍ରମିକ ସହାୟତା",
       "ୟୁପି ପ୍ରବାସୀ ଶ୍ରମିକ",
       "ମଧ୍ୟପ୍ରଦେଶ ନିର୍ମାଣ ଶ୍ରମିକ ଉପକରଣ ସହାୟତା",
+      "ମଧ୍ୟପ୍ରଦେଶ ଶ୍ରମିକ ଉପକରଣ",
       "ମଧ୍ୟପ୍ରଦେଶ ନିର୍ମାଣ ଶ୍ରମିକ ମୃତ୍ୟୁ ଏବଂ ଅନ୍ତ୍ୟେଷ୍ଟି ସହାୟତା",
+      "ମଧ୍ୟପ୍ରଦେଶ ଶ୍ରମିକ ମୃତ୍ୟୁ ସହାୟତା",
       "ମଧ୍ୟପ୍ରଦେଶ ନିର୍ମାଣ ଶ୍ରମିକ ସାଇକେଲ ସହାୟତା",
-      "ମଧ୍ୟପ୍ରଦେଶ ଶ୍ରମ କଲ୍ୟାଣ ବୋର୍ଡ ସହାୟତା"
+      "ମଧ୍ୟପ୍ରଦେଶ ଶ୍ରମିକ ସାଇକେଲ",
+      "ମଧ୍ୟପ୍ରଦେଶ ଶ୍ରମ କଲ୍ୟାଣ ବୋର୍ଡ ସହାୟତା",
+      "ମଧ୍ୟପ୍ରଦେଶ ଶ୍ରମ କଲ୍ୟାଣ ସହାୟତା",
+      "ରାଜସ୍ଥାନ ବିଶ୍ୱକର୍ମା ଶ୍ରମିକ ପେନସନ",
+      "ରାଜସ୍ଥାନ ବିଶ୍ୱକର୍ମା ପେନସନ"
     ],
     "review": {
       "or": "native_speaker_needed"
@@ -5400,7 +5525,12 @@
       "Odisha Mamata PMMVY",
       "Odisha Mamata",
       "MAMATA-PMMVY",
-      "Chhattisgarh Chief Minister Kanya Marriage Scheme"
+      "Rajasthan Palanhar Yojana",
+      "Palanhar",
+      "Chhattisgarh Mahtari Vandan Yojana",
+      "Mahtari Vandan",
+      "Chhattisgarh Chief Minister Kanya Marriage Scheme",
+      "Chhattisgarh Kanya Vivah"
     ],
     "hi": [
       "गर्भवती की मदद",
@@ -5436,7 +5566,12 @@
       "ममता योजना",
       "ओडिशा ममता योजना",
       "ममता पीएमएमवीवाई",
-      "छत्तीसगढ़ मुख्यमंत्री कन्या विवाह योजना"
+      "राजस्थान पालनहार योजना",
+      "पालनहार",
+      "छत्तीसगढ़ महतारी वंदन योजना",
+      "महतारी वंदन",
+      "छत्तीसगढ़ मुख्यमंत्री कन्या विवाह योजना",
+      "छत्तीसगढ़ कन्या विवाह"
     ],
     "hinglish": [
       "garbhvati madad",
@@ -5473,6 +5608,12 @@
       "odisha mamta yojana",
       "mamata pmmvy",
       "Odisha Mamata PMMVY",
+      "palanhar yojana",
+      "Rajasthan Palanhar Yojana",
+      "mahtari vandan yojana",
+      "mahtari bandan",
+      "Chhattisgarh Mahtari Vandan Yojana",
+      "chhattisgarh kanya vivah",
       "Chhattisgarh Chief Minister Kanya Marriage Scheme"
     ],
     "or": [
@@ -5509,7 +5650,12 @@
       "ମମତା",
       "ମମତାରେ",
       "ମମତା ପିଏମଏମଭିୱାଇ",
-      "ଛତିଶଗଡ଼ ମୁଖ୍ୟମନ୍ତ୍ରୀ କନ୍ୟା ବିବାହ ଯୋଜନା"
+      "ରାଜସ୍ଥାନ ପାଳନହାର ଯୋଜନା",
+      "ପାଳନହାର",
+      "ଛତିଶଗଡ଼ ମହତାରୀ ବନ୍ଦନ ଯୋଜନା",
+      "ମହତାରୀ ବନ୍ଦନ",
+      "ଛତିଶଗଡ଼ ମୁଖ୍ୟମନ୍ତ୍ରୀ କନ୍ୟା ବିବାହ ଯୋଜନା",
+      "ଛତିଶଗଡ଼ କନ୍ୟା ବିବାହ"
     ],
     "review": {
       "or": "native_speaker_needed"
@@ -5548,7 +5694,9 @@
       "Odisha Laptop DBT",
       "Godabarisha Vidyarthi Protsahana",
       "Jharkhand Guruji Student Credit Card scheme amendment",
-      "Guruji Student Credit Card"
+      "Guruji Student Credit Card",
+      "Bihar Student Credit Card",
+      "BSCC"
     ],
     "hi": [
       "छात्रवृत्ति",
@@ -5584,7 +5732,9 @@
       "ओडिशा छात्र लैपटॉप सहायता",
       "ओडिशा लैपटॉप योजना",
       "झारखंड गुरुजी स्टूडेंट क्रेडिट कार्ड योजना",
-      "गुरुजी क्रेडिट कार्ड"
+      "गुरुजी क्रेडिट कार्ड",
+      "बिहार स्टूडेंट क्रेडिट कार्ड",
+      "बीएससीसी"
     ],
     "hinglish": [
       "school scholarship",
@@ -5623,7 +5773,10 @@
       "odisha laptop dbt",
       "Odisha laptop assistance for students",
       "guruji credit card",
-      "Jharkhand Guruji Student Credit Card scheme amendment"
+      "Jharkhand Guruji Student Credit Card scheme amendment",
+      "bihar student credit card",
+      "bscc",
+      "Bihar Student Credit Card"
     ],
     "or": [
       "ଛାତ୍ରବୃତ୍ତି",
@@ -5658,7 +5811,8 @@
       "ଓଡ଼ିଶା ଲାପଟପ୍ ଯୋଜନା",
       "ଗୋଦାବରୀଶ ଛାତ୍ର ପ୍ରୋତ୍ସାହନ",
       "ଝାଡ଼ଖଣ୍ଡ ଗୁରୁଜୀ ଛାତ୍ର କ୍ରେଡିଟ୍ କାର୍ଡ ଯୋଜନା",
-      "ଗୁରୁଜୀ ଛାତ୍ର କ୍ରେଡିଟ୍ କାର୍ଡ"
+      "ଗୁରୁଜୀ ଛାତ୍ର କ୍ରେଡିଟ୍ କାର୍ଡ",
+      "ବିହାର ଷ୍ଟୁଡେଣ୍ଟ କ୍ରେଡିଟ୍ କାର୍ଡ"
     ],
     "review": {
       "or": "native_speaker_needed"
@@ -5690,7 +5844,11 @@
       "NCS",
       "National Apprenticeship Promotion Scheme",
       "NAPS",
-      "Apprenticeship Training"
+      "Apprenticeship Training",
+      "Bihar Mukhyamantri Nishchay Self-Help Allowance",
+      "MNSSBY",
+      "Bihar self help allowance",
+      "Bihar unemployment allowance"
     ],
     "hi": [
       "जॉब कार्ड",
@@ -5717,7 +5875,10 @@
       "एनसीएस",
       "राष्ट्रीय प्रशिक्षुता प्रोत्साहन योजना",
       "अप्रेंटिसशिप",
-      "अप्रेंटिसशिप पोर्टल"
+      "अप्रेंटिसशिप पोर्टल",
+      "बिहार मुख्यमंत्री निश्चय स्वयं सहायता भत्ता",
+      "बिहार स्वयं सहायता भत्ता",
+      "बिहार बेरोजगारी भत्ता"
     ],
     "hinglish": [
       "job card",
@@ -5748,7 +5909,10 @@
       "National Career Service",
       "apprenticeship portal",
       "ITI apprenticeship",
-      "National Apprenticeship Promotion Scheme"
+      "National Apprenticeship Promotion Scheme",
+      "bihar berojgari bhatta",
+      "swayam sahayata bhatta",
+      "Bihar Mukhyamantri Nishchay Self-Help Allowance"
     ],
     "or": [
       "ଜବ୍ କାର୍ଡ",
@@ -5775,7 +5939,9 @@
       "ଜାତୀୟ କ୍ୟାରିୟର ସେବା",
       "ଜାତୀୟ ଶିକ୍ଷାନବିଶ ପ୍ରୋତ୍ସାହନ ଯୋଜନା",
       "ଆପ୍ରେଣ୍ଟିସସିପ",
-      "ଆପ୍ରେଣ୍ଟିସଶିପ"
+      "ଆପ୍ରେଣ୍ଟିସଶିପ",
+      "ବିହାର ମୁଖ୍ୟମନ୍ତ୍ରୀ ନିଶ୍ଚୟ ସ୍ୱୟଂ ସହାୟତା ଭତ୍ତା",
+      "ବିହାର ବେକାରୀ ଭତ୍ତା"
     ],
     "review": {
       "or": "native_speaker_needed"
@@ -5800,13 +5966,24 @@
       "PMMY",
       "MUDRA loan",
       "Stand-Up India enterprise loans",
+      "Stand-Up India",
+      "Stand Up India loan",
       "PM Vishwakarma artisan support",
       "PM Vishwakarma",
+      "Odisha Mission Shakti Loan",
+      "Mission Shakti loan",
+      "Odisha SHG interest free loan",
       "Uttar Pradesh CM Yuva enterprise programme",
       "CM YUVA",
       "Uttar Pradesh Yuva Swarojgar Yojana",
+      "UP Yuva Swarojgar",
       "Chhattisgarh Saksham Suraksha Yojana",
-      "Chhattisgarh Pauni Pasari Scheme"
+      "Saksham Suraksha Yojana",
+      "Chhattisgarh Pauni Pasari Scheme",
+      "Pauni Pasari",
+      "Bihar Mukhyamantri Mahila Rojgar Yojana",
+      "Mahila Rojgar Yojana",
+      "Bihar women 10000 scheme"
     ],
     "hi": [
       "रेहड़ी ऋण",
@@ -5826,15 +6003,25 @@
       "मुद्रा योजना",
       "मुद्रा ऋण",
       "स्टैंड अप इंडिया उद्यम ऋण",
+      "स्टैंड अप इंडिया",
       "पीएम विश्वकर्मा कारीगर सहायता",
       "विश्वकर्मा योजना",
       "पीएम विश्वकर्मा",
+      "ओडिशा मिशन शक्ति ऋण",
+      "मिशन शक्ति लोन",
+      "मिशन शक्ति ऋण",
       "उत्तर प्रदेश मुख्यमंत्री युवा उद्यमी विकास",
       "मुख्यमंत्री युवा उद्यमी",
       "सीएम युवा",
       "उत्तर प्रदेश युवा स्वरोजगार योजना",
+      "यूपी युवा स्वरोजगार",
       "छत्तीसगढ़ मुख्यमंत्री सक्षम सुरक्षा योजना",
-      "छत्तीसगढ़ पौनी पसारी योजना"
+      "सक्षम सुरक्षा योजना",
+      "छत्तीसगढ़ पौनी पसारी योजना",
+      "पौनी पसारी",
+      "बिहार मुख्यमंत्री महिला रोजगार योजना",
+      "महिला रोजगार योजना",
+      "बिहार महिला दस हजार योजना"
     ],
     "hinglish": [
       "rehdi loan",
@@ -5859,17 +6046,29 @@
       "mudra yojana",
       "mudra loan",
       "Pradhan Mantri Mudra Yojana",
+      "stand up india loan",
+      "standup india",
       "Stand-Up India enterprise loans",
       "Vishwakarma karigar yojana",
       "pm vishwakarma",
       "karigar yojana",
       "PM Vishwakarma artisan support",
+      "mission shakti loan",
+      "shg byaj mukt loan odisha",
+      "Odisha Mission Shakti Loan",
       "cm yuva up",
       "yuva udyami",
       "Uttar Pradesh CM Yuva enterprise programme",
+      "up yuva swarojgar",
+      "uttar pradesh yuva swarojgar",
       "Uttar Pradesh Yuva Swarojgar Yojana",
+      "saksham suraksha yojana",
       "Chhattisgarh Saksham Suraksha Yojana",
-      "Chhattisgarh Pauni Pasari Scheme"
+      "pauni pasari yojana",
+      "Chhattisgarh Pauni Pasari Scheme",
+      "mahila rojgar yojana",
+      "bihar mahila 10000",
+      "Bihar Mukhyamantri Mahila Rojgar Yojana"
     ],
     "or": [
       "ଦୋକାନ ଋଣ",
@@ -5890,16 +6089,25 @@
       "ମୁଦ୍ରା ଯୋଜନା",
       "ମୁଦ୍ରା ଋଣ",
       "ଷ୍ଟାଣ୍ଡ ଅପ୍ ଇଣ୍ଡିଆ ଉଦ୍ୟୋଗ ଋଣ",
+      "ଷ୍ଟାଣ୍ଡ ଅପ୍ ଇଣ୍ଡିଆ",
       "ପିଏମ ବିଶ୍ୱକର୍ମା କାରିଗର ସହାୟତା",
       "ପିଏମ ବିଶ୍ୱକର୍ମା",
       "ବିଶ୍ୱକର୍ମା",
       "କାରିଗର ସହାୟତା",
+      "ଓଡ଼ିଶା ମିଶନ ଶକ୍ତି ଋଣ",
+      "ମିଶନ ଶକ୍ତି ଋଣ",
+      "ବିନା ସୁଧରେ ଗୋଷ୍ଠୀ ଋଣ",
       "ଉତ୍ତରପ୍ରଦେଶ ମୁଖ୍ୟମନ୍ତ୍ରୀ ଯୁବ ଉଦ୍ୟୋଗୀ ବିକାଶ",
       "ସିଏମ୍ ଯୁବା",
       "ମୁଖ୍ୟମନ୍ତ୍ରୀ ଯୁବ ଉଦ୍ୟୋଗୀ",
       "ଉତ୍ତରପ୍ରଦେଶ ଯୁବ ସ୍ୱରୋଜଗାର ଯୋଜନା",
+      "ୟୁପି ଯୁବ ସ୍ୱରୋଜଗାର",
       "ଛତିଶଗଡ଼ ମୁଖ୍ୟମନ୍ତ୍ରୀ ସକ୍ଷମ ସୁରକ୍ଷା ଯୋଜନା",
-      "ଛତିଶଗଡ଼ ପୌନୀ ପସାରୀ ଯୋଜନା"
+      "ସକ୍ଷମ ସୁରକ୍ଷା ଯୋଜନା",
+      "ଛତିଶଗଡ଼ ପୌନୀ ପସାରୀ ଯୋଜନା",
+      "ପୌନୀ ପସାରୀ",
+      "ବିହାର ମୁଖ୍ୟମନ୍ତ୍ରୀ ମହିଳା ରୋଜଗାର ଯୋଜନା",
+      "ମହିଳା ରୋଜଗାର ଯୋଜନା"
     ],
     "review": {
       "or": "native_speaker_needed"
@@ -6026,8 +6234,17 @@
       "grievance",
       "legal services",
       "NALSA free legal aid",
+      "NALSA",
+      "free legal aid",
       "Victim Compensation Scheme",
-      "Himachal Pradesh legal aid"
+      "Tele-Law legal advice",
+      "Tele-Law",
+      "Tele Law",
+      "Nyaya Bandhu pro bono legal services",
+      "Nyaya Bandhu",
+      "pro bono lawyer",
+      "Himachal Pradesh legal aid",
+      "Himachal legal aid"
     ],
     "hi": [
       "मुफ्त वकील",
@@ -6039,8 +6256,17 @@
       "शिकायत",
       "विधिक सेवाएं",
       "नालसा मुफ्त कानूनी सहायता",
+      "नालसा",
+      "मुफ्त कानूनी सहायता",
       "पीड़ित मुआवज़ा योजना",
-      "हिमाचल प्रदेश कानूनी सहायता"
+      "पीड़ित प्रतिकर",
+      "टेली लॉ कानूनी सलाह",
+      "टेली लॉ",
+      "टेली-लॉ",
+      "न्याय बंधु निःशुल्क विधिक सेवा",
+      "न्याय बंधु",
+      "हिमाचल प्रदेश कानूनी सहायता",
+      "हिमाचल कानूनी सहायता"
     ],
     "hinglish": [
       "muft vakil",
@@ -6054,8 +6280,19 @@
       "grievance",
       "kanooni sewa",
       "legal services",
+      "nalsa",
+      "muft kanooni sahayata",
+      "free vakil",
       "NALSA free legal aid",
+      "pidit muavza",
       "Victim Compensation Scheme",
+      "tele law",
+      "phone par kanooni salah",
+      "Tele-Law legal advice",
+      "nyaya bandhu",
+      "nyay bandhu app",
+      "Nyaya Bandhu pro bono legal services",
+      "himachal kanooni sahayata",
       "Himachal Pradesh legal aid"
     ],
     "or": [
@@ -6067,8 +6304,16 @@
       "ଅଭିଯୋଗ",
       "ଆଇନ ସେବା",
       "ନାଲସା ମାଗଣା ଆଇନ ସହାୟତା",
+      "ନାଲସା",
+      "ମାଗଣା ଆଇନ ସହାୟତା",
       "ପୀଡ଼ିତ କ୍ଷତିପୂରଣ ଯୋଜନା",
-      "ହିମାଚଳ ପ୍ରଦେଶ ଆଇନ ସହାୟତା"
+      "ଟେଲି ଲ ଆଇନ ପରାମର୍ଶ",
+      "ଟେଲି ଲ",
+      "ଟେଲି-ଲ",
+      "ନ୍ୟାୟ ବନ୍ଧୁ ମାଗଣା ଆଇନ ସେବା",
+      "ନ୍ୟାୟ ବନ୍ଧୁ",
+      "ହିମାଚଳ ପ୍ରଦେଶ ଆଇନ ସହାୟତା",
+      "ହିମାଚଳ ଆଇନ ସହାୟତା"
     ],
     "review": {
       "or": "native_speaker_needed"
@@ -6155,9 +6400,14 @@
       "pension",
       "culture",
       "Khelo India sports development",
+      "Khelo India",
       "National welfare for sportspersons",
+      "sportspersons welfare fund",
       "Pension to meritorious sportspersons",
-      "Odisha Mukhyamantri Kalakar Sahayata"
+      "sportsperson pension",
+      "Odisha Mukhyamantri Kalakar Sahayata",
+      "Odisha artist pension",
+      "Kalakar Sahayata"
     ],
     "hi": [
       "खेल प्रशिक्षण",
@@ -6168,9 +6418,13 @@
       "पेंशन",
       "संस्कृति",
       "खेलो इंडिया खेल विकास",
+      "खेलो इंडिया",
       "राष्ट्रीय खिलाड़ी कल्याण",
+      "खिलाड़ी कल्याण कोष",
       "मेधावी खिलाड़ियों की पेंशन",
-      "ओडिशा मुख्यमंत्री कलाकार सहायता"
+      "खिलाड़ी पेंशन",
+      "ओडिशा मुख्यमंत्री कलाकार सहायता",
+      "कलाकार सहायता योजना"
     ],
     "hinglish": [
       "khelo india",
@@ -6184,8 +6438,12 @@
       "sanskriti",
       "culture",
       "Khelo India sports development",
+      "khiladi kalyan kosh",
       "National welfare for sportspersons",
+      "khiladi pension",
       "Pension to meritorious sportspersons",
+      "kalakar sahayata",
+      "odisha artist pension",
       "Odisha Mukhyamantri Kalakar Sahayata"
     ],
     "or": [
@@ -6197,9 +6455,14 @@
       "ପେନସନ",
       "ସଂସ୍କୃତି",
       "ଖେଲୋ ଇଣ୍ଡିଆ କ୍ରୀଡ଼ା ବିକାଶ",
+      "ଖେଲୋ ଇଣ୍ଡିଆ",
       "ଜାତୀୟ ଖେଳାଳି କଲ୍ୟାଣ",
+      "ଖେଳାଳି କଲ୍ୟାଣ ପାଣ୍ଠି",
       "ମେଧାବୀ ଖେଳାଳିଙ୍କ ପେନସନ",
-      "ଓଡ଼ିଶା ମୁଖ୍ୟମନ୍ତ୍ରୀ କଳାକାର ସହାୟତା"
+      "ଖେଳାଳି ପେନସନ",
+      "ଓଡ଼ିଶା ମୁଖ୍ୟମନ୍ତ୍ରୀ କଳାକାର ସହାୟତା",
+      "କଳାକାର ସହାୟତା",
+      "କଳାକାର ଭତ୍ତା"
     ],
     "review": {
       "or": "native_speaker_needed"
@@ -6212,20 +6475,34 @@
       "digital papers",
       "digital literacy",
       "common service centre",
+      "e-governance",
       "digital document",
       "Pradhan Mantri Gramin Digital Saksharta Abhiyan",
       "DigiLocker digital documents",
-      "Common Service Centres"
+      "DigiLocker",
+      "Common Service Centres",
+      "Common Service Centre",
+      "Jan Seva Kendra",
+      "National Academic Depository",
+      "NAD",
+      "APAAR ID",
+      "Academic Bank of Credits"
     ],
     "hi": [
       "कंप्यूटर सीखना",
       "जन सेवा केंद्र",
       "डिजिलॉकर",
       "डिजिटल साक्षरता",
+      "ई शासन",
       "डिजिटल दस्तावेज",
       "प्रधानमंत्री ग्रामीण डिजिटल साक्षरता अभियान",
       "डिजिलॉकर डिजिटल दस्तावेज़",
-      "सामान्य सेवा केंद्र"
+      "सामान्य सेवा केंद्र",
+      "सीएससी",
+      "कॉमन सर्विस सेंटर",
+      "राष्ट्रीय शैक्षणिक डिपॉजिटरी",
+      "अपार आईडी",
+      "नेशनल एकेडमिक डिपॉजिटरी"
     ],
     "hinglish": [
       "computer seekhna",
@@ -6235,11 +6512,18 @@
       "digital literacy",
       "CSC jana",
       "common service centre",
+      "online sewa",
+      "e-governance",
       "online kagaz",
       "digital document",
       "Pradhan Mantri Gramin Digital Saksharta Abhiyan",
+      "digilocker",
       "DigiLocker digital documents",
-      "Common Service Centres"
+      "jan seva kendra",
+      "Common Service Centres",
+      "apaar id",
+      "nad digilocker",
+      "National Academic Depository"
     ],
     "or": [
       "କମ୍ପ୍ୟୁଟର ଶିଖିବା",
@@ -6247,9 +6531,16 @@
       "ଡିଜିଲକର",
       "ଡିଜିଟାଲ ସାକ୍ଷରତା",
       "ସାଧାରଣ ସେବା କେନ୍ଦ୍ର",
+      "ଇ-ଶାସନ",
       "ଡିଜିଟାଲ ଦଲିଲ",
       "ପ୍ରଧାନମନ୍ତ୍ରୀ ଗ୍ରାମୀଣ ଡିଜିଟାଲ ସାକ୍ଷରତା ଅଭିଯାନ",
-      "ଡିଜିଲକର ଡିଜିଟାଲ ଦଲିଲ"
+      "ଡିଜିଲକର ଡିଜିଟାଲ ଦଲିଲ",
+      "ସିଏସସି",
+      "ଜନସେବା କେନ୍ଦ୍ର",
+      "କମନ୍ ସର୍ଭିସ୍ ସେଣ୍ଟର",
+      "ଜାତୀୟ ଶିକ୍ଷାଗତ ଦଲିଲ ଭଣ୍ଡାର",
+      "ଅପାର ଆଇଡି",
+      "ନ୍ୟାସନାଲ ଏକାଡେମିକ ଡିପୋଜିଟରୀ"
     ],
     "review": {
       "or": "native_speaker_needed"
@@ -6266,6 +6557,9 @@
       "Odisha Baristha Nagarika Tirtha Yatra",
       "BNTYY",
       "Baristha Nagarika Tirtha Yatra",
+      "Madhya Pradesh Mukhyamantri Tirth Darshan",
+      "MP Teerth Darshan",
+      "Tirth Darshan",
       "Rajasthan senior citizen pilgrimage",
       "Hunar Se Rozgar Tak tourism training"
     ],
@@ -6278,6 +6572,8 @@
       "आतिथ्य",
       "ओडिशा वरिष्ठ नागरिक तीर्थ यात्रा",
       "ओडिशा वरिष्ठ नागरिक तीर्थयात्रा",
+      "मध्य प्रदेश मुख्यमंत्री तीर्थ दर्शन",
+      "तीर्थ दर्शन योजना",
       "राजस्थान वरिष्ठ नागरिक तीर्थ यात्रा",
       "हुनर से रोज़गार तक पर्यटन प्रशिक्षण"
     ],
@@ -6292,6 +6588,9 @@
       "hospitality",
       "baristha nagarika tirtha yatra",
       "Odisha Baristha Nagarika Tirtha Yatra",
+      "teerth darshan yojana",
+      "tirth darshan mp",
+      "Madhya Pradesh Mukhyamantri Tirth Darshan",
       "Rajasthan senior citizen pilgrimage",
       "Hunar Se Rozgar Tak tourism training"
     ],
@@ -6304,6 +6603,8 @@
       "ଆତିଥ୍ୟ",
       "ଓଡ଼ିଶା ବରିଷ୍ଠ ନାଗରିକ ତୀର୍ଥ ଯାତ୍ରା",
       "ବରିଷ୍ଠ ନାଗରିକ ତୀର୍ଥଯାତ୍ରା",
+      "ମଧ୍ୟପ୍ରଦେଶ ମୁଖ୍ୟମନ୍ତ୍ରୀ ତୀର୍ଥ ଦର୍ଶନ",
+      "ତୀର୍ଥ ଦର୍ଶନ ଯୋଜନା",
       "ରାଜସ୍ଥାନ ବରିଷ୍ଠ ନାଗରିକ ତୀର୍ଥଯାତ୍ରା",
       "ହୁନର ସେ ରୋଜଗାର ତକ୍ ପର୍ଯ୍ୟଟନ ତାଲିମ"
     ],

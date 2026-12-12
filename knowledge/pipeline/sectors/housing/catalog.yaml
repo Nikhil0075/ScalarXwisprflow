@@ -9,7 +9,8 @@
       "sources": [
         "src_pmay_g",
         "src_pmay_g_continuation",
-        "src_wave1_official_20"
+        "src_wave1_official_20",
+        "src_r3c_pmayg_help"
       ],
       "portal": "https://pmayg.dord.gov.in/netiayHome/Uploaded/Guidelines-English_Book_Final.pdf",
       "status": "active",
@@ -35,7 +36,8 @@
         "src_pmay_u",
         "src_pmay_urban_guidelines",
         "src_pmay_u_guidance",
-        "src_wave1_official_21"
+        "src_wave1_official_21",
+        "src_r3c_pmayu2_faq"
       ],
       "portal": "https://www.pmaymis.gov.in/PMAYMIS2_2024/faq.html",
       "status": "active",
@@ -67,7 +69,8 @@
         "src_janman_rules",
         "src_wave1_official_12",
         "src_wave1_official_13",
-        "src_wave1_official_14"
+        "src_wave1_official_14",
+        "src_r3c_tr_janman_guidelines"
       ],
       "portal": "https://tribal.gov.in/about/divisions/pm-janman",
       "status": "unverified",
@@ -123,7 +126,8 @@
         "ଝାଡ଼ଖଣ୍ଡ ଆବୁଆ ଆବାସ ଯୋଜନା"
       ],
       "sources": [
-        "src_jh_abua_awas"
+        "src_jh_abua_awas",
+        "src_r3c_jh_help"
       ],
       "portal": "https://seraikela.nic.in/scheme/abua-aawash-yojna/",
       "status": "unverified",

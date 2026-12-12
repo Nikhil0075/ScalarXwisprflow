@@ -111,6 +111,18 @@
         2,
         "राष्ट्रीय हेल्पलाइन नंबर 14555"
       ]
+    },
+    "benefit_summary": {
+      "value": [
+        "Ayushman Vay Vandana provides free health cover to people aged 70 or older regardless of their socioeconomic status.",
+        "आयुष्मान वय वंदना कार्ड 70 वर्ष और उससे अधिक आयु के सभी वरिष्ठ नागरिकों को उनकी सामाजिक-आर्थिक स्थिति के बावजूद 5 लाख रुपये का निःशुल्क स्वास्थ्य कवर प्रदान करता है।",
+        "ଆୟୁଷ୍ମାନ ବୟ ବନ୍ଦନା କାର୍ଡରେ ୭୦ ବର୍ଷ ବା ତାଠାରୁ ଅଧିକ ବୟସର ବରିଷ୍ଠ ନାଗରିକଙ୍କୁ ଆୟ ନିର୍ବିଶେଷରେ ମାଗଣା ସ୍ୱାସ୍ଥ୍ୟ ସୁରକ୍ଷା ମିଳେ।"
+      ],
+      "evidence": [
+        "src_r3_pmjay_vay_vandana_hi",
+        2,
+        "आयुष्मान वय वंदना कार्ड 70 वर्ष और उससे अधिक आयु के सभी वरिष्ठ नागरिकों को उनकी सामाजिक-आर्थिक स्थिति के बावजूद 5 लाख रुपये का निःशुल्क स्वास्थ्य कवर प्रदान करता है।"
+      ]
     }
   },
   "pmsma": {
@@ -128,14 +140,14 @@
     },
     "where_to_apply": {
       "value": [
-        "Ask at a government health facility that offers the pregnancy check-ups.",
-        "गर्भावस्था की जाँच करने वाले सरकारी स्वास्थ्य केंद्र में पूछें।",
-        "ଗର୍ଭାବସ୍ଥା ଯାଞ୍ଚ କରୁଥିବା ସରକାରୀ ସ୍ୱାସ୍ଥ୍ୟକେନ୍ଦ୍ରରେ ପଚାରନ୍ତୁ।"
+        "Ask an ANM, ASHA or local health worker which government facility offers PMSMA checkups.",
+        "एएनएम, आशा या स्थानीय स्वास्थ्य कार्यकर्ता से पूछें कि पीएमएसएमए जाँच किस सरकारी केंद्र में होती है।",
+        "ପିଏମ୍‌ଏସ୍‌ଏମ୍‌ଏ ପରୀକ୍ଷା କେଉଁ ସରକାରୀ କେନ୍ଦ୍ରରେ ହୁଏ, ଏଏନ୍‌ଏମ୍‌, ଆଶା କିମ୍ବା ସ୍ଥାନୀୟ ସ୍ୱାସ୍ଥ୍ୟ କର୍ମୀଙ୍କୁ ପଚାରନ୍ତୁ।"
       ],
       "evidence": [
-        "src_wave1_official_07",
-        8,
-        "antenatal check-ups at government health facilities"
+        "src_r3_pmsma_nhm_checkup_leaflet",
+        1,
+        "Pregnant women must contact the ANMs / ASHAs / health workers in their area to receive information about the nearest government health facility"
       ]
     },
     "eligibility": [
@@ -179,7 +191,17 @@
         1,
         "The patient must be registered\\notified on the NIKSHAY portal"
       ]
-    }
+    },
+    "documents": [
+      {
+        "doc_id": "ag_bank_account_details",
+        "evidence": [
+          "src_r3_nikshay_ppsa_sop",
+          13,
+          "The hub agent/field coordinator collects the bank details of TB patients"
+        ]
+      }
+    ]
   },
   "ct_slum_health": {
     "benefit_summary": {
@@ -203,7 +225,18 @@
           "poor and needy citizens of the slum area of the state"
         ]
       }
-    ]
+    ],
+    "helpline": {
+      "value": {
+        "number": "1076",
+        "label": "Chhattisgarh CM Helpline"
+      },
+      "evidence": [
+        "src_r3c_ct_help",
+        1,
+        "The CM Helpline 1076"
+      ]
+    }
   },
   "jssk": {
     "eligibility": [
@@ -227,7 +260,17 @@
         8,
         "every pregnant woman at a public facility"
       ]
-    }
+    },
+    "documents": [
+      {
+        "doc_id": "jssk_mp_hospital_registration",
+        "evidence": [
+          "src_r3_jssk_mp_social_protection",
+          158,
+          "Hospital registration"
+        ]
+      }
+    ]
   },
   "or_niramaya_medicines": {
     "documents": [
@@ -294,6 +337,142 @@
           "src_r2c_buldhana_jsy_documents",
           2,
           "Beneficiaries: Scheduled Castes, Scheduled Tribes and all pregnant women below the poverty line"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "doc_id": "jsy_goa_mcp",
+        "evidence": [
+          "src_r3_jsy_goa_criteria",
+          1,
+          "ALL BPL FAMILIES a. Mother and Child Protection Card"
+        ]
+      },
+      {
+        "doc_id": "jsy_goa_bpl_or_aay",
+        "evidence": [
+          "src_r3_jsy_goa_criteria",
+          1,
+          "Photostat copy of BPL Ration Card OR Antyodaya Anna Yojana card"
+        ]
+      },
+      {
+        "doc_id": "jsy_goa_scst",
+        "evidence": [
+          "src_r3_jsy_goa_criteria",
+          1,
+          "SC/ST c. Mother and Child Protection Card a. Photostat copy of SC/ST status"
+        ]
+      }
+    ]
+  },
+  "or_gjay": {
+    "benefit_summary": {
+      "value": [
+        "Eligible Odisha beneficiaries can use the co-branded health card for cashless treatment at participating hospitals, including outside Odisha.",
+        "ओडिशा के पात्र लाभार्थी सह-ब्रांडेड कार्ड से सूचीबद्ध अस्पतालों में कैशलेस इलाज करा सकते हैं, जिसमें ओडिशा के बाहर के अस्पताल भी शामिल हैं।",
+        "ଓଡ଼ିଶାର ଯୋଗ୍ୟ ହିତାଧିକାରୀ ସହ-ବ୍ରାଣ୍ଡେଡ୍ କାର୍ଡ ଦ୍ୱାରା ଓଡ଼ିଶା ବାହାରେ ଥିବା ତାଲିକାଭୁକ୍ତ ଡାକ୍ତରଖାନା ସମେତ ତାଲିକାଭୁକ୍ତ ଡାକ୍ତରଖାନାରେ ବିନା ନଗଦ ଦେୟରେ ଚିକିତ୍ସା ପାଇପାରିବେ।"
+      ],
+      "evidence": [
+        "src_r3_gjay_card_launch_hi",
+        2,
+        "ओडिशा के लाभार्थियों को निःशुल्क स्वास्थ्य सेवा सुविधा मिलेगी। राज्य के बाहर रहने वाले ओडिया लोगों को भी इसका लाभ मिलेगा। वे राज्य के बाहर के अस्पतालों में इस सुविधा का लाभ उठा सकते हैं।"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "The state report describes the government-facility component as available at Odisha government health facilities.",
+        "evidence": [
+          "src_r3_or_state_health_eligibility_report",
+          122,
+          "provides universal health coverage to all at all Government health facilities"
+        ]
+      },
+      {
+        "text_en": "The separate component at empanelled hospitals covers eligible economically backward families.",
+        "evidence": [
+          "src_r3_or_state_health_eligibility_report",
+          122,
+          "Provides comprehensive health care to economically backward families"
+        ]
+      }
+    ],
+    "helpline": {
+      "value": {
+        "number": "104",
+        "label": "Odisha health helpline"
+      },
+      "evidence": [
+        "src_r3_or_state_health_eligibility_report",
+        122,
+        "104 State Health Helpline for residents of Inside State"
+      ]
+    }
+  },
+  "rbsk": {
+    "where_to_apply": {
+      "value": [
+        "Ask the child’s Anganwadi centre or school about screening by the mobile health team.",
+        "स्क्रीनिंग सेवाएं आंगनवाड़ी केंद्रों और स्कूलों में मोबाइल स्वास्थ्य टीमों के माध्यम से प्रदान की जाती रहेंगी।",
+        "ମୋବାଇଲ୍ ସ୍ୱାସ୍ଥ୍ୟ ଦଳର ପରୀକ୍ଷା ବିଷୟରେ ଶିଶୁର ଅଙ୍ଗନୱାଡ଼ି କେନ୍ଦ୍ର ବା ସ୍କୁଲରେ ପଚାରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r3_pib_child_screening_hi_2026",
+        2,
+        "स्क्रीनिंग सेवाएं आंगनवाड़ी केंद्रों और स्कूलों में मोबाइल स्वास्थ्य टीमों के माध्यम से प्रदान की जाती रहेंगी"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "RBSK covers children from birth through age 18.",
+        "evidence": [
+          "src_r3_pib_child_screening_hi_2026",
+          2,
+          "जन्म से 18 वर्ष तक के बच्चों को कवर करने वाले कार्यक्रम"
+        ]
+      }
+    ],
+    "status": {
+      "value": "revised",
+      "evidence": [
+        "src_r3_pib_child_screening_hi_2026",
+        2,
+        "स्क्रीनिंग सेवाएं आंगनवाड़ी केंद्रों और स्कूलों में मोबाइल स्वास्थ्य टीमों के माध्यम से प्रदान की जाती रहेंगी"
+      ]
+    }
+  },
+  "rj_maa_arogya": {
+    "benefit_summary": {
+      "value": [
+        "Free hospital cover up to ₹25 lakh, as described in a 2024 state document.",
+        "राज्य के 2024 के दस्तावेज़ के अनुसार ₹25 लाख तक का मुफ़्त अस्पताल कवर।",
+        "ରାଜ୍ୟର 2024 ଦଲିଲ ଅନୁସାରେ ₹25 ଲକ୍ଷ ପର୍ଯ୍ୟନ୍ତ ମାଗଣା ଡାକ୍ତରଖାନା କଭର।"
+      ],
+      "evidence": [
+        "src_r3c_rj_maa_cover_2024",
+        12,
+        "The wallet of Rs. 25 lakh shall be serviced to the beneficiaries"
+      ]
+    },
+    "helpline": {
+      "value": {
+        "number": "181",
+        "label": "Rajasthan Sampark helpline"
+      },
+      "evidence": [
+        "src_r3c_rj_help",
+        2,
+        "Sampark 181 Helpline"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "Covers poor and vulnerable families, small and marginal farmers, contract workers and EWS families.",
+        "evidence": [
+          "src_r3c_rj_maa_cover_2024",
+          12,
+          "Small and Marginal Farmers, contractual workers, EWS families"
         ]
       }
     ]

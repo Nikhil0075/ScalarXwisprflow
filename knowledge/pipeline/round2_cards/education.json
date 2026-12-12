@@ -54,8 +54,35 @@
           1,
           "students have to do a one-time registration (OTR) on the NSP, after which they have to apply for the scholarship scheme"
         ]
+      },
+      {
+        "doc_id": "nmms_rj_parent_income",
+        "evidence": [
+          "src_r3_nmms_raj_school",
+          3,
+          "Income Certificate of Parents(compulsory)"
+        ]
+      },
+      {
+        "doc_id": "nmms_rj_class7_marks",
+        "evidence": [
+          "src_r3_nmms_raj_school",
+          3,
+          "class 7th mark sheet (only from government schools)(compulsory)"
+        ]
       }
-    ]
+    ],
+    "helpline": {
+      "value": {
+        "number": "0120 - 6619540",
+        "label": "National Scholarship Portal helpdesk"
+      },
+      "evidence": [
+        "src_r2d_nsp_helpdesk",
+        1,
+        "0120 - 6619540"
+      ]
+    }
   },
   "sc_pre_matric": {
     "eligibility": [
@@ -65,6 +92,14 @@
           "src_sc_school_scholarships_pib",
           2,
           "Scheduled Caste students studying in Classes IX and X, whose annual family income does not exceed ₹2.50 lakh, are eligible"
+        ]
+      },
+      {
+        "text_en": "For Component 1, eligible Scheduled Caste students attend class IX or X at a recognized school. Annual parent or guardian income must be at most ₹2.50 lakh under the cited Tamil Nadu guidance.",
+        "evidence": [
+          "src_r3_tn_sc_pre_matric_papers",
+          5,
+          "SC students studying IX and X Std in recognized schools, parent/guardian annual income up to Rs.2.50 lakh"
         ]
       }
     ],
@@ -82,6 +117,63 @@
         "src_sc_school_scholarships_pib",
         2,
         "the Union Ministry of Social Justice and Empowerment implements a comprehensive range of scholarship schemes"
+      ]
+    },
+    "where_to_apply": {
+      "value": [
+        "Goa applicants for the SC pre-matric scholarship apply through the National Scholarship Portal.",
+        "गोवा में अनुसूचित जाति की प्री-मैट्रिक छात्रवृत्ति के लिए राष्ट्रीय छात्रवृत्ति पोर्टल पर आवेदन करें।",
+        "ଗୋଆରେ ଅନୁସୂଚିତ ଜାତି ପ୍ରି-ମାଟ୍ରିକ୍ ଛାତ୍ରବୃତ୍ତି ପାଇଁ ଜାତୀୟ ଛାତ୍ରବୃତ୍ତି ପୋର୍ଟାଲ୍‌ରେ ଆବେଦନ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r3_goa_scholarship_checklist",
+        18,
+        "Pre Matric Scholarship for SC Student - Apply on NSP Portal"
+      ]
+    },
+    "documents": [
+      {
+        "doc_id": "pre_matric_tn_community",
+        "evidence": [
+          "src_r3_tn_sc_pre_matric_papers",
+          6,
+          "Community Certificate"
+        ]
+      },
+      {
+        "doc_id": "pre_matric_tn_income_component1",
+        "evidence": [
+          "src_r3_tn_sc_pre_matric_papers",
+          6,
+          "Income Certificate (Component-1)"
+        ]
+      },
+      {
+        "doc_id": "pre_matric_tn_parent_occupation_component2",
+        "evidence": [
+          "src_r3_tn_sc_pre_matric_papers",
+          6,
+          "Parent occupation proof (Component-2)"
+        ]
+      },
+      {
+        "doc_id": "pre_matric_tn_marks",
+        "evidence": [
+          "src_r3_tn_sc_pre_matric_papers",
+          6,
+          "Previous year mark sheet"
+        ]
+      }
+    ],
+    "helpline": {
+      "value": {
+        "number": "0120 - 6619540",
+        "label": "National Scholarship Portal helpdesk"
+      },
+      "evidence": [
+        "src_r2d_nsp_helpdesk",
+        1,
+        "0120 - 6619540"
       ]
     }
   },
@@ -110,6 +202,51 @@
         "src_sc_school_scholarships_pib",
         2,
         "the Union Ministry of Social Justice and Empowerment implements a comprehensive range of scholarship schemes"
+      ]
+    },
+    "documents": [
+      {
+        "doc_id": "postmatric_tn_community",
+        "evidence": [
+          "src_r3_tn_post_matric",
+          5,
+          "Required Documents Community Certificate Income Certificate"
+        ]
+      },
+      {
+        "doc_id": "postmatric_tn_income",
+        "evidence": [
+          "src_r3_tn_post_matric",
+          5,
+          "Community Certificate Income Certificate Previous year mark sheet"
+        ]
+      },
+      {
+        "doc_id": "postmatric_tn_previous_marks",
+        "evidence": [
+          "src_r3_tn_post_matric",
+          5,
+          "Previous year mark sheet Bonafide certificate from institution Bank passbook copy"
+        ]
+      },
+      {
+        "doc_id": "postmatric_tn_bonafide",
+        "evidence": [
+          "src_r3_tn_post_matric",
+          5,
+          "Bonafide certificate from institution Bank passbook copy"
+        ]
+      }
+    ],
+    "helpline": {
+      "value": {
+        "number": "0120 - 6619540",
+        "label": "National Scholarship Portal helpdesk"
+      },
+      "evidence": [
+        "src_r2d_nsp_helpdesk",
+        1,
+        "0120 - 6619540"
       ]
     }
   },
@@ -238,6 +375,17 @@
         1,
         "The PM YASASVI Central Sector Scheme Of Top Class Education In Schools For OBC, EBC And DNT Students is now open for receiving Fresh applications"
       ]
+    },
+    "helpline": {
+      "value": {
+        "number": "0120 - 6619540",
+        "label": "National Scholarship Portal helpdesk"
+      },
+      "evidence": [
+        "src_r2d_nsp_helpdesk",
+        1,
+        "0120 - 6619540"
+      ]
     }
   },
   "pm_usp_csss": {
@@ -278,6 +426,204 @@
         1,
         "The PM-USP – Central Sector Scheme Of Scholarship For College And University Students (CSSS) scheme is now open for fresh applications"
       ]
+    },
+    "helpline": {
+      "value": {
+        "number": "0120 - 6619540",
+        "label": "National Scholarship Portal helpdesk"
+      },
+      "evidence": [
+        "src_r2d_nsp_helpdesk",
+        1,
+        "0120 - 6619540"
+      ]
     }
+  },
+  "jh_guruji_credit_card": {
+    "documents": [
+      {
+        "doc_id": "gscc_student_aadhaar",
+        "evidence": [
+          "src_r3_jh_gscc_official_faq",
+          6,
+          "Student’s AADHAR Card"
+        ]
+      },
+      {
+        "doc_id": "gscc_class_10",
+        "evidence": [
+          "src_r3_jh_gscc_official_faq",
+          6,
+          "Class 10TH Certificate of the Applicant"
+        ]
+      },
+      {
+        "doc_id": "gscc_admission_receipt",
+        "evidence": [
+          "src_r3_jh_gscc_official_faq",
+          6,
+          "Admission Receipt"
+        ]
+      },
+      {
+        "doc_id": "gscc_institute_fees",
+        "evidence": [
+          "src_r3_jh_gscc_official_faq",
+          6,
+          "Prospectus/Certificate (from the competent authority of the institution)"
+        ]
+      }
+    ],
+    "portal": {
+      "value": "https://gscc.jharkhand.gov.in/",
+      "evidence": [
+        "src_r3_jh_gscc_official_faq",
+        4,
+        "https://gscc.jharkhand.gov.in"
+      ]
+    },
+    "where_to_apply": {
+      "value": [
+        "Apply on the Jharkhand Guruji Student Credit Card portal.",
+        "झारखंड गुरुजी स्टूडेंट क्रेडिट कार्ड पोर्टल पर आवेदन करें।",
+        "ଝାଡ଼ଖଣ୍ଡ ଗୁରୁଜୀ ଛାତ୍ର କ୍ରେଡିଟ୍ କାର୍ଡ ପୋର୍ଟାଲରେ ଆବେଦନ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r3_jh_gscc_official_faq",
+        4,
+        "Visit official website for the GSCC Scheme on https://gscc.jharkhand.gov.in"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "Students in integrated undergraduate or postgraduate courses can apply if they meet the other scheme requirements.",
+        "evidence": [
+          "src_r3_jh_gscc_official_faq",
+          31,
+          "students enrolled in integrated UG/PG courses are eligible to apply under GSCC scheme"
+        ]
+      }
+    ],
+    "helpline": {
+      "value": {
+        "number": "1800-569-3311",
+        "label": "Guruji Student Credit Card helpline"
+      },
+      "evidence": [
+        "src_r3c_jh_guruji_help",
+        8,
+        "Toll-free 1800-569-3311"
+      ]
+    }
+  },
+  "br_student_credit_card": {
+    "where_to_apply": {
+      "value": [
+        "Apply online, or register at your district’s DRCC.",
+        "ऑनलाइन आवेदन करें, या अपने जिले के डीआरसीसी में पंजीकरण करें।",
+        "ଅନଲାଇନ୍ ଆବେଦନ କରନ୍ତୁ, କିମ୍ବା ଆପଣଙ୍କ ଜିଲ୍ଲାର DRCCରେ ପଞ୍ଜୀକରଣ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r3c_br_bscc_drcc",
+        2,
+        "Bihar Government Registration office where you can register for different Bihar government Services"
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "An education loan for higher study after Class 12.",
+        "12वीं के बाद आगे की पढ़ाई के लिए शिक्षा लोन।",
+        "ଦ୍ୱାଦଶ ପରେ ଉଚ୍ଚ ଶିକ୍ଷା ପାଇଁ ଶିକ୍ଷା ଋଣ।"
+      ],
+      "evidence": [
+        "src_r3c_br_bscc_drcc",
+        2,
+        "providing financial support from the banking system to those students who have passed their Intermediate/ 12th class"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "For students who passed Class 12 from an institution recognised by the Bihar government and cannot afford higher study.",
+        "evidence": [
+          "src_r3c_br_bscc_drcc",
+          2,
+          "passed their Intermediate/ 12th class from institutions recognized by the Government of Bihar, and are unable to pursue higher education due to financial constraints"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "doc_id": "application_form",
+        "evidence": [
+          "src_r3c_br_bscc_process",
+          1,
+          "Filled Common Application form"
+        ]
+      },
+      {
+        "doc_id": "aadhaar_student_coapplicant",
+        "evidence": [
+          "src_r3c_br_bscc_process",
+          1,
+          "Aadhar Card of applicant and co applicant"
+        ]
+      },
+      {
+        "doc_id": "pan_student_coapplicant",
+        "evidence": [
+          "src_r3c_br_bscc_process",
+          1,
+          "Copy of Pan Card of the student and"
+        ]
+      },
+      {
+        "doc_id": "class_10_12_marksheets",
+        "evidence": [
+          "src_r3c_br_bscc_process",
+          1,
+          "Xth and XIIth Certificate and Marksheet"
+        ]
+      },
+      {
+        "doc_id": "admission_proof",
+        "evidence": [
+          "src_r3c_br_bscc_process",
+          1,
+          "Proof of admission"
+        ]
+      },
+      {
+        "doc_id": "fee_schedule",
+        "evidence": [
+          "src_r3c_br_bscc_process",
+          1,
+          "Fee Schedule"
+        ]
+      },
+      {
+        "doc_id": "income_certificate",
+        "evidence": [
+          "src_r3c_br_bscc_process",
+          1,
+          "income certificate/ Form 16"
+        ]
+      },
+      {
+        "doc_id": "bank_statement",
+        "evidence": [
+          "src_r3c_br_bscc_process",
+          1,
+          "Last 6 months Bank Statement"
+        ]
+      },
+      {
+        "doc_id": "address_proof",
+        "evidence": [
+          "src_r3c_br_bscc_process",
+          1,
+          "Proof of Residence"
+        ]
+      }
+    ]
   }
 }

@@ -206,7 +206,60 @@
           "all residential consumers in the country including the rural households, having a grid-connected electricity connection with the local DISCOM, can avail the benefits of the scheme"
         ]
       }
-    ]
+    ],
+    "documents": [
+      {
+        "doc_id": "surya_wb_electricity_bill",
+        "evidence": [
+          "src_r3_wb_surya_documents",
+          1,
+          "Required documents generally include electricity bill, identity proof, bank account details, and proof of ownership/occupancy of the premises"
+        ]
+      },
+      {
+        "doc_id": "surya_wb_identity",
+        "evidence": [
+          "src_r3_wb_surya_documents",
+          1,
+          "Required documents generally include electricity bill, identity proof, bank account details, and proof of ownership/occupancy of the premises"
+        ]
+      },
+      {
+        "doc_id": "surya_wb_bank_account",
+        "evidence": [
+          "src_r3_wb_surya_documents",
+          1,
+          "Required documents generally include electricity bill, identity proof, bank account details, and proof of ownership/occupancy of the premises"
+        ]
+      },
+      {
+        "doc_id": "surya_wb_occupancy",
+        "evidence": [
+          "src_r3_wb_surya_documents",
+          1,
+          "Required documents generally include electricity bill, identity proof, bank account details, and proof of ownership/occupancy of the premises"
+        ]
+      },
+      {
+        "doc_id": "cancelled_cheque",
+        "evidence": [
+          "src_pm_surya_ghar",
+          5,
+          "Submit bank details and a cancelled cheque."
+        ]
+      }
+    ],
+    "helpline": {
+      "value": {
+        "number": "15555",
+        "label": "PM Surya Ghar call centre"
+      },
+      "evidence": [
+        "src_r3c_surya_status_2026",
+        1,
+        "A Call Centre with telephone number 15555 is operational in 12 languages."
+      ]
+    }
   },
   "sbm_g": {
     "eligibility": [
@@ -216,6 +269,76 @@
           "src_r2d_sbm_delivery_hi",
           2,
           "बीपीएल परिवार के पात्र परिवारों और गरीबी रेखा से ऊपर (एपीएल) वाले परिवारों (एससी/एसटी, छोटे और सीमांत किसान, वासभूमि वाले भूमिहीन मजदूर, शारीरिक रूप से दिव्‍यांग, और महिला मुखिया वाले घर)] को व्‍यक्तिगत घरेलू शौचालय (आईएचएचएल) के निर्माण के लिए 12000 रुपए का प्रोत्‍साहन उपलब्‍ध कराया जाता है"
+        ]
+      }
+    ],
+    "portal": {
+      "value": "https://sbm.gov.in/sbm_dbt/secure/login.aspx",
+      "evidence": [
+        "src_r3_sbm_uk_application_hi",
+        12,
+        "https://sbm.gov.in/sbm_dbt/secure/login.aspx"
+      ]
+    },
+    "where_to_apply": {
+      "value": [
+        "In Uttarakhand, apply through the citizen portal for the household toilet incentive.",
+        "उत्तराखंड में घरेलू शौचालय के प्रोत्साहन के लिए नागरिक पोर्टल से आवेदन करें।",
+        "ଉତ୍ତରାଖଣ୍ଡରେ ଘରୋଇ ଶୌଚାଳୟ ସହାୟତା ପାଇଁ ନାଗରିକ ପୋର୍ଟାଲରେ ଆବେଦନ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r3_sbm_uk_application_hi",
+        12,
+        "व्यक्तिगत घरेलू शौचालय निर्माण के लिए प्रोत्साहन हेतु नागरिक पोर्टल के माध्यम से ऑनलाइन आवेदन"
+      ]
+    },
+    "documents": [
+      {
+        "doc_id": "thane_sbm_house_record",
+        "evidence": [
+          "src_r3_mh_thane_toilet_checklist",
+          27,
+          "Gram Panchayat certificate with House Record (Form 8)"
+        ]
+      },
+      {
+        "doc_id": "thane_sbm_no_toilet_declaration",
+        "evidence": [
+          "src_r3_mh_thane_toilet_checklist",
+          27,
+          "Declaration stating no toilet exists and name not in previous list"
+        ]
+      },
+      {
+        "doc_id": "thane_sbm_bank_passbook",
+        "evidence": [
+          "src_r3_mh_thane_toilet_checklist",
+          27,
+          "6) Bank Passbook"
+        ]
+      }
+    ],
+    "benefit_summary": {
+      "value": [
+        "Up to ₹12,000 for an eligible rural family to build a home toilet.",
+        "पात्र ग्रामीण परिवार को घर में शौचालय बनाने के लिए ₹12,000 तक।",
+        "ଯୋଗ୍ୟ ଗ୍ରାମୀଣ ପରିବାରକୁ ଘରେ ଶୌଚାଳୟ ତିଆରି ପାଇଁ ₹12,000 ପର୍ଯ୍ୟନ୍ତ।"
+      ],
+      "evidence": [
+        "src_r3c_sbmg_toilets_2026",
+        1,
+        "eligible rural households are provided with an incentive up to Rs.12,000/- for the construction of one unit of Individual Household Latrine (IHHL)"
+      ]
+    }
+  },
+  "jal_jeevan_mission": {
+    "eligibility": [
+      {
+        "text_en": "The mission aims to provide tap-water service to rural households.",
+        "evidence": [
+          "src_r3_pib_jjm_eligible_households_hi",
+          2,
+          "देश के प्रत्येक ग्रामीण परिवार को नल कनेक्शन के माध्यम से"
         ]
       }
     ]

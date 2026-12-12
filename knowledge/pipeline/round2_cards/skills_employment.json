@@ -29,7 +29,17 @@
         2,
         "through any adult member to the concerned Gram Panchayat"
       ]
-    }
+    },
+    "documents": [
+      {
+        "doc_id": "ram_written_work_request",
+        "evidence": [
+          "src_r3_ram_worker_faq_public",
+          2,
+          "Applications can be made orally, in writing through the same form 6 as before, or through digital platforms"
+        ]
+      }
+    ]
   },
   "mgnrega": {
     "where_to_apply": {
@@ -43,7 +53,17 @@
         2,
         "Workers without Job Cards may continue to register at the Gram Panchayat level"
       ]
-    }
+    },
+    "documents": [
+      {
+        "doc_id": "ram_written_work_request",
+        "evidence": [
+          "src_r3_ram_worker_faq_public",
+          2,
+          "Applications can be made orally, in writing through the same form 6 as before, or through digital platforms"
+        ]
+      }
+    ]
   },
   "ddu_gky": {
     "eligibility": [
@@ -83,7 +103,25 @@
         1,
         "ऑनलाइन आवेदन हेतु लिंक | https://ddugky.gov.in"
       ]
-    }
+    },
+    "documents": [
+      {
+        "doc_id": "ddugky_nl_id_examples",
+        "evidence": [
+          "src_r3_nl_ddugky_documents",
+          1,
+          "Birth Certificate.BPL Card of self or your household"
+        ]
+      },
+      {
+        "doc_id": "ddugky_one_identity",
+        "evidence": [
+          "src_r3c_ddugky_faq_2022",
+          3,
+          "the following documents may be furnished as identity proof for enrolment"
+        ]
+      }
+    ]
   },
   "ncs": {
     "helpline": {
@@ -152,6 +190,28 @@
         1,
         "National Apprenticeship Promotion Scheme"
       ]
+    },
+    "documents": [
+      {
+        "doc_id": "naps_identity_apprentice",
+        "evidence": [
+          "src_r3_odisha_dtet_apprentice_faq",
+          12,
+          "Apprentice must have an Aadhaar number / or a Unique Identification Number in the case of J & K and North-East candidates/apprentices."
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Register on the apprenticeship portal and apply for a listed apprenticeship opening.",
+        "अप्रेंटिसशिप पोर्टल पर पंजीकरण करें और सूचीबद्ध प्रशिक्षु पद के लिए आवेदन दें।",
+        "ଆପ୍ରେଣ୍ଟିସ୍‌ସିପ୍ ପୋର୍ଟାଲରେ ପଞ୍ଜୀକରଣ କରି ତାଲିକାଭୁକ୍ତ ଶିକ୍ଷାନବିଶ ପଦ ପାଇଁ ଆବେଦନ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r3_odisha_dtet_apprentice_faq",
+        11,
+        "Candidate registers on the apprenticeship portal & applies for an establishment"
+      ]
     }
   },
   "pmkvy": {
@@ -195,5 +255,41 @@
         "Candidates will be required to register on the Skill India Digital"
       ]
     }
+  },
+  "br_self_help_allowance": {
+    "where_to_apply": {
+      "value": [
+        "Register at your district’s DRCC.",
+        "अपने जिले के डीआरसीसी में पंजीकरण करें।",
+        "ଆପଣଙ୍କ ଜିଲ୍ଲାର DRCCରେ ପଞ୍ଜୀକରଣ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r3c_br_self_help_allowance",
+        2,
+        "Bihar Government Registration office where you can register for different Bihar government Services"
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "₹1,000 a month for up to two years while you look for work.",
+        "काम ढूंढते समय दो साल तक हर महीने ₹1,000।",
+        "କାମ ଖୋଜିବା ବେଳେ ଦୁଇ ବର୍ଷ ପର୍ଯ୍ୟନ୍ତ ମାସକୁ ₹1,000।"
+      ],
+      "evidence": [
+        "src_r3c_br_self_help_allowance",
+        2,
+        "will be given Rs.1000 per month for a maximum period of two years"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "For unemployed people aged 20 to 25 who are looking for work.",
+        "evidence": [
+          "src_r3c_br_self_help_allowance",
+          2,
+          "unemployed youth between the age of 20-25 years who in search of employment"
+        ]
+      }
+    ]
   }
 }

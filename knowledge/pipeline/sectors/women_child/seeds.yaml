@@ -275,7 +275,12 @@
     "priority": "P1",
     "publisher": "sje.rajasthan.gov.in",
     "doc_type": "guideline",
-    "pdf": true
+    "pdf": true,
+    "decode_kruti_dev_010": true,
+    "native_only": true,
+    "index_pages": [
+      2
+    ]
   },
   {
     "id": "src_ct_mahtari_vandan",
@@ -1133,5 +1138,497 @@
     "jurisdiction": "central",
     "native_only": true,
     "article_layout": true
+  },
+  {
+    "id": "src_r3_subhadra_cm_public_or",
+    "domain": "women_child",
+    "schemes": [
+      "or_subhadra"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://cm.odisha.gov.in/index.php/or/latest-news/saubhadaraa-sahaayataa-raasai-paradaana-kalae-maanayabara-maukhayamanatarai",
+    "publisher": "Chief Minister of Odisha",
+    "title": "Odia Odisha release on Subhadra coverage and access",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_pages": [
+      1
+    ]
+  },
+  {
+    "id": "src_r3_pib_nikshay_nutrition_payment_hi",
+    "domain": "women_child",
+    "schemes": [
+      "mission_vatsalya"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2288129&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi Mission Vatsalya eligibility and care services",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_pib_shakti_onesstop_hi_2026",
+    "domain": "women_child",
+    "schemes": [
+      "mission_shakti",
+      "one_stop_centre"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2341440&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi official update on referrals to One Stop Centres",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_pib_poshan_helpline_2026_or",
+    "domain": "women_child",
+    "schemes": [
+      "poshan_2",
+      "pmmvy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2281103&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Odia official POSHAN and maternity helpline and assistance",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "sections": {
+      "2": [
+        [
+          "POSHAN ଟ୍ରାକର ପୁଷ୍ଟିକର",
+          "ପ୍ରଧାନମନ୍ତ୍ରୀ ଗତିଶକ୍ତି ସମନ୍ୱିତ"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "src_r3_pib_anganwadi_early_support_or",
+    "domain": "women_child",
+    "schemes": [
+      "poshan_2"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1980968&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Odia early support and referral protocol for Anganwadi children",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_pib_shakti_component_hi",
+    "domain": "women_child",
+    "schemes": [
+      "mission_shakti"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2119131&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi official Mission Shakti service components",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      1
+    ],
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_mn_vatsalya_sponsorship_form",
+    "domain": "women_child",
+    "schemes": [
+      "mission_vatsalya"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://socialwelfare.mn.gov.in/media/filer_public/3c/01/3c01c51a-e240-46ea-9aa6-5714cd5f9d41/sponsorship__form_under_mission_vatsalya.pdf",
+    "publisher": "Manipur Social Welfare Department",
+    "title": "Manipur Mission Vatsalya sponsorship form and applicant papers",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN-MN",
+    "jurisdiction": "state",
+    "native_only": true,
+    "page_allowlist": [
+      1,
+      2
+    ],
+    "local_example": true,
+    "index_only": true
+  },
+  {
+    "id": "src_r3_or_malkangiri_sakhi_niwas_documents",
+    "domain": "women_child",
+    "schemes": [
+      "mission_shakti"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://malkangiri.odisha.gov.in/sites/default/files/2026-03/Regarding%20revised%20uploading%20of%20Notice%20Publication%20for%20Sakhi%20Niwas%20%28Working%20Women%20Hostel%29%2C%20Malkangiri%20in%20the%20District%20portal..pdf",
+    "publisher": "Malkangiri District Administration",
+    "title": "Malkangiri working women hostel resident application checklist",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "page_allowlist": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "local_example": true,
+    "index_pages": [
+      5,
+      7
+    ]
+  },
+  {
+    "id": "src_r3_pib_vatsalya_child_services_hi",
+    "domain": "women_child",
+    "schemes": [
+      "mission_vatsalya"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2245952&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi Mission Vatsalya child support and sponsorship",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_pib_vatsalya_sponsorship_services_hi",
+    "domain": "women_child",
+    "schemes": [
+      "mission_vatsalya"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2239965&lang=2&reg=3",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi official answer on child care and sponsorship",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_hp_nalsa_child_support_hi",
+    "domain": "women_child",
+    "schemes": [
+      "mission_vatsalya"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://himachalpradesh.nalsa.gov.in/hi/%E0%A4%AC%E0%A4%BE%E0%A4%B2%E0%A4%95-%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A5%80-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE%E0%A4%8F%E0%A4%81/",
+    "publisher": "Himachal Pradesh State Legal Services Authority",
+    "title": "Hindi legal aid guidance for children in need of care and protection",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-HP",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_pages": [
+      6,
+      7,
+      8
+    ],
+    "sections": {
+      "6": [
+        [
+          "भूमिका",
+          "मिशन वात्सल्य – सावधानं संरक्षणम भारत सरकार द्वारा महिला एवं"
+        ]
+      ],
+      "7": [
+        [
+          "प्रमुख विशेषताऐं",
+          "कुल मिलाकर, मिशन वात्सल्य के अंतर्गत सावधानं संरक्षणम, बच्चो"
+        ]
+      ],
+      "8": [
+        [
+          "पात्रता",
+          "निर्माण एवं प्रशिक्षण: बाल संरक्षण में शामिल देखभालकर्ताओं, "
+        ]
+      ]
+    }
+  },
+  {
+    "id": "src_r3_pib_vatsalya_service_access_hi",
+    "domain": "women_child",
+    "schemes": [
+      "mission_vatsalya"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238510&lang=1&reg=3",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi Mission Vatsalya district support and child-care access",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      1
+    ],
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_pib_poshan_worker_delivery_hi",
+    "domain": "women_child",
+    "schemes": [
+      "poshan_2"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2292461&lang=2&reg=3",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi Anganwadi supports and nutrition programme delivery",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      1
+    ],
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_pib_poshan_ration_updates_hi",
+    "domain": "women_child",
+    "schemes": [
+      "poshan_2"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296122&lang=2&reg=3",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi POSHAN services and take-home ration programme update",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_wcd_poshan_kyc_frs_faq_b",
+    "domain": "women_child",
+    "schemes": [
+      "poshan_2"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://wcd.gov.in/documents/uploaded/1768217409_WSYiShub5B.pdf",
+    "publisher": "Women and Child Development Ministry",
+    "title": "Official ration e-KYC and face-recognition FAQ",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "id": "src_r3_pib_poshan_anganwadi_sept2026_or",
+    "domain": "women_child",
+    "schemes": [
+      "poshan_2"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2308589&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Odia Anganwadi access and Poshan September 2026",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "index_pages": [
+      2
+    ],
+    "alternate_of": "src_r2c_women_services_hi"
+  },
+  {
+    "id": "src_r3c_sukanya_help",
+    "domain": "women_child",
+    "schemes": [
+      "sukanya_samriddhi"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.indiapost.gov.in/",
+    "title": "India Post helpline",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "Department of Posts",
+    "pdf": false,
+    "index_pages": [
+      9999
+    ]
+  },
+  {
+    "id": "src_r3c_ct_mahtari_form_hi",
+    "domain": "women_child",
+    "schemes": [
+      "ct_mahtari_vandan"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://jansampark.cg.gov.in/dprnewsportal/NewsPopup.aspx?type=TQwAi5bC7eg%3D&param=hPUV317g4Q4%3D",
+    "title": "महतारी वंदन योजना के फॉर्म और दस्तावेज",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-CT",
+    "publisher": "Directorate of Public Relations, Chhattisgarh",
+    "pdf": false,
+    "content_pattern": "महतारी"
+  },
+  {
+    "id": "src_r3c_ct_mahtari_apply_hi",
+    "domain": "women_child",
+    "schemes": [
+      "ct_mahtari_vandan"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://jansampark.cg.gov.in/dprnewsportal/NewsPopup.aspx?type=TQwAi5bC7eg%3D&param=mujJ5UYEn30%3D",
+    "title": "महतारी वंदन योजना में आवेदन",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-CT",
+    "publisher": "Directorate of Public Relations, Chhattisgarh",
+    "pdf": false,
+    "content_pattern": "महतारी"
   }
 ]

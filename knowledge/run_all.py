@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import argparse
 from concurrent.futures import ProcessPoolExecutor
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -49,11 +50,35 @@ def unpack(entry):
         return None, None, str(exc)
 
 
+def canonical_order(entries):
+    """Prefer priority, reviewed font decoding and source ID for identical welfare files.
+
+    Keep the authored order of distinct sources and of legacy sectors because
+    near-duplicate excerpt selection uses that order.
+    """
+    positions = {}
+    for i, (seed, meta, _, _, error) in enumerate(entries):
+        domain = seed.get("domain", "disability")
+        if not error and domain not in LEGACY:
+            key = (domain, routing(seed, meta["url"])["state"], meta["sha256"])
+            positions.setdefault(key, []).append(i)
+    ordered = list(entries)
+    for indexes in positions.values():
+        ranked = sorted(
+            (entries[i] for i in indexes),
+            key=lambda entry: (entry[0]["priority"], not entry[0].get("decode_kruti_dev_010"), entry[0]["id"]),
+        )
+        for i, entry in zip(indexes, ranked):
+            ordered[i] = entry
+    return ordered
+
+
 def stable_sources(entries):
     sources, pages, seed_by_id, missing, aliases = {}, [], {}, [], []
     seen, manifest = {}, {}
     order = {domain: i for i, domain in enumerate(sector_ids())}
     entries = sorted(entries, key=lambda item: (order[item[0].get("domain", "disability")], item[0]["priority"]))
+    entries = canonical_order(entries)
     with ProcessPoolExecutor(max_workers=4) as workers:
         unpacked = workers.map(unpack, entries, chunksize=1)
         for entry, result in zip(entries, unpacked):
@@ -209,18 +234,40 @@ def small_definitions(terms, sources, pages, duplicates):
         }
 
 
-def package_files(sources, media_records):
+def cache_files(sources, media_records, aliases):
+    paths = {RAW / name: None for name in ("fetch_manifest.json", "fetch_errors.json", "excluded.json")}
+    for sid, source in sources.items():
+        if source["local_path"]:
+            paths[ROOT.parent / source["local_path"]] = sid
+        elif source["format"] in {"pdf_excerpt", "directory", "html_excerpt"}:
+            paths[RAW / "evidence" / f"{sid}.json"] = sid
+    for sid, _, _ in aliases:
+        paths[RAW / "evidence" / f"{sid}.json"] = sid
+    paths.update((path, None) for path in (RAW / "tooling").rglob("*") if path.is_file())
+    for item in media_records:
+        if item["local_path"]:
+            paths[ROOT.parent / item["local_path"]] = item["source_id"]
+            paths[RAW / "media" / "cache.json"] = None
+    return {path: paths[path] for path in sorted(paths) if path.is_file()}
+
+
+def write_cache_manifest(paths):
+    rows = []
+    for path, source_id in paths.items():
+        with path.open("rb") as stream:
+            digest = hashlib.file_digest(stream, "sha256").hexdigest()
+        rows.append({"path": path.relative_to(RAW).as_posix(), "sha256": digest,
+                     "bytes": path.stat().st_size, "source_id": source_id})
+    jsonl("raw/MANIFEST.jsonl", rows)
+
+
+def package_files(sources, media_records, aliases=()):
     paths = [ROOT / "index.html", ROOT / "run_all.py", ROOT / "sources.jsonl", ROOT / "manual_inbox" / "README.md", ROOT / "manual_inbox" / ".gitignore"]
     for directory in ("pipeline", "tests", "processed", "glossary", "catalog", "eval", "reports"):
         paths.extend(p for p in (ROOT / directory).rglob("*") if p.is_file() and not p.suffix in {".pyc", ".tmp"})
     paths.extend(ROOT / "viewer" / f"{sid}.html" for sid in sources)
-    paths.append(RAW / "fetch_manifest.json")
-    paths.extend(ROOT.parent / source["local_path"] for source in sources.values() if source["local_path"])
-    paths.extend(RAW / "evidence" / (sid + ".json") for sid, source in sources.items() if source["format"] in {"pdf_excerpt", "directory", "html_excerpt"})
-    paths.extend(p for p in (RAW / "tooling" / "tessdata").rglob("*") if p.is_file())
-    paths.extend(ROOT.parent / m["local_path"] for m in media_records if m["local_path"])
-    if any(m.get("local_path") for m in media_records):
-        paths.append(RAW / "media" / "cache.json")
+    paths.extend(cache_files(sources, media_records, aliases))
+    paths.append(RAW / "MANIFEST.jsonl")
     return sorted(set(p for p in paths if p.is_file()))
 
 
@@ -264,7 +311,9 @@ def run(args):
     for domain in sector_ids():
         if domain != "disability":
             terms.extend(glossary.sector_cards(domain, sources, pages))
-    baseline = BUILD / "repair-baseline" / "chunks.jsonl"
+    baseline = RAW / "tooling" / "repair-baseline" / "chunks.jsonl"
+    if not baseline.is_file():
+        baseline = BUILD / "repair-baseline" / "chunks.jsonl"
     previous = ROOT / "processed" / "chunks.jsonl"
     prior = read_jsonl(previous) if previous.exists() else []
     if baseline.exists():
@@ -340,9 +389,10 @@ def run(args):
     report.write_reports(sources, pages, chunks, terms, schemes, offices, links, media_rows, missing, conflicts, warnings, aliases)
     checks = validate.validate(sources, pages, chunks, terms, schemes, documents, offices, disabilities, eval_questions, conflicts, links, media_rows, retrieval)
     write("reports/validation.md", "")
-    size = sum(p.stat().st_size for p in package_files(sources, media_rows))
+    write_cache_manifest(cache_files(sources, media_rows, aliases))
+    size = sum(p.stat().st_size for p in package_files(sources, media_rows, aliases))
     complete = validate.save(checks, size)
-    paths = package_files(sources, media_rows)
+    paths = package_files(sources, media_rows, aliases)
     payload = sum(p.stat().st_size for p in paths)
     if args.archive:
         print(archive(paths, complete), flush=True)

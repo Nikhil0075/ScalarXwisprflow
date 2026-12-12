@@ -1051,11 +1051,16 @@ Review the generated language before using it for benefit guidance.
 - t_social_welfare_or_mbp_pension · hi, or · [src_or_mbp_pension](https://ssepd.odisha.gov.in/index.php/en/schemes-programmes/schemes/madhu-babu-pension-yojna-mbpy)
 - t_social_welfare_or_sweekruti · hi, or · [src_or_sweekruti](https://ssepd.odisha.gov.in/sites/default/files/2026-02/SWEEKRUTI%20GAZETTE%20NOTIFICATION_0.pdf)
 - t_social_welfare_or_abadana · hi, or · [src_or_abadana](https://ssepd.odisha.gov.in/index.php/or/node/180550)
+- t_social_welfare_br_old_age_pension · hi, or · [src_r3c_bihar_pension_rate](https://newsonair.gov.in/bihar-govt-hikes-social-security-pensions-by-%E2%82%B9700/)
 - t_social_welfare_rj_old_age_pension · hi, or · [src_rj_old_age_pension](https://sje.rajasthan.gov.in/Schemes/pension_old_age.pdf)
 - t_social_welfare_mp_social_security_pension · hi, or · [src_mp_samagra_pension](https://www.cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=355)
+- t_social_welfare_br_laxmibai_pension · hi, or · [src_r3c_bihar_pension_rate](https://newsonair.gov.in/bihar-govt-hikes-social-security-pensions-by-%E2%82%B9700/)
 - t_social_welfare_jh_sarvajan_pension · hi, or · [src_jh_sarvajan_pension](https://cm.jharkhand.gov.in/sites/default/files/press-release/2026-02/Press_Release-2-03-02-2026%28Hindi%29.pdf)
+- t_social_welfare_up_old_age_pension · hi, or · [src_r3c_up_help](https://saharanpur.nic.in/helpline/)
+- t_social_welfare_up_widow_pension · hi, or · [src_r3c_up_help](https://saharanpur.nic.in/helpline/)
 - t_social_welfare_mp_sc_relief · hi, or · [src_mp_sc_relief](https://www.cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=14)
 - t_social_welfare_mp_unmarried_pension · hi, or · [src_mp_unmarried_pension](https://www.cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=572)
+- t_social_welfare_br_family_benefit · hi, or · [src_r3c_bihar_family_benefit_hi](https://darbhangadivision.bih.nic.in/hi/scheme/%E0%A4%AC%E0%A4%BF%E0%A4%B9%E0%A4%BE%E0%A4%B0-%E0%A4%AE%E0%A5%81%E0%A4%96%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80-%E0%A4%B0%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A5%8D/)
 - t_health_hospital · hi, or · [src_pmjay](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346163&lang=1&reg=48#Subtitleh3)
 - t_health_ayushman_card · hi, or · [src_pmjay](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346163&lang=1&reg=48#Titleh2)
 - t_health_treatment · hi, or · [src_pmjay](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346163&lang=1&reg=48#Subtitleh3)
@@ -1070,6 +1075,7 @@ Review the generated language before using it for benefit guidance.
 - t_health_rbsk · hi, or · [src_wave1_official_05](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2257617&lang=1&reg=3)
 - t_health_or_gjay · hi, or · [src_or_gjay_info](https://scbmch.odisha.gov.in/en/light/subpage/different-government-schemes)
 - t_health_or_niramaya_medicines · hi, or · [src_or_niramaya_medicines](https://www.e-niramaya.odisha.gov.in/FAQ.html)
+- t_health_rj_maa_arogya · hi, or · [src_r3c_rj_help](https://home.rajasthan.gov.in/content/homeportal/en/homedepartment/contact-us/Helpline.html)
 - t_health_ct_slum_health · hi, or · [src_ct_slum_health](https://mohla-manpur-ambagarhchowki.cg.gov.in/en/scheme/chief-minister-slum-health-scheme/)
 - t_food_security_ration_card · hi, or · [src_wave1_official_17](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/oct/doc20251015667601.pdf#page=3)
 - t_food_security_fair_price_shop · hi, or · [src_wave1_official_17](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/oct/doc20251015667601.pdf#page=3)
@@ -1099,6 +1105,7 @@ Review the generated language before using it for benefit guidance.
 - t_labour_eshram · hi, or · [src_eshram](https://eshram.gov.in/faqs)
 - t_labour_pm_sym · hi, or · [src_pm_sym](https://www.labour.gov.in/static/uploads/2025/07/cdc13db52c1398b561576094a81b7b7d.pdf)
 - t_labour_bocw · hi, or · [src_bocw](https://apps.labour.gov.in/bocw/)
+- t_labour_bonded_labour_rehab · hi, or · [src_r3c_bonded_scheme_rules](https://www.labour.gov.in/static/uploads/2025/07/7226a7261c4387fb57c7c8f7116a13e8.pdf)
 - t_labour_esic_abvky · hi, or · [src_esic_abvky](https://esic.gov.in/abvky)
 - t_labour_or_construction_welfare · hi, or · [src_or_construction_welfare](https://nirmanshramik.odisha.gov.in/website/welcome)
 - t_labour_or_worker_death_funeral · hi, or · [src_or_worker_death_funeral](https://labourdirectorate.odisha.gov.in/sites/default/files/2022-03/OB%26OCWWB-Death%20%26%20Funeral%20Benefits%20Schemes.pdf)
@@ -1107,6 +1114,7 @@ Review the generated language before using it for benefit guidance.
 - t_labour_mp_worker_death · hi, or · [src_mp_worker_death](https://www.cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=336)
 - t_labour_mp_worker_cycle · hi, or · [src_mp_worker_cycle](https://www.cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=775)
 - t_labour_mp_labour_exgratia · hi, or · [src_mp_labour_exgratia](https://www.cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=903)
+- t_labour_rj_vishwakarma_pension · hi, or · [src_rj_vishwakarma_pension](https://vishwakarmapension.rajasthan.gov.in/Home/About)
 - t_banking_insurance_bank_account · hi, or · [src_dbt_adhar_seeding](https://dbtbharat.gov.in/data/aadhaar-uidai/Aadhaar-seeding-process.pdf#page=1)
 - t_banking_insurance_life_insurance · hi, or · [src_wave1_official_02](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259251&lang=1&reg=3#Subtitleh3)
 - t_banking_insurance_accident_insurance · hi, or · [src_wave1_official_01](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2303643&lang=1&reg=3#Subtitleh3)
@@ -1130,6 +1138,8 @@ Review the generated language before using it for benefit guidance.
 - t_women_child_sukanya_samriddhi · hi, or · [src_sukanya_samriddhi](https://www.nsiindia.gov.in/writereaddata/SchemeRules/SukanyaSamriddhiAccountSchemeRule.pdf)
 - t_women_child_or_subhadra · hi, or · [src_subhadra_department](https://wcd.odisha.gov.in/en/node/184943)
 - t_women_child_or_mamata_pmmvy · hi, or · [src_or_mamata_pmmvy](https://wcd.odisha.gov.in/sites/default/files/2025-06/FAQs%20-English.pdf)
+- t_women_child_rj_palanhar · hi, or · [src_rj_palanhar](https://sje.rajasthan.gov.in/Misc/GuidlineofPalanharScheme.pdf)
+- t_women_child_ct_mahtari_vandan · hi, or · [src_r3c_ct_help](https://cmhelpline.cg.gov.in/)
 - t_women_child_ct_kanya_marriage · hi, or · [src_ct_kanya_marriage](https://mohla-manpur-ambagarhchowki.cg.gov.in/en/scheme/chief-minister-kanya-marriage-scheme/)
 - t_education_scholarship · hi, or · [src_nsp](https://scholarships.gov.in/Students)
 - t_education_school_meal · hi, or · [src_r2_pm_usp_details](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=157680&id=157680&lang=1&reg=35)
@@ -1146,6 +1156,7 @@ Review the generated language before using it for benefit guidance.
 - t_education_or_state_scholarships · hi, or · [src_or_higher_ed_guidelines](https://dhe.odisha.gov.in/en/dhe-schemes-scholarship/guidelines)
 - t_education_or_laptop_dbt · hi, or · [src_odisha_laptop_2025_call](https://dhe.odisha.gov.in/node/196452)
 - t_education_jh_guruji_credit_card · hi, or · [src_jh_guruji_credit_card](https://www.jharkhand.gov.in/PDepartment/ViewDoc?id=D013DO0058SD0013815092026122014192)
+- t_education_br_student_credit_card · hi, or · [src_r3c_br_bscc_process](https://www.7nishchay-yuvaupmission.bihar.gov.in/resources/Process_Flow_for_BSCC.pdf)
 - t_skills_employment_job_card · hi, or · [src_vb_g_ram_g](https://www.pib.gov.in/FaqDetails.aspx?ModuleId=4&NoteId=158511&lang=1&reg=48)
 - t_skills_employment_training · hi, or · [src_pmkvy](https://www.msde.gov.in/static/uploads/2025/09/20d9aac4ce972a765e83f28682536ee0.pdf#page=4)
 - t_skills_employment_apprenticeship · hi, or · [src_pmkvy](https://www.msde.gov.in/static/uploads/2025/09/20d9aac4ce972a765e83f28682536ee0.pdf#page=4)
@@ -1157,6 +1168,7 @@ Review the generated language before using it for benefit guidance.
 - t_skills_employment_ddu_gky · hi, or · [src_ddu_gky](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2314665&lang=1&reg=48)
 - t_skills_employment_ncs · hi, or · [src_ncs](https://ncs.gov.in/)
 - t_skills_employment_naps · hi, or · [src_naps_pib_update](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2289894&lang=1&reg=48)
+- t_skills_employment_br_self_help_allowance · hi, or · [src_r3c_br_self_help_allowance](https://saran.nic.in/education/drcc/)
 - t_business_street_vendor · hi, or · [src_pm_svanidhi](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2338250&lang=1&reg=3#Titleh2)
 - t_business_enterprise · hi, or · [src_pm_vishwakarma](https://www.dcmsme.gov.in/PMV-Ebook/PMV.pdf#page=9)
 - t_business_loan · hi, or · [src_pm_svanidhi](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2338250&lang=1&reg=3#Titleh2)
@@ -1167,10 +1179,12 @@ Review the generated language before using it for benefit guidance.
 - t_business_mudra · hi, or · [src_mudra](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2240159&lang=2&reg=48)
 - t_business_stand_up_india · hi, or · [src_stand_up_india](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/apr/doc202544534501.pdf)
 - t_business_pm_vishwakarma · hi, or · [src_pm_vishwakarma](https://www.dcmsme.gov.in/PMV-Ebook/PMV.pdf)
+- t_business_or_mission_shakti_loan · hi, or · [src_r3c_or_shakti_loan_blis](https://msblis.odisha.gov.in/OMS/UserInterface/Portal/BLIS.aspx)
 - t_business_up_cm_yuva · hi, or · [src_up_cm_yuva](https://msme1connect.up.gov.in/scheme-list/-mukhyamantri-yuva-udyami-vikas-abhiyan-yojana-%28cm-yuva%29)
 - t_business_up_yuva_swarojgar · hi, or · [src_up_yuva_swarojgar](https://msme1connect.up.gov.in/scheme-list/mukhyamantri-yuva-swarojgar-yojana)
 - t_business_ct_saksham_suraksha · hi, or · [src_ct_saksham_suraksha](https://mohla-manpur-ambagarhchowki.cg.gov.in/en/scheme/chief-minister-saksham-suraksha-yojana/)
 - t_business_ct_pauni_pasari · hi, or · [src_ct_pauni_pasari](https://mohla-manpur-ambagarhchowki.cg.gov.in/en/scheme/chhattisgarh-pauni-pasari-scheme/)
+- t_business_br_mahila_rojgar · hi, or · [src_r3c_br_mahila_rojgar_launch](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2171342&reg=48&lang=2)
 - t_utility_sanitation_lpg · hi, or · [src_pmuy](https://pmuy.gov.in/faq.html#headingOne)
 - t_utility_sanitation_toilet · hi, or · [src_sbm_g](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc202611750301.pdf#page=1)
 - t_utility_sanitation_tap_water · hi, or · [src_sbm_g](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc202611750301.pdf#page=26)
@@ -1188,6 +1202,8 @@ Review the generated language before using it for benefit guidance.
 - t_public_safety_justice_legal_services · hi, or · [src_nalsa_legal_aid](https://nalsa.gov.in/legal-aid/)
 - t_public_safety_justice_nalsa_legal_aid · hi, or · [src_nalsa_legal_aid](https://nalsa.gov.in/legal-aid/)
 - t_public_safety_justice_nalsa_victim_compensation · hi, or · [src_nalsa_victim_compensation](https://nalsa.gov.in/victim-compensation/)
+- t_public_safety_justice_tele_law · hi, or · [src_r3c_disha_reply_2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2227723&reg=1&lang=1)
+- t_public_safety_justice_nyaya_bandhu · hi, or · [src_r3c_disha_reply_2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2227723&reg=1&lang=1)
 - t_public_safety_justice_hp_legal_aid · hi, or · [src_hp_legal_aid](https://himachalpradesh.nalsa.gov.in/legal-aid/)
 - t_transport_bus_pass · hi, or · [src_tn_student_bus_pass](https://mtcbus.tn.gov.in/Home/students/14)
 - t_transport_fare · hi, or · [src_od_bus_concession](https://odishatransport.gov.in/Application/uploadDocuments/Notification/Rules_1794567848.pdf#page=1)
@@ -1206,14 +1222,17 @@ Review the generated language before using it for benefit guidance.
 - t_sports_culture_or_artist_pension · hi, or · [src_or_artist_pension](https://culture.odisha.gov.in/sites/default/files/2022-06/Mukhyamantri-kalakar-yojna.pdf)
 - t_science_it_digital_literacy · hi, or · [src_pmgdisha](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2037600&lang=2&reg=48)
 - t_science_it_common_service_centre · hi, or · [src_common_service_centres](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2202905&lang=1&reg=1#Subtitleh3)
+- t_science_it_e_governance · hi, or · [src_r3c_nad_apaar_2026](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc202675912501.pdf#page=4)
 - t_science_it_digital_document · hi, or · [src_digilocker](https://wb.digilocker.gov.in/web/about/faq#a-1)
 - t_science_it_pmgdisha · hi, or · [src_pmgdisha](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2037600&lang=2&reg=48)
 - t_science_it_digilocker · hi, or · [src_digilocker](https://wb.digilocker.gov.in/web/about/faq)
 - t_science_it_common_service_centres · hi, or · [src_common_service_centres](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2202905&lang=1&reg=1)
+- t_science_it_nad · hi, or · [src_r3c_nad_apaar_2026](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc202675912501.pdf)
 - t_tourism_tourist_guide · hi, or · [src_tourism_report_hsrt](https://data.tourism.gov.in/mrd/Uploads/annual-reports/Ministry%20of%20Tourism%20Annual%20Report_2024-25_ENGLISH_0_1.pdf#page=87)
 - t_tourism_pilgrimage · hi, or · [src_rj_senior_pilgrimage](https://janaadhaar.rajasthan.gov.in/content/dam/doitassets/janaadhaar/PDF/State_Schemes_Notified_under_Aadhaar/37.Devasthan%20varishath%20nagrik%20Tirth%20Yatra.pdf#page=1)
 - t_tourism_hospitality · hi, or · [src_tourism_report_hsrt](https://data.tourism.gov.in/mrd/Uploads/annual-reports/Ministry%20of%20Tourism%20Annual%20Report_2024-25_ENGLISH_0_1.pdf#page=83)
 - t_tourism_or_senior_pilgrimage · hi, or · [src_or_bntyy_revised](https://dot.odisha.gov.in/sites/default/files/2022-06/Baristha%20Nagarika%20Tirtha%20Yatra%20Yojana%20%28BNTYY%29%20Revised%20Guideline%202018.pdf)
+- t_tourism_mp_senior_pilgrimage · hi, or · [src_r3c_mp_teerth_chhatarpur](https://chhatarpur.nic.in/en/dharmasva/)
 - t_tourism_rj_senior_pilgrimage · hi, or · [src_rj_senior_pilgrimage](https://janaadhaar.rajasthan.gov.in/content/dam/doitassets/janaadhaar/PDF/State_Schemes_Notified_under_Aadhaar/37.Devasthan%20varishath%20nagrik%20Tirth%20Yatra.pdf)
 - t_tourism_hsrt · hi, or · [src_tourism_report_hsrt](https://data.tourism.gov.in/mrd/Uploads/annual-reports/Ministry%20of%20Tourism%20Annual%20Report_2024-25_ENGLISH_0_1.pdf)
 
@@ -1263,11 +1282,16 @@ Review the generated language before using it for benefit guidance.
 - or_mbp_pension · Hindi and Odia draft labels
 - or_sweekruti · Hindi and Odia draft labels
 - or_abadana · Hindi and Odia draft labels
+- br_old_age_pension · Hindi and Odia draft labels
 - rj_old_age_pension · Hindi and Odia draft labels
 - mp_social_security_pension · Hindi and Odia draft labels
+- br_laxmibai_pension · Hindi and Odia draft labels
 - jh_sarvajan_pension · Hindi and Odia draft labels
+- up_old_age_pension · Hindi and Odia draft labels
+- up_widow_pension · Hindi and Odia draft labels
 - mp_sc_relief · Hindi and Odia draft labels
 - mp_unmarried_pension · Hindi and Odia draft labels
+- br_family_benefit · Hindi and Odia draft labels
 - pmjay · Hindi and Odia draft labels
 - pmjay_vay_vandana · Hindi and Odia draft labels
 - jsy · Hindi and Odia draft labels
@@ -1277,6 +1301,7 @@ Review the generated language before using it for benefit guidance.
 - rbsk · Hindi and Odia draft labels
 - or_gjay · Hindi and Odia draft labels
 - or_niramaya_medicines · Hindi and Odia draft labels
+- rj_maa_arogya · Hindi and Odia draft labels
 - ct_slum_health · Hindi and Odia draft labels
 - nfsa · Hindi and Odia draft labels
 - pmgkay · Hindi and Odia draft labels
@@ -1292,6 +1317,7 @@ Review the generated language before using it for benefit guidance.
 - eshram · Hindi and Odia draft labels
 - pm_sym · Hindi and Odia draft labels
 - bocw · Hindi and Odia draft labels
+- bonded_labour_rehab · Hindi and Odia draft labels
 - esic_abvky · Hindi and Odia draft labels
 - or_construction_welfare · Hindi and Odia draft labels
 - or_worker_death_funeral · Hindi and Odia draft labels
@@ -1300,6 +1326,7 @@ Review the generated language before using it for benefit guidance.
 - mp_worker_death · Hindi and Odia draft labels
 - mp_worker_cycle · Hindi and Odia draft labels
 - mp_labour_exgratia · Hindi and Odia draft labels
+- rj_vishwakarma_pension · Hindi and Odia draft labels
 - pmjdy · Hindi and Odia draft labels
 - pmjjby · Hindi and Odia draft labels
 - pmsby · Hindi and Odia draft labels
@@ -1313,6 +1340,8 @@ Review the generated language before using it for benefit guidance.
 - sukanya_samriddhi · Hindi and Odia draft labels
 - or_subhadra · Hindi and Odia draft labels
 - or_mamata_pmmvy · Hindi and Odia draft labels
+- rj_palanhar · Hindi and Odia draft labels
+- ct_mahtari_vandan · Hindi and Odia draft labels
 - ct_kanya_marriage · Hindi and Odia draft labels
 - nsp · Hindi and Odia draft labels
 - pm_yasasvi · Hindi and Odia draft labels
@@ -1324,21 +1353,25 @@ Review the generated language before using it for benefit guidance.
 - or_state_scholarships · Hindi and Odia draft labels
 - or_laptop_dbt · Hindi and Odia draft labels
 - jh_guruji_credit_card · Hindi and Odia draft labels
+- br_student_credit_card · Hindi and Odia draft labels
 - vb_g_ram_g · Hindi and Odia draft labels
 - mgnrega · Hindi and Odia draft labels
 - pmkvy · Hindi and Odia draft labels
 - ddu_gky · Hindi and Odia draft labels
 - ncs · Hindi and Odia draft labels
 - naps · Hindi and Odia draft labels
+- br_self_help_allowance · Hindi and Odia draft labels
 - pm_svanidhi · Hindi and Odia draft labels
 - pmegp · Hindi and Odia draft labels
 - mudra · Hindi and Odia draft labels
 - stand_up_india · Hindi and Odia draft labels
 - pm_vishwakarma · Hindi and Odia draft labels
+- or_mission_shakti_loan · Hindi and Odia draft labels
 - up_cm_yuva · Hindi and Odia draft labels
 - up_yuva_swarojgar · Hindi and Odia draft labels
 - ct_saksham_suraksha · Hindi and Odia draft labels
 - ct_pauni_pasari · Hindi and Odia draft labels
+- br_mahila_rojgar · Hindi and Odia draft labels
 - pmuy · Hindi and Odia draft labels
 - pm_surya_ghar · Hindi and Odia draft labels
 - sbm_g · Hindi and Odia draft labels
@@ -1346,6 +1379,8 @@ Review the generated language before using it for benefit guidance.
 - mp_lpg_refill · Hindi and Odia draft labels
 - nalsa_legal_aid · Hindi and Odia draft labels
 - nalsa_victim_compensation · Hindi and Odia draft labels
+- tele_law · Hindi and Odia draft labels
+- nyaya_bandhu · Hindi and Odia draft labels
 - hp_legal_aid · Hindi and Odia draft labels
 - rail_concession_pwd · Hindi and Odia draft labels
 - rail_concession_forms · Hindi and Odia draft labels
@@ -1358,7 +1393,9 @@ Review the generated language before using it for benefit guidance.
 - pmgdisha · Hindi and Odia draft labels
 - digilocker · Hindi and Odia draft labels
 - common_service_centres · Hindi and Odia draft labels
+- nad · Hindi and Odia draft labels
 - or_senior_pilgrimage · Hindi and Odia draft labels
+- mp_senior_pilgrimage · Hindi and Odia draft labels
 - rj_senior_pilgrimage · Hindi and Odia draft labels
 - hsrt · Hindi and Odia draft labels
 

@@ -87,6 +87,139 @@
         2,
         "Toll-Free Legal Aid Helpline – 15100"
       ]
+    },
+    "documents": [
+      {
+        "doc_id": "legal_aid_id_and_category",
+        "evidence": [
+          "src_nalsa_legal_aid",
+          2,
+          "identity proofs, requisite certificates/affidavit as proof of belonging to a particular category"
+        ]
+      }
+    ]
+  },
+  "nalsa_victim_compensation": {
+    "documents": [
+      {
+        "doc_id": "nalsa_survivor_compensation_support",
+        "evidence": [
+          "src_r3_nalsa_victim_docs_daman_hi",
+          5,
+          "आवेदक राज्य के विधिक सेवा प्राधिकरण के समक्ष आवेदन प्रस्तुत कर सकते हैं और उसे एफआईआर, मेडिकल रिपोर्ट तथा यदि मामला निपटाया जा चुका है तो निर्णय या सिफारिश की प्रति के साथ संलग्न कर सकते हैं।"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "For the NALSA women's survivor compensation scheme, submit the application to the State Legal Services Authority.",
+        "महिला पीड़ित मुआवजा योजना के लिए राज्य विधिक सेवा प्राधिकरण को आवेदन दें।",
+        "ମହିଳା ପୀଡ଼ିତା କ୍ଷତିପୂରଣ ଯୋଜନା ପାଇଁ ରାଜ୍ୟ ଆଇନ ସେବା ପ୍ରାଧିକରଣକୁ ଆବେଦନ ଦିଅନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r3_nalsa_victim_docs_daman_hi",
+        5,
+        "आवेदक राज्य के विधिक सेवा प्राधिकरण के समक्ष आवेदन प्रस्तुत कर सकते हैं और उसे एफआईआर, मेडिकल रिपोर्ट तथा यदि मामला निपटाया जा चुका है तो निर्णय या सिफारिश की प्रति के साथ संलग्न कर सकते हैं।"
+      ]
     }
+  },
+  "tele_law": {
+    "where_to_apply": {
+      "value": [
+        "Go to a Common Service Centre, use the Tele-Law app, or call 14454.",
+        "कॉमन सर्विस सेंटर जाएं, टेली-लॉ ऐप इस्तेमाल करें, या 14454 पर कॉल करें।",
+        "କମନ୍ ସର୍ଭିସ୍ ସେଣ୍ଟର ଯାଆନ୍ତୁ, ଟେଲି-ଲ ଆପ୍ ବ୍ୟବହାର କରନ୍ତୁ, କିମ୍ବା 14454କୁ କଲ୍ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r3c_disha_reply_2026",
+        1,
+        "at Common Service Centres (CSCs), the Tele-Law Mobile Application and the dedicated toll-free helpline number 14454"
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "Free legal advice by video or phone before a case goes to court.",
+        "मामला अदालत जाने से पहले वीडियो या फोन पर मुफ़्त कानूनी सलाह।",
+        "ମାମଲା କୋର୍ଟକୁ ଯିବା ପୂର୍ବରୁ ଭିଡିଓ ବା ଫୋନରେ ମାଗଣା ଆଇନ ପରାମର୍ଶ।"
+      ],
+      "evidence": [
+        "src_r3c_disha_reply_2026",
+        1,
+        "provides free pre-litigation legal advice to citizens through video and telephonic consultations"
+      ]
+    },
+    "helpline": {
+      "value": {
+        "number": "14454",
+        "label": "Tele-Law helpline"
+      },
+      "evidence": [
+        "src_r3c_disha_reply_2026",
+        1,
+        "dedicated toll-free helpline number 14454"
+      ]
+    },
+    "status": {
+      "value": "active",
+      "evidence": [
+        "src_r3c_disha2_approval",
+        2,
+        "from 1st April 2026 to 31st March 2031"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "Anyone can ask for this advice.",
+        "evidence": [
+          "src_r3c_disha2_approval",
+          2,
+          "Free pre-litigation legal advice to all persons"
+        ]
+      }
+    ]
+  },
+  "nyaya_bandhu": {
+    "where_to_apply": {
+      "value": [
+        "Register on the Nyaya Bandhu app on Android or iOS, or through UMANG.",
+        "एंड्रॉयड या आईओएस पर न्याय बंधु ऐप में, या उमंग से पंजीकरण करें।",
+        "Android ବା iOSରେ ନ୍ୟାୟ ବନ୍ଧୁ ଆପ୍‌ରେ, କିମ୍ବା UMANG ଜରିଆରେ ପଞ୍ଜୀକରଣ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r3c_disha_reply_2026",
+        1,
+        "through the Nyaya Bandhu Application (available iOS/Android/UMANG Platform"
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "Connects you to a lawyer who takes the case for free.",
+        "आपको ऐसे वकील से जोड़ता है जो मुफ़्त में मामला लेता है।",
+        "ମାଗଣାରେ ମାମଲା ନେଉଥିବା ଓକିଲଙ୍କ ସହ ଆପଣଙ୍କୁ ଯୋଡ଼େ।"
+      ],
+      "evidence": [
+        "src_r3c_disha2_approval",
+        2,
+        "free legal assistance and court representation to persons eligible for free legal aid"
+      ]
+    },
+    "status": {
+      "value": "active",
+      "evidence": [
+        "src_r3c_disha2_approval",
+        2,
+        "from 1st April 2026 to 31st March 2031"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "For people entitled to free legal aid under Section 12 of the Legal Services Authorities Act.",
+        "evidence": [
+          "src_r3c_disha_reply_2026",
+          1,
+          "who are entitled for free legal aid under Section 12 of the Legal Services Authorities Act, 1987"
+        ]
+      }
+    ]
   }
 }

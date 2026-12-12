@@ -3,7 +3,8 @@
     "id": "src_nalsa_legal_aid",
     "domain": "public_safety_justice",
     "schemes": [
-      "nalsa_legal_aid"
+      "nalsa_legal_aid",
+      "hp_legal_aid"
     ],
     "categories": [
       "general"
@@ -206,26 +207,6 @@
     "pdf": false
   },
   {
-    "id": "src_r2c_nalsa_guide_hi",
-    "domain": "public_safety_justice",
-    "schemes": [
-      "nalsa_legal_aid"
-    ],
-    "categories": [
-      "general"
-    ],
-    "language": "hi",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3ec0487f7ee4fdb57bdfd52179947211b/uploads/2024/09/2024092466.pdf",
-    "publisher": "National Legal Services Authority, official public mirror",
-    "title": "National Legal Services Authority Hindi citizen guidance",
-    "priority": "P1",
-    "doc_type": "guideline",
-    "pdf": true,
-    "state": "IN",
-    "jurisdiction": "central",
-    "native_only": true
-  },
-  {
     "id": "src_r2c_hp_nalsa_citizen_hi",
     "domain": "public_safety_justice",
     "schemes": [
@@ -266,5 +247,141 @@
     "state": "IN",
     "jurisdiction": "central",
     "native_only": true
+  },
+  {
+    "id": "src_r3_nalsa_victim_docs_daman_hi",
+    "domain": "public_safety_justice",
+    "schemes": [
+      "nalsa_victim_compensation"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://damananddiu.nalsa.gov.in/hi/scheme/%E0%A4%AE%E0%A5%81%E0%A4%86%E0%A4%B5%E0%A4%9C%E0%A4%BC%E0%A4%BE-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE/",
+    "publisher": "Daman and Diu State Legal Services Authority",
+    "title": "Hindi legal authority checklist for the NALSA survivor compensation application",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-DH",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_pages": [
+      5
+    ]
+  },
+  {
+    "id": "src_r3_hp_nalsa_help_hindi",
+    "domain": "public_safety_justice",
+    "schemes": [
+      "hp_legal_aid"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://himachalpradesh.nalsa.gov.in/hi/%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BF%E0%A4%95-%E0%A4%B8%E0%A4%B9%E0%A4%BE%E0%A4%AF%E0%A4%A4%E0%A4%BE/",
+    "publisher": "Himachal Pradesh State Legal Services Authority",
+    "title": "Hindi legal aid application and eligibility",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-HP",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_pages": [
+      2
+    ]
+  },
+  {
+    "id": "src_r3_pib_legal_aid_applicant_or",
+    "domain": "public_safety_justice",
+    "schemes": [
+      "nalsa_legal_aid"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=155950&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Odia free legal aid eligibility and ways to apply",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "alternate_of": "src_r3_pib_legal_aid_applicant_hi"
+  },
+  {
+    "id": "src_r3_pib_legal_aid_applicant_hi",
+    "domain": "public_safety_justice",
+    "schemes": [
+      "nalsa_legal_aid"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2187756&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi national legal aid access and applicant guidance",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "index_pages": [
+      2
+    ]
+  },
+  {
+    "id": "src_r3c_disha_reply_2026",
+    "domain": "public_safety_justice",
+    "schemes": [
+      "tele_law",
+      "nyaya_bandhu"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2227723&reg=1&lang=1",
+    "title": "Tele-Law and Nyaya Bandhu under DISHA",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "Press Information Bureau",
+    "pdf": false,
+    "content_pattern": "Tele-Law"
+  },
+  {
+    "id": "src_r3c_disha2_approval",
+    "domain": "public_safety_justice",
+    "schemes": [
+      "tele_law",
+      "nyaya_bandhu"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2276525&reg=3&lang=1",
+    "title": "DISHA 2.0 approved for 2026 to 2031",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "Press Information Bureau",
+    "pdf": false,
+    "content_pattern": "Tele-Law"
   }
 ]

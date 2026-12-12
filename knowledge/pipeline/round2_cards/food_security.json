@@ -19,6 +19,51 @@
         2,
         "Apply for new ration card under NFSA"
       ]
+    },
+    "documents": [
+      {
+        "doc_id": "nfsa_od_proof_birth",
+        "evidence": [
+          "src_r3_nfsa_odisha_one_apply",
+          17,
+          "Proof of Date of Birth"
+        ]
+      },
+      {
+        "doc_id": "nfsa_od_address_proof",
+        "evidence": [
+          "src_r3_nfsa_odisha_one_apply",
+          17,
+          "Address proof (electricity bill, water bill, telephone bill, passport, etc.)"
+        ]
+      },
+      {
+        "doc_id": "nfsa_od_family_photo",
+        "evidence": [
+          "src_r3_nfsa_odisha_one_apply",
+          17,
+          "Family group passport size photograph"
+        ]
+      },
+      {
+        "doc_id": "nfsa_od_aadhaar",
+        "evidence": [
+          "src_r3_nfsa_odisha_one_apply",
+          17,
+          "Aadhaar Card"
+        ]
+      }
+    ],
+    "helpline": {
+      "value": {
+        "number": "1967",
+        "label": "PDS complaints where your state uses 1967"
+      },
+      "evidence": [
+        "src_wave1_official_17",
+        8,
+        "Helpline number 1967/1800 -State series number is operational in all the States/ UTs"
+      ]
     }
   },
   "aay": {
@@ -51,7 +96,44 @@
           "AAY households, which constitute poorest of the poor"
         ]
       }
-    ]
+    ],
+    "documents": [
+      {
+        "doc_id": "aay_goa_aadhaar_family",
+        "evidence": [
+          "src_r3_ga_new_ration_card_checklist",
+          1,
+          "Aadhaar cards of all family members"
+        ]
+      },
+      {
+        "doc_id": "aay_goa_income",
+        "evidence": [
+          "src_r3_ga_new_ration_card_checklist",
+          1,
+          "Income certificate"
+        ]
+      },
+      {
+        "doc_id": "aay_goa_household_head_photo",
+        "evidence": [
+          "src_r3_ga_new_ration_card_checklist",
+          1,
+          "Passport-sized photograph of the head of the family"
+        ]
+      }
+    ],
+    "helpline": {
+      "value": {
+        "number": "1967",
+        "label": "Goa ration card and PDS helpline"
+      },
+      "evidence": [
+        "src_r3_ga_new_ration_card_checklist",
+        1,
+        "toll-free number 1967"
+      ]
+    }
   },
   "onorc": {
     "documents": [
@@ -93,7 +175,18 @@
           "ONORC uses technology to enable beneficiaries to access their entitled foodgrains anywhere in the country"
         ]
       }
-    ]
+    ],
+    "helpline": {
+      "value": {
+        "number": "14445",
+        "label": "One Nation One Ration Card number, in most states"
+      },
+      "evidence": [
+        "src_r2c_onorc_countrywide_hi",
+        2,
+        "5 अंकों का '14445' टोल-फ्री नंबर"
+      ]
+    }
   },
   "or_sfss": {
     "where_to_apply": {
@@ -160,14 +253,14 @@
   "rj_annapurna_rasoi": {
     "benefit_summary": {
       "value": [
-        "Rasoi centres offer fresh cooked meals with a place to sit and eat.",
-        "रसोई केंद्रों पर ताज़ा पका भोजन बैठकर खाने की व्यवस्था है।",
-        "ରୋଷେଇ କେନ୍ଦ୍ରରେ ବସି ସଜ ରନ୍ଧା ଖାଦ୍ୟ ଖାଇବାର ବ୍ୟବସ୍ଥା ଅଛି।"
+        "Anyone can eat at a Rajasthan Annapurna Rasoi. The official FAQ says no documents are needed for the meal.",
+        "रसोई में कोई भी व्यक्ति भोजन कर सकता है। भोजन के समय कोई दस्तावेज लाना आवश्यक नहीं है।",
+        "ରାଜସ୍ଥାନ ଅନ୍ନପୂର୍ଣ୍ଣା ରୋଷେଇରେ ଯେକେହି ଖାଇପାରିବେ। ଭୋଜନ ପାଇଁ କୌଣସି କାଗଜପତ୍ର ଦରକାର ନାହିଁ।"
       ],
       "evidence": [
-        "src_rj_annapurna_rasoi",
-        2,
-        "शुद्ध, ताजा एवं पौष्टिक भोजन। सम्मानपूर्वक एक स्थान पर बैठाकर भोजन व्यवस्था"
+        "src_r2d_rj_annapurna_public_faq",
+        1,
+        "रसोई में कोई भी व्यक्ति बिना किसी भेदभाव के भोजन ग्रहण कर सकता है। नहीं, भोजन के समय कोई दस्तावेज लाना आवश्यक नहीं है।"
       ]
     },
     "eligibility": [
@@ -191,6 +284,17 @@
         1,
         "रसोई में कोई भी व्यक्ति बिना किसी भेदभाव के भोजन ग्रहण कर सकता है। नहीं, भोजन के समय कोई दस्तावेज लाना आवश्यक नहीं है।"
       ]
+    },
+    "helpline": {
+      "value": {
+        "number": "181",
+        "label": "Rajasthan Sampark helpline"
+      },
+      "evidence": [
+        "src_r3c_rj_help",
+        2,
+        "Sampark 181 Helpline"
+      ]
     }
   },
   "pmgkay": {
@@ -203,7 +307,28 @@
           "अंत्योदय अन्न योजना (एएवाई) परिवारों और प्राथमिक परिवारों (पीएचएच) लाभार्थियों को मुफ्त खाद्यान्न"
         ]
       }
-    ]
+    ],
+    "documents": [
+      {
+        "doc_id": "pmgkay_existing_nfsa_card",
+        "evidence": [
+          "src_wave1_official_17",
+          5,
+          "using their existing ration card/Aadhaar card"
+        ]
+      }
+    ],
+    "helpline": {
+      "value": {
+        "number": "1967",
+        "label": "PDS complaints where your state uses 1967"
+      },
+      "evidence": [
+        "src_wave1_official_17",
+        8,
+        "Helpline number 1967/1800 -State series number is operational in all the States/ UTs"
+      ]
+    }
   },
   "or_aahaar_overview": {
     "where_to_apply": {

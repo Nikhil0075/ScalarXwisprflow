@@ -76,3 +76,9 @@ Use a designated official directory seed for bounded discovery. A `scheme_direct
     python -m pytest -q knowledge/tests
 
 The sector filter selects network intake. The export step rebuilds the combined JSONL and sector shards from the local cache. The [catalog index](../catalog/index.json) includes state routing and child flags. See [expansion coverage](../reports/expansion.md), [retrieval checks](../reports/retrieval.md), [size estimates](../reports/size.md) and [validation](../reports/validation.md) before handing the export to the platform engineer.
+
+## Portable offline cache
+
+Copy the files listed in `knowledge/raw/MANIFEST.jsonl` to the same paths relative to `knowledge/raw/`. Each row records the SHA-256 and size of the cached file. Shared inputs such as OCR models and fetch diagnostics have a null source ID. The original-document digest remains in each source record.
+
+Include the duplicate source snapshots. Two URLs can resolve to the same underlying file and still have separate cached requests and evidence settings. For identical welfare files within the same sector and state, the builder prefers the higher-priority seed, then an explicitly reviewed legacy Hindi font decode, then the lower source ID. It keeps the established ordering for distinct sources and for the legacy sectors.

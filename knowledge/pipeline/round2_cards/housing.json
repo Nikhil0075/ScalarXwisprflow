@@ -58,6 +58,22 @@
           17,
           "सत्यापन करते समय लाभार्थी द्वारा एक वचन-पत्र भी दिया जाएगा"
         ]
+      },
+      {
+        "doc_id": "income_certificate",
+        "evidence": [
+          "src_r3c_pmayu2_faq",
+          45,
+          "Income certificate"
+        ]
+      },
+      {
+        "doc_id": "no_pucca_house_affidavit",
+        "evidence": [
+          "src_r3c_pmayu2_faq",
+          45,
+          "An affidavit stating the beneficiary does not own a pucca house"
+        ]
       }
     ],
     "where_to_apply": {
@@ -145,7 +161,18 @@
           "आवासहीन ग्रामीण परिवार तथा कच्चे या जीर्ण-शीर्ण घरों में रहने वाले परिवार।"
         ]
       }
-    ]
+    ],
+    "helpline": {
+      "value": {
+        "number": "1800-11-6446",
+        "label": "PMAY-G helpline"
+      },
+      "evidence": [
+        "src_r3c_pmayg_help",
+        3,
+        "Helpline: 1800-11-6446"
+      ]
+    }
   },
   "jh_abua_awas": {
     "where_to_apply": {
@@ -158,6 +185,75 @@
         "src_jh_abua_awas",
         4,
         "To avail the benefits of the scheme, contact the Mukhiya of the Panchayat or the block office"
+      ]
+    },
+    "documents": [
+      {
+        "doc_id": "abua_dhanbad_form",
+        "evidence": [
+          "src_r3_jh_abua_panchayat_schemes",
+          7,
+          "Filled Application Form"
+        ]
+      },
+      {
+        "doc_id": "abua_dhanbad_land",
+        "evidence": [
+          "src_r3_jh_abua_panchayat_schemes",
+          7,
+          "Copy of Own Land"
+        ]
+      },
+      {
+        "doc_id": "abua_dhanbad_aadhaar",
+        "evidence": [
+          "src_r3_jh_abua_panchayat_schemes",
+          7,
+          "Copy of Aadhaar Card"
+        ]
+      },
+      {
+        "doc_id": "abua_dhanbad_job_card",
+        "evidence": [
+          "src_r3_jh_abua_panchayat_schemes",
+          7,
+          "Copy of MGNREGA Job Card"
+        ]
+      },
+      {
+        "doc_id": "abua_dhanbad_bank",
+        "evidence": [
+          "src_r3_jh_abua_panchayat_schemes",
+          7,
+          "Copy of Bank Account Details"
+        ]
+      },
+      {
+        "doc_id": "abua_dhanbad_consent",
+        "evidence": [
+          "src_r3_jh_abua_panchayat_schemes",
+          7,
+          "Beneficiary Consent Form"
+        ]
+      },
+      {
+        "doc_id": "abua_dhanbad_photo",
+        "evidence": [
+          "src_r3_jh_abua_panchayat_schemes",
+          7,
+          "Photograph of Old House with Beneficiary"
+        ]
+      }
+    ],
+    "helpline": {
+      "value": {
+        "number": "181",
+        "label": "Jharkhand Jansamvad helpline"
+      },
+      "evidence": [
+        "src_r3c_jh_help",
+        1,
+        "Jansamvad : 181"
       ]
     }
   },

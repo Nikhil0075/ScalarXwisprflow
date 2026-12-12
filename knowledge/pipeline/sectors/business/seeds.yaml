@@ -876,5 +876,339 @@
     "jurisdiction": "central",
     "native_only": true,
     "article_layout": true
+  },
+  {
+    "id": "src_r3_supi_continuation_en",
+    "domain": "business",
+    "schemes": [
+      "stand_up_india"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2334978&lang=1&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Cabinet approves continuation of Stand-Up India to March 2031",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "index_pages": [
+      2
+    ]
+  },
+  {
+    "id": "src_r3_supi_continuation_hi",
+    "domain": "business",
+    "schemes": [
+      "stand_up_india"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335024&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi Cabinet decision on Stand-Up India",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "index_pages": [
+      2
+    ],
+    "alternate_of": "src_r3_supi_continuation_en"
+  },
+  {
+    "id": "src_r3_supi_continuation_or",
+    "domain": "business",
+    "schemes": [
+      "stand_up_india"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335249&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Odia Cabinet decision on Stand-Up India",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true,
+    "index_pages": [
+      2
+    ],
+    "alternate_of": "src_r3_supi_continuation_en"
+  },
+  {
+    "id": "src_r3_pib_jansamarth_applicant_hi",
+    "domain": "business",
+    "schemes": [
+      "mudra",
+      "pmegp",
+      "pm_svanidhi"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247079&lang=2&reg=3",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi JanSamarth application steps for credit-linked schemes",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_mudra_tg_local_papers",
+    "domain": "business",
+    "schemes": [
+      "mudra"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://peddapalli.telangana.gov.in/mudra/",
+    "publisher": "Peddapalli District Administration",
+    "title": "Peddapalli Mudra eligibility and indicative applicant documents",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-TG",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_only": true
+  },
+  {
+    "id": "src_r3_pib_pm_vishwakarma_application_guide_hi",
+    "domain": "business",
+    "schemes": [
+      "pm_vishwakarma"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=153531&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi Vishwakarma official scheme overview and enrolment",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_up_ghaziabad_youth_papers_hi",
+    "domain": "business",
+    "schemes": [
+      "up_yuva_swarojgar"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://ghaziabad.nic.in/%E0%A4%AE%E0%A5%81%E0%A4%96%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80-%E0%A4%AF%E0%A5%81%E0%A4%B5%E0%A4%BE-%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%B0%E0%A5%8B%E0%A4%9C%E0%A4%97/",
+    "publisher": "Ghaziabad District Administration",
+    "title": "Hindi Ghaziabad youth self-employment programme and checklist",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-UP",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_pages": [
+      1
+    ],
+    "district": "Ghaziabad"
+  },
+  {
+    "id": "src_r3_balrampur_pauni_status_hi",
+    "domain": "business",
+    "schemes": [
+      "ct_pauni_pasari"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://balrampur.gov.in/%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%AE-%E0%A4%94%E0%A4%B0-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE%E0%A4%8F%E0%A4%82/",
+    "publisher": "Balrampur District Administration",
+    "title": "Hindi Chhattisgarh district programme status register",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-CT",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_only": true,
+    "district": "Balrampur",
+    "sections": {
+      "1": [
+        [
+          "27. | पौनी पसारी योजना | नगरीय प्रशासन एवं विकास विभाग | निष्क्रि",
+          "28. | मुख्यमंत्री सुगम सड़क योजना | लोक निर्माण विभाग | निष्क्रिय"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "src_r3c_mudra_faq_2021",
+    "domain": "business",
+    "schemes": [
+      "mudra"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2021/dec/doc2021122931.pdf",
+    "title": "Pradhan Mantri MUDRA Yojana questions and answers",
+    "doc_type": "guideline",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "Press Information Bureau",
+    "pdf": true,
+    "content_pattern": "MUDRA",
+    "native_only": true
+  },
+  {
+    "id": "src_r3c_standup_faq_2022",
+    "domain": "business",
+    "schemes": [
+      "stand_up_india"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/apr/doc20224535701.pdf",
+    "title": "Stand-Up India questions and answers",
+    "doc_type": "guideline",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "Press Information Bureau",
+    "pdf": true,
+    "content_pattern": "Stand.?Up",
+    "native_only": true
+  },
+  {
+    "id": "src_r3c_svanidhi_help",
+    "domain": "business",
+    "schemes": [
+      "pm_svanidhi"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://nulm.gov.in/PDF/Upload_PDF/DAYNULMFortnightlyNewsletterIssueXV.pdf",
+    "title": "PM SVANidhi helpline for street vendors",
+    "doc_type": "guideline",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "Ministry of Housing and Urban Affairs",
+    "pdf": true,
+    "content_pattern": "SVANidhi",
+    "index_pages": [
+      9999
+    ],
+    "native_only": true
+  },
+  {
+    "id": "src_r3c_up_pmegp_guide",
+    "domain": "business",
+    "schemes": [
+      "pmegp"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://msme1connect.up.gov.in/GovernmentScheme/GovernmentScheme638740881655062171.pdf",
+    "title": "PMEGP application papers",
+    "doc_type": "guideline",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-UP",
+    "publisher": "MSME Department, Uttar Pradesh",
+    "pdf": true,
+    "content_pattern": "PMEGP|Prime Minister",
+    "local_example": true,
+    "native_only": true
+  },
+  {
+    "id": "src_r3c_or_shakti_loan_blis",
+    "domain": "business",
+    "schemes": [
+      "or_mission_shakti_loan"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://msblis.odisha.gov.in/OMS/UserInterface/Portal/BLIS.aspx",
+    "title": "Odisha Mission Shakti bank linkage",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-OR",
+    "publisher": "Department of Mission Shakti, Odisha",
+    "pdf": false,
+    "content_pattern": "Mission Shakti Loan",
+    "index_pages": [
+      4,
+      6
+    ]
+  },
+  {
+    "id": "src_r3c_br_mahila_rojgar_launch",
+    "domain": "business",
+    "schemes": [
+      "br_mahila_rojgar"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2171342&reg=48&lang=2",
+    "title": "Bihar Mukhyamantri Mahila Rojgar Yojana launch",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-BR",
+    "publisher": "Press Information Bureau",
+    "pdf": false,
+    "content_pattern": "Mahila Rojgar"
   }
 ]

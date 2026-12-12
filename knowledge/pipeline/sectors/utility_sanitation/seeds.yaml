@@ -78,7 +78,7 @@
   {
     "domain": "utility_sanitation",
     "schemes": [
-      "pmuy"
+      "sbm_g"
     ],
     "categories": [
       "general"
@@ -88,9 +88,9 @@
     "priority": "P1",
     "jurisdiction": "central",
     "publisher": "www.pib.gov.in",
-    "id": "src_ujjwala_2026_pib",
+    "id": "src_r3c_sbmg_toilets_2026",
     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294378&lang=1&reg=3",
-    "title": "Official LPG access programme parliamentary reply",
+    "title": "Household toilets under Swachh Bharat Mission Grameen, 2026",
     "pdf": false
   },
   {
@@ -857,5 +857,309 @@
     "jurisdiction": "central",
     "native_only": true,
     "article_layout": true
+  },
+  {
+    "id": "src_r3_wb_surya_documents",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "pm_surya_ghar"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://wb.gov.in/government-schemes-details-pm-surya-ghar-muft-bijli-yojana-scheme.aspx",
+    "publisher": "Government of West Bengal",
+    "title": "PM Surya Ghar documents and consumer application process in West Bengal",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-WB",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true
+  },
+  {
+    "id": "src_r3_sbm_uk_application_hi",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "sbm_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://swajal.uk.gov.in/hi/scheme/%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%9A%E0%A5%8D%E0%A4%9B-%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4-%E0%A4%AE%E0%A4%BF%E0%A4%B6%E0%A4%A8-%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A5%80%E0%A4%A3/",
+    "publisher": "Uttarakhand Drinking Water and Sanitation Department",
+    "title": "Hindi rural sanitation applications in Uttarakhand",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-UK",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true
+  },
+  {
+    "id": "src_r3_pm_janman_responses_hi",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "jal_jeevan_mission"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2318753&lang=1&reg=3",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi official Jal Jeevan Mission 2.0 handover and certification guidance",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_pib_jjm_water_quality_or",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "jal_jeevan_mission"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1954921&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Odia official rural water quality and water testing guidance",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "sections": {
+      "2": [
+        [
+          "ଯୋଜନା ଗୁଡ଼ିକର ଦୀର୍ଘକାଳୀନ",
+          "ସବ୍‌କା ସାଥ"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "src_r3_pib_water_2_0_status_hi",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "jal_jeevan_mission"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2243592&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi Jal Jeevan Mission 2.0 extension and community management",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_mh_thane_toilet_checklist",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "sbm_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://zpthane.maharashtra.gov.in/en/district-water-and-sanitation-department/",
+    "publisher": "Thane Zilla Parishad",
+    "title": "Thane household toilet incentive document checklist",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-MH",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_pages": [
+      27
+    ]
+  },
+  {
+    "id": "src_r3_pib_jjm_eligible_households_hi",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "jal_jeevan_mission"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290149&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi rural water supply coverage and household access",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_pib_jjm_odisha_governance_or",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "jal_jeevan_mission"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2245042&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Odia Odisha Jal Jeevan Mission 2.0 village governance agreement",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_mp_refill_helpline_service",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "mp_lpg_refill"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://cmhelpline.mp.gov.in/KnowYourEntitleDetail.aspx?Schemeid=965&pointvalue=0&status=BySchemeFor",
+    "publisher": "Madhya Pradesh CM Helpline",
+    "title": "Hindi service record for the Madhya Pradesh cooking gas refill grant",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-MP",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_pages": [
+      1
+    ]
+  },
+  {
+    "id": "src_r3_pib_water_gp_maintenance_hi",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "jal_jeevan_mission"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2310624&lang=2&reg=3",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi Jal Jeevan Mission local water management and service guidance",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_pib_water_handovers_hi",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "jal_jeevan_mission"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2316542&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi village water supply consumer operations and grievance channels",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_pib_water_grievance_hi",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "jal_jeevan_mission"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2336267&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi drinking water service support and grievance update",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true
+  },
+  {
+    "id": "src_r3c_surya_status_2026",
+    "domain": "utility_sanitation",
+    "schemes": [
+      "pm_surya_ghar"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2245159&reg=3&lang=2",
+    "title": "PM Surya Ghar progress and call centre, March 2026",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "Press Information Bureau",
+    "pdf": false,
+    "content_pattern": "Surya Ghar"
   }
 ]

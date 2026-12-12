@@ -51,7 +51,8 @@
       "sources": [
         "src_onorc",
         "src_wave1_official_16",
-        "src_wave1_official_17"
+        "src_wave1_official_17",
+        "src_r2c_onorc_countrywide_hi"
       ],
       "portal": "https://dfpd.gov.in/faqs/en",
       "status": "active",
@@ -129,7 +130,8 @@
         "ରାଜସ୍ଥାନ ଶ୍ରୀ ଅନ୍ନପୂର୍ଣ୍ଣା ରୋଷେଇ ଯୋଜନା"
       ],
       "sources": [
-        "src_rj_annapurna_rasoi"
+        "src_rj_annapurna_rasoi",
+        "src_r3c_rj_help"
       ],
       "portal": "https://shreeannapurnarasoi.rajasthan.gov.in/",
       "status": "unverified",

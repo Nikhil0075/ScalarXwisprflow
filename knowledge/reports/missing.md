@@ -199,7 +199,6 @@
 - PM JANMAN tribal housing applicant guide · src_r2c_adivaani_janman · robots.txt unavailable (SSLError) · [https://www.adivaani.tribal.gov.in/access/housing/pmjanman](https://www.adivaani.tribal.gov.in/access/housing/pmjanman)
 - Bonded labour rehabilitation · src_bonded_labour_rehab · no accessible public body or links · [https://www.labour.gov.in/ministry/our-division/details/child-bonded-and-women-labour-child-labour-kzN2QjMtQWa](https://www.labour.gov.in/ministry/our-division/details/child-bonded-and-women-labour-child-labour-kzN2QjMtQWa)
 - Official Shram Yogi Maandhan scheme notes · src_pmsym_rules · HTTP 404 · [https://labour.gov.in/sites/default/files/pmsym.pdf](https://labour.gov.in/sites/default/files/pmsym.pdf)
-- Rajasthan Vishwakarma unorganised worker pension · src_rj_vishwakarma_pension · named scheme not found in the cleared official text · [https://vishwakarmapension.rajasthan.gov.in/Home/About](https://vishwakarmapension.rajasthan.gov.in/Home/About)
 - Odisha construction worker registration in Odia · src_r2_or_rayagada_workers · HTTP 404 · [https://rayagada.odisha.gov.in/or/departments/sarama-o-karamacaarai-raajaya-baimaa](https://rayagada.odisha.gov.in/or/departments/sarama-o-karamacaarai-raajaya-baimaa)
 - Ministry service page for PM Shram Yogi Maandhan · src_r2c_maandhan_labour_portal · no accessible public body or links · [https://labour.gov.in/pm-sym](https://labour.gov.in/pm-sym)
 - Official ESIC service guide and ABVKY eligibility and claim procedures · src_r2c_esic_abvky_service_guide · no public scheme text passed the privacy screen · [https://esic.gov.in/attachments/circularfile/ESIC_1771842739.pdf](https://esic.gov.in/attachments/circularfile/ESIC_1771842739.pdf)
@@ -216,7 +215,6 @@
 - Odisha Subhadra Yojana · src_or_subhadra · no public scheme text passed the privacy screen · [https://wcd.odisha.gov.in/sites/default/files/2025-06/148.%20Lt.%20No.%2019188Dt.%2029.08.2024%20Circulation%20of%20Subhadra%20guideline%20English.pdf](https://wcd.odisha.gov.in/sites/default/files/2025-06/148.%20Lt.%20No.%2019188Dt.%2029.08.2024%20Circulation%20of%20Subhadra%20guideline%20English.pdf)
 - Odisha Subhadra standard operating procedure · src_or_subhadra_sop · robots.txt returned HTTP 403 · [https://wcd.odisha.gov.in/sites/default/files/2025-07/26139%20Dt.%2011.11.2024%20SOP%20Subhadra%20English.pdf](https://wcd.odisha.gov.in/sites/default/files/2025-07/26139%20Dt.%2011.11.2024%20SOP%20Subhadra%20English.pdf)
 - India Post small-savings guide to Sukanya Samriddhi · src_post_savings_ebook · HTTP 404 · [https://www.indiapost.gov.in/VAS/Pages/News/IP_24102024_Ebook_SB_English.pdf](https://www.indiapost.gov.in/VAS/Pages/News/IP_24102024_Ebook_SB_English.pdf)
-- Rajasthan Palanhar Yojana · src_rj_palanhar · named scheme not found in the cleared official text · [https://sje.rajasthan.gov.in/Misc/GuidlineofPalanharScheme.pdf](https://sje.rajasthan.gov.in/Misc/GuidlineofPalanharScheme.pdf)
 - Chhattisgarh Mahtari Vandan Yojana · src_ct_mahtari_vandan · named scheme not found in the cleared official text · [https://finance.cg.gov.in/budget_doc/2026-2027/key_Highlight/Key_Highlight-E.pdf](https://finance.cg.gov.in/budget_doc/2026-2027/key_Highlight/Key_Highlight-E.pdf)
 - PMMVY benefits, eligibility and registration documents · src_r2_pmmvy_docs · robots.txt unavailable (SSLError) · [https://www.wcd.gov.in/women/pradhan-mantri-matru-vandana-yojna](https://www.wcd.gov.in/women/pradhan-mantri-matru-vandana-yojna)
 - Subhadra qualifying conditions and filing guidelines · src_r2c_subhadra_guideline · robots.txt returned HTTP 403 · [https://wcd.odisha.gov.in/sites/default/files/2024-08/SUBHADRA%20Guideline-Eng_1.pdf](https://wcd.odisha.gov.in/sites/default/files/2024-08/SUBHADRA%20Guideline-Eng_1.pdf)
@@ -305,9 +303,18 @@
 - Madhu Babu Pension Yojana policy and forms · selected page extracts from [src_r2_mbp_application](https://ssepd.odisha.gov.in/sites/default/files/2024-04/GUIDELINE%20ON%20MADHU%20BABU%20PENSION%20YOJANA%20%28MBPY%29.pdf)
 - ABADANA operational guidelines · selected page extracts from [src_r2_abadana_guidelines](https://ssepd.odisha.gov.in/sites/default/files/2024-04/ABADANA%20guidelines.pdf)
 - Official Sweekruti eligibility and service chapters · selected page extracts from [src_r2c_sweekruti_district_public](https://ssepd.odisha.gov.in/sites/default/files/2024-01/Guideline%20on%20Sweekruti.pdf)
+- NSAP official blank form and supporting papers for Manipur · selected page extracts from [src_r3_nsap_manipur_form](https://socialwelfare.mn.gov.in/media/filer_public/08/23/08236136-ac0c-46b6-a34e-c48164f59061/nsapapplicationform.pdf)
+- AVYAY guideline pages on identity evidence for senior citizen support · selected page extracts from [src_r3_avyay_documentary_identity_guidelines](https://ssepd.odisha.gov.in/sites/default/files/2024-04/Guideline%20on%20Atal%20Vayo%20Abhyuday%20Yojana%20%28AVYAY%29.pdf)
+- SMILE scheme support for transgender persons · selected page extracts from [src_r3c_smile_factsheet_2026](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc2026420851801.pdf)
+- SMILE scheme and the transgender certificate · selected page extracts from [src_r3c_smile_certificate](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/jun/doc202263068801.pdf)
 - Central TB Division historical nutrition benefit circular · selected page extracts from [src_tb_poshan_guideline](https://tbcindia.mohfw.gov.in/wp-content/uploads/2023/05/6851513623Nutrition-support-DBT-Scheme-details.pdf)
 - Maternal health programme summary · selected page extracts from [src_wave1_official_07](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc202666885701.pdf)
 - Odia public information on Ayushman Bharat health coverage · selected page extracts from [src_r2d_pmjay_odia_sept_mag](https://newindiasamachar.pib.gov.in/archive/pdf/NIS%20Odia%20September%2016-30.pdf)
+- National Ni-kshay Poshan recipient and banking verification instructions · selected page extracts from [src_r3_nikshay_ppsa_sop](https://nti.gov.in/wp-content/uploads/2024/07/FINAL-24-006_PPSA-SOP_2.2.2024.pdf)
+- Official PMSMA instructions for pregnant women · selected page extracts from [src_r3_pmsma_nhm_checkup_leaflet](https://pmsma.mohfw.gov.in/wp-content/uploads/2016/10/i-am-pregnant-women.pdf)
+- Madhya Pradesh JSSK hospital and Anganwadi support · selected page extracts from [src_r3_jssk_mp_social_protection](https://mphc.gov.in/PDF/web_pdf/JJC/PDF/LAW%20%26%20POLICY/GUIDELINES/Social%20Protection%20Schemes%20for%20Children%20and%20Adolescents%20in%20Madhya%20Pradesh.pdf)
+- Official GJAY coverage, programme rules and application history · selected page extracts from [src_r3_or_state_health_eligibility_report](https://health.odisha.gov.in/sites/default/files/2025-03/Annual%20Activity%20Report%202024-25%20final%20%20%283%29.pdf)
+- Rajasthan MAA Yojana cover and eligible families · selected page extracts from [src_r3c_rj_maa_cover_2024](https://rajswasthya.rajasthan.gov.in/admin/upload/tender_file/2021-25/Bid%20Document-Document%201731503624.pdf)
 - Department food portability explainer · selected page extracts from [src_wave1_official_16](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10448_20261112_11530101.pdf)
 - Public distribution and ration reforms overview · selected page extracts from [src_wave1_official_17](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/oct/doc20251015667601.pdf)
 - Odisha Aahaar programme · selected page extracts from [src_or_aahaar_overview](https://urban.odisha.gov.in/sites/default/files/2023-09/AAHAR.pdf)
@@ -319,6 +326,8 @@
 - PMAY-G Awaas Plus survey procedure · selected page extracts from [src_r2_pmayg_awaa_sop](https://pmayg.dord.gov.in/netiay/writereaddata/Circulars/SOP_AwaasPlus2024.pdf)
 - PMAY-U 2.0 operational guidelines in Hindi · selected page extracts from [src_r2c_pmay_u_hindi](https://pmaymis.gov.in/PMAYMIS2_2024/Operational-Guidelines-of-PMAY-U-2-Hindi.pdf)
 - PM-JANMAN operational guidelines for housing and eligibility · selected page extracts from [src_r2d_pm_janman_official_guide](https://tribal.nic.in/downloads/PM-JANMAN/PM-JANMAN-OperationalGuidelines2024.pdf)
+- Jharkhand district list of housing application documents · selected page extracts from [src_r3_jh_abua_panchayat_schemes](https://cdnbbsr.s3waas.gov.in/s3ec052151b4c76b4dcb048d06a5c32942/uploads/2025/07/2025071047.pdf)
+- PM-JANMAN rural housing guidelines · selected page extracts from [src_r3c_tr_janman_guidelines](https://panchayat.tripura.gov.in/sites/default/files/2024-09/JANMAN.pdf)
 - 2 Affordable Housing in Partnership - Standard Operating Procedure (April, 2026) Click Here · selected page extracts from [src_pmay_u_guidance_87cb32e2bb](https://pmay-urban.gov.in/uploads/guidelines/AHP-SOP.pdf)
 - Pradhan Mantri Shram Yogi Maandhan · selected page extracts from [src_pm_sym](https://www.labour.gov.in/static/uploads/2025/07/cdc13db52c1398b561576094a81b7b7d.pdf)
 - Odisha construction worker death and funeral assistance · selected page extracts from [src_or_worker_death_funeral](https://labourdirectorate.odisha.gov.in/sites/default/files/2022-03/OB%26OCWWB-Death%20%26%20Funeral%20Benefits%20Schemes.pdf)
@@ -327,6 +336,7 @@
 - PM Shram Yogi Maandhan, Odia enrolment and process pages · selected page extracts from [src_r2c_maandhan_manual_or](https://newindiasamachar.pib.gov.in/WriteReadData/Magazine/2023/Mar/M2023030118.pdf)
 - Odisha construction worker welfare board rules and eligible benefits · selected page extracts from [src_r2d_odisha_bocw_gazette](https://labourdirectorate.odisha.gov.in/sites/default/files/2022-04/W.pdf)
 - Official ESIC ABVKY claim and applicant requirements · selected page extracts from [src_r2d_abvky_odisha_brochure](https://roodisha.esic.gov.in/attachments/publicationfile/d6e14f86c51e3210aaa3b3eb4cd086e5.pdf)
+- Central Sector Scheme for Rehabilitation of Bonded Labourer 2021 · selected page extracts from [src_r3c_bonded_scheme_rules](https://www.labour.gov.in/static/uploads/2025/07/7226a7261c4387fb57c7c8f7116a13e8.pdf)
 - DBT Mission bank seeding process · selected page extracts from [src_dbt_adhar_seeding](https://dbtbharat.gov.in/data/aadhaar-uidai/Aadhaar-seeding-process.pdf)
 - Atal Pension Yojana features and access · selected page extracts from [src_wave1_official_19](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/may/doc202558551701.pdf)
 - Official Hindi service terms for household insurance and pensions · selected page extracts from [src_r2c_jan_suraksha_latest_hindi](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/may/doc2026530879801.pdf)
@@ -334,8 +344,13 @@
 - Sukanya Samriddhi Account · selected page extracts from [src_sukanya_samriddhi](https://www.nsiindia.gov.in/writereaddata/SchemeRules/SukanyaSamriddhiAccountSchemeRule.pdf)
 - Odisha Mamata PMMVY · selected page extracts from [src_or_mamata_pmmvy](https://wcd.odisha.gov.in/sites/default/files/2025-06/FAQs%20-English.pdf)
 - Mamata PMMVY guidance for Anganwadi workers · selected page extracts from [src_mamata_nutrition_help](https://wcd.odisha.gov.in/sites/default/files/2025-06/Guidelines%20for%20AWW%20%28English%29%20%281%29.pdf)
+- Rajasthan Palanhar Yojana · selected page extracts from [src_rj_palanhar](https://sje.rajasthan.gov.in/Misc/GuidlineofPalanharScheme.pdf)
+- Manipur Mission Vatsalya sponsorship form and applicant papers · selected page extracts from [src_r3_mn_vatsalya_sponsorship_form](https://socialwelfare.mn.gov.in/media/filer_public/3c/01/3c01c51a-e240-46ea-9aa6-5714cd5f9d41/sponsorship__form_under_mission_vatsalya.pdf)
+- Malkangiri working women hostel resident application checklist · selected page extracts from [src_r3_or_malkangiri_sakhi_niwas_documents](https://malkangiri.odisha.gov.in/sites/default/files/2026-03/Regarding%20revised%20uploading%20of%20Notice%20Publication%20for%20Sakhi%20Niwas%20%28Working%20Women%20Hostel%29%2C%20Malkangiri%20in%20the%20District%20portal..pdf)
+- Official ration e-KYC and face-recognition FAQ · selected page extracts from [src_r3_wcd_poshan_kyc_frs_faq_b](https://wcd.gov.in/documents/uploaded/1768217409_WSYiShub5B.pdf)
 - Jharkhand Guruji Student Credit Card scheme amendment · selected page extracts from [src_jh_guruji_credit_card](https://www.jharkhand.gov.in/PDepartment/ViewDoc?id=D013DO0058SD0013815092026122014192)
 - Rajasthan scholarship one-time registration and identity instructions · selected page extracts from [src_r2c_rj_nsp_otr_hi](https://sje.rajasthan.gov.in/siteadmin/Uploads/202512091745585843.pdf)
+- Bihar Student Credit Card application process · selected page extracts from [src_r3c_br_bscc_process](https://www.7nishchay-yuvaupmission.bihar.gov.in/resources/Process_Flow_for_BSCC.pdf)
 - Specifications · selected page extracts from [src_nsp_scholarships_current_26465be093](https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_3039_G.pdf)
 - Specifications · selected page extracts from [src_nsp_scholarships_current_d93d7bd84d](https://scholarships.gov.in/public/schemeGuidelines/AICTE/PM_USPY(SSSJKL)SchemeSpecifications.pdf)
 - Specifications · selected page extracts from [src_nsp_scholarships_current_2d29dd0cbc](https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2010_G.pdf)
@@ -347,8 +362,13 @@
 - Official guidance on the rural employment transition · selected page extracts from [src_rural_employment_transition](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/may/doc2026511867701.pdf)
 - Annual report sections on PMKVY 4.0 training in Hindi · selected page extracts from [src_r2c_pmkvy_hi_annreport](https://www.msde.gov.in/static/uploads/2024/02/9af9ad7e1c49a4e785a392a595d10273.pdf)
 - DDU-GKY official Hindi orientation and applicant guide · selected page extracts from [src_r2c_up_ddu_guide_hi](https://www.upsdm.gov.in/Content/WebAssets/images/resource/DDU-GKY1.pdf)
+- DDU-GKY questions and answers · selected page extracts from [src_r3c_ddugky_faq_2022](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/jan/doc2022163601.pdf)
 - Stand-Up India enterprise loans · selected page extracts from [src_stand_up_india](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/apr/doc202544534501.pdf)
 - PM Vishwakarma artisan support · selected page extracts from [src_pm_vishwakarma](https://www.dcmsme.gov.in/PMV-Ebook/PMV.pdf)
+- Pradhan Mantri MUDRA Yojana questions and answers · selected page extracts from [src_r3c_mudra_faq_2021](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2021/dec/doc2021122931.pdf)
+- Stand-Up India questions and answers · selected page extracts from [src_r3c_standup_faq_2022](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/apr/doc20224535701.pdf)
+- PM SVANidhi helpline for street vendors · selected page extracts from [src_r3c_svanidhi_help](https://nulm.gov.in/PDF/Upload_PDF/DAYNULMFortnightlyNewsletterIssueXV.pdf)
+- PMEGP application papers · selected page extracts from [src_r3c_up_pmegp_guide](https://msme1connect.up.gov.in/GovernmentScheme/GovernmentScheme638740881655062171.pdf)
 - PM Surya Ghar Muft Bijli Yojana · selected page extracts from [src_pm_surya_ghar](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/mar/doc2025313520001.pdf)
 - Swachh Bharat Mission Gramin · selected page extracts from [src_sbm_g](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc202611750301.pdf)
 - November 2026 official rooftop solar factsheet · selected page extracts from [src_solar_2026_factsheet](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10462_20261113_13064301.pdf)
@@ -357,13 +377,15 @@
 - Hindi household and village sanitation public guidance · selected page extracts from [src_r2d_sbm_hindi_ddws](https://www.swachhbharatmission.ddws.gov.in/sites/default/files/Swachhata-Samachar-Hindi/Swachhata_Samachar_Hindi_August_2023_0.pdf)
 - Official Odia Jal Jeevan Mission overview and local participation · selected page extracts from [src_r2d_odia_jal_magazine_core](https://newindiasamachar.pib.gov.in/archive/pdf/NIS%20Odia%20November1-15.pdf)
 - JJM-Guideline-Hindi.pdf · selected page extracts from [src_jjm_hindi_rules_9ddb614a2c](https://jaljeevanmission.gov.in/sites/default/files/guideline/JJM-Guideline-Hindi.pdf)
-- National Legal Services Authority Hindi citizen guidance · selected page extracts from [src_r2c_nalsa_guide_hi](https://cdnbbsr.s3waas.gov.in/s3ec0487f7ee4fdb57bdfd52179947211b/uploads/2024/09/2024092466.pdf)
 - Odisha bus fare concessions · selected page extracts from [src_od_bus_concession](https://odishatransport.gov.in/Application/uploadDocuments/Notification/Rules_1794567848.pdf)
 - Indian Railways annual facilities report excerpt · selected page extracts from [src_rail_pwd_2025_report](https://rb.indianrailways.gov.in/uploads/directorate/stat_econ/2025/Indian%20Railways%20Annual%20Report%20%20Accounts%202023-24%20-English.pdf)
 - Khelo India sports development · selected page extracts from [src_khelo_india](https://www.sportsauthorityofindia.gov.in/sai_new/public/assets/uploads/news/68e6d141-a3b3-4ffd-aa6f-9f9def076d7d.pdf)
 - National welfare for sportspersons · selected page extracts from [src_sportsperson_welfare](https://sports.yas.gov.in/public-file/guidelines/guidelines_20261030170534_e75e33d21978.pdf)
 - Odisha Mukhyamantri Kalakar Sahayata · selected page extracts from [src_or_artist_pension](https://culture.odisha.gov.in/sites/default/files/2022-06/Mukhyamantri-kalakar-yojna.pdf)
 - Official Khelo India athlete identification and training pathway · selected page extracts from [src_r2d_khelo_athlete_pathway](https://dashboard.kheloindia.gov.in/public/front/assets/become_kia/How%20to%20become%20a%20Khelo%20India%20Athlete.pdf)
+- Odisha artist pension eligibility and applicant papers · selected page extracts from [src_r3_artist_odisha_sdg_compendium](https://sdg.odisha.gov.in/uploads/6a3c82c2-ab10-41d2-892d-d60d95d5f36b_70ef39e0-e870-460a-b5ba-be4023540267.pdf)
+- Hindi state guide for CSC kiosk operator registration · selected page extracts from [src_r3_uk_csc_applicant_hindi](https://cdnbbsr.s3waas.gov.in/s3e9412ee564384b987d086df32d4ce6b7/uploads/2025/01/202501301792739511.pdf)
+- Academic Bank of Credits, APAAR and the National Academic Depository · selected page extracts from [src_r3c_nad_apaar_2026](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc202675912501.pdf)
 - Rajasthan senior citizen pilgrimage · selected page extracts from [src_rj_senior_pilgrimage](https://janaadhaar.rajasthan.gov.in/content/dam/doitassets/janaadhaar/PDF/State_Schemes_Notified_under_Aadhaar/37.Devasthan%20varishath%20nagrik%20Tirth%20Yatra.pdf)
 - Odisha senior citizen pilgrimage revised guidelines · selected page extracts from [src_or_bntyy_revised](https://dot.odisha.gov.in/sites/default/files/2022-06/Baristha%20Nagarika%20Tirtha%20Yatra%20Yojana%20%28BNTYY%29%20Revised%20Guideline%202018.pdf)
 - Tourism Ministry report excerpt on service-provider training · selected page extracts from [src_tourism_report_hsrt](https://data.tourism.gov.in/mrd/Uploads/annual-reports/Ministry%20of%20Tourism%20Annual%20Report_2024-25_ENGLISH_0_1.pdf)
@@ -381,35 +403,21 @@
 - pmuy · age · operational: no verified verbatim match
 - od_madhu_babu_pension · monthly_assistance: conflict report awaits evidence on both sides
 - od_travel_concession: no accepted official source for catalog entry
-- br_old_age_pension: no accepted official source for catalog entry
-- br_laxmibai_pension: no accepted official source for catalog entry
-- up_old_age_pension: no accepted official source for catalog entry
-- up_widow_pension: no accepted official source for catalog entry
 - br_kabir_antyeshti: no accepted official source for catalog entry
-- br_family_benefit: no accepted official source for catalog entry
-- rj_maa_arogya: no accepted official source for catalog entry
 - or_antyodaya_gruha: no accepted official source for catalog entry
 - or_nirman_pucca: no accepted official source for catalog entry
-- bonded_labour_rehab: no accepted official source for catalog entry
-- rj_vishwakarma_pension: no accepted official source for catalog entry
-- rj_palanhar: no accepted official source for catalog entry
-- ct_mahtari_vandan: no accepted official source for catalog entry
 - br_cm_pratigya: no accepted official source for catalog entry
-- or_mission_shakti_loan: no accepted official source for catalog entry
-- tele_law: no accepted official source for catalog entry
-- nyaya_bandhu: no accepted official source for catalog entry
 - or_oslsa_legal_aid: no accepted official source for catalog entry
 - dl_dtc_pass: no accepted official source for catalog entry
-- nad: no accepted official source for catalog entry
-- mp_senior_pilgrimage: no accepted official source for catalog entry
 
 ## Duplicate originals
 
 - src_scholarship_list_hi_d04485823e uses src_scholarship_csc · [https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2025/12/20251215975948297.pdf](https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2025/12/20251215975948297.pdf)
 - src_pmay_u_guidance_4688b36547 uses src_r2c_pmay_u_hindi · [https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2-Hindi.pdf](https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2-Hindi.pdf)
 - src_r2c_pm_sym_current_procedure uses src_pm_sym · [https://www.labour.gov.in/static/uploads/2025/07/cdc13db52c1398b561576094a81b7b7d.pdf](https://www.labour.gov.in/static/uploads/2025/07/cdc13db52c1398b561576094a81b7b7d.pdf)
-- src_r2c_ncs_public_jobs_hi uses src_r2c_ncs_faq_hindi · [https://ncs.gov.in](https://ncs.gov.in)
 - src_r2c_ncs_faq_jobseeker_hi uses src_r2c_ncs_faq_hindi · [https://ncs.gov.in](https://ncs.gov.in)
+- src_r2c_ncs_public_jobs_hi uses src_r2c_ncs_faq_hindi · [https://ncs.gov.in](https://ncs.gov.in)
 - src_r2_vishwakarma_guidelines uses src_pm_vishwakarma · [https://www.dcmsme.gov.in/PMV-Ebook/PMV.pdf](https://www.dcmsme.gov.in/PMV-Ebook/PMV.pdf)
 - src_r2c_pmuy_official_faq uses src_pmuy · [https://www.pmuy.gov.in/faq.html](https://www.pmuy.gov.in/faq.html)
 - src_r2c_nalsa_latest_faq_en uses src_nalsa_public_faq · [https://nalsa.gov.in/faqs/](https://nalsa.gov.in/faqs/)
+- src_r3_hp_nalsa_help_hindi uses src_r2c_hp_nalsa_citizen_hi · [https://himachalpradesh.nalsa.gov.in/hi/%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BF%E0%A4%95-%E0%A4%B8%E0%A4%B9%E0%A4%BE%E0%A4%AF%E0%A4%A4%E0%A4%BE/](https://himachalpradesh.nalsa.gov.in/hi/%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BF%E0%A4%95-%E0%A4%B8%E0%A4%B9%E0%A4%BE%E0%A4%AF%E0%A4%A4%E0%A4%BE/)

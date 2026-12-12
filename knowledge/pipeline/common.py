@@ -6,6 +6,7 @@ import os
 import re
 import time
 from datetime import datetime, timezone
+from itertools import zip_longest
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -109,6 +110,12 @@ def jsonl(path, rows):
     with temp.open("w", encoding="utf-8", newline="\n") as stream:
         for row in rows:
             stream.write(json.dumps(row, ensure_ascii=False, separators=(",", ":")) + "\n")
+    if destination.is_file():
+        with temp.open(encoding="utf-8") as generated, destination.open(encoding="utf-8") as existing:
+            unchanged = all(before == after for before, after in zip_longest(existing, generated))
+        if unchanged:
+            temp.unlink()
+            return
     replace_output(temp, destination)
 
 

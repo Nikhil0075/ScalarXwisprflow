@@ -77,6 +77,8 @@
         "ବନ୍ଧୁଆ ଶ୍ରମିକ ପୁନର୍ବାସ"
       ],
       "sources": [
+        "src_r3c_bonded_scheme_rules",
+        "src_r3c_bonded_pib_2025",
         "src_bonded_labour_rehab"
       ],
       "portal": "https://www.labour.gov.in/ministry/our-division/details/child-bonded-and-women-labour-child-labour-kzN2QjMtQWa",
@@ -96,7 +98,8 @@
       ],
       "sources": [
         "src_esic_abvky",
-        "src_wave1_official_15"
+        "src_wave1_official_15",
+        "src_r3c_esic_help"
       ],
       "portal": "https://www.esic.gov.in/abvky",
       "status": "unverified",
@@ -150,7 +153,8 @@
         "ଉତ୍ତରପ୍ରଦେଶ ପ୍ରବାସୀ ଶ୍ରମିକ ସହାୟତା"
       ],
       "sources": [
-        "src_up_migrant_support"
+        "src_up_migrant_support",
+        "src_r3c_up_help"
       ],
       "portal": "https://nri.up.gov.in/en/article/migrant-workers",
       "status": "unverified",
@@ -240,9 +244,12 @@
         "ରାଜସ୍ଥାନ ବିଶ୍ୱକର୍ମା ଶ୍ରମିକ ପେନସନ"
       ],
       "sources": [
-        "src_rj_vishwakarma_pension"
+        "src_rj_vishwakarma_pension",
+        "src_r3c_rj_vishwakarma_rules_hi",
+        "src_r3c_rj_vishwakarma_faq_hi",
+        "src_r3c_rj_help"
       ],
-      "portal": "https://vishwakarmapension.rajasthan.gov.in/Home/About",
+      "portal": "https://vishwakarmapension.rajasthan.gov.in/",
       "status": "unverified",
       "audience": [
         "worker",

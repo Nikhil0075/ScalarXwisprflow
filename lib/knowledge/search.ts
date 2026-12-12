@@ -5,6 +5,7 @@
  * so nothing here is invented. The Codex corpus (knowledge/processed) is added on the server by
  * corpus.server.ts through addPassages + setGlossary.
  */
+import { stateAllowed, statesNamed } from "./states";
 import data from "../../data/schemes.json";
 import { loc, tr } from "../core/i18n";
 import { formatINR, matchesWord, parseClass, tokenize } from "../core/normalize";
@@ -385,7 +386,8 @@ const LEVEL_BOOST: Record<Passage["level"], number> = { seed: 1.5, L0: 0.8, L1: 
 
 /**
  * @param opts.region the person's state (e.g. IN-OR): other states' passages are left out, so an Odisha
- *   user never hears a Rajasthan rule. "IN" or undefined = no state filter.
+ *   user never hears a Rajasthan rule unless they ask about Rajasthan. "IN" (Other state) = national
+ *   passages only; undefined = no state filter.
  */
 export function searchKnowledge(query: string, opts: { lang: Lang; scheme?: string; k?: number; domain?: string; region?: string }): Hit[] {
   const qTokens = tokenize(query);
@@ -401,9 +403,9 @@ export function searchKnowledge(query: string, opts: { lang: Lang; scheme?: stri
   const k1 = 1.4;
   const b = 0.75;
   const N = DOCS_IDX.length;
-  const region = opts.region && opts.region !== "IN" ? opts.region : undefined;
+  const named = statesNamed(query);
   const docs = DOCS_IDX.filter(
-    (d) => (!opts.domain || d.p.domain === opts.domain) && (!region || !d.p.state || d.p.state === "IN" || d.p.state === region),
+    (d) => (!opts.domain || d.p.domain === opts.domain) && stateAllowed(d.p.state, opts.region, named),
   );
   const scored = docs.map((d) => {
     let lexical = 0;
@@ -414,14 +416,16 @@ export function searchKnowledge(query: string, opts: { lang: Lang; scheme?: stri
       lexical += w * idf * ((f * (k1 + 1)) / (f + k1 * (1 - b + (b * d.len) / AVG)));
     }
     const p = d.p;
+    const stateHit = !!p.state && named.includes(p.state); // "Bihar widow pension": Bihar's page before the national one
     const schemeHit = p.schemes.some((x) => wantSchemes.has(x));
     const topicHit = wantTopics.some((t) => p.topics.includes(t) || (t === "fee" && p.schemes.includes("udid") && p.level === "seed" && p.topics.includes("eligibility")));
     // When the question names a scheme, other schemes' text counts for less (word overlap alone misleads).
-    let s = wantSchemes.size ? lexical * (schemeHit ? 1.6 : 0.55) : lexical;
+    let s = wantSchemes.size ? lexical * (schemeHit || stateHit ? 1.6 : 0.55) : lexical;
     if (schemeHit) s += 3;
     // Same for the topic asked about (papers, where, fee…): on-topic text wins over a generic mention.
     if (wantTopics.length) s = topicHit ? s * 1.25 + 3 : s * 0.8;
     if (c.has("fee") && p.id === "udid:overview") s += 1; // "no fee" lives in the UDID overview
+    if (stateHit) s = s * 1.25 + 3;
     s += LEVEL_BOOST[p.level];
     if (p.lang === opts.lang) s += 0.5;
     // Topic words alone ("who", "where") are not evidence: need the scheme or real word overlap.
