@@ -148,4 +148,4 @@
 | PASS | 300 glossary concepts with all four language labels | 544 glossary concepts |
 | PASS | 120 questions, 30 per language, around 15 out of scope | 124 questions, 16 designed out of scope, 20 unanswerable in this build |
 | PASS | Answerable question references resolve |  |
-| PASS | Unpacked package size recorded | 407.30 MB |
+| PASS | Unpacked package size recorded | 407.31 MB |

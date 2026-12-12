@@ -26,6 +26,16 @@ const NATIVE: Record<Lang, string[]> = {
   en: ["disability", "farmer", "tenant", "sharecropper", "labourer", "crutches", "yes", "no"],
 };
 
+/**
+ * States and schemes people name in their first words. Without them "बिहार" came back as "बाहर" and "उज्ज्वला"
+ * as "उजाला", and the answer was about the wrong thing. Not sent while a question is being answered.
+ */
+const NAMES: Record<Lang, string[]> = {
+  hi: ["बिहार", "उत्तर प्रदेश", "ओडिशा", "मध्य प्रदेश", "राजस्थान", "झारखंड", "छत्तीसगढ़", "विधवा", "वृद्धावस्था", "उज्ज्वला", "मुद्रा", "आयुष्मान", "महतारी वंदन", "विश्वकर्मा", "स्वनिधि", "सुभद्रा"],
+  or: ["ବିହାର", "ଉତ୍ତର ପ୍ରଦେଶ", "ଓଡ଼ିଶା", "ଝାଡ଼ଖଣ୍ଡ", "ଛତିଶଗଡ଼", "ବିଧବା", "ବାର୍ଦ୍ଧକ୍ୟ", "ଉଜ୍ଜ୍ୱଳା", "ମୁଦ୍ରା", "ଆୟୁଷ୍ମାନ", "ସୁଭଦ୍ରା", "ବିଶ୍ୱକର୍ମା"],
+  en: ["Bihar", "Uttar Pradesh", "Odisha", "Madhya Pradesh", "Rajasthan", "Jharkhand", "Chhattisgarh", "widow pension", "old age pension", "Ujjwala", "MUDRA", "Ayushman", "Mahtari Vandan", "Vishwakarma", "SVANidhi", "Subhadra"],
+};
+
 /** Extra words for the question being asked right now. */
 const FOR_FIELD: Partial<Record<string, Record<Lang, string[]>>> = {
   landHectares: { hi: ["गुंठा", "डिसमिल", "कट्ठा"], or: ["ଡିସମିଲ", "ବିଘା"], en: ["decimal", "bigha", "guntha"] },
@@ -35,7 +45,7 @@ const FOR_FIELD: Partial<Record<string, Record<Lang, string[]>>> = {
 
 export function keytermsFor(lang: Lang, step?: Step): string[] {
   const field = step && (step.kind === "ask" || step.kind === "confirm") ? step.field : undefined;
-  const extra = (field && FOR_FIELD[field]?.[lang]) || [];
+  const extra = field ? (FOR_FIELD[field]?.[lang] ?? []) : NAMES[lang];
   const all = [...extra, ...NATIVE[lang], ...COMMON];
   return [...new Set(all.map((t) => t.trim()).filter((t) => t && t.length <= MAX_LEN))].slice(0, MAX_TERMS);
 }

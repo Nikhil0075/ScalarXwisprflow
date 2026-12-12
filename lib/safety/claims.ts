@@ -27,6 +27,13 @@ function durationUnits(text: string): Set<string> {
   return out;
 }
 
+/**
+ * "उम्र 18 वर्ष": an age, not how long something takes. The official line often says only "at least 18".
+ * The number itself is still checked against the sources.
+ */
+const AGE = new Set(nfc(["age", "aged", "old", "older", "umar", "umra", "umr", "उम्र", "आयु", "ବୟସ", "ବୟସର"]));
+const isAge = (sentence: string) => tokenize(sentence).some((t) => AGE.has(t)) && numbersIn(sentence).length > 0;
+
 export interface ClaimCheck {
   /** Numbers in the answer that no source contains. */
   numbers: number[];
@@ -43,7 +50,9 @@ export function checkClaims(answer: string, sources: string[]): ClaimCheck {
   const allowed = new Set(sources.flatMap(numbersIn));
   const numbers = [...new Set(numbersIn(answer))].filter((n) => n !== 1 && !allowed.has(n));
   const srcUnits = durationUnits(sources.join(" "));
-  const durations = [...durationUnits(answer)].filter((u) => !srcUnits.has(u));
+  const timed = answer.split(/[।.!?]+\s*/).filter((part) => !isAge(part)).join(" । ");
+  const notAge = durationUnits(timed);
+  const durations = [...durationUnits(answer)].filter((u) => !srcUnits.has(u) && (u !== "year" || notAge.has(u)));
   return { numbers, durations };
 }
 

@@ -13,6 +13,8 @@ export interface OpenCard {
   name: { en: string; hi: string; or: string };
   aliases: string[];
   benefit: { en: string; hi: string; or: string } | null;
+  /** The official page the amount was read from, when it is not source_url. */
+  benefit_url?: string;
   where: { en: string; hi: string; or: string } | null;
   /** url: the official page this paper is listed on, when it is not source_url. */
   docs: { en: string; hi: string; or: string; url?: string }[];

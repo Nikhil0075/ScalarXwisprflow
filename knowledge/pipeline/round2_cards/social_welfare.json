@@ -241,7 +241,19 @@
           "For age, the birth certificate or school certificate may be relied on."
         ]
       }
-    ]
+    ],
+    "benefit_summary": {
+      "value": [
+        "₹200 a month from the central government from age 60 to 79, and ₹500 from age 80. Many states add their own money on top.",
+        "केंद्र सरकार से 60 से 79 साल की उम्र तक हर महीने ₹200, और 80 साल से ₹500। कई राज्य इसमें अपनी ओर से और पैसा जोड़ते हैं।",
+        "କେନ୍ଦ୍ର ସରକାରଙ୍କଠାରୁ 60 ରୁ 79 ବର୍ଷ ବୟସ ପର୍ଯ୍ୟନ୍ତ ମାସକୁ ₹200, ଏବଂ 80 ବର୍ଷରୁ ₹500। ଅନେକ ରାଜ୍ୟ ନିଜ ଆଡୁ ଆଉ ଟଙ୍କା ଯୋଡ଼ନ୍ତି।"
+      ],
+      "evidence": [
+        "src_wave1_official_18",
+        15,
+        "Offers financial assistance of ₹200 per month to individuals aged 60–79 years and ₹500 per month to those aged 80 and above"
+      ]
+    }
   },
   "nsap_widow": {
     "status": {
@@ -315,7 +327,19 @@
           "the death certificate of their husband"
         ]
       }
-    ]
+    ],
+    "benefit_summary": {
+      "value": [
+        "₹300 a month from the central government from age 40 to 79, and ₹500 from age 80. Many states add their own money on top.",
+        "केंद्र सरकार से 40 से 79 साल की उम्र तक हर महीने ₹300, और 80 साल से ₹500। कई राज्य इसमें अपनी ओर से और पैसा जोड़ते हैं।",
+        "କେନ୍ଦ୍ର ସରକାରଙ୍କଠାରୁ 40 ରୁ 79 ବର୍ଷ ବୟସ ପର୍ଯ୍ୟନ୍ତ ମାସକୁ ₹300, ଏବଂ 80 ବର୍ଷରୁ ₹500। ଅନେକ ରାଜ୍ୟ ନିଜ ଆଡୁ ଆଉ ଟଙ୍କା ଯୋଡ଼ନ୍ତି।"
+      ],
+      "evidence": [
+        "src_wave1_official_18",
+        15,
+        "Provides ₹300 per month to widows aged 40–79 years and ₹500 to those 80 and above"
+      ]
+    }
   },
   "nsap_family": {
     "status": {

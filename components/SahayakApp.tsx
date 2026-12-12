@@ -13,7 +13,8 @@ import { askAgent, askSummary, detectAgent, LOCAL_ONLY_NEEDS, looksLikeQuestion,
 import { detectLang } from "@/lib/core/normalize";
 import { detectUrgent, URGENT_HELP, type Urgent } from "@/lib/safety/urgent";
 import { hidePrivateNumbers } from "@/lib/safety/private-numbers";
-import { detectOpenScheme, isOpenSector, MINOR_SECTORS, OPEN_SECTORS, papersReply, papersSources, regionSaid, schemeJump } from "@/lib/core/open";
+import { detectOpenScheme, isOpenSector, MINOR_SECTORS, OPEN_SECTORS, REGIONS } from "@/lib/core/open";
+import { planTurn, type Plan } from "@/lib/core/workflow";
 import { cardFor, cardQuestions, cardsFor, cardSpeech, loadOpenCatalog, useOpenCatalog, type OpenCatalog } from "@/lib/ui/open-catalog";
 import TopicPanel, { SchemeTiles } from "./TopicPanel";
 import { cue } from "@/lib/feedback";
@@ -153,6 +154,9 @@ export default function SahayakApp() {
   }, [session.topic]);
   /** Scheme cards of the new sectors: fetched only once such a screen is needed. */
   const catalog = useOpenCatalog(started || isOpenSector(sectorTab) || !!session.topic);
+  // A spoken turn starts before the cards have loaded and ends after: it must read them when it ends.
+  const catalogRef = useRef(catalog);
+  catalogRef.current = catalog;
 
   // Phone/browser Back: each screen (home, a sector's schemes, a scheme card, the questions, the results)
   // gets one history entry, and Back steps through them instead of leaving the app.
@@ -397,28 +401,27 @@ export default function SahayakApp() {
       if (danger) return showUrgent(danger, input.text);
       const cmd = voiceCommand(input.text);
       if (cmd) return runCommand(cmd);
-      // "Ujjwala yojana" / "ration card" said anywhere outside a check: open that card at once, no AI needed.
-      const jump = catalog ? schemeJump(sessionRef.current, input.text, catalog.schemes) : undefined;
-      // "UP se hoon, vidhwa pension": keep the state too, so the card and the list are for UP.
-      const from = jump && regionSaid(input.text, sessionRef.current.region);
-      if (from) setSession({ ...sessionRef.current, region: from });
-      // "Which papers?" about a card: say its official list in full (many people cannot read the screen).
-      const about = jump ?? (nextStep(sessionRef.current).kind === "topic" ? sessionRef.current.topic : undefined);
-      const card = cardFor(catalog, about?.scheme, sessionRef.current.region);
-      const speak = sessionRef.current.autoLang ? detectLang(input.text) : sessionRef.current.lang;
-      const papers = card && papersReply(card, input.text, sessionRef.current.region, speak);
-      if (about && card && papers) return answerPapers(input.text, about, papers, papersSources(card), speak);
-      if (jump) {
-        setSectorTab(jump.sector);
-        return handle({ type: "topic", sector: jump.sector, scheme: jump.scheme }, isDemo);
+      // Which scheme, which state, and what the card itself can answer: planned first, no AI needed.
+      const plan = catalogRef.current ? planTurn(sessionRef.current, input.text, catalogRef.current.schemes) : undefined;
+      if (plan?.reply) return answerPlanned(input.text, plan, plan.reply);
+      if (plan?.session.topic) {
+        const topic = plan.session.topic;
+        const asked = looksLikeQuestion(plan.question) && agent.current && !minorTopic(plan.session, catalogRef.current);
+        setSession(plan.session);
+        setSectorTab(topic.sector);
+        // Named a scheme and asked something about it: open the card and answer, not just read the card.
+        if (asked) return void handleWithAgent(plan.question, input.text, plan.opened);
+        return handle({ type: "topic", sector: topic.sector, scheme: topic.scheme }, isDemo);
       }
+      // Anything else ends the wait for "which state?".
+      if (sessionRef.current.pending) setSession({ ...sessionRef.current, pending: undefined });
     }
     if (input.type === "text" && agent.current && !isDemo) {
       // Fast path: a short, unambiguous answer the parser fully understood needs no AI round trip.
       const quick = applyInput(sessionRef.current, input);
       // Student (scholarship) journeys stay on the deterministic path (Gemini terms re. under-18 users).
       const localOnly =
-        quick.session.needs.some((n) => (LOCAL_ONLY_NEEDS as readonly string[]).includes(n)) || minorTopic(quick.session, catalog) || minorTopic(sessionRef.current, catalog);
+        quick.session.needs.some((n) => (LOCAL_ONLY_NEEDS as readonly string[]).includes(n)) || minorTopic(quick.session, catalogRef.current) || minorTopic(sessionRef.current, catalogRef.current);
       if (!localOnly && !(quick.understood && isSimpleAnswer(input.text, nextStep(sessionRef.current)))) {
         void handleWithAgent(input.text);
         return;
@@ -427,30 +430,28 @@ export default function SahayakApp() {
     handleLocal(input, isDemo);
   }
 
-  /** The card's own papers list, shown under the card with its source and spoken in full. No AI. */
-  function answerPapers(text: string, topic: { sector: string; scheme?: string }, reply: string, sources: { title: string; url: string }[], lang: Lang) {
+  /** An answer from the card's own lines (or "which state?"), shown under the card with its source and spoken in full. No AI. */
+  function answerPlanned(text: string, plan: Plan, reply: string) {
     stopSpeaking();
     if (!started) setStarted(true);
     setHeard({ text });
     setHint(null);
     setAgentReply(null);
     misses.current = 0;
-    setSession({ ...sessionRef.current, lang });
-    if (topic.scheme !== sessionRef.current.topic?.scheme) {
-      setSectorTab(topic.sector);
-      setSession(applyInput(sessionRef.current, { type: "topic", sector: topic.sector, scheme: topic.scheme }).session);
-    }
-    const line = { q: text, a: reply, sources };
+    setSession(plan.session);
+    if (plan.session.topic) setSectorTab(plan.session.topic.sector);
+    const line = { q: text, a: reply, sources: plan.sources };
     setThread((t) => [...t, line].slice(-12));
     history.current = [...history.current, { role: "user" as const, text }, { role: "assistant" as const, text: reply }].slice(-10);
     say(reply);
   }
 
-  async function handleWithAgent(text: string) {
+  /** @param said what they said now, when `text` is the question kept while we asked for their state. */
+  async function handleWithAgent(text: string, said = text, opened = false) {
     const run = runId.current;
     stopSpeaking();
     if (!started) setStarted(true);
-    setHeard({ text });
+    setHeard({ text: said });
     setHint(null);
     setAgentReply(null);
     setStatus("thinking");
@@ -469,7 +470,7 @@ export default function SahayakApp() {
     }
     agentFailures.current = 0;
     history.current = [...history.current, { role: "user" as const, text }, { role: "assistant" as const, text: res.reply }].slice(-10);
-    const prevScheme = sessionRef.current.topic?.scheme;
+    const prevScheme = opened ? undefined : sessionRef.current.topic?.scheme;
     setSession(res.session);
     const st = nextStep(res.session);
     if (st.kind === "topic" && res.session.topic?.scheme && res.session.topic.scheme !== prevScheme) {
@@ -477,7 +478,13 @@ export default function SahayakApp() {
       misses.current = 0;
       setSectorTab(res.session.topic.sector);
       setAgentReply(null);
-      const card = cardFor(catalog, res.session.topic?.scheme, res.session.region);
+      if (looksLikeQuestion(text)) {
+        // They asked and this is the answer: say only that. The card is on the screen with the rest.
+        setThread((t) => [...t, { q: text, a: res.reply, sources: res.sources }].slice(-12));
+        say(res.reply);
+        return;
+      }
+      const card = cardFor(catalogRef.current, res.session.topic?.scheme, res.session.region);
       say(card ? [res.reply, ...cardSpeech(card, res.session.lang)] : res.reply);
       return;
     }
@@ -510,8 +517,8 @@ export default function SahayakApp() {
     const prev = sessionRef.current;
     let { session: s, understood } = applyInput(prev, input);
     // "Ujjwala gas connection" on the ration/gas screen: open that scheme's card.
-    if (input.type === "text" && s.topic && !s.topic.scheme && catalog) {
-      const named = detectOpenScheme(input.text, catalog.schemes, s.topic.sector);
+    if (input.type === "text" && s.topic && !s.topic.scheme && catalogRef.current) {
+      const named = detectOpenScheme(input.text, catalogRef.current.schemes, s.topic.sector);
       if (named) {
         s = { ...s, topic: { ...s.topic, scheme: named } };
         understood = true;
@@ -563,7 +570,7 @@ export default function SahayakApp() {
   }
 
   /** manual: the person decides when they're done (tap again / release), not a pause. */
-  async function startListening(opts: { manual?: boolean } = {}) {
+  async function startListening(opts: { manual?: boolean; asked?: boolean } = {}) {
     const run = runId.current;
     stopSpeaking();
     setHint(null);
@@ -589,9 +596,12 @@ export default function SahayakApp() {
       setLevel(0);
       const code = e instanceof SpeechError ? e.code : "no-speech";
       if (code === "aborted") return;
-      if (followUp.current && nextStep(sessionRef.current).kind === "done" && code === "no-speech") {
+      // The mic opened by itself after an answer and nothing more was asked: that is fine, not an error.
+      const at = nextStep(sessionRef.current).kind;
+      if (code === "no-speech" && !opts.manual && !opts.asked && !sessionRef.current.pending && (at === "done" || at === "topic")) {
         followUp.current = false;
         voiceMode.current = false;
+        misses.current = 0;
         return;
       }
       if (code === "not-allowed" || code === "unavailable") {
@@ -671,7 +681,7 @@ export default function SahayakApp() {
     misses.current = 0;
     demo.current = null;
     if (!started) return begin();
-    startListening();
+    startListening({ asked: true });
   }
 
   // ------------------------------------------------------------ talk button: tap, or hold to talk
@@ -767,6 +777,7 @@ export default function SahayakApp() {
     fresh.name = prev.name;
     fresh.place = prev.place;
     fresh.region = prev.region;
+    fresh.regionKnown = prev.regionKnown;
     for (const f of ["inOdisha", "bpl", "monthlyIncome"] as const) if (prev.facts[f]?.confirmed) fresh.facts[f] = prev.facts[f];
     setSession(fresh);
     setSectorTab(target);
@@ -905,13 +916,22 @@ export default function SahayakApp() {
                 </div>
               </div>
             ))}
+            {session.pending && (
+              <div className="flex flex-wrap justify-center gap-2" role="group" aria-label={L("राज्य चुनिए", "Choose the state", "ରାଜ୍ୟ ବାଛନ୍ତୁ")}>
+                {REGIONS.map((r) => (
+                  <button key={r.id} onClick={() => (cue("tap"), handle({ type: "text", text: r[lang] }))} className="press rounded-full bg-saffron px-4 py-2.5 text-[17px] font-bold text-white shadow-sm">
+                    📍 {r[lang]}
+                  </button>
+                ))}
+              </div>
+            )}
             <span id="thread-end" aria-hidden />
             {(() => {
               const asked = thread.map((m) => m.q);
               const next = session.topic && step.kind === "topic"
                 ? cardQuestions(catalog?.schemes.find((x) => x.id === session.topic?.scheme), session.topic.sector, lang).filter((q) => !asked.includes(q))
                 : followUps(session.needs, lang, asked);
-              return next.length > 0 && status !== "thinking" ? (
+              return next.length > 0 && status !== "thinking" && !session.pending ? (
                 <div className="flex flex-col gap-1.5">
                   <p className="text-center text-sm font-semibold text-ink-soft">{L("लोग अक्सर यह भी पूछते हैं", "People often ask", "ଲୋକେ ପ୍ରାୟତଃ ପଚାରନ୍ତି")}</p>
                   <div className="flex flex-wrap justify-center gap-2">
@@ -943,7 +963,7 @@ export default function SahayakApp() {
                 cue("tap");
                 voiceMode.current = true;
                 followUp.current = true; // keep listening after each answer until the person goes quiet
-                startListening();
+                startListening({ asked: true });
               }}
               className={`press flex items-center justify-center gap-2 rounded-full px-4 py-3 text-[17px] font-bold shadow-md ${status === "listening" ? "bg-coral text-white" : "bg-white text-ink"}`}
             >
@@ -1258,7 +1278,10 @@ export default function SahayakApp() {
                     onPick={(id) => tap({ type: "topic", sector: session.topic!.sector, scheme: id })}
                     onRegion={(r) => {
                       cue("tap");
-                      setSession({ ...sessionRef.current, region: r });
+                      const name = REGIONS.find((x) => x.id === r);
+                      // Answering "which state?" by tapping it in the list: the kept question is answered now.
+                      if (sessionRef.current.pending && name) return handle({ type: "text", text: name[lang] });
+                      setSession({ ...sessionRef.current, region: r, regionKnown: true });
                     }}
                     onSpeakCard={(card) => {
                       cue("tap");

@@ -130,6 +130,8 @@ def main() -> None:
             "name": {k: name.get(k) or name.get("en") or c["scheme_id"] for k in ("en", "hi", "or")},
             "aliases": [a for a in c.get("aliases") or [] if isinstance(a, str) and a.strip()],
             "benefit": tri(c.get("benefit_summary")),
+            # The page the amount was read from, when it is not the card's own source.
+            **({"benefit_url": u} if (u := next((x.get("url") for x in c.get("citations") or [] if x.get("field") == "benefit_summary"), "")) and u != c.get("url") else {}),
             "where": where,
             "docs": docs,
             "who_en": who[:4],

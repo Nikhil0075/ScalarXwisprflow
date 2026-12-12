@@ -35,6 +35,10 @@ export interface Session {
   topic?: { sector: string; scheme?: string };
   /** State the person lives in (ISO 3166-2, e.g. IN-OR; "IN" = other) — picks state schemes and passages. */
   region?: string;
+  /** They said or tapped the state. Otherwise `region` is only the launch state, and answers that differ by state ask first. */
+  regionKnown?: boolean;
+  /** Waiting for "which state?": the question to answer once they say it (see workflow.ts). */
+  pending?: { question: string; scheme: string };
 }
 
 /** What a confirmed Aadhaar scan contributes. See lib/aadhaar. */
@@ -238,7 +242,11 @@ export function applyInput(prev: Session, input: Input): { session: Session; und
   if ((step.kind === "need" || step.kind === "topic") && s.autoLang) s.lang = detectLang(text);
   s.about ??= detectRelation(text);
   // "उत्तर प्रदेश से हूँ" / "माँ बिहार में रहती हैं": that state's schemes and rules from now on.
-  s.region = regionSaid(text, s.region) ?? s.region;
+  const state = regionSaid(text, s.region);
+  if (state) {
+    s.region = state;
+    s.regionKnown = true;
+  }
 
   if (step.kind === "confirm") {
     const parsed = parseField(step.field, text, s.lang);
@@ -255,6 +263,10 @@ export function applyInput(prev: Session, input: Input): { session: Session; und
   }
 
   const ex = extract(text);
+  if (ex.bareLoan && (s.sector === "agriculture" || s.needs.some((n) => n.startsWith("farm_") || n === "crop_insurance"))) {
+    ex.openSector = undefined;
+    ex.needs = ["farm_credit"];
+  } else if (ex.bareLoan && step.kind === "topic") ex.openSector = undefined; // "is loan ke kagaz": the scheme on screen
   if (step.kind === "topic" && !ex.switchTopic) ex.needs = needsOnTopic(text, ex.needs);
   // Another sector's words: open (or switch to) it. During a rules interview only an explicit switch
   // ("chhodiye, ration card ke baare mein") leaves it, so answers like "haan card hai" stay in the interview.
