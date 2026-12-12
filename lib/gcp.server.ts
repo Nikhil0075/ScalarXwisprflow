@@ -5,6 +5,7 @@
  *   GCP_PROJECT_ID            your project (enables Vertex)
  *   GCP_LOCATION              RAG Engine region (default asia-south1, Mumbai)
  *   GEMINI_VERTEX_LOCATION    region for Gemini calls (default "global"; newest models are served there)
+ *   GEMINI_VERTEX_BACKUP_LOCATION  asked too when that region is slow or failing (default "global"; "off" = never)
  *   GCP_SERVICE_ACCOUNT_KEY   service-account JSON (raw or base64) — for hosts without gcloud (Vercel).
  *                             Locally, `gcloud auth application-default login` is enough.
  *   VERTEX_GEMINI=0           keep using the Gemini API key even when a project is set
@@ -19,6 +20,11 @@ import { GoogleAuth } from "google-auth-library";
 export const gcpProject = () => process.env.GCP_PROJECT_ID?.trim() || null;
 export const gcpLocation = () => process.env.GCP_LOCATION?.trim() || "asia-south1";
 export const geminiVertexLocation = () => process.env.GEMINI_VERTEX_LOCATION?.trim() || "global";
+/** The backup region for Gemini, or null when there is none. */
+export const geminiBackupLocation = () => {
+  const l = process.env.GEMINI_VERTEX_BACKUP_LOCATION?.trim() || "global";
+  return l === "off" || l === "0" || l === geminiVertexLocation() ? null : l;
+};
 export const vertexGeminiEnabled = () => !!gcpProject() && process.env.VERTEX_GEMINI !== "0";
 
 let adcReady = false;

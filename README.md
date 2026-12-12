@@ -443,6 +443,7 @@ flowchart LR
 | Step | Time | How |
 |---|---|---|
 | Agent reply (Gemini on Vertex, Mumbai) | ~1.8 s median | Low thinking level (default model setting took ~4.3 s); the official-source search starts the moment the person's words arrive |
+| When Mumbai is slow or failing | backup after 2 s | The same request also goes to Google's global region and the first answer wins. Those requests may be processed outside India; `GEMINI_VERTEX_BACKUP_LOCATION=off` keeps everything in Mumbai |
 | First audio of the reply | ~0.3 s | Sarvam speech streamed and played as it arrives |
 | While waiting | 0 s of silence | A pre-recorded "one moment…" plays right away |
 

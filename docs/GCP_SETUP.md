@@ -65,6 +65,7 @@ and add these environment variables in Vercel (Settings → Environment Variable
 | `GCP_SERVICE_ACCOUNT_KEY` | the key file's JSON (or its base64) |
 | `RAG_CORPORA` | the line printed by `npm run rag:setup` |
 | `GEMINI_VERTEX_LOCATION` | `asia-south1` |
+| `GEMINI_VERTEX_BACKUP_LOCATION` | leave unset (uses `global` when Mumbai is slow or failing; those requests may be processed outside India). `off` = Mumbai only |
 
 For the live `/data` page, also give the same service account **Storage Object Viewer** on the bucket
 `YOUR_PROJECT_ID-sahayak-gold` only (bucket → Permissions → Grant access). Without it, `/data` shows
