@@ -42,6 +42,10 @@ describe("which papers?", () => {
   it.each(["कौन से कागज लगेंगे?", "विधवा पेंशन के लिए कौन से कागज़ चाहिए?", "vidhwa pension ke kaun se kagaz", "What papers do I need?", "which documents are required", "କେଉଁ କାଗଜ ଦରକାର?", "क्या-क्या दस्तावेज चाहिए"])("%s", (t) =>
     expect(asksPapers(t)).toBe(true),
   );
+  it.each(["उज्ज्वला गैस कनेक्शन के लिए क्या चाहिए?", "ujjwala ke liye kya chahiye", "आयुष्मान कार्ड के लिए क्या-क्या चाहिए?", "kya kya lagega", "What do I need for old age pension?", "what is required for Ujjwala", "ଉଜ୍ଜ୍ୱଳା ପାଇଁ କଣ ଦରକାର?"])("without the word papers: %s", (t) =>
+    expect(asksPapers(t)).toBe(true),
+  );
+  it.each(["उम्र क्या चाहिए?", "income kya chahiye", "What age do I need?", "मुझे गैस कनेक्शन चाहिए", "क्या मुझे आवेदन करना चाहिए?", "what is the benefit?"])("something else: %s", (t) => expect(asksPapers(t)).toBe(false));
   it.each(["मेरे पास कागज नहीं है", "kagaz kho gaye, kya karun", "कागज कहाँ जमा करें?", "Can I apply without documents?", "क्या आधार कार्ड जरूरी है?", "କାଗଜ କେଉଁଠି ଦେବି?", "papers are ready"])("not: %s", (t) =>
     expect(asksPapers(t)).toBe(false),
   );
