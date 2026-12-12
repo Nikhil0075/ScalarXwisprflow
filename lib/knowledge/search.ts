@@ -417,15 +417,18 @@ export function searchKnowledge(query: string, opts: { lang: Lang; scheme?: stri
     }
     const p = d.p;
     const stateHit = !!p.state && named.includes(p.state); // "Bihar widow pension": Bihar's page before the national one
+    // The person's own state: its pension page counts as much as the national scheme the words name.
+    const ownState = !!p.state && p.state !== "IN" && p.state === opts.region && !named.length;
     const schemeHit = p.schemes.some((x) => wantSchemes.has(x));
     const topicHit = wantTopics.some((t) => p.topics.includes(t) || (t === "fee" && p.schemes.includes("udid") && p.level === "seed" && p.topics.includes("eligibility")));
     // When the question names a scheme, other schemes' text counts for less (word overlap alone misleads).
-    let s = wantSchemes.size ? lexical * (schemeHit || stateHit ? 1.6 : 0.55) : lexical;
+    let s = wantSchemes.size ? lexical * (schemeHit || stateHit || ownState ? 1.6 : 0.55) : lexical;
     if (schemeHit) s += 3;
     // Same for the topic asked about (papers, where, fee…): on-topic text wins over a generic mention.
     if (wantTopics.length) s = topicHit ? s * 1.25 + 3 : s * 0.8;
     if (c.has("fee") && p.id === "udid:overview") s += 1; // "no fee" lives in the UDID overview
     if (stateHit) s = s * 1.25 + 3;
+    else if (ownState) s += 2;
     s += LEVEL_BOOST[p.level];
     if (p.lang === opts.lang) s += 0.5;
     // Topic words alone ("who", "where") are not evidence: need the scheme or real word overlap.

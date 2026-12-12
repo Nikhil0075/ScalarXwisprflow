@@ -1,4 +1,4 @@
-import { extract, type Extracted } from "./extract";
+import { extract, needsOnTopic, type Extracted } from "./extract";
 import { FIELDS, T, fieldLabel, type Choice } from "./fields";
 import { pick, tr } from "./i18n";
 import { detectLang, findNumbers, parseCertificate, parseClass, parseIncome, parseNumber, parseYesNo, isUnknown, tokenize } from "./normalize";
@@ -7,7 +7,7 @@ import type { Fact, FactValue, Facts, FieldId, Lang, Need } from "./types";
 import { mentionsOdisha, parseFarmerType, parseLand } from "./farm";
 import { detectRelation, type Relation } from "./relation";
 import type { Sector } from "./sectors";
-import { openSectorName, regionOf } from "./open";
+import { openSectorName, regionOf, regionSaid } from "./open";
 
 /**
  * The whole conversation as a pure state machine.
@@ -237,6 +237,8 @@ export function applyInput(prev: Session, input: Input): { session: Session; und
 
   if ((step.kind === "need" || step.kind === "topic") && s.autoLang) s.lang = detectLang(text);
   s.about ??= detectRelation(text);
+  // "उत्तर प्रदेश से हूँ" / "माँ बिहार में रहती हैं": that state's schemes and rules from now on.
+  s.region = regionSaid(text, s.region) ?? s.region;
 
   if (step.kind === "confirm") {
     const parsed = parseField(step.field, text, s.lang);
@@ -253,6 +255,7 @@ export function applyInput(prev: Session, input: Input): { session: Session; und
   }
 
   const ex = extract(text);
+  if (step.kind === "topic" && !ex.switchTopic) ex.needs = needsOnTopic(text, ex.needs);
   // Another sector's words: open (or switch to) it. During a rules interview only an explicit switch
   // ("chhodiye, ration card ke baare mein") leaves it, so answers like "haan card hai" stay in the interview.
   if (ex.openSector && (step.kind === "need" || step.kind === "topic" || ex.switchTopic)) {

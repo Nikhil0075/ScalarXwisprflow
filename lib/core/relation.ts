@@ -24,14 +24,24 @@ const SELF = ["main khud", "mai khud", "mere liye", "mujhe khud", "मैं ख
 const nfc = (s: string) => s.normalize("NFC").toLowerCase();
 const LOOKUP = new Map<string, Relation>(WORDS.flatMap(([r, ws]) => ws.map((w) => [nfc(w), r] as const)));
 
+/** "पति नहीं रहे", "papa guzar gaye", "my husband died", "ସ୍ୱାମୀ ମରିଗଲେ": that person is not who needs the help. */
+const DIED = new RegExp(
+  "^(ji |जी |का |की |के |ka |ki |ke |ab |अब |has |is |ଆଉ |ଙ୍କ )*(nahi rah[ei]n?( |$)|nahin rah[ei]n?( |$)|नहीं रह[ेी]ं?( |$)|नही रह[ेी]ं?( |$)|gu[zj]ar (ga|chuk)|gujar (ga|chuk)|गु[जज़]़?र (ग|चुक)|mar (ga|chuk)|मर (ग|चुक)|maut|mrityu|dehant|swargwas|मौत|मृत्यु|देहांत|देहान्त|निधन|स्वर्गवास|died|passed away|expired|dead|no more|death|ନାହାନ୍ତି|ମରିଗ|ମରି ଯାଇ|ମୃତ୍ୟୁ|ଦେହାନ୍ତ|ଚାଲିଗଲେ)".normalize("NFC"),
+  "u",
+);
+
 /** The first relation word in what the person said, or "self" when they clearly speak about themselves. */
 export function detectRelation(text: string): Relation | undefined {
-  for (const t of tokenize(text)) {
-    const w = nfc(t);
+  const tokens = tokenize(text).map(nfc);
+  let lostSpouse = false;
+  for (const [i, w] of tokens.entries()) {
     // Odia attaches case endings to the noun: ସ୍ୱାମୀଙ୍କୁ, ପୁଅକୁ, ମାଙ୍କର, ଝିଅର…
     const r = LOOKUP.get(w) ?? LOOKUP.get(w.replace(/(ଙ୍କୁ|ଙ୍କର|ଙ୍କ|କୁ|ର|ରେ)$/u, ""));
-    if (r) return r;
+    if (!r) continue;
+    if (!DIED.test(tokens.slice(i + 1, i + 6).join(" "))) return r;
+    lostSpouse ||= r === "husband" || r === "wife";
   }
+  if (lostSpouse) return "self"; // "मेरे पति नहीं रहे, पेंशन चाहिए": the widow herself
   const n = ` ${nfc(text).replace(/\s+/g, " ")} `;
   return SELF.some((p) => n.includes(` ${nfc(p)} `) || n.includes(` ${nfc(p)}`)) ? "self" : undefined;
 }

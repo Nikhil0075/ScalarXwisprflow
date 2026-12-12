@@ -93,6 +93,30 @@ function window(tokens: string[], start: number, end: number, size = 3) {
   return tokens.slice(Math.max(0, start - size), Math.min(tokens.length, end + size));
 }
 
+/** Words that name one help on their own, whatever screen the person is on. */
+const SPECIFIC_DEVICE = ["wheelchair", "whilchair", "व्हीलचेयर", "tricycle", "trycycle", "ट्राईसाइकिल", "hearing", "crutch", "crutches", "baisakhi", "बैसाखी", "kritrim", "कृत्रिम", "prosthetic", "prosthesis", "caliper", "calliper", "walker", "वॉकर", "ହୁଇଲଚେୟାର", "ହ୍ୱିଲଚେୟାର", "ଟ୍ରାଇସାଇକେଲ", "ଶ୍ରବଣ", "କ୍ରଚ", "କୃତ୍ରିମ", "ୱାକର"].map((w) => w.normalize("NFC"));
+const FEE_WORDS = ["fees", "fee", "फीस", "ଫି"].map((w) => w.normalize("NFC"));
+const FARM_NAMES = ["kcc", "केसीसी", "pmfby", "pmkisan", "cmkisan", "kalia", "कालिया", "କାଳିଆ", "କେସିସି"].map((w) => w.normalize("NFC"));
+
+/**
+ * On a scheme screen ("widow pension", "MUDRA") generic words belong to that scheme: "pension kab aayegi",
+ * "loan ke kagaz", "kitni fees", "silai machine" must not start the disability or farmer check. Only words
+ * that clearly name another help do. Scholarship words always count, so student journeys stay off the AI.
+ */
+export function needsOnTopic(input: string, needs: Need[]): Need[] {
+  const tokens = tokenize(input);
+  const has = (ws: string[]) => tokens.some((t) => ws.some((w) => matchesWord(t, w)));
+  const disability = has(DISABILITY_CONTEXT);
+  const farm = farmNeeds(tokens).farmerContext || has(FARM_NAMES);
+  return needs.filter((n) => {
+    if (n === "device") return disability || has(SPECIFIC_DEVICE);
+    if (n === "pension") return disability;
+    if (n === "udid") return disability || has(["udid", "यूडीआईडी"]);
+    if (n === "education") return has((NEED_WORDS.education ?? []).filter((w) => !FEE_WORDS.includes(w)));
+    return farm;
+  });
+}
+
 export function extract(input: string): Extracted {
   const tokens = tokenize(input);
   const out: Extracted = { needs: [] };

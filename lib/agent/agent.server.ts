@@ -24,6 +24,7 @@ import { ensureCorpus } from "../knowledge/corpus.server";
 import { applyRouted, routeIntent, type Routed } from "./intent.server";
 import { parseLand } from "../core/farm";
 import { sectorOf } from "../core/sectors";
+import { needsOnTopic } from "../core/extract";
 import { checkClaims, isClean, UNSURE } from "../safety/claims";
 import { relationForPrompt } from "../core/relation";
 import { accessToken, ensureCredentials, gcpProject, geminiVertexLocation, vertexGeminiEnabled } from "../gcp.server";
@@ -103,7 +104,8 @@ How to reply:
 
 Rules you must never break:
 - Never say or hint whether someone will get help ("mil sakti hai", "milegi", "you can get", "eligible"), and never promise money. Only the check_eligibility tool decides, and the screen shows its result. Just acknowledge what they said.
-- Never state a fact, amount, office, phone number or website that is not in a tool result. If search_knowledge returns nothing useful, say you don't know and suggest the helpline or the office shown on screen.
+- Never state a fact, amount, office, phone number or website that is not in a tool result. If they name a scheme you cannot find, say you could not find it in the official information you have — never say it does not exist. If search_knowledge returns nothing useful, say you don't know and suggest the helpline or the office shown on screen.
+- "••••" in SAID is a private number (Aadhaar, bank or phone) the app has hidden. Say kindly that such numbers need not be told here, then go on.
 - Never ask for Aadhaar number, bank account, phone number or address.
 - Stay on government schemes and benefits. For anything else, politely bring the person back.
 - "My PM-KISAN money stopped" is common: search_knowledge for eKYC, land seeding and Aadhaar–bank linking, and explain the checks in plain words.
@@ -375,6 +377,14 @@ export async function runAgentTurn(input: { session: Session; text: string; hist
   const before = nextStep(input.session);
   const askedConfirm = before.kind === "confirm" ? before.field : null;
   const det = applyInput(input.session, { type: "text", text: input.text });
+  // "mudra loan ke kagaz": a scheme named in full beats the farm loan its words also sound like.
+  if (!input.session.needs.length && det.session.needs.length) {
+    const named = schemeJump({ needs: [], topic: input.session.topic }, input.text, adultSchemes());
+    if (named && !agentSkips(det.session.needs) && needsOnTopic(input.text, det.session.needs).length === 0) {
+      det.session.needs = [];
+      det.session.topic = named;
+    }
+  }
   // A scheme named outside an eligibility check ("ujjwala ka connection"): open its card, in whichever
   // sector it is. Scholarship and child schemes never open here (they stay off the AI model).
   const jump = schemeJump(det.session, input.text, adultSchemes());
@@ -394,6 +404,11 @@ export async function runAgentTurn(input: { session: Session; text: string; hist
   if (process.env.AGENT_ROUTER !== "0" && (!det.understood || (before.kind === "need" && !det.session.needs.length && !det.session.sector && !det.session.topic))) {
     routed = await routeIntent(state.session, input.text, agentLlm(), { thinkingConfig: { thinkingLevel: ThinkingLevel.MINIMAL } });
     if (routed) {
+      // On a scheme screen "pension dila do" stays with that screen, whatever the router guessed.
+      if (state.session.topic && routed.intent === "choose_help" && routed.needs.length) {
+        routed.needs = needsOnTopic(input.text, routed.needs);
+        if (!routed.needs.length) routed.intent = "question";
+      }
       if (applyRouted(state.session, routed)) state.changed = true;
       state.used.push(`intent:${routed.intent}`);
     }
@@ -458,14 +473,16 @@ export async function runAgentTurn(input: { session: Session; text: string; hist
 
   let said = await withTimeout(run(), Number(process.env.AGENT_TIMEOUT_MS) || 9000);
   // Wrong script (e.g. Roman Hindi for a Hindi session) → one retry with an explicit reminder.
-  if (lang !== "en" && said && !SCRIPT[lang].test(said)) {
+  // …also when one word mixes scripts ("नजदीki"), which speech cannot read.
+  const badScript = (t: string) => !SCRIPT[lang].test(t) || /[\u0900-\u097F\u0B00-\u0B7F][a-z]|[a-z][\u0900-\u097F\u0B00-\u0B7F]/i.test(t);
+  if (lang !== "en" && said && badScript(said)) {
     const script = lang === "hi" ? "Devanagari (Hindi)" : "Odia";
     const retry = await withTimeout(
       run(`Rewrite this exact answer in ${script} script. Keep the meaning and every number; do not add anything, do not call tools unless needed, no question at the end:\n\n${said}`),
       6000,
     ).catch(() => "");
     // Never show or speak a reply in the wrong script: fall back to the honest pre-recorded line.
-    if (retry && SCRIPT[lang].test(retry)) said = retry;
+    if (retry && !badScript(retry)) said = retry;
     else {
       said = UNSURE[lang];
       state.used.push("script:unsure");
@@ -494,6 +511,13 @@ export async function runAgentTurn(input: { session: Session; text: string; hist
   // Natural wording only if it still targets the field the app needs next.
   const st = nextStep(state.session);
   const next = st.kind === "ask" && state.phrased?.field === st.field ? state.phrased.question : nextQuestionText(state.session);
+  // The model sometimes opens a card and says nothing: name the card's benefit, or say honestly we don't know.
+  if (!said && next === "DONE") {
+    const open = state.session.topic?.scheme ? openScheme(state.session.topic.scheme) : undefined;
+    const benefit = open?.benefit?.[lang] || open?.benefit?.en;
+    said = open ? `${open.name[lang] || open.name.en}${benefit ? `: ${benefit}` : ""}` : UNSURE[lang];
+    state.used.push("reply:card");
+  }
   const reply = next === "DONE" ? said : `${said} ${next}`.trim();
   // Finished the questions this turn → a personal spoken summary (falls back to the template on any doubt).
   const summary = st.kind === "done" && !wasDone ? await summarizeForSpeech(state.session, [...(input.history ?? []).filter((h) => h.role === "user").map((h) => h.text), input.text]).catch(() => undefined) : undefined;

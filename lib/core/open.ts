@@ -1,4 +1,5 @@
 import sectorsJson from "../../data/open-sectors.json";
+import { statesNamed } from "../knowledge/states";
 import { tokenize } from "./normalize";
 import type { Lang } from "./types";
 
@@ -44,6 +45,19 @@ export function regionOf(stateName: string | undefined): string | undefined {
   const n = stateName.toLowerCase().replace(/[^a-z]/g, "");
   if (n === "orissa") return "IN-OR";
   return REGIONS.find((r) => r.id !== "IN" && r.en.toLowerCase().replace(/[^a-z]/g, "") === n)?.id ?? "IN";
+}
+
+const LIVES = /रहत|रहने\s+वाल|से\s+(हूँ|हूं|हैं|है)|\b(rehta|rehti|rehte|rahta|rahti|rahte|rehne\s+wal|rahne\s+wal)|\bse\s+(hoon|hun|hu|hain|hai)\b|\b(live|lives|living|resident|from)\b|ରହୁ|ରହନ୍ତି|ରହେ/i;
+
+/**
+ * The state the person says they (or the one needing help) live in, as a picker value. A state they only
+ * ask about ("Bihar ka niyam kya hai") changes nothing once a state is chosen.
+ */
+export function regionSaid(text: string, current: string | undefined): string | undefined {
+  const t = text.normalize("NFC");
+  const named = statesNamed(t);
+  if (named.length !== 1 || (current && !LIVES.test(t))) return undefined;
+  return REGIONS.some((r) => r.id === named[0]) ? named[0] : "IN";
 }
 
 const ROMAN = /^[\x00-\x7F]+$/;
