@@ -442,7 +442,7 @@ const DEAD_MIC_RMS = 0.0002;
 let micSilentStrikes = 0; // after a dead mic, the next turns use the phone's own recogniser
 
 /** Record until the person stops (adaptive silence, see endpoint-policy.ts), then send to Sarvam. */
-async function recordUtterance(onLevel?: (level: number) => void, ep: Endpointing = DEFAULT_ENDPOINT): Promise<{ blob: Blob; peak: number }> {
+async function recordUtterance(onLevel?: (level: number) => void, ep: Endpointing = DEFAULT_ENDPOINT, onOpen?: () => void): Promise<{ blob: Blob; peak: number }> {
   // (manual mode: the person ends the turn; a long pause is only a safety net, and never while holding)
   const at = cancels;
   const m = await acquireMic();
@@ -499,8 +499,8 @@ async function recordUtterance(onLevel?: (level: number) => void, ep: Endpointin
       if (samples < 4) floor = (floor * samples + rms) / ++samples;
       const threshold = Math.min(0.045, Math.max(0.012, floor * 2.5));
       if (rms > threshold) {
-        heardSpeech = true;
         speechMs += 100;
+        if (speechMs >= 200) heardSpeech = true; // one click or beep is not speech
         lastLoud = now;
       }
       const silentFor = now - lastLoud;
@@ -514,24 +514,29 @@ async function recordUtterance(onLevel?: (level: number) => void, ep: Endpointin
       }
     }, 100);
     recorder.start();
+    onOpen?.();
   });
 }
 
-async function sarvamListen(lang: Lang, onLevel?: (l: number) => void, onProcessing?: () => void, ep?: Endpointing, keyterms?: string[]): Promise<string> {
+async function sarvamListen(lang: Lang, onLevel?: (l: number) => void, onProcessing?: () => void, ep?: Endpointing, keyterms?: string[], onOpen?: () => void): Promise<string> {
   const t0 = performance.now();
-  const { blob, peak } = await recordUtterance(onLevel, ep);
+  const { blob, peak } = await recordUtterance(onLevel, ep, onOpen);
   onProcessing?.();
   if (blob.size > 2_000_000) throw new SpeechError("no-speech");
+  const transcript = await uploadSpeech(blob, lang, keyterms);
+  note({ path: "upload", ms: Math.round(performance.now() - t0), peak, sampleRate: mic?.ctx.sampleRate, error: transcript ? undefined : "empty transcript" });
+  if (!transcript) throw new SpeechError("no-speech");
+  return transcript;
+}
+
+async function uploadSpeech(blob: Blob, lang: Lang, keyterms?: string[]): Promise<string> {
   const form = new FormData();
-  form.append("file", blob, blob.type.includes("mp4") ? "speech.m4a" : "speech.webm");
+  form.append("file", blob, blob.type.includes("wav") ? "speech.wav" : blob.type.includes("mp4") ? "speech.m4a" : "speech.webm");
   form.append("lang", lang);
   if (keyterms?.length) form.append("keyterms", JSON.stringify(keyterms));
   const r = await fetch("/api/stt", { method: "POST", body: form });
   if (!r.ok) throw new SpeechError("network");
-  const { transcript } = (await r.json()) as { transcript?: string };
-  note({ path: "upload", ms: Math.round(performance.now() - t0), peak, sampleRate: mic?.ctx.sampleRate, error: transcript?.trim() ? undefined : "empty transcript" });
-  if (!transcript?.trim()) throw new SpeechError("no-speech");
-  return transcript.trim();
+  return (((await r.json()) as { transcript?: string }).transcript ?? "").trim();
 }
 
 // ---------------------------------------------------------------- live transcription (WebSocket)
@@ -544,7 +549,7 @@ function liveSttUrl(): string | null {
   if (process.env.NEXT_PUBLIC_STT_LIVE !== "1") return null;
   return `${location.protocol === "https:" ? "wss" : "ws"}://${location.host}/api/stt-live`;
 }
-let liveBroken = false; // after one failure this page load, go straight to record-then-upload
+let liveRetryAt = 0; // after a failure, record-then-upload until this time
 
 /** Converts the mic to 16 kHz mono 16-bit PCM and posts ~100 ms chunks. */
 const PCM_WORKLET = `
@@ -570,10 +575,64 @@ const workletLoaded = new WeakSet<AudioContext>();
 
 class LiveUnavailable extends Error {}
 
+const RATE = 16_000;
+/** The REST recogniser takes up to 30 s; the newest words matter most. */
+const MAX_UPLOAD_SAMPLES = 29 * RATE;
+/** Live words failed: use record-then-upload for this long, then try live again. */
+const LIVE_RETRY_MS = 60_000;
+
+const rmsOf = (pcm: Int16Array) => {
+  let sum = 0;
+  for (const x of pcm) sum += (x / 0x8000) ** 2;
+  return Math.sqrt(sum / (pcm.length || 1));
+};
+
+/** 16 kHz mono 16-bit chunks → a WAV file. */
+export function wavBlob(chunks: ArrayBuffer[]): Blob {
+  let parts = chunks.map((c) => new Int16Array(c));
+  let total = parts.reduce((n, p) => n + p.length, 0);
+  while (total > MAX_UPLOAD_SAMPLES && parts.length > 1) {
+    total -= parts[0].length;
+    parts = parts.slice(1);
+  }
+  const head = new DataView(new ArrayBuffer(44));
+  const str = (at: number, s: string) => [...s].forEach((c, i) => head.setUint8(at + i, c.charCodeAt(0)));
+  str(0, "RIFF");
+  head.setUint32(4, 36 + total * 2, true);
+  str(8, "WAVEfmt ");
+  head.setUint32(16, 16, true);
+  head.setUint16(20, 1, true);
+  head.setUint16(22, 1, true);
+  head.setUint32(24, RATE, true);
+  head.setUint32(28, RATE * 2, true);
+  head.setUint16(32, 2, true);
+  head.setUint16(34, 16, true);
+  str(36, "data");
+  head.setUint32(40, total * 2, true);
+  return new Blob([head.buffer, ...parts.map((p) => p.slice().buffer)], { type: "audio/wav" });
+}
+
+async function loadWorklet(ctx: AudioContext): Promise<void> {
+  if (workletLoaded.has(ctx)) return;
+  const moduleUrl = URL.createObjectURL(new Blob([PCM_WORKLET], { type: "application/javascript" }));
+  try {
+    await ctx.audioWorklet.addModule(moduleUrl);
+    workletLoaded.add(ctx);
+  } finally {
+    URL.revokeObjectURL(moduleUrl);
+  }
+}
+
+/** The moment before barge-in fired (the first words said over the assistant), handed to the next listen. */
+let preRoll: { chunks: ArrayBuffer[]; at: number } | null = null;
+
 /**
  * Stream the mic to Sarvam's realtime STT through our relay: partial words show up while the person
- * is still speaking, and the turn ends on Sarvam's voice-activity detection. Throws LiveUnavailable
- * if the socket can't be used, before any speech is lost, so the caller can fall back.
+ * is still speaking, and the turn ends on Sarvam's voice-activity detection.
+ *
+ * What was said is never lost: recording starts with the mic, not with the connection, and everything is
+ * kept until the turn ends. If the live service is slow or drops out, the turn carries on and the recording
+ * is uploaded instead. Throws LiveUnavailable only when this browser can't capture that way at all.
  */
 async function liveListen(
   url: string,
@@ -583,73 +642,84 @@ async function liveListen(
   onProcessing?: () => void,
   ep: Endpointing = DEFAULT_ENDPOINT,
   keyterms: string[] = [],
+  onOpen?: () => void,
 ): Promise<string> {
   const t0 = performance.now();
   const at = cancels;
+  // Connect while the mic opens. The handlers are set here, at once: the server's first messages can
+  // arrive before the mic is ready, and missing "ready" used to throw away everything said after it.
   const ws = new WebSocket(url);
   ws.binaryType = "arraybuffer";
-  try {
-    await new Promise<void>((res, rej) => {
-      const t = setTimeout(() => rej(new LiveUnavailable()), 2500);
-      ws.onopen = () => (clearTimeout(t), res());
-      ws.onerror = () => (clearTimeout(t), rej(new LiveUnavailable()));
-    });
-  } catch (e) {
-    ws.close();
-    throw e;
-  }
-  if (at !== cancels) {
-    ws.close();
-    throw new SpeechError("aborted");
-  }
-  // Sarvam closes short segments quickly; this side decides when the turn is over (grace / manual).
-  ws.send(JSON.stringify({ type: "start", lang, silenceMs: SERVER_SILENCE_MS, keyterms }));
+  let onMessage: (msg: LiveMsg) => void = () => {};
+  let onLost: (why: string) => void = () => {};
+  const early: LiveMsg[] = [];
+  let lost: string | undefined;
+  onMessage = (msg) => void early.push(msg);
+  const lose = (why: string) => {
+    lost ??= why;
+    onLost(why);
+  };
+  let pump = () => {};
+  ws.onopen = () => {
+    // Sarvam closes short segments quickly; this side decides when the turn is over (grace / manual).
+    ws.send(JSON.stringify({ type: "start", lang, silenceMs: SERVER_SILENCE_MS, keyterms }));
+    pump();
+  };
+  ws.onerror = () => lose("socket error");
+  ws.onclose = () => lose("socket closed");
+  ws.onmessage = (e) => {
+    try {
+      onMessage(JSON.parse(String(e.data)) as LiveMsg);
+    } catch {
+      /* not ours */
+    }
+  };
 
   let m: Mic;
   try {
     m = await acquireMic();
+    await loadWorklet(m.ctx);
   } catch (e) {
     ws.close();
-    throw e;
-  }
-  if (!workletLoaded.has(m.ctx)) {
-    const moduleUrl = URL.createObjectURL(new Blob([PCM_WORKLET], { type: "application/javascript" }));
-    try {
-      await m.ctx.audioWorklet.addModule(moduleUrl);
-      workletLoaded.add(m.ctx);
-    } catch {
-      ws.close();
-      throw new LiveUnavailable();
-    } finally {
-      URL.revokeObjectURL(moduleUrl);
-    }
+    throw e instanceof SpeechError ? e : new LiveUnavailable();
   }
   if (at !== cancels) {
     ws.close();
     releaseMic();
     throw new SpeechError("aborted");
   }
-  const node = new AudioWorkletNode(m.ctx, "pcm16");
-  m.source.connect(node);
-  node.connect(m.sink);
 
   return new Promise<string>((resolve, reject) => {
+    const node = new AudioWorkletNode(m.ctx, "pcm16");
     const startedAt = performance.now();
-    let heard = false;
+    /** Everything recorded this turn, and how much of it the live service has. */
+    const audio: ArrayBuffer[] = [];
+    let sent = 0;
+    let live = true;
+    let heard = false; // the service heard speech
     let ready = false;
     let latest = "";
     let finalText = "";
     let done = false;
-    let peak = 0;
     let ending = false;
+    let peak = 0;
+    let speaking = false; // the service heard speech it has not written down yet
     let lastVoice = 0; // last time Sarvam reported speech or words
     let grace: ReturnType<typeof setTimeout> | undefined;
+    // Our own ear, for when the live service can't tell us whether someone is speaking.
+    let recent: number[] = [];
+    let voiceMs = 0;
+    let lastLoud = startedAt;
+
+    const words = () => [finalText, latest].filter(Boolean).join(" ").trim();
+
     const end = (fn: () => void, error?: string) => {
       if (done) return;
       done = true;
       clearInterval(timer);
       clearTimeout(grace);
       activeFinish = null;
+      activeRecorderStop = null;
       node.port.onmessage = null;
       try {
         m.source.disconnect(node);
@@ -659,14 +729,37 @@ async function liveListen(
         if (ws.readyState === WebSocket.OPEN) ws.send(JSON.stringify({ type: "end" }));
         ws.close();
       } catch {}
-      activeRecorderStop = null;
       releaseMicSoon();
-      note({ path: "live", ms: Math.round(performance.now() - t0), peak, sampleRate: m.ctx.sampleRate, error });
+      note({ path: live ? "live" : "upload", ms: Math.round(performance.now() - t0), peak, sampleRate: m.ctx.sampleRate, error });
       fn();
     };
+    /** Use the words we have; a turn where nobody spoke is "no speech". */
     const resolveText = () => {
-      const t = [finalText, latest].filter(Boolean).join(" ").trim();
+      const t = words();
+      if (!t && heard) return void upload("no live words");
       end(() => (t ? resolve(t) : reject(new SpeechError("no-speech"))), t ? undefined : "no words");
+    };
+    /** The live service failed: send the recording. Whatever it did hear is kept if the upload fails too. */
+    const upload = (why: string) => {
+      if (done) return;
+      const t = words();
+      live = false;
+      onProcessing?.();
+      end(() => {
+        uploadSpeech(wavBlob(audio), lang, keyterms).then(
+          (full) => (full || t ? resolve(full || t) : reject(new SpeechError("no-speech"))),
+          (e) => (t ? resolve(t) : reject(e)),
+        );
+      }, why);
+    };
+    const goOffline = (why: string) => {
+      if (done || !live) return;
+      live = false;
+      liveRetryAt = performance.now() + LIVE_RETRY_MS;
+      clearTimeout(grace);
+      lastLoud = Math.max(lastLoud, performance.now() - 400);
+      note({ path: "upload", ms: Math.round(performance.now() - t0), peak, error: why });
+      if (ending) upload(why);
     };
     activeRecorderStop = () => end(() => reject(new SpeechError("aborted")), "aborted");
     /** Send now: ask Sarvam for the last words (flush), then use everything heard. */
@@ -674,32 +767,59 @@ async function liveListen(
       if (done || ending) return;
       ending = true;
       clearTimeout(grace);
+      if (!live || !ready) return voiceMs >= 200 || heard || peak >= DEAD_MIC_RMS * 20 ? upload("live service not ready") : end(() => reject(new SpeechError("no-speech")), "no speech");
       onProcessing?.();
+      // Every word is already in, and nobody has made a sound since: nothing to wait for.
+      if (finalText && !latest && !speaking && performance.now() - lastLoud > 1200) return resolveText();
+      pump();
       try {
         ws.send(JSON.stringify({ type: "end" }));
       } catch {}
-      setTimeout(resolveText, 2600); // normally the last final arrives well before this
+      setTimeout(() => !done && resolveText(), 2600); // normally the last final arrives well before this
     };
     activeFinish = finishNow;
+
+    const hear = (pcm: ArrayBuffer) => {
+      const rms = rmsOf(new Int16Array(pcm));
+      // Louder than this room's background: the quietest moment of the last 3 s.
+      recent = [...recent, rms].slice(-30);
+      const threshold = Math.min(0.12, Math.max(0.012, Math.min(...recent) * 2.5));
+      if (rms > threshold) {
+        voiceMs += 100;
+        lastLoud = performance.now();
+      }
+    };
+    pump = () => {
+      if (!live || done || ws.readyState !== WebSocket.OPEN) return;
+      for (; sent < audio.length; sent++) ws.send(audio[sent]);
+    };
+    if (preRoll && performance.now() - preRoll.at < 1500) {
+      audio.push(...preRoll.chunks);
+      voiceMs += 400; // it took that much voice to interrupt
+    }
+    preRoll = null;
 
     node.port.onmessage = (e: MessageEvent<{ level?: number; pcm?: ArrayBuffer }>) => {
       if (e.data.level !== undefined) {
         peak = Math.max(peak, e.data.level);
         onLevel?.(Math.min(1, e.data.level * 8));
       }
-      if (e.data.pcm && ws.readyState === WebSocket.OPEN) ws.send(e.data.pcm);
-    };
-    ws.onmessage = (e) => {
-      let msg: { type?: string; text?: string; code?: string };
-      try {
-        msg = JSON.parse(String(e.data));
-      } catch {
-        return;
+      if (e.data.pcm && !ending) {
+        audio.push(e.data.pcm);
+        hear(e.data.pcm);
+        pump();
       }
+    };
+    m.source.connect(node);
+    node.connect(m.sink);
+
+    onMessage = (msg) => {
+      if (done || !live) return;
       const now = performance.now();
       if (msg.type === "ready") ready = true;
       else if (msg.type === "speech_start") {
         heard = true;
+        speaking = true;
         lastVoice = now;
         clearTimeout(grace); // they kept talking after a pause: same turn
       } else if (msg.type === "partial" && msg.text) {
@@ -707,14 +827,16 @@ async function liveListen(
         lastVoice = now;
         clearTimeout(grace);
         latest = msg.text;
-        onInterim?.([finalText, latest].filter(Boolean).join(" "));
-      } else if (msg.type === "speech_end") {
-        if (!ep.manual) onProcessing?.();
+        onInterim?.(words());
       } else if (msg.type === "final") {
         lastVoice = now;
-        if (msg.text?.trim()) finalText = (finalText ? finalText + " " : "") + msg.text.trim();
+        speaking = false;
+        // An empty final after good live words keeps those words.
+        const said = msg.text?.trim() || latest;
+        if (said) finalText = (finalText ? finalText + " " : "") + said;
         latest = "";
         if (finalText) onInterim?.(finalText);
+        if (done) return; // the words themselves ended the turn
         if (ending) resolveText();
         // A pause closed a segment. Automatic mode: wait a little for more speech, then send.
         // Manual mode: keep listening until the person taps / releases (or the long safety pause).
@@ -722,71 +844,91 @@ async function liveListen(
           clearTimeout(grace);
           grace = setTimeout(resolveText, ep.graceMs);
         }
-      } else if (msg.type === "error") {
-        // Before any speech: let the caller fall back. After: keep what we have.
-        if (!heard) end(() => reject(new LiveUnavailable()), `server ${msg.code ?? "error"}`);
-        else resolveText();
-      }
+      } else if (msg.type === "error") goOffline(`server ${msg.code ?? "error"}`);
     };
-    ws.onclose = () => {
-      if (done) return;
-      if (!heard) end(() => reject(new LiveUnavailable()), "socket closed");
-      else resolveText();
+    onLost = (why) => {
+      if (done || !live) return;
+      if (ending && words()) resolveText();
+      else goOffline(why);
     };
+    early.splice(0).forEach((msg) => onMessage(msg));
+    if (lost) onLost(lost);
+
     const timer = setInterval(() => {
-      const now = performance.now() - startedAt;
-      if (!ready && now > 4000) end(() => reject(new LiveUnavailable()), "server not ready");
-      else if (!heard && peak < DEAD_MIC_RMS && now > 2500) end(() => reject(new SpeechError("mic-silent")), "mic silent");
-      // Voice clearly reached the mic but the service never heard words → the live path isn't working here.
-      else if (!heard && !holding && now > ep.startTimeoutMs) end(() => reject(peak > 0.03 ? new LiveUnavailable() : new SpeechError("no-speech")), peak > 0.03 ? "voice but no words" : "no speech");
-      else if (now > ep.maxMs) finishNow();
-      // Manual mode safety net: a long pause (not while the button is held) sends what was said.
-      else if (ep.manual && heard && !holding && performance.now() - lastVoice > ep.silenceMs) finishNow();
-    }, 200);
+      const now = performance.now();
+      const age = now - startedAt;
+      if (live && !ready && now - t0 > 4000) goOffline("server not ready");
+      if (ending) return;
+      if (!heard && peak < DEAD_MIC_RMS && age > 2500) end(() => reject(new SpeechError("mic-silent")), "mic silent");
+      else if (age > ep.maxMs) finishNow();
+      else if (holding) return;
+      else if (live && ready) {
+        // The live service is listening: it knows speech from a fan or a TV better than a level meter.
+        if (!heard && age > ep.startTimeoutMs) end(() => reject(new SpeechError("no-speech")), "no speech");
+        // Manual mode safety net: a long pause sends what was said. Automatic: the service went quiet on us.
+        else if (heard && now - lastVoice > ep.silenceMs + (ep.manual ? 0 : 3000) && now - lastLoud > ep.silenceMs) finishNow();
+      } else if (!live) {
+        if (voiceMs < 200 && !heard && age > ep.startTimeoutMs) end(() => reject(new SpeechError("no-speech")), "no speech");
+        else if ((voiceMs >= 200 || heard) && now - lastLoud > ep.silenceMs) upload("live service lost");
+      }
+    }, 100);
+    pump();
+    onOpen?.();
   });
 }
+type LiveMsg = { type?: string; text?: string; code?: string };
 
 export async function listen(
   lang: Lang,
-  opts: { sarvam: boolean; onLevel?: (l: number) => void; onInterim?: (text: string) => void; onProcessing?: () => void; endpoint?: Endpointing; keyterms?: string[] },
+  opts: { sarvam: boolean; onLevel?: (l: number) => void; onInterim?: (text: string) => void; onOpen?: () => void; onProcessing?: () => void; endpoint?: Endpointing; keyterms?: string[] },
 ): Promise<string> {
   const at = cancels;
   // After the mic delivered pure silence, use the phone's own recogniser (it opens the mic its own way).
   if (opts.sarvam && canRecordAudio() && !(micSilentStrikes > 0 && browserSttAvailable())) {
     try {
-      const url = liveBroken ? null : liveSttUrl();
+      const url = performance.now() < liveRetryAt ? null : liveSttUrl();
       if (url) {
         try {
-          return await liveListen(url, lang, opts.onLevel, opts.onInterim, opts.onProcessing, opts.endpoint, opts.keyterms);
+          return await liveListen(url, lang, opts.onLevel, opts.onInterim, opts.onProcessing, opts.endpoint, opts.keyterms, opts.onOpen);
         } catch (e) {
           if (at !== cancels) throw new SpeechError("aborted");
           if (!(e instanceof LiveUnavailable)) throw e;
-          liveBroken = true; // fall back to record-then-upload for the rest of this visit
+          liveRetryAt = Infinity; // this browser can't stream the mic: record-then-upload from here on
         }
       }
-      return await sarvamListen(lang, opts.onLevel, opts.onProcessing, opts.endpoint, opts.keyterms);
+      return await sarvamListen(lang, opts.onLevel, opts.onProcessing, opts.endpoint, opts.keyterms, opts.onOpen);
     } catch (e) {
       if (at !== cancels) throw new SpeechError("aborted"); // never reopen the mic after a cancel
       if (e instanceof SpeechError && e.code === "mic-silent") {
         micSilentStrikes++;
         releaseMic(); // re-open fresh next time
-        if (!browserSttAvailable()) throw new SpeechError("no-speech");
+        if (!browserSttAvailable()) throw e;
         /* fall through to the phone's recogniser now */
       } else if (e instanceof SpeechError && (e.code === "no-speech" || e.code === "aborted" || e.code === "not-allowed")) throw e;
       /* network / server error → try the browser recogniser */
     }
   }
   const t0 = performance.now();
+  const silentMic = micSilentStrikes > 0;
   releaseMic(); // the browser recogniser needs the mic to itself
   try {
-    const text = await browserListen(lang, opts.onInterim);
+    opts.onOpen?.();
+    // After a silent mic, words are shown only once they are real: recognisers invent a "hello" out of silence.
+    const text = await browserListen(lang, silentMic ? (t) => !inventedFromSilence(t) && opts.onInterim?.(t) : opts.onInterim);
+    if (silentMic && inventedFromSilence(text)) throw new SpeechError("mic-silent");
     note({ path: "browser", ms: Math.round(performance.now() - t0), peak: -1 });
     return text;
   } catch (e) {
     note({ path: "browser", ms: Math.round(performance.now() - t0), peak: -1, error: e instanceof SpeechError ? e.code : "error" });
+    if (silentMic && e instanceof SpeechError && e.code === "no-speech") throw new SpeechError("mic-silent"); // nobody spoke: not "unclear"
     throw e;
   }
 }
+
+/** Only a greeting or a hum, nothing that answers or asks anything ("yes" and "no" are real answers). */
+const FILLER_WORD = /^(hello|helo|hallo|hi|hey|namaste|namaskar|ji|hmm+|um+|uh+|ok|okay|thanks?|you|हेलो|हैलो|हलो|हाय|नमस्ते|नमस्कार|जी|हम्म|उम्म|ओके|धन्यवाद|ହେଲୋ|ହାଲୋ|ନମସ୍କାର|ଜୀ|ଧନ୍ୟବାଦ)$/iu;
+export const inventedFromSilence = (text: string): boolean =>
+  text.normalize("NFC").split(/[\s।,.!?]+/u).filter(Boolean).every((w) => FILLER_WORD.test(w));
 
 export function speechInputAvailable(sarvam: boolean) {
   return (sarvam && canRecordAudio()) || browserSttAvailable();
@@ -797,7 +939,8 @@ export function speechInputAvailable(sarvam: boolean) {
 /**
  * While the assistant is speaking, listen for the person talking over it. Sustained voice above an
  * echo-safe level (~0.35 s) calls onSpeech once. Returns a stop function. Uses the shared, echo-cancelled
- * mic; never records or sends audio. If the mic can't open, it silently does nothing.
+ * mic. Only the last second is held in memory, so that the words that interrupted are not cut off; it is
+ * dropped when nobody interrupts. If the mic can't open, it silently does nothing.
  */
 export function watchForBargeIn(onSpeech: () => void, opts: { threshold?: number; holdMs?: number } = {}): () => void {
   const threshold = opts.threshold ?? 0.08; // the shared mic has auto-gain, so stay well above echo
@@ -809,17 +952,40 @@ export function watchForBargeIn(onSpeech: () => void, opts: { threshold?: number
     .then((m) => {
       if (stopped) return releaseMicSoon();
       const level = analyser(m);
+      let last: ArrayBuffer[] = [];
+      let tap: AudioWorkletNode | undefined;
+      if (liveSttUrl())
+        void loadWorklet(m.ctx)
+          .then(() => {
+            if (stopped) return;
+            tap = new AudioWorkletNode(m.ctx, "pcm16");
+            tap.port.onmessage = (e: MessageEvent<{ pcm?: ArrayBuffer }>) => {
+              if (e.data.pcm) last = [...last, e.data.pcm].slice(-10);
+            };
+            m.source.connect(tap);
+            tap.connect(m.sink);
+          })
+          .catch(() => {});
       let loudFor = 0;
       const timer = setInterval(() => {
         loudFor = level.rms() > threshold ? loudFor + 50 : 0;
         if (loudFor >= holdMs) {
+          preRoll = last.length ? { chunks: last, at: performance.now() } : null;
           cleanup();
           onSpeech();
         }
       }, 50);
       cleanup = () => {
         clearInterval(timer);
+        stopped = true;
         level.stop();
+        if (tap) {
+          tap.port.onmessage = null;
+          try {
+            m.source.disconnect(tap);
+            tap.disconnect();
+          } catch {}
+        }
         releaseMicSoon();
         cleanup = () => {};
       };

@@ -11,7 +11,8 @@ import { applyInput, applyScan, defaultRegion, newSession, nextStep, promptFor, 
 import type { Lang, Need } from "@/lib/core/types";
 import { askAgent, askSummary, detectAgent, LOCAL_ONLY_NEEDS, looksLikeQuestion, searchLocal, warmAgent, type HistoryItem } from "@/lib/agent/client";
 import { detectLang } from "@/lib/core/normalize";
-import { detectUrgent, URGENT_HELP, type Urgent } from "@/lib/safety/urgent";
+import { fakePaperWarning } from "@/lib/safety/fake-papers";
+import { detectUrgent, liveWords, URGENT_HELP, type Urgent } from "@/lib/safety/urgent";
 import { hidePrivateNumbers } from "@/lib/safety/private-numbers";
 import { asksPapers, detectOpenScheme, isOpenSector, MINOR_SECTORS, OPEN_SECTORS, REGIONS } from "@/lib/core/open";
 import { planTurn, type Plan } from "@/lib/core/workflow";
@@ -62,8 +63,9 @@ function minorTopic(s: Session, cat: OpenCatalog | null): boolean {
 /** A press at least this long is hold-to-talk (release sends); shorter is a tap (tap again to send). */
 const HOLD_MS = 450;
 
-const STATUS_TEXT: Record<OrbStatus, [string, string, string]> = {
+const STATUS_TEXT: Record<OrbStatus | "opening", [string, string, string]> = {
   idle: ["दबाकर बोलिए", "Tap and speak", "ଦବାଇ କୁହନ୍ତୁ"],
+  opening: ["एक पल… माइक खुल रहा है", "One moment… opening the mic", "ଟିକେ ରୁହନ୍ତୁ… ମାଇକ ଖୋଲୁଛି"],
   listening: ["सुन रही हूँ… बोल लें तो फिर दबाइए", "Listening… tap again when you're done", "ଶୁଣୁଛି… କହିସାରିଲେ ପୁଣି ଦବାନ୍ତୁ"],
   thinking: ["समझ रही हूँ…", "Understanding…", "ବୁଝୁଛି…"],
   speaking: ["बोल रही हूँ…", "Speaking…", "କହୁଛି…"],
@@ -125,6 +127,8 @@ export default function SahayakApp() {
   const [showConsent, setShowConsent] = useState(false);
   const [agentOn, setAgentOn] = useState(false);
   const [urgent, setUrgent] = useState<Urgent | null>(null);
+  /** The mic is really open (opening takes a moment on some phones). */
+  const [micOpen, setMicOpen] = useState(false);
   const [agentReply, setAgentReply] = useState<{ text: string; key: string; sources: { title: string; url: string }[]; suggest?: string[]; papers?: PaperTile[] } | null>(null);
 
   const sarvam = useRef(false);
@@ -133,6 +137,8 @@ export default function SahayakApp() {
   const misses = useRef(0);
   const demo = useRef<{ lines: string[]; i: number } | null>(null);
   const runId = useRef(0);
+  /** Goes up whenever the app starts saying something new or starts listening: an older sentence that ends late changes nothing. */
+  const turnSeq = useRef(0);
   const lastSpoken = useRef("");
   const lastParts = useRef<string[]>([]);
   const extendedTime = useRef(false);
@@ -248,6 +254,7 @@ export default function SahayakApp() {
 
   async function say(text: string | string[], opts: { record?: boolean } = {}) {
     const run = runId.current;
+    const seq = ++turnSeq.current;
     const parts = (Array.isArray(text) ? text : [text]).filter(Boolean);
     const joined = parts.join(" ");
     if (opts.record !== false) setBubble(joined);
@@ -268,7 +275,7 @@ export default function SahayakApp() {
     try {
       for (const part of parts) {
         await speak(part, sessionRef.current.lang, { sarvam: sarvam.current, slow: slowRef.current });
-        if (run !== runId.current) return;
+        if (run !== runId.current || seq !== turnSeq.current) return;
       }
     } finally {
       stopWatch();
@@ -392,7 +399,9 @@ export default function SahayakApp() {
     voiceMode.current = false; // don't push for an answer; they can tap the mic whenever they want
     if (sessionRef.current.autoLang) setSession({ ...sessionRef.current, lang: detectLang(text) });
     // What they said is not put on the screen: someone else may be looking at the phone.
+    setHeard(null);
     setHint(null);
+    setLevel(0);
     setAgentReply(null);
     setUrgent(kind);
     window.scrollTo({ top: 0, behavior: "smooth" });
@@ -409,6 +418,9 @@ export default function SahayakApp() {
       if (danger) return showUrgent(danger, input.text);
       const cmd = voiceCommand(input.text);
       if (cmd) return runCommand(cmd);
+      const replyLang = sessionRef.current.autoLang ? detectLang(input.text) : sessionRef.current.lang;
+      const fake = fakePaperWarning(input.text, replyLang);
+      if (fake) return answerFixed(input.text, fake.reply, fake.sources, replyLang);
       // The first question can beat the scheme cards on a slow phone: wait a moment for them, never guess without.
       if (!catalogRef.current && !waited) {
         const run = runId.current;
@@ -449,6 +461,23 @@ export default function SahayakApp() {
       }
     }
     handleLocal(input, isDemo);
+  }
+
+  /** A fixed answer that changes nothing else: no AI, no card, no question after it. */
+  function answerFixed(text: string, reply: string, sources: { title: string; url: string }[], lng: Lang) {
+    stopSpeaking();
+    if (!started) setStarted(true);
+    setSession({ ...sessionRef.current, lang: lng, pending: undefined });
+    setHeard({ text });
+    setHint(null);
+    misses.current = 0;
+    voiceMode.current = false;
+    const at = nextStep(sessionRef.current);
+    if (at.kind === "done" || at.kind === "topic") {
+      setAgentReply(null);
+      setThread((t) => [...t, { q: text, a: reply, sources }].slice(-12));
+    } else setAgentReply({ text: reply, key: stepKeyOf(sessionRef.current), sources });
+    say(reply);
   }
 
   /** An answer from the card's own lines (or "which state?"), shown under the card with its source and spoken in full. No AI. */
@@ -598,15 +627,33 @@ export default function SahayakApp() {
   /** manual: the person decides when they're done (tap again / release), not a pause. */
   async function startListening(opts: { manual?: boolean; asked?: boolean } = {}) {
     const run = runId.current;
+    turnSeq.current++;
     stopSpeaking();
     setHint(null);
+    setMicOpen(false);
     setStatus("listening");
-    cue("listen");
     try {
       const text = await listen(sessionRef.current.lang, {
         sarvam: sarvam.current,
         onLevel: setLevel,
-        onInterim: (t) => run === runId.current && setHeard({ text: t, live: true }),
+        onOpen: () => {
+          if (run !== runId.current) return;
+          setMicOpen(true); // "listening" is said only when the mic really is
+          cue("listen");
+        },
+        onInterim: (t) => {
+          if (run !== runId.current) return;
+          // Someone in danger gets help on the first words that say so, without waiting for the sentence to
+          // end and without it ever showing on the screen.
+          const danger = detectUrgent(t);
+          if (danger) {
+            stopListening();
+            releaseMic();
+            showUrgent(danger, t);
+            return;
+          }
+          setHeard({ text: liveWords(t), live: true });
+        },
         onProcessing: () => run === runId.current && setStatus("thinking"),
         endpoint: endpointFor(nextStep(sessionRef.current), extendedTime.current, opts.manual),
         keyterms: keytermsFor(sessionRef.current.lang, nextStep(sessionRef.current)),
@@ -636,6 +683,13 @@ export default function SahayakApp() {
         setCanListen(false);
         setShowText(true);
         setHint(L("माइक नहीं मिला — नीचे बटन दबाइए या लिखिए।", "Mic not available — tap a button or type.", "ମାଇକ ମିଳିଲା ନାହିଁ — ତଳେ ବଟନ ଦବାନ୍ତୁ ବା ଲେଖନ୍ତୁ।"));
+        return;
+      }
+      // Nobody spoke: stop quietly. Ask once, only when a question of ours is waiting for its answer.
+      if (code === "mic-silent" || (code === "no-speech" && at !== "ask" && at !== "confirm")) {
+        voiceMode.current = false;
+        followUp.current = false;
+        misses.current = 0;
         return;
       }
       misses.current++;
@@ -792,6 +846,7 @@ export default function SahayakApp() {
     setDocState({});
     setStatus("idle");
     setStarted(false);
+    setSectorTab("disability"); // shared phones: the last person's subject is not left open either
   }
 
   function restart() {
@@ -926,7 +981,7 @@ export default function SahayakApp() {
 
   // ------------------------------------------------------------ render
 
-  const statusText = STATUS_TEXT[status][hi ? 0 : lang === "or" ? 2 : 1];
+  const statusText = STATUS_TEXT[status === "listening" && !micOpen ? "opening" : status][hi ? 0 : lang === "or" ? 2 : 1];
   const appQuestion = step.kind === "done" || (step.kind === "topic" && session.topic?.scheme) ? "" : step.kind === "need" && !started ? "" : promptFor(session, step);
   // The agent's reply replaces the fixed question while it still belongs to the current step.
   const currentQuestion = agentReply && agentReply.key === stepKeyOf(session) ? agentReply.text : appQuestion;

@@ -3,7 +3,7 @@
  * named only if the scheme card or the official passages of this turn name it too, in any of the three
  * languages. Sending someone to an office with the wrong papers costs them a day's wage. Pure.
  */
-const PROOF = "(?:proofs?|certificates?|evidence|documents?|bills?|प्रमाण|प्रमाणपत्र|सर्टिफिकेट|दस्तावेज|दस्तावेज़|ପ୍ରମାଣ|ସାର୍ଟିଫିକେଟ)";
+const PROOF = "(?:proofs?|certificates?|evidence|documents?|bills?|प्रमाण|प्रमाणपत्र|सबूत|सुबूत|प्रूफ|प्रूफ़|सर्टिफिकेट|दस्तावेज|दस्तावेज़|ପ୍ରମାଣ|ସାର୍ଟିଫିକେଟ|ପ୍ରୁଫ)";
 /** The subject and a word for "proof" close together, in either order. */
 const proofOf = (subject: string, gap = 18) => `(?:${subject})[^.।]{0,${gap}}${PROOF}|${PROOF}\\s(?:of|for)\\s(?:the\\s|your\\s)?(?:${subject})`;
 

@@ -5,6 +5,7 @@ import { detectLang } from "@/lib/core/normalize";
 
 import { isOpenSector, REGIONS, schemeJump } from "@/lib/core/open";
 import { detectUrgent, URGENT_HELP } from "@/lib/safety/urgent";
+import { fakePaperWarning } from "@/lib/safety/fake-papers";
 import { hidePrivateNumbers } from "@/lib/safety/private-numbers";
 import { isMinorScheme, openScheme, openSchemes } from "@/lib/knowledge/open-catalog.server";
 
@@ -65,6 +66,9 @@ export async function POST(req: Request) {
     const urgentLang = body.session.autoLang ? detectLang(text) : body.session.lang;
     return Response.json({ reply: URGENT_HELP[urgent].say[urgentLang], session: { ...body.session, lang: urgentLang }, understood: true, sources: [], tools: [`urgent:${urgent}`], model: "none", ms: 0 });
   }
+  const fakeLang = body.session.autoLang ? detectLang(text) : body.session.lang;
+  const fake = fakePaperWarning(text, fakeLang);
+  if (fake) return Response.json({ reply: fake.reply, session: { ...body.session, lang: fakeLang }, understood: true, sources: fake.sources, tools: ["warn:fake_paper"], model: "none", ms: 0 });
   // Student (scholarship) journeys stay on the deterministic path — see agentSkippedNeeds().
   // …and so do scholarship and child-scheme screens of the open sectors.
   const after = applyInput(body.session, { type: "text", text }).session;

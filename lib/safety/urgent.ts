@@ -45,6 +45,23 @@ export function detectUrgent(text: string): Urgent | undefined {
   return undefined;
 }
 
+/**
+ * Words that may be the start of something private ("my husband hits…"). While a person is still speaking we
+ * can't know how the sentence ends and someone may be looking at the phone, so from here on the live words
+ * are not shown. The finished sentence appears as usual when it was nothing of the kind.
+ */
+const MAYBE_PRIVATE =
+  /पति|ससुर|सास(?![ऀ-ॿ])|घरवाल|मार|पीट|जीन[ाे]|मर(?![ऀ-ॿ])|मर(न|\s*जा)|जान\s+(से|दे|ले)|ज़?िंदगी|हिंसा|ज़?बर(दस्ती|न)|गलत\s+काम|बलात्कार|ख़?ुदकुशी|आत्महत्या|धमक|छेड़|\b(pati|husband|sasur\w*|saas|in-?laws?|ma+r\w{0,4}|pe?i?e?t(ta|te|ti|na)|jeen[ae]|marn?a|jaan|khud?kushi|a+tmahatya|suicid\w*|kill\w*|die|dying|hit(s|ting)?|beat\w*|hurt\w*|abus\w*|rape\w*|violen\w*|myself|zabardasti|dhamk\w*)\b|ସ୍ୱାମୀ|ଶାଶୁ|ଶ୍ୱଶୁର|ମାର|ମାଡ|ପିଟ|ବଞ୍ଚିବା|ମରି|ହିଂସା|ବଳାତ୍କାର|ଆତ୍ମହତ୍ୟା/iu;
+const MAYBE_PRIVATE_RE = new RegExp(MAYBE_PRIVATE.source.normalize("NFC"), "iu");
+/** Digits as they come in: an Aadhaar number is not whole until its last digit, so hide any long run early. */
+const LIVE_NUMBER = /[0-9०-९୦-୯](?:[\s-]{0,2}[0-9०-९୦-୯]){6,}/gu;
+
+/** The words to show while the person is still speaking ("•••" = heard, not shown). */
+export function liveWords(text: string): string {
+  const t = text.normalize("NFC");
+  return MAYBE_PRIVATE_RE.test(t) ? "•••" : t.replace(LIVE_NUMBER, "••••");
+}
+
 export interface UrgentHelp {
   /** Spoken and shown. Numbers are spaced so they are read digit by digit. */
   say: Record<Lang, string>;

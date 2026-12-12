@@ -10,7 +10,8 @@
  * Shared by the phone and the server, so both answer the same way.
  */
 import { statesNamed } from "../knowledge/states";
-import { asksPapers, cardInRegion, defaultsByState, namesNational, papersReply, papersSources, pensionSaid, REGIONS, schemeJump, type LocalLines, type SchemeNames } from "./open";
+import { looksLikeQuestion } from "../conversation/fast-path";
+import { asksPapers, cardInRegion, defaultsByState, LIVES, namesNational, nationalOf, papersReply, papersSources, pensionSaid, REGIONS, schemeJump, type LocalLines, type SchemeNames } from "./open";
 import { detectLang, isUnknown, tokenize } from "./normalize";
 import { applyInput, type Session } from "./session";
 import type { Lang } from "./types";
@@ -74,6 +75,25 @@ export function amountReply(card: PlanCard, text: string, region: string | undef
   return `${card.name[lang] || card.name.en}: ${line}`;
 }
 
+/**
+ * A state's own pension card without an official amount on it: say so, and give the central amount that
+ * applies everywhere, instead of leaving the question to the AI.
+ */
+function centralAmount(card: PlanCard, text: string, schemes: PlanCard[], lang: Lang): { reply: string; sources: { title: string; url: string }[] } | undefined {
+  const id = nationalOf(card.id);
+  if (!id || id === card.id || card.benefit || !asksAmount(text)) return undefined;
+  const national = schemes.find((x) => x.id === id);
+  const line = national && benefitLine(national, lang);
+  if (!national || !line) return undefined;
+  const name = card.name[lang] || card.name.en;
+  const unsure = {
+    hi: `${name} की पूरी रकम मेरे पास सरकारी स्रोत से पक्की नहीं है, दफ़्तर से पूछ लीजिए।`,
+    en: `I don't have a confirmed official amount for ${name}. Please ask at the office.`,
+    or: `${name}ର ପୂରା ରାଶି ମୋ ପାଖରେ ସରକାରୀ ଉତ୍ସରୁ ନିଶ୍ଚିତ ନାହିଁ, ଅଫିସରେ ପଚାରି ନିଅନ୍ତୁ।`,
+  }[lang];
+  return { reply: `${unsure} ${line}`, sources: [pageOf(national)] };
+}
+
 const ASK_STATE: Record<Lang, string> = {
   hi: "यह पेंशन हर राज्य में अलग है। किस राज्य के लिए जानना है? राज्य का नाम बोलिए, या नीचे दबाइए।",
   en: "This pension is different in each state. Which state is it for? Say its name, or tap it below.",
@@ -113,6 +133,22 @@ const URBAN = /शहर|नगर|\bshah(a)?r|\burban|\bcity|ସହର/i;
 /** The person said or picked their state (not the app's starting guess). */
 export const stateKnown = (s: Session) => !!s.regionKnown || !!s.place?.state || !!s.facts.inOdisha?.confirmed;
 
+/**
+ * "No, I'm from Uttar Pradesh" / "Bihar nahi, UP": a short sentence that only changes the state. A question
+ * about another state ("what is the rule in Bihar?") is not one.
+ */
+function correctedState(prev: Session, text: string): string | undefined {
+  const t = text.normalize("NFC");
+  const prevState = prev.region;
+  const named = statesNamed(t).filter((id) => id !== prevState);
+  if (prev.pending || named.length !== 1 || pensionSaid(t) || looksLikeQuestion(t) || asksPapers(t)) return undefined;
+  const words = tokenize(t).length;
+  if (words > 9 || !(words <= 2 || LIVES.test(t) || NOT_THAT.test(t))) return undefined;
+  const state = REGIONS.some((r) => r.id === named[0]) ? named[0] : "IN";
+  return state === prevState ? undefined : state;
+}
+const NOT_THAT = /नहीं|नही|गलत|ग़लत|\b(nahi|nahin|nai|galat|no|not|wrong)\b|ନାହିଁ|ନୁହେଁ|ଭୁଲ/i;
+
 export function planTurn(prev: Session, text: string, schemes: PlanCard[]): Plan | undefined {
   if (prev.needs.length) return undefined; // an eligibility check is running: its own questions come first
   let s: Session = { ...prev, pending: undefined, lang: prev.autoLang && !prev.pending ? detectLang(text) : prev.lang };
@@ -126,13 +162,37 @@ export function planTurn(prev: Session, text: string, schemes: PlanCard[]): Plan
       resumed = true;
     }
   }
+  // "No, I'm from UP" on Bihar's card: the right state's card, and the same question answered from it.
+  const corrected = resumed ? undefined : correctedState(prev, text);
+  const kindOpen = nationalOf(prev.topic?.scheme);
+  if (corrected && kindOpen) {
+    s = { ...s, region: corrected, regionKnown: true, place: undefined };
+    question = prev.lastAsked ?? text;
+  }
   // Who it is for and which state, exactly as the rest of the app reads them.
-  if (!resumed) {
+  if (!resumed && !(corrected && kindOpen)) {
     const read = applyInput(s, { type: "text", text }).session;
     s = { ...s, about: read.about, region: read.region ?? s.region, regionKnown: read.regionKnown };
   }
 
   const open = s.topic;
+  if (corrected && kindOpen) {
+    const id = schemeJump({ needs: [], region: corrected }, resumeWords(kindOpen), schemes)?.scheme ?? kindOpen;
+    const card = schemes.find((x) => x.id === id);
+    if (!card) return undefined;
+    const shown = cardInRegion(card, corrected);
+    const session: Session = { ...s, topic: { sector: card.sector, scheme: id }, sector: undefined };
+    const opened = id !== open?.scheme;
+    const amount = amountReply(shown, question, corrected, s.lang);
+    const papers = papersReply(shown, question, corrected, s.lang);
+    const where = whereReply(shown, question, corrected, s.lang);
+    if (papers) return { session, question, opened, reply: papers, sources: papersSources(shown), kind: "papers" };
+    if (amount) return { session, question, opened, reply: amount, sources: [pageOf(card)], kind: "amount" };
+    const central = centralAmount(shown, question, schemes, s.lang);
+    if (central) return { session, question, opened, ...central, kind: "amount" };
+    if (where) return { session, question, opened, reply: where, sources: [{ title: card.source_url, url: card.source_url }], kind: "where" };
+    if (opened) return { session, question, opened, sources: [], kind: "open" };
+  }
   const named = resumed ? undefined : schemeJump(s, question, schemes);
   const plain = resumed ? undefined : pensionSaid(question);
   let target = resumed ? prev.pending!.scheme : (named?.scheme ?? open?.scheme ?? undefined);
@@ -154,7 +214,7 @@ export function planTurn(prev: Session, text: string, schemes: PlanCard[]): Plan
   if (!card) return undefined;
   const shown = cardInRegion(card, s.region);
   const opened = target !== open?.scheme;
-  const session: Session = { ...s, topic: { sector: card.sector, scheme: card.id }, sector: undefined, region: s.region ?? "IN-OR" };
+  const session: Session = { ...s, topic: { sector: card.sector, scheme: card.id }, sector: undefined, region: s.region ?? "IN-OR", lastAsked: question };
   const amount = amountReply(shown, question, s.region, s.lang) ?? (maternity ? benefitLine(shown, s.lang) : undefined);
 
   const where = whereReply(shown, question, s.region, s.lang);
@@ -171,6 +231,8 @@ export function planTurn(prev: Session, text: string, schemes: PlanCard[]): Plan
   const papers = papersReply(shown, question, s.region, s.lang);
   if (papers) return { session, question, opened, reply: papers, sources: papersSources(shown), kind: "papers" };
   if (amount) return { session, question, opened, reply: amount, sources: [pageOf(card)], kind: "amount" };
+  const central = centralAmount(shown, question, schemes, s.lang);
+  if (central) return { session, question, opened, ...central, kind: "amount" };
   if (where) return { session, question, opened, reply: where, sources: [{ title: card.source_url, url: card.source_url }], kind: "where" };
   if (resumed) return { session, question, opened, sources: [], kind: "resume" };
   // A list of choices is better than the national card for "old age pension" in a state without its own.
