@@ -205,10 +205,18 @@ const WHICH = /\bkaun|\bkon\b|\bwhich\b|\bwhat\b|\bkya[\s-]+kya\b|chahiy?e|\blag
 const OTHER_QUESTION =
   /\bnah?ii?n?\b|\bnot?\b|n't\b|\bwithout\b|\bbina\b|\blost\b|\bkho\b|\bonline\b|\bjama\b|\bsubmit|\bwhere\b|\bkah?aa?n?\b|\bwhy\b|\bkyu|\bkyo|\bwho\b|\bhow\b|\bkitn|\bkise\b|नहीं|बिना|खो|गुम|ऑनलाइन|जमा|कहाँ|कहां|क्यों|कितन|किसे|कैसे|ନାହିଁ|ବିନା|ହଜି|ଅନଲାଇନ|ଜମା|କେଉଁଠି|କାହିଁକି|କେତେ|କିଏ|କେମିତି/i;
 
+/** "Ujjwala ke liye kya chahiye?": people ask for the papers without saying "papers". */
+const WHAT_NEEDED =
+  /\bkya(?:[\s-]+kya)?\s+(?:cha+h?iy?e|zaruri|jaruri)|\bkya[\s-]+kya\s+lag|\bwhat\s+(?:all\s+)?(?:do\s+(?:i|we|you)\s+need|(?:is|are)\s+(?:needed|required)|should\s+i\s+bring)|क्या(?:[\s-]*क्या)?\s+(?:चाहिए|चाहिये|ज़?रूरी)|क्या[\s-]*क्या\s+लग|(?:କଣ|କ'ଣ|କ’ଣ|କ୍ଣ)(?:\s*(?:କଣ|କ'ଣ|କ’ଣ))?\s+(?:ଦରକାର|ଲାଗିବ|ଆବଶ୍ୟକ)/i;
+/** …unless what is needed is an age, an income or a qualification ("umar kya chahiye"). Not "Ayushman", not "old age". */
+const CONDITION =
+  /\b(?:umar|umr|aayu|income|aay|yogyata|patrata|eligib\w*|qualif\w*)\b|(?<!old[\s-])\bage\b|उम्र|आयु(?!ष)|आय(?![\u0900-\u097F])|आमदनी|योग्यता|पात्रता|शर्त|ବୟସ|ଆୟ(?![\u0B00-\u0B7F])|ଯୋଗ୍ୟତା/i;
+
 /** "Which papers do I need?" and nothing else: the card's official list answers it, word for word. */
 export function asksPapers(text: string): boolean {
   const t = text.normalize("NFC");
-  return PAPER_WORD.test(t.normalize("NFC")) && WHICH.test(t) && !OTHER_QUESTION.test(t);
+  if (OTHER_QUESTION.test(t)) return false;
+  return (PAPER_WORD.test(t) && WHICH.test(t)) || (WHAT_NEEDED.test(t) && !CONDITION.test(t));
 }
 
 /** The official pages the card's papers were read from (at most two), for the link under the answer. */
