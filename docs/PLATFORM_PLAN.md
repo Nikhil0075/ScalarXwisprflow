@@ -1,5 +1,10 @@
 # From one sector to a platform: disability → farmers
 
+> **This is the plan from 28 November 2026, kept for the reasoning.** In version 1.0.0 the app has 18 sectors. The 16 added in
+> December do not use the "sector pack" below: they are official scheme cards without an interview, so one data file
+> (`public/data/open-schemes.json`) was enough. Disability and farming keep their interview. See
+> [ARCHITECTURE.md](ARCHITECTURE.md#5-two-kinds-of-sector).
+
 Status: **farmer sector built 28 Nov 2026** — sector model in `lib/core/sectors.ts`, farmer schemes in `data/agriculture.json`, speech in `lib/core/farm.ts`, two-sector home, sector-aware agent and search; 105 offline + 10 live tests. The JSON 'pack' extraction below is still the next refactor (needs/fields are TypeScript unions for now). Knowledge base prompt: `docs/prompts/codex-farmer-knowledge-base.md`.
 
 ## Why farmers fit

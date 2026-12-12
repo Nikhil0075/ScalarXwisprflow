@@ -1,9 +1,9 @@
-# Sahayak Setu — Architecture
+# Sahayak Setu: technical reference
 
-> **Note:** this is the early design document. The current architecture (agent, live speech, knowledge base, guardrails) is in the [README's Architecture section](../README.md#architecture).
+Version 1.0.0 (12 December 2026). Diagrams and the product overview are in the [README](../README.md#architecture); this
+file covers the rules behind them, and where each one lives in the code. What changed and when: [CHANGELOG](../CHANGELOG.md).
 
-> Voice-first disability benefits guide for India.
-> **Design rule #1: zero onboarding.** Open the link → speak. No signup, no login, no language picker, no tutorial, no consent wall.
+> **Design rule #1: zero onboarding.** Open the link → speak. No signup, no login, no tutorial.
 
 ---
 
@@ -13,254 +13,207 @@ Most users **cannot read**, some can read a little, few are comfortable with app
 
 | Principle | What it means in the product |
 |---|---|
-| **Speak, don't type** | One giant mic button is the whole interface. Typing exists only as a small fallback. |
-| **Hear, don't read** | Every card, question and result is spoken. Every item has a 🔊 tap-to-hear. |
-| **Pictures over words** | Need cards, documents and results are icons + colour + one short line. |
-| **One question at a time** | Never more than one thing to answer. Yes / No / Pata nahi buttons always shown. |
-| **No setup** | Language auto-detected from speech. No account. Nothing to install. |
-| **No dead ends** | Every screen ends with "next step" + where to go (CSC / hospital / office). |
+| **Speak, don't type** | One big mic button. Typing exists only as a small fallback (⌨). |
+| **Hear, don't read** | Every card, question and result can be spoken. A papers answer names the whole list aloud, never "it is on the screen". |
+| **Pictures over words** | Kinds of help, schemes and papers are pictures with one short line. |
+| **One question at a time** | Yes / No / Don't know buttons are always shown. |
+| **No setup** | Language is detected from speech. Voice consent is asked once per visit. |
+| **No dead ends** | Every answer ends with where to go or whom to call. |
+| **Honest** | When no official source confirms something, the app says so and points to the office. |
 
 ---
 
-## 2. The whole app is ONE screen
+## 2. Order of work for one sentence
 
-```
-┌──────────────────────────────┐
-│  Sahayak Setu        🔊  ↺   │  ← replay last  /  start over
-│                              │
-│  ┌────┐ ┌────┐ ┌────┐ ┌────┐ │
-│  │ 🪪 │ │ ♿ │ │ 💰 │ │ 🎓 │ │  ← tap OR speak
-│  │ ID │ │Aid │ │Pens│ │Pdhi│ │
-│  └────┘ └────┘ └────┘ └────┘ │
-│                              │
-│   conversation cards appear  │
-│   here, newest at bottom     │
-│                              │
-│          ┌───────┐           │
-│          │  🎤   │           │  ← giant, pulsing when listening
-│          └───────┘           │
-│   [ Haan ]  [ Nahi ] [Pata nahi]  ← shown when a question is asked
-│                     ⌨ type   │  ← tiny fallback
-└──────────────────────────────┘
-```
+The phone (`handle` in `components/SahayakApp.tsx`) and the server (`app/api/agent/route.ts`) apply the safety checks in the
+same order. The server repeats them because it must not trust the phone.
 
-On first load the app **speaks immediately**:
-> *"Namaste! Apni pareshani boliye — main madad karunga."*
+| # | Step | Code | AI? |
+|---|---|---|---|
+| 1 | Hide numbers of 10 or more digits, in any script and with any separators | `lib/safety/private-numbers.ts` | no |
+| 2 | Someone in danger → helplines with call buttons | `lib/safety/urgent.ts` | no |
+| 3 | Voice command: repeat, slower, more time (phone only) | `lib/conversation/fast-path.ts` | no |
+| 4 | Fake papers or a tout → fixed warning | `lib/safety/fake-papers.ts` | no |
+| 5 | Papers for the UDID card → fixed answer from the rule | `lib/core/udid-papers.ts` | no |
+| 6 | Question planner: scheme, state, what is asked; answer from the card | `lib/core/workflow.ts`, `lib/core/conditions.ts` | no |
+| 7 | Short answer the parser fully understood | `lib/conversation/fast-path.ts` | no |
+| 8 | Scholarship and child schemes: rules, or official passages without AI | `/api/search` | no |
+| 9 | Everything else | `/api/agent` | yes |
+| 10 | The agent failed: the local flow takes the turn | `lib/core/session.ts` | no |
 
-and shows a one-line privacy note under the mic (*"Aawaz save nahi hoti"*) — informative, not a gate.
+The phone's planner needs the scheme cards. If the first question arrives before they have loaded, it waits up to
+4 seconds for them.
 
----
+### Question planner
 
-## 3. System architecture
-
-```mermaid
-flowchart TB
-    subgraph Phone["📱 Browser (single page, Next.js)"]
-        UI["One-screen UI<br/>mic · need cards · answer buttons · result cards"]
-        SA["Speech Adapter<br/>Sarvam ▸ Browser ▸ Scripted"]
-        subgraph Core["Core logic — pure TypeScript, runs on the phone"]
-            SM["Conversation state machine"]
-            NZ["Hindi number + yes/no normaliser"]
-            RE["Rules engine<br/>(deterministic, 3-valued)"]
-            EX["Explanation templates<br/>hi / en"]
-            CL["Checklist + draft builder"]
-        end
-        AUD["Pre-recorded Hindi prompts<br/>(/public/audio/*.mp3)"]
-        DATA["schemes.json · prompts.json"]
-    end
-
-    subgraph Vercel["☁️ Vercel Functions (optional — only when key exists)"]
-        STT["/api/stt"]
-        TTS["/api/tts"]
-        EXT["/api/extract"]
-        CAP["/api/capabilities"]
-    end
-
-    SARVAM["Sarvam AI<br/>Saaras STT · Bulbul TTS · LLM"]
-    GOV["Official portals (links only)<br/>UDID · NSP · NSAP · ARJUN"]
-
-    UI <--> SA
-    UI <--> SM
-    SM --> NZ --> RE
-    DATA --> RE
-    RE --> EX --> UI
-    RE --> CL --> UI
-    SA -- "no key" --> AUD
-    SA -- "key present" --> STT & TTS
-    SM -- "free speech → fields" --> EXT
-    STT & TTS & EXT --> SARVAM
-    UI -. "next step link" .-> GOV
-    UI --> CAP
-```
-
-### Why this shape
-
-- **Rules, normaliser and templates run on the phone.** The app works end-to-end with no server, no key, no database — satisfying the hackathon's *"starts without secret keys"* rule and surviving bad networks.
-- **The server is only a thin, key-holding proxy** to Sarvam. The API key never reaches the browser.
-- **AI never decides eligibility.** The LLM only turns *"meri beti 12 saal ki hai, chal nahi paati"* into `{age: 12, need: "assistive_device"}`. The rules engine decides; templates explain.
-- **Pre-recorded audio for every fixed prompt.** Generated once with Sarvam Bulbul and committed as MP3. So even with no key and no Hindi browser voice, the app *still talks in natural Hindi*. Only dynamic sentences need live TTS.
+- **Which scheme:** named in the words in any script, also by sound (`lib/core/sound.ts`), else the card that is open.
+- **Which state:** widow and old-age pensions differ by state. If the state is not known, the planner asks for it once, keeps
+  the question, and answers it as soon as the state is said.
+- **What is asked:** papers, amount, where to go and card conditions (age, first or second child, loan repaid, village or
+  city) are read from the card. Other questions go to the agent, with the card open.
+- **Changes of mind:** "now Bihar", "now Mudra" and "no, I'm from UP" move card, answer and source together.
 
 ---
 
-## 4. Speech adapter (graceful fallback)
+## 3. Listening
 
-```mermaid
-flowchart LR
-    A{SARVAM key on server?} -- yes --> S[SarvamProvider<br/>record WebM → /api/stt<br/>/api/tts → MP3]
-    A -- no --> B{Browser has<br/>SpeechRecognition?}
-    B -- yes --> W[BrowserProvider<br/>hi-IN recognition<br/>+ pre-recorded MP3s]
-    B -- no --> T[Tap mode<br/>picture cards + buttons<br/>+ pre-recorded MP3s]
-    D[?demo=1] --> SC[ScriptedProvider<br/>fixture sentences]
-```
+Code: `lib/speech/index.ts`, `lib/speech/realtime-relay.ts`, timing in `lib/conversation/endpoint-policy.ts`.
 
-Every provider feeds **the same** state machine and rules engine — the demo is real logic, not a fake screen. If Sarvam fails mid-session (timeout / 429 / credits), the app silently drops to the next provider and keeps confirmed answers.
-
----
-
-## 5. Conversation flow (no onboarding)
-
-```mermaid
-stateDiagram-v2
-    [*] --> Greet: page opens, speaks greeting
-    Greet --> Listen: tap mic or need card
-    Listen --> Understand: transcript
-    Understand --> Confirm: critical field found<br/>(age, %, income, UDID)
-    Confirm --> Ask: "Haan" / corrected
-    Understand --> Ask: field missing
-    Ask --> Listen: one question
-    Ask --> Result: nothing missing<br/>(max ~4 questions)
-    Result --> Checklist: 🟢🟡⚪ cards spoken
-    Checklist --> NextStep: documents haan/nahi
-    NextStep --> [*]: "Kahan jaana hai" card<br/>+ download / share
-    NextStep --> Greet: ↺ start over
-```
-
-| Step | App says / shows | User does |
+| Path | When | How |
 |---|---|---|
-| Greet | *"Apni pareshani boliye"* + 4 picture cards | Speaks or taps a card |
-| Understand | Chips appear: 👦 15 saal · ♿ wheelchair | — |
-| Confirm | *"Umar 15 saal — sahi hai?"* | Haan / Nahi |
-| Ask | *"Kya divyang praman patra bana hai?"* | Haan / Nahi / Pata nahi |
-| Result | 🟢 *"Wheelchair mil sakti hai"* · 🟡 *"Pehle UDID card banwana hoga"* | Taps 🔊 to hear again |
-| Checklist | 📷 Photo ✔ · 🪪 Aadhaar ✔ · 📄 Medical papers ✖ | Haan / Nahi per item |
-| Next step | 📍 *"Zila aspatal jaayein, yeh kaagaz le jaayein"* + portal link | Download / show at CSC |
+| Live words | Sarvam key and `NEXT_PUBLIC_STT_LIVE=1` (or a gateway URL) | Mic → WebSocket relay → Sarvam realtime |
+| Record, then upload | Sarvam key, live words off or failing | Mic → `/api/stt` |
+| Browser recogniser | No Sarvam key, or the speech service is down | Chrome's own recogniser |
+| Tap mode | None of these | Pictures and buttons |
 
-UDID always comes first when the user has no certificate — but other schemes are still screened (marked "after UDID") so the family sees the full picture.
+One microphone stream is shared by listening, live words and barge-in, because Android Chrome can return a silent stream
+when a page opens the mic again and again.
+
+**Nothing said is lost.** Recording starts with the mic and is kept until the turn ends. If the live service is late or drops
+out, the recording is uploaded instead.
+
+**Nothing unsaid is used.** Every measured turn keeps the loudest level the mic delivered. If it stayed below 0.0002 (digital
+silence; even a quiet room is far louder):
+
+- the turn waits the normal 6–10 seconds, because some phones send pure silence until a person speaks;
+- it then ends as `mic-silent`, the mic is released, and nothing is uploaded, shown or sent to the agent;
+- words the speech service may have returned for that turn are ignored;
+- **no other recogniser is started.** Chrome's recogniser opens its own input, which the app cannot check. Before version
+  1.0.0 the app did hand over to it, and in 7 of 34 silent test turns it answered words nobody had said;
+- the next press opens the mic afresh. After two silent presses in a row the app says that no sound arrived. ↺ clears the count.
+
+The browser recogniser's own input cannot be measured. On a device with no Sarvam key it is the only option, so this check
+does not cover it.
+
+**While someone speaks,** words are checked as they arrive. Danger words show as `•••` and open the help screen after one
+second, unless the sentence turns out to be a denial. Numbers are hidden from the 7th digit.
+
+**Who ends the turn:** a pause (automatic), a second tap or releasing the button (manual), or ✕, which throws the words away.
 
 ---
 
-## 6. Rules engine
+## 4. Speaking
 
-- Input: confirmed facts only. Unconfirmed = `unknown`.
-- Three-valued logic: `true` / `false` / `unknown`.
-- Outcomes per scheme:
+1. A pre-recorded clip, if the sentence is fixed: 177 clips in `public/audio/`, made by `npm run audio:build`.
+   `tests/audio.test.ts` fails when a fixed sentence has no clip.
+2. Sarvam Bulbul, streamed, or as a whole file where the browser can't stream MP3.
+3. The browser's voice. Odia stays silent rather than mispronounced.
 
-| Outcome | Card | Spoken as |
+---
+
+## 5. Two kinds of sector
+
+| | Interview | Open |
 |---|---|---|
-| `potentially_eligible` | 🟢 | *"Aap is yojana ke liye yogya lag rahe hain"* |
-| `needs_documents` | 🟡 | *"Yogya ho sakte hain, pehle yeh kaagaz chahiye"* |
-| `needs_information` | 🔵 | asks the next question |
-| `criteria_not_met` | ⚪ | *"Abhi yogya nahi, kyunki…"* + what to do instead |
-| `policy_review_required` | 🟠 | *"Niyam badal rahe hain, office se pakka karein"* |
+| Sectors | Disability, farming | The other 16 |
+| Flow | Questions → read-back → eligibility results | Card → questions about it |
+| Data | `data/schemes.json`, `data/agriculture.json` | `data/open-sectors.json`, `public/data/open-schemes.json` |
+| Decides eligibility? | Yes, by the rules engine | No. It states the official conditions |
 
-- Every result carries: reason, `source_url`, `last_verified`.
-- Document rules affect readiness, never auto-reject.
-- Correcting any fact re-runs all schemes.
+### Rules engine (`lib/core/rules.ts`)
+
+- Input is confirmed facts only; an unconfirmed fact counts as `unknown`. Logic is three-valued.
+- Missing papers affect readiness and never cause a "no". Correcting any fact runs every scheme again.
+
+| Outcome | Card | Meaning |
+|---|---|---|
+| `potentially_eligible` | 🟢 | Looks eligible |
+| `needs_documents` | 🟡 | Possibly eligible, papers first |
+| `needs_information` | 🔵 | Asks the next question |
+| `criteria_not_met` | ⚪ | Not now, why, and what to do instead |
+| `policy_review_required` | 🟠 | Rules are changing: confirm with the office |
+
+### Scheme cards (`scripts/build_open_catalog.py`)
+
+- Every line needs a word-for-word quote on an official page. Without one, it stays empty.
+- A card can hold lines for single states. A person sees the national lines and their own state's, never another state's
+  (`cardInRegion` in `lib/core/open.ts`).
+- A state's own scheme comes before the national one.
 
 ---
 
-## 7. Data & privacy
+## 6. The agent (`lib/agent/agent.server.ts`)
+
+Google ADK with `gemini-3.5-flash-lite`, stateless, 9-second limit.
+
+- **Tools:** `set_facts`, `answer_confirmation`, `search_knowledge`, `check_eligibility`, `phrase_question`, `find_schemes`,
+  `open_scheme`.
+- **Checks on every free reply**, each with one retry and then an honest "I'm not sure":
+  - numbers and time periods must come from the person, the rules or the sources (`lib/safety/claims.ts`);
+  - papers must be listed by the card or a source of that turn (`lib/safety/papers.ts`);
+  - one script per reply.
+- **Backup region** (`lib/agent/backup-gemini.ts`): on Vertex AI, Mumbai is asked first. If it has not answered in 2 seconds, or
+  fails, the same request also goes to Google's global region and the first answer wins. Those requests may be processed
+  outside India. `GEMINI_VERTEX_BACKUP_LOCATION=off` turns this off.
+- Two failures in a row, and the rest of the visit uses the local flow.
+
+---
+
+## 7. Knowledge search (`lib/knowledge/`)
+
+- 829 registered official sources and 8,235 passages in 18 sectors, with a glossary of 1,104 terms in English, Hindi, Hinglish and Odia.
+- Built-in search: BM25 with glossary expansion, no key needed. With Google Cloud set up, the agent uses Vertex AI RAG Engine, one
+  store per sector, and falls back to the built-in search.
+- State filter (`states.ts`): a question that names a state gets that state's pages first. Pages of other states are left out.
+- Building the corpus: [knowledge/pipeline](../knowledge/pipeline/README.md). Running it on Google Cloud: [knowledge/dataplatform](../knowledge/dataplatform/README.md).
+
+---
+
+## 8. API routes
+
+| Route | Does | Needs |
+|---|---|---|
+| `GET /api/capabilities` | Which optional layers are on | – |
+| `POST /api/stt` | Recording → text | Sarvam |
+| `/api/stt-live` | WebSocket relay for live words, 60 s at most | Sarvam, Vercel |
+| `POST /api/tts`, `/api/tts/stream` | Text → speech | Sarvam |
+| `POST /api/agent` | One agent turn, or the spoken summary | Gemini |
+| `GET /api/agent` | Wakes the server | Gemini |
+| `POST /api/search` | Official passages without AI | – |
+
+Pages: `/` (the app), `/data` (freshness of the official data), `/mic` (microphone check).
+
+---
+
+## 9. Data and privacy
 
 | Data | Where it lives |
 |---|---|
-| Scheme rules, prompts, audio | Git (static files) |
-| Conversation + facts | Memory only — gone on ↺ or tab close |
-| Draft / next-step card | Generated on phone, user downloads |
-| Audio | Never stored. Sent to Sarvam only when key mode is on |
-| Aadhaar no., bank no. | **Never asked** |
-| Database | None for MVP. (Optional anonymous counts later via Neon) |
+| Rules, cards, clips | Git (static files) |
+| Conversation and facts | The phone's memory; gone on ↺ or when the tab closes |
+| Voice consent | `sessionStorage`, for this visit |
+| Audio | Passes through to Sarvam, never stored by us |
+| Words | Pass through to Gemini when the agent is on, with long numbers hidden |
+| Server logs | Timing and tool names, never what was said |
+| Aadhaar number, bank details, OTP | **Never asked** |
 
 ---
 
-## 8. Optional module (P1): Aadhaar Secure QR scan
+## 10. Aadhaar Secure QR (optional)
 
-A small **📷 Aadhaar scan** chip under the mic. Never required, never a gate.
-
-```mermaid
-flowchart LR
-    A[Tap 📷] --> B[Spoken consent<br/>'sirf naam, umar, rajya —<br/>kuch save nahi hoga']
-    B --> C[Camera reads Secure QR<br/>BarcodeDetector / zxing]
-    C --> D[Decode on phone<br/>big-int → bytes → decompress → fields]
-    D --> E[Verify UIDAI signature<br/>offline, on phone]
-    E --> F{'Card kiska hai?'<br/>aapka / jinke liye madad}
-    F --> G[Read-back: 'Sunita, 34 saal,<br/>Uttar Pradesh — sahi?']
-    G --> H[Prefill confirmed facts<br/>greet by name]
-    C -. fail / old card / no camera .-> V[Back to voice]
-```
+Code in `lib/aadhaar/` (`secureQr.ts` decoder, `verify.ts` signature check, `scanner.ts` camera or photo, `sample.ts` fictional
+card) and `components/AadhaarSheet.tsx`; tests in `tests/aadhaar.test.ts`.
 
 | What we take | What we never take |
 |---|---|
-| First name (greeting), date of birth → **age**, state + district (for "where to go") | Full Aadhaar number (not in QR anyway), reference ID, gender, photo, full address, email/mobile hashes |
+| First name (greeting), date of birth → **age**, state and district | Aadhaar number (not in the QR anyway), reference ID, gender, photo, full address, email and mobile hashes |
 
-**Status: built.** Code in `lib/aadhaar/` (`secureQr.ts` decoder, `verify.ts` signature check, `scanner.ts` camera/photo, `sample.ts` fictional card) and `components/AadhaarSheet.tsx`; tests in `tests/aadhaar.test.ts`.
-
-- QR reading: native `BarcodeDetector` where available (Android Chrome), else `jsqr` (lazy-loaded). Camera *or* a picked photo.
-- Byte layout cross-checked against the open-source pyaadhaar decoder (gzip, 0xFF-delimited fields, optional `V2…` version field, 256-byte signature at the end). **Still to do:** check against UIDAI's own Secure QR PDF and a real card.
-- Signature: SHA256withRSA over all bytes before the signature, via Web Crypto. The UIDAI certificate is **not bundled** — download it from UIDAI and place it at `public/uidai/secure-qr.cer` (DER or PEM). Without it the card is shown as "signature not checked", and the read-back is still required.
-- Demo mode (`/?demo=1`) adds a **sample card (fictional)** button that runs a made-up card through the same decoder.
-
-Rules:
-- Decoding and signature check run **entirely in the browser**. QR data never goes to our server or Sarvam.
-- Facts are held in memory only and cleared on ↺ / tab close. Nothing logged.
-- **Whose card?** is always asked — a caregiver's own card must never set the beneficiary's age.
-- Old (pre-2019, unsigned XML) QR codes, blurry cameras or denied permission → silently back to voice.
-- Demo video uses blurred / clearly-labelled sample data only.
-- Decoder must be checked against UIDAI's published Secure QR specification before use.
-
-Future (roadmap, unverified): the same scan → prefill pattern for a **UDID card**, which would supply certified disability %.
+- QR reading: the browser's `BarcodeDetector` where available, else `jsqr`.
+- Decoding and the signature check run entirely in the browser. QR data never goes to a server.
+- The byte layout was checked against the open-source pyaadhaar decoder. **Still to do:** check it against UIDAI's own Secure QR
+  document and a real card.
+- UIDAI's certificate is not bundled. Place it at `public/uidai/secure-qr.cer`; without it the card is shown as "signature not checked".
+- **Whose card?** is always asked: a caregiver's own card must never set the age of the person who needs help.
+- Old unsigned QR codes, blurry photos or a denied camera go back to voice.
+- Demo mode (`/?demo=1`) has a fictional sample card.
 
 ---
 
-## 9. Repository layout
+## 11. Checks before a release
 
-```
-sahayak-setu/
-├── app/
-│   ├── page.tsx                  # the one screen
-│   └── api/
-│       ├── capabilities/route.ts # { sarvam: bool }
-│       ├── stt/route.ts          # → Sarvam Saaras
-│       ├── tts/route.ts          # → Sarvam Bulbul
-│       └── extract/route.ts      # → Sarvam LLM (JSON)
-├── components/
-│   ├── MicButton.tsx  NeedCards.tsx  AnswerButtons.tsx
-│   ├── ChatCard.tsx   ResultCard.tsx DocumentChecklist.tsx
-│   └── NextStepCard.tsx
-├── lib/
-│   ├── speech/   sarvam.ts browser.ts scripted.ts index.ts
-│   ├── core/     state-machine.ts rules.ts normalize.ts
-│   │             explain.ts checklist.ts extract-local.ts
-│   └── types.ts
-├── data/         schemes.json prompts.hi.json prompts.en.json demo.json
-├── public/audio/ greet.mp3 ask-age.mp3 ask-udid.mp3 …
-├── tests/        rules.test.ts normalize.test.ts flows.test.ts
-├── docs/         ARCHITECTURE.md
-├── .env.example  # SARVAM_API_KEY=   (optional)
-└── README.md     # npm i && npm run dev — works with no keys
-```
+1. `npm run typecheck`, `npm test`, and a production build.
+2. `npm run live:check -- <url>` against the running site. Locally 16 of 17 pass, because live words over WebSocket exist only on Vercel.
+3. [TEST-SHEET.md](TEST-SHEET.md) by hand on a phone, for anything about the microphone or safety.
+4. After changing a fixed sentence: `npm run audio:build`.
 
----
-
-## 10. Build order (P0 only)
-
-1. `schemes.json` + rules engine + tests
-2. Hindi normaliser (numbers, haan/nahi/pata nahi) + local keyword extractor
-3. State machine + one-screen UI in **tap mode**
-4. Pre-recorded prompt audio
-5. Browser speech provider
-6. Sarvam STT / TTS / extract routes
-7. Scripted demo (`?demo=1`) → deploy to Vercel → record video
-
-P1 after P0 works: Aadhaar Secure QR scan (section 8).
-
-Not in scope: login, profiles, database, WhatsApp, IVR, document upload, OCR, multi-state rules.
+Not in scope: login, profiles, a database, WhatsApp, phone calls, document upload.

@@ -1,8 +1,8 @@
 {
   "name": "sahayak-setu",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
-  "description": "Voice-first guide to Indian disability benefits. Works with no API keys.",
+  "description": "Voice-first guide to Indian government benefits. Works with no API keys.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

@@ -38,7 +38,11 @@ class FakeSocket {
 }
 
 class FakeWorklet {
+  static last: FakeWorklet | null = null;
   port: { onmessage: ((e: { data: { level?: number } }) => void) | null } = { onmessage: null };
+  constructor() {
+    FakeWorklet.last = this;
+  }
   connect() {}
   disconnect() {}
 }
@@ -79,7 +83,7 @@ afterEach(() => {
   vi.useRealTimers();
 });
 
-/** Start listening, wait for the socket, give it a level so the mic isn't "dead". */
+/** Start listening, wait for the socket, then some sound: words from a mic that delivered none are not used. */
 async function begin(manual = false) {
   const ep = endpointFor({ kind: "need" }, false, manual);
   let result: string | Error | undefined;
@@ -89,6 +93,7 @@ async function begin(manual = false) {
   );
   await vi.advanceTimersByTimeAsync(5);
   const ws = FakeSocket.last!;
+  FakeWorklet.last!.port.onmessage?.({ data: { level: 0.05 } });
   ws.emit({ type: "ready" });
   return { ws, ep, p, get result() {
     return result;

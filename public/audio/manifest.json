@@ -428,6 +428,16 @@
    "bytes": 71889
   },
   {
+   "key": "hi|माइक से कोई आवाज़ नहीं आई। माइक दबाकर फिर बोलिए, या स्क्रीन पर बटन दबाइए।",
+   "lang": "hi",
+   "id": "t-micSilent",
+   "kind": "prompt",
+   "text": "माइक से कोई आवाज़ नहीं आई। माइक दबाकर फिर बोलिए, या स्क्रीन पर बटन दबाइए।",
+   "file": "hi/t-micSilent.mp3",
+   "hash": "822cced668a3",
+   "bytes": 122044
+  },
+  {
    "key": "hi|आपके लिए यह जानकारी है।",
    "lang": "hi",
    "id": "t-resultsIntro",
@@ -628,6 +638,16 @@
    "bytes": 73560
   },
   {
+   "key": "en|No sound came from the microphone. Press the mic and speak again, or use the buttons on the screen.",
+   "lang": "en",
+   "id": "t-micSilent",
+   "kind": "prompt",
+   "text": "No sound came from the microphone. Press the mic and speak again, or use the buttons on the screen.",
+   "file": "en/t-micSilent.mp3",
+   "hash": "ac35a048a612",
+   "bytes": 112849
+  },
+  {
    "key": "en|Here is what I found for you.",
    "lang": "en",
    "id": "t-resultsIntro",
@@ -826,6 +846,16 @@
    "file": "or/t-noHear.mp3",
    "hash": "0d67cd7421d1",
    "bytes": 96130
+  },
+  {
+   "key": "or|ମାଇକରୁ କୌଣସି ସ୍ୱର ଆସିଲା ନାହିଁ। ମାଇକ ଦବାଇ ପୁଣି କୁହନ୍ତୁ, କିମ୍ବା ସ୍କ୍ରିନରେ ଥିବା ବଟନ ଦବାନ୍ତୁ।",
+   "lang": "or",
+   "id": "t-micSilent",
+   "kind": "prompt",
+   "text": "ମାଇକରୁ କୌଣସି ସ୍ୱର ଆସିଲା ନାହିଁ। ମାଇକ ଦବାଇ ପୁଣି କୁହନ୍ତୁ, କିମ୍ବା ସ୍କ୍ରିନରେ ଥିବା ବଟନ ଦବାନ୍ତୁ।",
+   "file": "or/t-micSilent.mp3",
+   "hash": "7818afdd4785",
+   "bytes": 150465
   },
   {
    "key": "or|ଆପଣଙ୍କ ପାଇଁ ଏହି ତଥ୍ୟ ଅଛି।",

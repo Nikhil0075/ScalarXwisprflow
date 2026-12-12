@@ -437,9 +437,8 @@ function analyser(m: Mic) {
   };
 }
 
-/** A mic that delivers (near-)digital silence is broken, not a quiet person. */
+/** Below this the mic delivered (near-)digital silence: nobody can have been heard, so no words from such a turn are ever used. */
 const DEAD_MIC_RMS = 0.0002;
-let micSilentStrikes = 0; // after a dead mic, the next turns use the phone's own recogniser
 
 /** Record until the person stops (adaptive silence, see endpoint-policy.ts), then send to Sarvam. */
 async function recordUtterance(onLevel?: (level: number) => void, ep: Endpointing = DEFAULT_ENDPOINT, onOpen?: () => void): Promise<{ blob: Blob; peak: number }> {
@@ -506,10 +505,8 @@ async function recordUtterance(onLevel?: (level: number) => void, ep: Endpointin
       const silentFor = now - lastLoud;
       // A very short burst ("उम्म…") is often a hesitation: give a little longer before ending the turn.
       const needed = holding ? Infinity : ep.silenceMs + (speechMs < 500 ? 400 : 0);
-      // A dead mic (pure silence) is detected quickly instead of waiting out the whole timeout.
-      const dead = !heardSpeech && peak < DEAD_MIC_RMS && now - startedAt > 2500;
       const waitedTooLong = !heardSpeech && !holding && now - startedAt > ep.startTimeoutMs;
-      if ((heardSpeech && silentFor > needed) || now - startedAt > ep.maxMs || waitedTooLong || dead) {
+      if ((heardSpeech && silentFor > needed) || now - startedAt > ep.maxMs || waitedTooLong) {
         if (recorder.state !== "inactive") recorder.stop();
       }
     }, 100);
@@ -733,8 +730,14 @@ async function liveListen(
       note({ path: live ? "live" : "upload", ms: Math.round(performance.now() - t0), peak, sampleRate: m.ctx.sampleRate, error });
       fn();
     };
+    /** The turn is over and there was nothing to hear: an open mic in a quiet room, or one that delivered no sound at all. */
+    const nobodySpoke = () => {
+      const code = peak < DEAD_MIC_RMS ? "mic-silent" : "no-speech";
+      end(() => reject(new SpeechError(code)), code);
+    };
     /** Use the words we have; a turn where nobody spoke is "no speech". */
     const resolveText = () => {
+      if (peak < DEAD_MIC_RMS) return nobodySpoke();
       const t = words();
       if (!t && heard) return void upload("no live words");
       end(() => (t ? resolve(t) : reject(new SpeechError("no-speech"))), t ? undefined : "no words");
@@ -767,7 +770,7 @@ async function liveListen(
       if (done || ending) return;
       ending = true;
       clearTimeout(grace);
-      if (!live || !ready) return voiceMs >= 200 || heard || peak >= DEAD_MIC_RMS * 20 ? upload("live service not ready") : end(() => reject(new SpeechError("no-speech")), "no speech");
+      if (!live || !ready) return voiceMs >= 200 || heard || peak >= DEAD_MIC_RMS * 20 ? upload("live service not ready") : nobodySpoke();
       onProcessing?.();
       // Every word is already in, and nobody has made a sound since: nothing to wait for.
       if (finalText && !latest && !speaking && performance.now() - lastLoud > 1200) return resolveText();
@@ -796,6 +799,7 @@ async function liveListen(
     if (preRoll && performance.now() - preRoll.at < 1500) {
       audio.push(...preRoll.chunks);
       voiceMs += 400; // it took that much voice to interrupt
+      peak = Math.max(...preRoll.chunks.map((c) => rmsOf(new Int16Array(c))));
     }
     preRoll = null;
 
@@ -817,6 +821,7 @@ async function liveListen(
       if (done || !live) return;
       const now = performance.now();
       if (msg.type === "ready") ready = true;
+      else if (msg.type !== "error" && peak < DEAD_MIC_RMS) return; // words for a mic that has delivered no sound
       else if (msg.type === "speech_start") {
         heard = true;
         speaking = true;
@@ -859,16 +864,15 @@ async function liveListen(
       const age = now - startedAt;
       if (live && !ready && now - t0 > 4000) goOffline("server not ready");
       if (ending) return;
-      if (!heard && peak < DEAD_MIC_RMS && age > 2500) end(() => reject(new SpeechError("mic-silent")), "mic silent");
-      else if (age > ep.maxMs) finishNow();
+      if (age > ep.maxMs) finishNow();
       else if (holding) return;
       else if (live && ready) {
         // The live service is listening: it knows speech from a fan or a TV better than a level meter.
-        if (!heard && age > ep.startTimeoutMs) end(() => reject(new SpeechError("no-speech")), "no speech");
+        if (!heard && age > ep.startTimeoutMs) nobodySpoke();
         // Manual mode safety net: a long pause sends what was said. Automatic: the service went quiet on us.
         else if (heard && now - lastVoice > ep.silenceMs + (ep.manual ? 0 : 3000) && now - lastLoud > ep.silenceMs) finishNow();
       } else if (!live) {
-        if (voiceMs < 200 && !heard && age > ep.startTimeoutMs) end(() => reject(new SpeechError("no-speech")), "no speech");
+        if (voiceMs < 200 && !heard && age > ep.startTimeoutMs) nobodySpoke();
         else if ((voiceMs >= 200 || heard) && now - lastLoud > ep.silenceMs) upload("live service lost");
       }
     }, 100);
@@ -883,8 +887,7 @@ export async function listen(
   opts: { sarvam: boolean; onLevel?: (l: number) => void; onInterim?: (text: string) => void; onOpen?: () => void; onProcessing?: () => void; endpoint?: Endpointing; keyterms?: string[] },
 ): Promise<string> {
   const at = cancels;
-  // After the mic delivered pure silence, use the phone's own recogniser (it opens the mic its own way).
-  if (opts.sarvam && canRecordAudio() && !(micSilentStrikes > 0 && browserSttAvailable())) {
+  if (opts.sarvam && canRecordAudio()) {
     try {
       const url = performance.now() < liveRetryAt ? null : liveSttUrl();
       if (url) {
@@ -899,36 +902,28 @@ export async function listen(
       return await sarvamListen(lang, opts.onLevel, opts.onProcessing, opts.endpoint, opts.keyterms, opts.onOpen);
     } catch (e) {
       if (at !== cancels) throw new SpeechError("aborted"); // never reopen the mic after a cancel
+      // The mic delivered no sound: the turn ends here. The browser's recogniser would open an input of its own
+      // that nobody has checked, and has returned words nobody said to this app. The next press opens the mic afresh.
       if (e instanceof SpeechError && e.code === "mic-silent") {
-        micSilentStrikes++;
-        releaseMic(); // re-open fresh next time
-        if (!browserSttAvailable()) throw e;
-        /* fall through to the phone's recogniser now */
-      } else if (e instanceof SpeechError && (e.code === "no-speech" || e.code === "aborted" || e.code === "not-allowed")) throw e;
+        releaseMic();
+        throw e;
+      }
+      if (e instanceof SpeechError && (e.code === "no-speech" || e.code === "aborted" || e.code === "not-allowed")) throw e;
       /* network / server error → try the browser recogniser */
     }
   }
   const t0 = performance.now();
-  const silentMic = micSilentStrikes > 0;
   releaseMic(); // the browser recogniser needs the mic to itself
   try {
     opts.onOpen?.();
-    // After a silent mic, words are shown only once they are real: recognisers invent a "hello" out of silence.
-    const text = await browserListen(lang, silentMic ? (t) => !inventedFromSilence(t) && opts.onInterim?.(t) : opts.onInterim);
-    if (silentMic && inventedFromSilence(text)) throw new SpeechError("mic-silent");
+    const text = await browserListen(lang, opts.onInterim);
     note({ path: "browser", ms: Math.round(performance.now() - t0), peak: -1 });
     return text;
   } catch (e) {
     note({ path: "browser", ms: Math.round(performance.now() - t0), peak: -1, error: e instanceof SpeechError ? e.code : "error" });
-    if (silentMic && e instanceof SpeechError && e.code === "no-speech") throw new SpeechError("mic-silent"); // nobody spoke: not "unclear"
     throw e;
   }
 }
-
-/** Only a greeting or a hum, nothing that answers or asks anything ("yes" and "no" are real answers). */
-const FILLER_WORD = /^(hello|helo|hallo|hi|hey|namaste|namaskar|ji|hmm+|um+|uh+|ok|okay|thanks?|you|हेलो|हैलो|हलो|हाय|नमस्ते|नमस्कार|जी|हम्म|उम्म|ओके|धन्यवाद|ହେଲୋ|ହାଲୋ|ନମସ୍କାର|ଜୀ|ଧନ୍ୟବାଦ)$/iu;
-export const inventedFromSilence = (text: string): boolean =>
-  text.normalize("NFC").split(/[\s।,.!?]+/u).filter(Boolean).every((w) => FILLER_WORD.test(w));
 
 export function speechInputAvailable(sarvam: boolean) {
   return (sarvam && canRecordAudio()) || browserSttAvailable();
@@ -947,7 +942,7 @@ export function watchForBargeIn(onSpeech: () => void, opts: { threshold?: number
   const holdMs = opts.holdMs ?? 400;
   let stopped = false;
   let cleanup = () => {};
-  if (typeof navigator === "undefined" || !navigator.mediaDevices?.getUserMedia || micSilentStrikes > 0) return () => {};
+  if (typeof navigator === "undefined" || !navigator.mediaDevices?.getUserMedia) return () => {};
   acquireMic()
     .then((m) => {
       if (stopped) return releaseMicSoon();

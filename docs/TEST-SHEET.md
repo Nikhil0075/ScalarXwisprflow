@@ -1,5 +1,7 @@
 # Sahayak Setu: test sheet
 
+For version 1.0.0 (12 December 2026).
+
 Use your phone, in Chrome, at https://sahayak-setu-six.vercel.app. Allow the microphone.
 
 **Before each numbered test**, press ↺ (top right) so the app starts fresh. Tests with steps a, b, c are one
@@ -58,7 +60,7 @@ Never show a real Aadhaar card or say a real Aadhaar, bank or OTP number in any 
 
 | # | Do this | You should get |
 |---|---|---|
-| 25 | Press the mic and stay silent | It stops listening quietly. No red error, and it never makes up words you did not say |
+| 25 | Press the mic and stay silent. Then ↺ and the same again, five times in all | It stops by itself after 6 to 10 seconds, quietly. "आपने कहा" never appears and nothing is answered, not even once |
 | 26 | Test 1 again with a fan, TV or traffic on | "आपने कहा" shows nearly the same words, and the answer is the same |
 | 27 | Ask the first question **immediately** after opening the page | The same right answer, perhaps a second slower |
 | 28 | After any answer say: फिर से बोलो | The last answer is repeated |
@@ -102,6 +104,10 @@ Added after the round of 12 December 2026:
 | 51 | मैं यूपी से हूँ विधवा पेंशन के लिए कागज बताओ → अब बिहार की बताइए | The card changes to Bihar and the answer is about Bihar |
 | 52 | उज्जवला गैस के कागज बताओ → अब मुद्रा के → कहाँ जमा करूँ? | Ujjwala's papers, then Mudra's papers, then where to go for Mudra |
 | 53 | मेरी बेटी 11 साल की है, सुकन्या समृद्धि खाता खुल सकता है? | A clear no: only for a girl under ten |
+| 54 | Press the mic, think for about 4 seconds, then say test 1 | It is still listening, and answers test 1 |
+| 55 | Switch off the phone's microphone access (Quick settings → Mic access), press the mic, wait until it stops, press again | After the second time it says no sound came from the microphone. Switch access back on and press again: it hears you, without reloading the page |
+
+Short answers must still work after a silence: in test 9 say only "बिहार", in test 19 only "हाँ" or "नहीं".
 
 **If you have only 10 minutes:** 1, 2, 9, 11, 16, 17, 21, 25, 31, 36, 42, 43.
 

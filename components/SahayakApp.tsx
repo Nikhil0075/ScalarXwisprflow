@@ -136,6 +136,7 @@ export default function SahayakApp() {
   const slowRef = useRef(false);
   const voiceMode = useRef(false);
   const misses = useRef(0);
+  const silentTurns = useRef(0); // presses in a row where the mic delivered no sound at all
   const demo = useRef<{ lines: string[]; i: number } | null>(null);
   const runId = useRef(0);
   /** Goes up whenever the app starts saying something new or starts listening: an older sentence that ends late changes nothing. */
@@ -679,6 +680,7 @@ export default function SahayakApp() {
       });
       clearTimeout(alarm);
       if (run !== runId.current) return;
+      silentTurns.current = 0;
       setStatus("idle");
       setLevel(0);
       cue("heard");
@@ -714,8 +716,16 @@ export default function SahayakApp() {
         voiceMode.current = false;
         followUp.current = false;
         misses.current = 0;
+        // Pressed twice and the mic gave no sound either time: say so, and leave the next try to them.
+        silentTurns.current = code === "mic-silent" ? silentTurns.current + 1 : 0;
+        if (silentTurns.current >= 2) {
+          silentTurns.current = 0;
+          setHint(T.micSilent[sessionRef.current.lang]);
+          say(T.micSilent[sessionRef.current.lang], { record: false });
+        }
         return;
       }
+      silentTurns.current = 0;
       misses.current++;
       cue("error");
       if (misses.current >= 2) {
@@ -857,6 +867,7 @@ export default function SahayakApp() {
     demo.current = null;
     voiceMode.current = false;
     misses.current = 0;
+    silentTurns.current = 0;
     history.current = [];
     setThread([]);
     followUp.current = false;

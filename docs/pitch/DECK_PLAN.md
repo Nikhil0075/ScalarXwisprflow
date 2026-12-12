@@ -1,5 +1,7 @@
 # Pitch deck plan
 
+> Written on 30 November 2026 for round 2. For the final, use the version 1.0.0 numbers: 18 kinds of help, 123 scheme cards, 829 registered official sources, 8,235 passages, 177 recorded clips (see the [README](../../README.md)).
+
 Rules from the organisers: PDF, max 10 MB, no slide limit. **Judges read the words, not the pictures**, so every key point is written as text. Must cover: (1) problem and solution, (2) who it is for and how many, (3) what it depends on and what happens if it gets costly or stops, (4) launch plan. Numbers come only from [RESEARCH.md](RESEARCH.md), each with its source on the slide.
 
 ## Outline

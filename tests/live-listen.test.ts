@@ -169,18 +169,109 @@ describe("live listening never loses what was said", () => {
     await tick(1300);
     expect(t.out()).toBe("फिर से बोलो");
   });
+});
 
-  it("25: a silent mic ends as silence and uploads nothing", async () => {
-    const t = await start();
+describe("25: a mic that delivers no sound", () => {
+  /** Chrome's own recogniser, ready to return words nobody said. */
+  let browserStarts: number;
+  beforeEach(() => {
+    browserStarts = 0;
+    (globalThis as unknown as { window: Record<string, unknown> }).window.webkitSpeechRecognition = class {
+      onresult?: (e: unknown) => void;
+      onend?: () => void;
+      start() {
+        browserStarts++;
+        setTimeout(() => this.onresult?.({ results: [Object.assign([{ transcript: "बना देता" }], { isFinal: true })] }), 500);
+      }
+      stop() {}
+      abort() {}
+    };
+  });
+  const open = async (manual = true) => {
+    const t = await start(manual);
     socket.open();
     socket.say({ type: "ready" });
     micOpens();
     await tick();
-    for (let i = 0; i < 30; i++) {
-      speak(1, 0);
+    return t;
+  };
+  const quiet = async (secs: number, level = 0) => {
+    for (let i = 0; i < secs * 10; i++) {
+      speak(1, level);
       await tick(100);
     }
-    expect(t.err()?.code).toBe("mic-silent");
+  };
+
+  it("ends quietly, uploads nothing and never turns to the browser's recogniser, however often it is pressed", async () => {
+    for (let press = 0; press < 5; press++) {
+      const t = await open(press % 2 === 0);
+      await quiet(7);
+      expect(t.err()?.code).toBe("mic-silent");
+      expect(t.out()).toBeUndefined();
+      expect(t.interim).toEqual([]);
+    }
+    expect(browserStarts).toBe(0);
     expect(uploads).toHaveLength(0);
+  });
+
+  it("words the service returns for pure silence are neither shown nor used", async () => {
+    const t = await open(false);
+    socket.say({ type: "speech_start" });
+    socket.say({ type: "partial", text: "नमस्ते" });
+    socket.say({ type: "final", text: "विधवा पेंशन" });
+    await quiet(7);
+    expect(t.interim).toEqual([]);
+    expect(t.out()).toBeUndefined();
+    expect(t.err()?.code).toBe("mic-silent");
+  });
+
+  it("someone who thinks for four seconds first is still heard: the mic is not given up early", async () => {
+    const t = await open(false);
+    await quiet(4);
+    expect(t.err()).toBeUndefined();
+    speak(5);
+    socket.say({ type: "final", text: "विधवा पेंशन" });
+    await tick(1300);
+    expect(t.out()).toBe("विधवा पेंशन");
+  });
+
+  it("the press after a silent one is heard normally, through the checked mic", async () => {
+    await open(false);
+    await quiet(7);
+    const t = await open(false);
+    speak(5);
+    socket.say({ type: "final", text: "बिहार" });
+    await tick(1300);
+    expect(t.out()).toBe("बिहार");
+    expect(browserStarts).toBe(0);
+  });
+
+  for (const said of ["हाँ", "नहीं", "जी", "बिहार"])
+    it(`a short, quiet "${said}" is a real answer`, async () => {
+      const t = await open(false);
+      speak(3, 60); // about 0.002: far below the app's own speech threshold
+      socket.say({ type: "final", text: said });
+      await tick(1300);
+      expect(t.out()).toBe(said);
+    });
+
+  it("a quiet room is 'nobody spoke', not a broken mic", async () => {
+    const t = await open(false);
+    await quiet(7, 20);
+    expect(t.err()?.code).toBe("no-speech");
+    expect(browserStarts).toBe(0);
+  });
+
+  it("the browser's recogniser still steps in when our speech service is down", async () => {
+    vi.stubGlobal("fetch", async (url: string) => (String(url).includes("/api/stt") ? { ok: false } : { ok: true, json: async () => ({ entries: [] }) }));
+    const t = await start(false);
+    micOpens();
+    await tick();
+    speak(10);
+    socket.onclose?.();
+    await quiet(3);
+    await tick(600);
+    expect(browserStarts).toBe(1);
+    expect(t.out()).toBe("बना देता");
   });
 });
