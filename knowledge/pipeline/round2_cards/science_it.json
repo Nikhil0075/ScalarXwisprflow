@@ -41,7 +41,17 @@
         5,
         "official website: https://www.digilocker.gov.in/"
       ]
-    }
+    },
+    "documents": [
+      {
+        "doc_id": "digilocker_verification_gov_id",
+        "evidence": [
+          "src_digilocker",
+          6,
+          "verifying your account using Aadhaar or another supported Government ID"
+        ]
+      }
+    ]
   },
   "common_service_centres": {
     "where_to_apply": {
@@ -54,6 +64,62 @@
         "src_common_service_centres",
         2,
         "Common Service Centres have been established up to the Gram Panchayat level in all the States"
+      ]
+    },
+    "documents": [
+      {
+        "doc_id": "csc_uk_tec",
+        "evidence": [
+          "src_r3_uk_csc_applicant_hindi",
+          138,
+          "टी0ई0सी0 नंबर टाइप करें"
+        ]
+      },
+      {
+        "doc_id": "csc_uk_aadhaar",
+        "evidence": [
+          "src_r3_uk_csc_applicant_hindi",
+          138,
+          "आधार संख्या एवं मोबाइल नंबंर एवं ईमेल आईडी अनिवार्य है"
+        ]
+      }
+    ]
+  },
+  "pmgdisha": {
+    "documents": [
+      {
+        "doc_id": "pmgdisha_uk_legacy_aadhaar",
+        "evidence": [
+          "src_r3_uk_csc_applicant_hindi",
+          139,
+          "लाभार्थी का आधार संख्या, मोबाइल नंबंर एवं बेसिक जानकारी की आवश्यकता होती है"
+        ]
+      }
+    ]
+  },
+  "nad": {
+    "where_to_apply": {
+      "value": [
+        "Open your records in DigiLocker. A Common Service Centre can help you get an APAAR ID.",
+        "अपने रिकॉर्ड डिजिलॉकर में देखें। अपार आईडी बनवाने में कॉमन सर्विस सेंटर मदद कर सकता है।",
+        "ନିଜ ରେକର୍ଡ DigiLockerରେ ଦେଖନ୍ତୁ। APAAR ID ପାଇଁ କମନ୍ ସର୍ଭିସ୍ ସେଣ୍ଟର ସାହାଯ୍ୟ କରିପାରିବ।"
+      ],
+      "evidence": [
+        "src_r3c_nad_apaar_2026",
+        1,
+        "can be generated through the nearest Common Service Centre (CSC) too"
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "Keeps your degrees and marksheets safe online.",
+        "आपकी डिग्री और अंकपत्र ऑनलाइन सुरक्षित रखता है।",
+        "ଆପଣଙ୍କ ଡିଗ୍ରୀ ଓ ମାର୍କସିଟ୍ ଅନଲାଇନରେ ସୁରକ୍ଷିତ ରଖେ।"
+      ],
+      "evidence": [
+        "src_r3c_nad_apaar_2026",
+        2,
+        "securely storing all academic awards and records"
       ]
     }
   }

@@ -48,5 +48,98 @@
         "submit the same at O/O the Dist. Collector/ Tourist Officer of his/her respective district or any other authority designated by the Collector"
       ]
     }
+  },
+  "rj_senior_pilgrimage": {
+    "documents": [
+      {
+        "doc_id": "rj_pilgrimage_id_pending_aadhaar",
+        "evidence": [
+          "src_rj_senior_pilgrimage",
+          2,
+          "If he has enrolled, his Aadhaar Enrolment identification slip and Jan-Aadhaar Enrolment Identification slip; and (b) Any one of the following documents, namely:- (i) Bank or Post office Passbook with Photo"
+        ]
+      }
+    ],
+    "helpline": {
+      "value": {
+        "number": "181",
+        "label": "Rajasthan Sampark helpline"
+      },
+      "evidence": [
+        "src_r3c_rj_help",
+        2,
+        "Sampark 181 Helpline"
+      ]
+    }
+  },
+  "mp_senior_pilgrimage": {
+    "where_to_apply": {
+      "value": [
+        "Ask at your tehsil office or urban body. They enter the application for you.",
+        "अपने तहसील कार्यालय या नगर निकाय में पूछें। आवेदन वही दर्ज करते हैं।",
+        "ଆପଣଙ୍କ ତହସିଲ କାର୍ଯ୍ୟାଳୟ ବା ପୌର ସଂସ୍ଥାରେ ପଚାରନ୍ତୁ। ସେମାନେ ଆବେଦନ ଦାଖଲ କରନ୍ତି।"
+      ],
+      "evidence": [
+        "src_r3c_mp_teerth_chhatarpur",
+        1,
+        "Link of portal for filling application by Tehsil/District/Urban body for Chief Minister Teerth Darshan Yojana"
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "Free travel to chosen pilgrimage places, with food and stay.",
+        "चुने हुए तीर्थ स्थानों की मुफ़्त यात्रा, भोजन और ठहरने के साथ।",
+        "ବଛା ତୀର୍ଥସ୍ଥାନକୁ ମାଗଣା ଯାତ୍ରା, ଖାଦ୍ୟ ଓ ରହଣି ସହ।"
+      ],
+      "evidence": [
+        "src_r3c_mp_teerth_chhatarpur",
+        1,
+        "senior citizens of the state are facilitated to travel identified pilgrimage sites of the country free of cost"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "You must be a native of Madhya Pradesh.",
+        "evidence": [
+          "src_r3c_mp_teerth_chhatarpur",
+          1,
+          "It is necessary to be a native of Madhya Pradesh."
+        ]
+      },
+      {
+        "text_en": "You must not pay income tax.",
+        "evidence": [
+          "src_r3c_mp_teerth_chhatarpur",
+          1,
+          "Don’t be an income tax payer."
+        ]
+      },
+      {
+        "text_en": "You must be 60 or above. Women can go from 58.",
+        "evidence": [
+          "src_r3c_mp_teerth_chhatarpur",
+          1,
+          "Must have completed 60 years of age."
+        ]
+      },
+      {
+        "text_en": "If one spouse is eligible, the other can travel too.",
+        "evidence": [
+          "src_r3c_mp_teerth_chhatarpur",
+          1,
+          "if one of the spouses is eligible, the life partner can also go on the journey"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "doc_id": "medical_fitness_certificate",
+        "evidence": [
+          "src_r3c_mp_teerth_chhatarpur",
+          1,
+          "it is mandatory for the applicant to provide a medical certificate that he is physically and mentally fit"
+        ]
+      }
+    ]
   }
 }

@@ -11,7 +11,7 @@ import { applyInput, applyScan, defaultRegion, newSession, nextStep, promptFor, 
 import type { Lang, Need } from "@/lib/core/types";
 import { askAgent, askSummary, detectAgent, LOCAL_ONLY_NEEDS, looksLikeQuestion, searchLocal, warmAgent, type HistoryItem } from "@/lib/agent/client";
 import { detectOpenScheme, isOpenSector, MINOR_SECTORS, OPEN_SECTORS, schemeJump } from "@/lib/core/open";
-import { cardQuestions, cardsFor, cardSpeech, loadOpenCatalog, useOpenCatalog, type OpenCatalog } from "@/lib/ui/open-catalog";
+import { cardFor, cardQuestions, cardsFor, cardSpeech, loadOpenCatalog, useOpenCatalog, type OpenCatalog } from "@/lib/ui/open-catalog";
 import TopicPanel, { SchemeTiles } from "./TopicPanel";
 import { cue } from "@/lib/feedback";
 import { ACKS, ackFor } from "@/lib/conversation/acks";
@@ -287,7 +287,7 @@ export default function SahayakApp() {
     } else if (st.kind === "topic" && s.topic?.scheme) {
       // A scheme card opened: say what it gives and where to go (official card fields only).
       void loadOpenCatalog().then((cat) => {
-        const card = cat?.schemes.find((x) => x.id === s.topic?.scheme);
+        const card = cardFor(cat, s.topic?.scheme, s.region);
         say(card ? cardSpeech(card, s.lang) : promptFor(s, st));
       });
     } else say(ack ? [ack, promptFor(s, st)] : promptFor(s, st));
@@ -424,7 +424,7 @@ export default function SahayakApp() {
       misses.current = 0;
       setSectorTab(res.session.topic.sector);
       setAgentReply(null);
-      const card = catalog?.schemes.find((x) => x.id === res.session.topic?.scheme);
+      const card = cardFor(catalog, res.session.topic?.scheme, res.session.region);
       say(card ? [res.reply, ...cardSpeech(card, res.session.lang)] : res.reply);
       return;
     }

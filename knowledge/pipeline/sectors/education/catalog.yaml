@@ -28,7 +28,8 @@
       ],
       "sources": [
         "src_pm_yasasvi",
-        "src_yasasvi_pib"
+        "src_yasasvi_pib",
+        "src_r2d_nsp_helpdesk"
       ],
       "portal": "https://scstwelfare.delhi.gov.in/sites/default/files/scstwelfare/circulars-orders/guidelines_scholarship_2024-25.pdf",
       "status": "unverified",
@@ -54,7 +55,8 @@
       ],
       "sources": [
         "src_sc_pre_matric",
-        "src_sc_school_scholarships_pib"
+        "src_sc_school_scholarships_pib",
+        "src_r2d_nsp_helpdesk"
       ],
       "portal": "https://socialjustice.gov.in/schemes/25",
       "status": "unverified",
@@ -80,7 +82,8 @@
       ],
       "sources": [
         "src_sc_post_matric",
-        "src_sc_school_scholarships_pib"
+        "src_sc_school_scholarships_pib",
+        "src_r2d_nsp_helpdesk"
       ],
       "portal": "https://socialjustice.gov.in/schemes/27",
       "status": "unverified",
@@ -130,7 +133,8 @@
       ],
       "sources": [
         "src_pm_usp_csss",
-        "src_pm_usp_pib"
+        "src_pm_usp_pib",
+        "src_r2d_nsp_helpdesk"
       ],
       "portal": "https://www.education.gov.in/sites/upload_files/mhrd/files/upload_document/FAQs_PM_USP2526.pdf",
       "status": "unverified",
@@ -154,7 +158,8 @@
       ],
       "sources": [
         "src_nmms",
-        "src_nmmss_pib_extension"
+        "src_nmmss_pib_extension",
+        "src_r2d_nsp_helpdesk"
       ],
       "portal": "https://dsel.education.gov.in/scheme/nmmss",
       "status": "unverified",
@@ -214,9 +219,29 @@
       ],
       "sources": [
         "src_jh_guruji_credit_card",
-        "src_jh_guruji_press"
+        "src_jh_guruji_press",
+        "src_r3c_jh_guruji_help"
       ],
       "portal": "https://www.jharkhand.gov.in/PDepartment/ViewDoc?id=D013DO0058SD0013815092026122014192",
+      "status": "unverified",
+      "audience": [
+        "student"
+      ],
+      "life_events": [
+        "school"
+      ]
+    },
+    "br_student_credit_card": {
+      "name": [
+        "Bihar Student Credit Card",
+        "बिहार स्टूडेंट क्रेडिट कार्ड",
+        "ବିହାର ଷ୍ଟୁଡେଣ୍ଟ କ୍ରେଡିଟ୍ କାର୍ଡ"
+      ],
+      "sources": [
+        "src_r3c_br_bscc_process",
+        "src_r3c_br_bscc_drcc"
+      ],
+      "portal": "https://www.7nishchay-yuvaupmission.bihar.gov.in/",
       "status": "unverified",
       "audience": [
         "student"

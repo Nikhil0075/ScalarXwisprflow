@@ -223,6 +223,24 @@
           "The eligible age for IGNOAPS is 60 years"
         ]
       }
+    ],
+    "documents": [
+      {
+        "doc_id": "nsap_mn_form",
+        "evidence": [
+          "src_r3_nsap_manipur_form",
+          1,
+          "APPLICATION FOR NATIONAL SOCIAL ASSISTANCE PROGRAMME (NSAP) Pension Scheme: IGNOAPS IGNWPS IGNDPS"
+        ]
+      },
+      {
+        "doc_id": "age_proof",
+        "evidence": [
+          "src_nsap_welfare_manual",
+          16,
+          "For age, the birth certificate or school certificate may be relied on."
+        ]
+      }
     ]
   },
   "nsap_widow": {
@@ -277,6 +295,24 @@
           "src_nsap_welfare_manual",
           12,
           "Indira Gandhi National Widow Pension Scheme (IGNWPS): The eligible age is 40 years"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "doc_id": "nsap_mn_form",
+        "evidence": [
+          "src_r3_nsap_manipur_form",
+          1,
+          "APPLICATION FOR NATIONAL SOCIAL ASSISTANCE PROGRAMME (NSAP) Pension Scheme: IGNOAPS IGNWPS IGNDPS"
+        ]
+      },
+      {
+        "doc_id": "death_certificate",
+        "evidence": [
+          "src_nsap_welfare_manual",
+          16,
+          "the death certificate of their husband"
         ]
       }
     ]
@@ -393,7 +429,17 @@
         1,
         "କୋଟା ବ୍ୟବସ୍ଥାର ଅବସାନ, ସମସ୍ତ ଯୋଗ୍ୟଙ୍କୁ ମିଳିବ ନିୟମିତ ସାମାଜିକ"
       ]
-    }
+    },
+    "documents": [
+      {
+        "doc_id": "mbpy_or_disability_gajapati",
+        "evidence": [
+          "src_r3_or_mbp_gajapati_dept",
+          3,
+          "ମେଡିକାଲ ବୋର୍ଡ ଦ୍ୱାରା ପ୍ରଦତ୍ତ୪୦% କିମ୍ବା ତା’ଠାରୁ ଅଧିକଭିନ୍ନକ୍ଷମ ପ୍ରମାଣପତ୍ର"
+        ]
+      }
+    ]
   },
   "or_abadana": {
     "benefit_summary": {
@@ -415,6 +461,14 @@
           "src_r2_abadana_guidelines",
           4,
           "The homes while considering applications or cases for admission, no distinction shall be made on the basis of religion, caste, sex, disability"
+        ]
+      },
+      {
+        "text_en": "The district describes people aged 60 and over as senior citizens for this programme.",
+        "evidence": [
+          "src_r3_or_mbp_gajapati_dept",
+          12,
+          "ବୟସ ସୀମା:୬୦ ବର୍ଷ ବା ତା’ଠାରୁ ଅଧିକ ବୟସ୍କ ବ୍ୟକ୍ତିଙ୍କୁ ବରିଷ୍ଠ ନାଗରିକ ଭାବେ ଗଣନା କରାଯାଏ।"
         ]
       }
     ]
@@ -463,6 +517,40 @@
         "src_r2c_avyay_tele_assist_en",
         1,
         "Provides Information, Guidance and Support to Senior Citizens Across India"
+      ]
+    },
+    "documents": [
+      {
+        "doc_id": "avyay_rvy_identity",
+        "evidence": [
+          "src_r3_avyay_documentary_identity_guidelines",
+          56,
+          "possessing an Aadhaar card or should have applied for Aadhaar card and having Aadhaar enrolment acknowledgement. In case, the beneficiary does not possess an Aadhaar card, any of the specified identity documents shall be acceptable"
+        ]
+      }
+    ],
+    "portal": {
+      "value": "https://www.dosje.gov.in/samavesh-citizen-portals/",
+      "evidence": [
+        "src_avyay_dec2026",
+        2,
+        "https://www.dosje.gov.in/samavesh-citizen-portals/"
+      ]
+    },
+    "status": {
+      "value": "active",
+      "evidence": [
+        "src_avyay_dec2026",
+        2,
+        "has integrated the Senior Citizens Welfare Portal with SAMAVESH"
+      ]
+    },
+    "department": {
+      "value": "Ministry of Social Justice and Empowerment",
+      "evidence": [
+        "src_avyay_dec2026",
+        2,
+        "Ministry of Social Justice and Empowerment"
       ]
     }
   },
@@ -591,5 +679,389 @@
         "The 29th December, 2025 Guideline on SWEEKRUTI"
       ]
     }
+  },
+  "rj_old_age_pension": {
+    "documents": [
+      {
+        "doc_id": "rj_old_age_pension_form",
+        "evidence": [
+          "src_r3_rj_sje_pension_hindi_service",
+          1,
+          "पेंशन हेतु पात्र ग्रामीण व्‍यक्ति निर्धारित प्रपत्र में विकास अधिकारी"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "In Rajasthan, the department directs rural applicants to the Panchayat Samiti development officer and urban applicants to the Subdivision Officer’s office.",
+        "ग्रामीण आवेदक पंचायत समिति के विकास अधिकारी और शहरी आवेदक उपखण्ड अधिकारी कार्यालय में आवेदन दें।",
+        "ରାଜସ୍ଥାନରେ ଗ୍ରାମୀଣ ଆବେଦକ ପଞ୍ଚାୟତ ସମିତିର ବିକାଶ ଅଧିକାରୀଙ୍କୁ ଏବଂ ସହରାଞ୍ଚଳ ଆବେଦକ ଉପଖଣ୍ଡ ଅଧିକାରୀଙ୍କ କାର୍ଯ୍ୟାଳୟରେ ଆବେଦନ ଦିଅନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r3_rj_sje_pension_hindi_service",
+        1,
+        "पेंशन हेतु पात्र ग्रामीण व्‍यक्ति निर्धारित प्रपत्र में विकास अधिकारी, पंचायत समिति (जिसमें आवेदन निवास कर रहा है) एवं शहरी क्षेत्र का आवेदन उपखण्‍ड अधिकारी कार्यालय में आवेदन पत्र प्रस्‍तुत कर सकता है"
+      ]
+    },
+    "helpline": {
+      "value": {
+        "number": "181",
+        "label": "Rajasthan Sampark helpline"
+      },
+      "evidence": [
+        "src_r3c_rj_help",
+        2,
+        "Sampark 181 Helpline"
+      ]
+    }
+  },
+  "jh_sarvajan_pension": {
+    "documents": [
+      {
+        "doc_id": "jh_social_aadhaar",
+        "evidence": [
+          "src_r3_jh_social_security_application_checklist",
+          2,
+          "Aadhaar Photocopy Self"
+        ]
+      },
+      {
+        "doc_id": "jh_social_residence",
+        "evidence": [
+          "src_r3_jh_social_security_application_checklist",
+          2,
+          "Residential Certificate Photocopy Self"
+        ]
+      },
+      {
+        "doc_id": "jh_social_age",
+        "evidence": [
+          "src_r3_jh_social_security_application_checklist",
+          2,
+          "Age Proof Photocopy Self"
+        ]
+      },
+      {
+        "doc_id": "jh_social_passbook",
+        "evidence": [
+          "src_r3_jh_social_security_application_checklist",
+          2,
+          "Bank/Post Office Passbook Photocopy Self"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "In Jharkhand, submit the social security pension application online through JharSewa or at a service kiosk.",
+        "झारखंड में सामाजिक सुरक्षा पेंशन का आवेदन झारसेवा पर ऑनलाइन या सेवा कियोस्क से जमा करें।",
+        "ଝାଡ଼ଖଣ୍ଡରେ ସାମାଜିକ ସୁରକ୍ଷା ପେନସନ୍ ଆବେଦନ ଝାରସେବାରେ ଅନଲାଇନ୍ ବା ସେବା କିଓସ୍କରେ ଦାଖଲ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r3_jh_social_security_application_checklist",
+        2,
+        "The Application can be submitted by the following: Online Kiosk"
+      ]
+    },
+    "portal": {
+      "value": "https://jharsewa.jharkhand.gov.in/getServiceDesc.html?grievDefined=1&serviceId=3590001&state=20",
+      "evidence": [
+        "src_r3_jh_social_security_application_checklist",
+        2,
+        "Jharkhand Social Security Pensions"
+      ]
+    },
+    "status": {
+      "value": "active",
+      "evidence": [
+        "src_r3_jh_seraikela_pension_update_hi",
+        1,
+        "सर्वजन पेंशन योजना, मुख्यमंत्री मइयां सम्मान योजना एवं अन्य लाभकारी योजनाओं से वंचित पात्र लाभुकों की पहचान कर उनसे आवेदन प्राप्त किए जाएँ"
+      ]
+    },
+    "helpline": {
+      "value": {
+        "number": "181",
+        "label": "Jharkhand Jansamvad helpline"
+      },
+      "evidence": [
+        "src_r3c_jh_help",
+        1,
+        "Jansamvad : 181"
+      ]
+    }
+  },
+  "smile": {
+    "where_to_apply": {
+      "value": [
+        "Select the National Portal for Transgender Persons from the Ministry’s SAMAVESH page for the transgender component.",
+        "ट्रांसजेंडर घटक के लिए मंत्रालय के समावेश पेज से राष्ट्रीय ट्रांसजेंडर पोर्टल चुनें।",
+        "ଟ୍ରାନ୍ସଜେଣ୍ଡର ବିଭାଗ ପାଇଁ ମନ୍ତ୍ରଣାଳୟର ସମାବେଶ ପୃଷ୍ଠାରୁ ଜାତୀୟ ଟ୍ରାନ୍ସଜେଣ୍ଡର ପୋର୍ଟାଲ୍ ବାଛନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r3_dosje_samavesh_citizen_services",
+        2,
+        "SMILE - Transgender National Portal for Transgender Persons"
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "For transgender people: scholarships, skill training and Garima Greh homes. For people who beg: shelter, care and skill training.",
+        "ट्रांसजेंडर लोगों के लिए छात्रवृत्ति, कौशल प्रशिक्षण और गरिमा गृह। भीख मांगने वालों के लिए आश्रय, देखभाल और प्रशिक्षण।",
+        "ଟ୍ରାନ୍ସଜେଣ୍ଡର ଲୋକଙ୍କ ପାଇଁ ଛାତ୍ରବୃତ୍ତି, ଦକ୍ଷତା ତାଲିମ ଓ ଗରିମା ଗୃହ। ଭିକ ମାଗୁଥିବା ଲୋକଙ୍କ ପାଇଁ ଆଶ୍ରୟ, ଯତ୍ନ ଓ ତାଲିମ।"
+      ],
+      "evidence": [
+        "src_r3c_smile_factsheet_2026",
+        3,
+        "The scheme offers financial assistance to transgender students from Class IX through post-graduation"
+      ]
+    },
+    "documents": [
+      {
+        "doc_id": "transgender_certificate",
+        "evidence": [
+          "src_r3c_smile_certificate",
+          4,
+          "The certificate is a mandatory document to avail of the welfare measures being provided under the SMILE scheme"
+        ]
+      }
+    ]
+  },
+  "br_old_age_pension": {
+    "benefit_summary": {
+      "value": [
+        "₹1,100 a month, as announced in June 2025.",
+        "जून 2025 की घोषणा के अनुसार हर महीने ₹1,100।",
+        "ଜୁନ୍ 2025ର ଘୋଷଣା ଅନୁସାରେ ମାସକୁ ₹1,100।"
+      ],
+      "evidence": [
+        "src_r3c_bihar_pension_rate",
+        2,
+        "beneficiaries will get enhanced pensions of 1,100 rupees from next month"
+      ]
+    }
+  },
+  "br_laxmibai_pension": {
+    "where_to_apply": {
+      "value": [
+        "Apply at the RTPS counter in your block office.",
+        "अपने प्रखंड कार्यालय के आरटीपीएस काउंटर पर आवेदन करें।",
+        "ଆପଣଙ୍କ ବ୍ଲକ୍ କାର୍ଯ୍ୟାଳୟର RTPS କାଉଣ୍ଟରରେ ଆବେଦନ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r3c_bihar_saran_pensions",
+        1,
+        "annual family income is below 60,000 Rs. Apply Through Block RTPS Counter"
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "₹1,100 a month, as announced in June 2025.",
+        "जून 2025 की घोषणा के अनुसार हर महीने ₹1,100।",
+        "ଜୁନ୍ 2025ର ଘୋଷଣା ଅନୁସାରେ ମାସକୁ ₹1,100।"
+      ],
+      "evidence": [
+        "src_r3c_bihar_pension_rate",
+        2,
+        "beneficiaries will get enhanced pensions of 1,100 rupees from next month"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "Widows above 18 in Bihar with a family income below ₹60,000 a year.",
+        "evidence": [
+          "src_r3c_bihar_saran_pensions",
+          1,
+          "covers all widows above 18 years of age whose annual family income is below 60,000 Rs."
+        ]
+      }
+    ]
+  },
+  "br_family_benefit": {
+    "where_to_apply": {
+      "value": [
+        "Apply on Bihar’s service portal, serviceonline.bihar.gov.in.",
+        "बिहार के सेवा पोर्टल serviceonline.bihar.gov.in पर आवेदन करें।",
+        "ବିହାରର ସେବା ପୋର୍ଟାଲ serviceonline.bihar.gov.inରେ ଆବେଦନ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r3c_bihar_family_benefit_hi",
+        2,
+        "आवेदन कैसे करें serviceonline.bihar.gov.in"
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "₹20,000 for the family when its earning head dies.",
+        "कमाने वाले मुखिया की मृत्यु पर परिवार को ₹20,000।",
+        "ରୋଜଗାରକାରୀ ମୁଖିଆଙ୍କ ମୃତ୍ୟୁ ହେଲେ ପରିବାରକୁ ₹20,000।"
+      ],
+      "evidence": [
+        "src_r3c_bihar_family_benefit_hi",
+        2,
+        "परिवार को 20,000 रुपये की आर्थिक सहायता दी जाएगी"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "The family must be below the poverty line and have lived in Bihar for 10 years.",
+        "evidence": [
+          "src_r3c_bihar_family_benefit_hi",
+          2,
+          "परिवार गरीबी रेखा से नीचे होने चाहिए और परिवार 10 वर्षों से बिहार में रह रहा हो"
+        ]
+      },
+      {
+        "text_en": "A family already getting a pension scheme is not eligible.",
+        "evidence": [
+          "src_r3c_bihar_family_benefit_hi",
+          2,
+          "यदि लाभार्थी परिवार पहले से किसी पेंशन योजना आदि का लाभ ले रहा है तो वह इस योजना के लिए पात्र नहीं होगा"
+        ]
+      }
+    ]
+  },
+  "up_old_age_pension": {
+    "where_to_apply": {
+      "value": [
+        "Apply online on sspy-up.gov.in.",
+        "sspy-up.gov.in पर ऑनलाइन आवेदन करें।",
+        "sspy-up.gov.inରେ ଅନଲାଇନ୍ ଆବେଦନ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r3c_up_old_age_lalitpur_hi",
+        4,
+        "आवेदन कैसे करें http://sspy-up.gov.in/"
+      ]
+    },
+    "helpline": {
+      "value": {
+        "number": "1076",
+        "label": "UP Chief Minister Helpline"
+      },
+      "evidence": [
+        "src_r3c_up_help",
+        2,
+        "UP Chief Minister Helpline | 1076"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "People aged 60 or above with a yearly income up to ₹46,080 in rural areas or ₹56,460 in towns.",
+        "evidence": [
+          "src_r3c_up_old_age_lalitpur_hi",
+          1,
+          "60 वर्ष या उससे अधिक आयु वर्ग के ऐसे समस्त वृद्धजन जिनकी आय सीमा ग्रामीण क्षेत्र में रू0 46080/- एवं शहरी क्षेत्र में रू0 56460/- वार्षिक तक होती है"
+        ]
+      }
+    ]
+  },
+  "up_widow_pension": {
+    "where_to_apply": {
+      "value": [
+        "Apply online, or go to your Block Development Office or the District Probation Officer.",
+        "ऑनलाइन आवेदन करें, या खंड विकास कार्यालय या जिला प्रोबेशन अधिकारी के पास जाएं।",
+        "ଅନଲାଇନ୍ ଆବେଦନ କରନ୍ତୁ, କିମ୍ବା ବ୍ଲକ୍ ଉନ୍ନୟନ କାର୍ଯ୍ୟାଳୟ ବା ଜିଲ୍ଲା ପ୍ରୋବେସନ୍ ଅଧିକାରୀଙ୍କ ପାଖକୁ ଯାଆନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r3c_up_widow_jaunpur",
+        6,
+        "One can also visit the Block Development Office or District Probation Officer, Vikas Bhawan for applying."
+      ]
+    },
+    "helpline": {
+      "value": {
+        "number": "1076",
+        "label": "UP Chief Minister Helpline"
+      },
+      "evidence": [
+        "src_r3c_up_help",
+        2,
+        "UP Chief Minister Helpline | 1076"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "The woman must be at least 18.",
+        "evidence": [
+          "src_r3c_up_widow_jaunpur",
+          2,
+          "Age of destitute widow should not be less than 18 years."
+        ]
+      },
+      {
+        "text_en": "She must live permanently in Uttar Pradesh.",
+        "evidence": [
+          "src_r3c_up_widow_jaunpur",
+          2,
+          "Applicant is a permanent resident of Uttar Pradesh."
+        ]
+      },
+      {
+        "text_en": "Family income must not be above ₹2 lakh a year.",
+        "evidence": [
+          "src_r3c_up_widow_jaunpur",
+          2,
+          "The annual income of the applicant and his family should not exceed Rs 200000 from all sources."
+        ]
+      },
+      {
+        "text_en": "She must not be getting another government pension.",
+        "evidence": [
+          "src_r3c_up_widow_jaunpur",
+          2,
+          "Applicant should not be getting any other pension from State or Central Government."
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "doc_id": "aadhaar",
+        "evidence": [
+          "src_r3c_up_widow_jaunpur",
+          3,
+          "beneficiary’s Aadhaar number"
+        ]
+      },
+      {
+        "doc_id": "ag_bank_account_details",
+        "evidence": [
+          "src_r3c_up_widow_jaunpur",
+          3,
+          "beneficiary a/c details in nationalized bank"
+        ]
+      },
+      {
+        "doc_id": "death_certificate",
+        "evidence": [
+          "src_r3c_up_widow_jaunpur",
+          3,
+          "death certificate of husband"
+        ]
+      },
+      {
+        "doc_id": "age_proof",
+        "evidence": [
+          "src_r3c_up_widow_jaunpur",
+          3,
+          "age certificate of beneficiary"
+        ]
+      },
+      {
+        "doc_id": "income_certificate",
+        "evidence": [
+          "src_r3c_up_widow_jaunpur",
+          3,
+          "income certificate"
+        ]
+      },
+      {
+        "doc_id": "passport_photo",
+        "evidence": [
+          "src_r3c_up_widow_jaunpur",
+          3,
+          "photo of passport size"
+        ]
+      }
+    ]
   }
 }

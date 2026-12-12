@@ -11,7 +11,17 @@
         8,
         "The applications with all required documents shall be addressed and submitted to the concerned Collector & District Magistrate in person, through post or e-mail"
       ]
-    }
+    },
+    "documents": [
+      {
+        "doc_id": "artist_income_certificate",
+        "evidence": [
+          "src_r3_artist_odisha_sdg_compendium",
+          106,
+          "The applicant has to enclose the annual income certiﬁcate in issued by Competent Authority in this regard with this application"
+        ]
+      }
+    ]
   },
   "sportsperson_welfare": {
     "eligibility": [

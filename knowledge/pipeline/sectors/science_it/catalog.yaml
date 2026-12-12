@@ -66,6 +66,7 @@
         "ଜାତୀୟ ଶିକ୍ଷାଗତ ଦଲିଲ ଭଣ୍ଡାର"
       ],
       "sources": [
+        "src_r3c_nad_apaar_2026",
         "src_nad"
       ],
       "portal": "https://nad.digilocker.gov.in/faq",
@@ -75,7 +76,8 @@
       ],
       "life_events": [
         "school"
-      ]
+      ],
+      "minor_likely": true
     }
   },
   "rules": [],

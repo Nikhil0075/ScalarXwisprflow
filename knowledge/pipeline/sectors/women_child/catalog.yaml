@@ -116,7 +116,8 @@
       ],
       "sources": [
         "src_sukanya_samriddhi",
-        "src_post_savings_ebook"
+        "src_post_savings_ebook",
+        "src_r3c_sukanya_help"
       ],
       "portal": "https://www.nsiindia.gov.in/writereaddata/SchemeRules/SukanyaSamriddhiAccountSchemeRule.pdf",
       "status": "active",
@@ -185,7 +186,8 @@
         "ରାଜସ୍ଥାନ ପାଳନହାର ଯୋଜନା"
       ],
       "sources": [
-        "src_rj_palanhar"
+        "src_rj_palanhar",
+        "src_r3c_rj_help"
       ],
       "portal": "https://sje.rajasthan.gov.in/Misc/GuidlineofPalanharScheme.pdf",
       "status": "unverified",
@@ -203,9 +205,12 @@
         "ଛତିଶଗଡ଼ ମହତାରୀ ବନ୍ଦନ ଯୋଜନା"
       ],
       "sources": [
+        "src_r3c_ct_help",
+        "src_r3c_ct_mahtari_form_hi",
+        "src_r3c_ct_mahtari_apply_hi",
         "src_ct_mahtari_vandan"
       ],
-      "portal": "https://finance.cg.gov.in/budget_doc/2026-2027/key_Highlight/Key_Highlight-E.pdf",
+      "portal": "https://mahtarivandan.cgstate.gov.in/",
       "status": "unverified",
       "audience": [
         "woman"
@@ -219,7 +224,8 @@
         "ଛତିଶଗଡ଼ ମୁଖ୍ୟମନ୍ତ୍ରୀ କନ୍ୟା ବିବାହ ଯୋଜନା"
       ],
       "sources": [
-        "src_ct_kanya_marriage"
+        "src_ct_kanya_marriage",
+        "src_r3c_ct_help"
       ],
       "portal": "https://mohla-manpur-ambagarhchowki.cg.gov.in/en/scheme/chief-minister-kanya-marriage-scheme/",
       "status": "unverified",

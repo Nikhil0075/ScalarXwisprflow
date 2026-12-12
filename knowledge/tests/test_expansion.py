@@ -163,3 +163,35 @@ def test_reviewed_kruti_font_decodes_hindi_instead_of_latin():
     blocks, converter_used = decoded_blocks(Page())
     assert converter_used
     assert [block[-1] for block in blocks] == ["देश भर के पिछले कुछ वर्षों में"]
+
+def test_same_official_welfare_file_selects_same_source_and_search_hash():
+    from pipeline.chunk import DuplicateCheck, build_chunks
+    from run_all import canonical_order
+
+    body = (
+        "Applicants must submit proof of age with their signed application to the nearest authorised district "
+        "office. Staff can verify the application and issue a receipt so households can track their request."
+    )
+    page = {"page": 1, "page_id": "page_1", "title": "Official application guide", "url": "https://example.gov.in/guide",
+            "blocks": [{"kind": "paragraph", "text": body}], "ocr": False, "extraction_lang": "en",
+            "extraction_method": "official_html", "garble_score": 0}
+
+    def entry(identifier):
+        seed = {"id": identifier, "domain": "social_welfare", "priority": "P1", "state": "IN",
+                "jurisdiction": "central", "doc_type": "portal_page", "language": "en",
+                "categories": ["general"], "schemes": ["example_scheme"]}
+        meta = {"url": page["url"], "sha256": "original_hash"}
+        return seed, meta, b"", False, None
+
+    def extract(entries):
+        seed, meta, *_ = canonical_order(entries)[0]
+        source = {**seed, **meta, "source_id": seed["id"], "title": "Scheme guide", "trust": "official",
+                  "effective_date": None, "policy_state": "dated_source", "fetched_at": "2026-12-11"}
+        return [(row["chunk_id"], row["sha256"]) for row in build_chunks(
+            seed, source, [page], [], DuplicateCheck()
+        )]
+
+    inputs = [entry("src_mirror_z"), entry("src_mirror_a")]
+    first = extract(inputs)
+    assert first
+    assert first == extract(list(reversed(inputs)))

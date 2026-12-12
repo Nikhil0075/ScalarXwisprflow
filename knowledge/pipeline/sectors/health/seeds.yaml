@@ -1209,5 +1209,343 @@
       16
     ],
     "policy_state": "historical"
+  },
+  {
+    "id": "src_r3_nikshay_ppsa_sop",
+    "domain": "health",
+    "schemes": [
+      "nikshay_poshan"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://nti.gov.in/wp-content/uploads/2024/07/FINAL-24-006_PPSA-SOP_2.2.2024.pdf",
+    "publisher": "National Tuberculosis Institute",
+    "title": "National Ni-kshay Poshan recipient and banking verification instructions",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "page_allowlist": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "index_pages": [
+      13
+    ]
+  },
+  {
+    "id": "src_r3_jsy_goa_criteria",
+    "domain": "health",
+    "schemes": [
+      "jsy"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://nhm.goa.gov.in/janani-suraksha-yojana-jsy-criteria/",
+    "publisher": "National Health Mission Goa",
+    "title": "Goa JSY registration conditions and documents",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-GA",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_pages": [
+      1
+    ]
+  },
+  {
+    "id": "src_r3_pmjay_sarathi_hi",
+    "domain": "health",
+    "schemes": [
+      "pmjay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2279048&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Hindi Ayushman card access and Ayushman Sarathi services",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_gjay_card_launch_hi",
+    "domain": "health",
+    "schemes": [
+      "or_gjay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2121009&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Hindi Odisha co-branded Ayushman and GJAY card guidance",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true,
+    "alternate_of": "src_r2_or_gjay_launch"
+  },
+  {
+    "id": "src_r3_pmjay_vay_vandana_or",
+    "domain": "health",
+    "schemes": [
+      "pmjay_vay_vandana"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "or",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2082486&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Odia Ayushman Vay Vandana eligibility and application guidance",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true,
+    "alternate_of": "src_r3_pmjay_vay_vandana_hi"
+  },
+  {
+    "id": "src_r3_pmjay_vay_vandana_hi",
+    "domain": "health",
+    "schemes": [
+      "pmjay_vay_vandana"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2082304&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Hindi Ayushman Vay Vandana eligibility and application guidance",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_pmsma_nhm_checkup_leaflet",
+    "domain": "health",
+    "schemes": [
+      "pmsma"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://pmsma.mohfw.gov.in/wp-content/uploads/2016/10/i-am-pregnant-women.pdf",
+    "publisher": "Ministry of Health and Family Welfare",
+    "title": "Official PMSMA instructions for pregnant women",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "page_allowlist": [
+      1,
+      2
+    ],
+    "index_only": true
+  },
+  {
+    "id": "src_r3_jssk_mp_social_protection",
+    "domain": "health",
+    "schemes": [
+      "jssk"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://mphc.gov.in/PDF/web_pdf/JJC/PDF/LAW%20%26%20POLICY/GUIDELINES/Social%20Protection%20Schemes%20for%20Children%20and%20Adolescents%20in%20Madhya%20Pradesh.pdf",
+    "publisher": "Madhya Pradesh High Court Juvenile Justice Committee",
+    "title": "Madhya Pradesh JSSK hospital and Anganwadi support",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN-MP",
+    "jurisdiction": "state",
+    "native_only": true,
+    "page_allowlist": [
+      158
+    ],
+    "local_example": true,
+    "index_only": true
+  },
+  {
+    "id": "src_r3_pib_nikshay_nutrition_hi_2026",
+    "domain": "health",
+    "schemes": [
+      "nikshay_poshan"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160456&id=160456&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi TB nutritional assistance and service access",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      3
+    ],
+    "article_layout": true,
+    "sections": {
+      "3": [
+        [
+          "निक्षय पोषण योजना और निक्षय मित्र कार्यक्रम",
+          "12 नवंबर, 2025 तक की स्थिति"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "src_r3_pib_child_screening_hi_2026",
+    "domain": "health",
+    "schemes": [
+      "rbsk"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2257654&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi child health screening programme and referrals",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_pib_nikshay_applicant_curr_hi",
+    "domain": "health",
+    "schemes": [
+      "nikshay_poshan"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2071033&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi official Ni-kshay nutrition eligibility and benefits",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "sections": {
+      "1": [
+        [
+          "सहायक सेवाओं के माध्यम से रोगी",
+          "सितंबर 2022 में प्रधानमंत्री टीबी"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "src_r3_or_state_health_eligibility_report",
+    "domain": "health",
+    "schemes": [
+      "or_gjay"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://health.odisha.gov.in/sites/default/files/2025-03/Annual%20Activity%20Report%202024-25%20final%20%20%283%29.pdf",
+    "publisher": "Odisha Department of Health and Family Welfare",
+    "title": "Official GJAY coverage, programme rules and application history",
+    "priority": "P1",
+    "doc_type": "guideline",
+    "pdf": true,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "page_allowlist": [
+      122
+    ],
+    "local_example": true,
+    "index_pages": [
+      122
+    ]
+  },
+  {
+    "id": "src_r3c_rj_maa_cover_2024",
+    "domain": "health",
+    "schemes": [
+      "rj_maa_arogya"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://rajswasthya.rajasthan.gov.in/admin/upload/tender_file/2021-25/Bid%20Document-Document%201731503624.pdf",
+    "title": "Rajasthan MAA Yojana cover and eligible families",
+    "doc_type": "guideline",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-RJ",
+    "publisher": "Rajasthan State Health Assurance Agency",
+    "pdf": true,
+    "content_pattern": "25 lakh",
+    "page_allowlist": [
+      12
+    ],
+    "native_only": true
   }
 ]

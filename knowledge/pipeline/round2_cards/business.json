@@ -47,6 +47,17 @@
         2,
         "योजना के पुनर्गठन को स्वीकृति प्रदान की। इस निर्णय के बाद योजना की ऋण अवधि 31 मार्च, 2030 तक बढ़ा दी गई है।"
       ]
+    },
+    "helpline": {
+      "value": {
+        "number": "1800-11-1979",
+        "label": "PM SVANidhi helpline"
+      },
+      "evidence": [
+        "src_r3c_svanidhi_help",
+        2,
+        "Toll-Free number 1800-11-1979"
+      ]
     }
   },
   "pm_vishwakarma": {
@@ -182,6 +193,17 @@
         5,
         "Visit the UPMSME (Directorate of Industries, Uttar Pradesh) portal"
       ]
+    },
+    "helpline": {
+      "value": {
+        "number": "1076",
+        "label": "UP Chief Minister Helpline"
+      },
+      "evidence": [
+        "src_r3c_up_help",
+        2,
+        "UP Chief Minister Helpline | 1076"
+      ]
     }
   },
   "mudra": {
@@ -218,7 +240,65 @@
         3,
         "Commercial Banks (SCBs), Non-Banking Financial Companies (NBFCs) and Micro Finance Institutions (MFIs)"
       ]
-    }
+    },
+    "documents": [
+      {
+        "doc_id": "mudra_peddapalli_kyc",
+        "evidence": [
+          "src_r3_mudra_tg_local_papers",
+          5,
+          "Aadhaar & PAN"
+        ]
+      },
+      {
+        "doc_id": "mudra_peddapalli_passbook",
+        "evidence": [
+          "src_r3_mudra_tg_local_papers",
+          5,
+          "Bank account details & passbook copy"
+        ]
+      },
+      {
+        "doc_id": "mudra_peddapalli_plan",
+        "evidence": [
+          "src_r3_mudra_tg_local_papers",
+          5,
+          "Simple business plan/project report"
+        ]
+      },
+      {
+        "doc_id": "application_form",
+        "evidence": [
+          "src_r3c_mudra_faq_2021",
+          3,
+          "Application form"
+        ]
+      },
+      {
+        "doc_id": "address_proof",
+        "evidence": [
+          "src_r3c_mudra_faq_2021",
+          3,
+          "Address Proof"
+        ]
+      },
+      {
+        "doc_id": "identity_proof",
+        "evidence": [
+          "src_r3c_mudra_faq_2021",
+          3,
+          "identity proof"
+        ]
+      },
+      {
+        "doc_id": "bank_statement",
+        "evidence": [
+          "src_r3c_mudra_faq_2021",
+          3,
+          "Bank Statement of defined period"
+        ]
+      }
+    ]
   },
   "pmegp": {
     "eligibility": [
@@ -255,6 +335,30 @@
           11,
           "Required Documentation Aadhaar Card Pan Card Address proof Project Report"
         ]
+      },
+      {
+        "doc_id": "caste_certificate",
+        "evidence": [
+          "src_r3c_up_pmegp_guide",
+          3,
+          "Caste Certificate"
+        ]
+      },
+      {
+        "doc_id": "rural_area_certificate",
+        "evidence": [
+          "src_r3c_up_pmegp_guide",
+          3,
+          "Rural Area Certificate"
+        ]
+      },
+      {
+        "doc_id": "training_certificate",
+        "evidence": [
+          "src_r3c_up_pmegp_guide",
+          3,
+          "Education / EDP / Skill Development Training Certificate"
+        ]
       }
     ],
     "where_to_apply": {
@@ -275,6 +379,239 @@
         "src_r2c_goa_pmegp",
         12,
         "Visit the official website: https://www.kviconline.gov.in/pmegpeportal/pmegphome/index.jsp"
+      ]
+    }
+  },
+  "stand_up_india": {
+    "eligibility": [
+      {
+        "text_en": "Women and entrepreneurs from Scheduled Castes or Scheduled Tribes may qualify for support to start a new enterprise.",
+        "evidence": [
+          "src_r3_supi_continuation_en",
+          2,
+          "Eligible borrowers: Women, SC and ST entrepreneurs for setting up new/green field enterprises"
+        ]
+      }
+    ],
+    "benefit_summary": {
+      "value": [
+        "The Cabinet approved continuing Stand-Up India through 31 March 2031 for eligible new enterprises.",
+        "कैबिनेट ने पात्र नए उद्यमों के लिए स्टैंड-अप इंडिया को 31 मार्च 2031 तक जारी रखने की मंजूरी दी।",
+        "ଯୋଗ୍ୟ ନୂଆ ଉଦ୍ୟୋଗ ପାଇଁ ଷ୍ଟାଣ୍ଡ୍‌-ଅପ୍ ଇଣ୍ଡିଆକୁ ୩୧ ମାର୍ଚ୍ଚ ୨୦୩୧ ପର୍ଯ୍ୟନ୍ତ ଜାରି ରଖିବାକୁ କ୍ୟାବିନେଟ୍ ଅନୁମୋଦନ ଦେଇଛି।"
+      ],
+      "evidence": [
+        "src_r3_supi_continuation_en",
+        2,
+        "approved thecontinuation of Stand-Up India Scheme for a period of 5 years upto 31.03.2031"
+      ]
+    },
+    "where_to_apply": {
+      "value": [
+        "Ask at a bank branch, on the Stand-Up India portal, or through the Lead District Manager. Check first that it is still open, because the rules we have ran to 2025.",
+        "बैंक शाखा में, स्टैंड-अप इंडिया पोर्टल पर, या लीड डिस्ट्रिक्ट मैनेजर से पूछें। पहले पूछ लें कि योजना अभी चालू है, क्योंकि हमारे पास के नियम 2025 तक के हैं।",
+        "ବ୍ୟାଙ୍କ ଶାଖାରେ, Stand-Up India ପୋର୍ଟାଲରେ, କିମ୍ବା ଲିଡ୍ ଡିଷ୍ଟ୍ରିକ୍ଟ ମ୍ୟାନେଜରଙ୍କୁ ପଚାରନ୍ତୁ। ଯୋଜନା ଏବେ ଚାଲୁ ଅଛି କି ଆଗ ପଚାରନ୍ତୁ, କାରଣ ଆମ ପାଖରେ ଥିବା ନିୟମ 2025 ପର୍ଯ୍ୟନ୍ତ।"
+      ],
+      "evidence": [
+        "src_r3c_standup_faq_2022",
+        2,
+        "Through the Lead District Manager (LDM)"
+      ]
+    }
+  },
+  "up_yuva_swarojgar": {
+    "eligibility": [
+      {
+        "text_en": "The applicant must be a native of Uttar Pradesh aged 18 to 40. The official page also specifies education, employment and loan-default conditions.",
+        "evidence": [
+          "src_up_yuva_swarojgar",
+          4,
+          "The applicant should be a native of Uttar Pradesh and their age should be between 18 years to 40 years"
+        ]
+      },
+      {
+        "text_en": "The applicant must be from Uttar Pradesh and aged 18 to 40.",
+        "evidence": [
+          "src_up_yuva_swarojgar",
+          4,
+          "The applicant should be a native of Uttar Pradesh and their age should be between 18 years to 40 years"
+        ]
+      },
+      {
+        "text_en": "Applicants must have passed high school or an equivalent qualification.",
+        "evidence": [
+          "src_up_yuva_swarojgar",
+          4,
+          "minimum educational qualification of the applicant should be passing high school or equivalent"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Apply through the Uttar Pradesh Directorate of Industries UPMSME portal.",
+        "उत्तर प्रदेश उद्योग निदेशालय के यूपीएमएसएमई पोर्टल से आवेदन करें।",
+        "ଉତ୍ତର ପ୍ରଦେଶ ଶିଳ୍ପ ନିର୍ଦ୍ଦେଶାଳୟର ୟୁପିଏମ୍‌ଏସ୍‌ଏମ୍‌ଇ ପୋର୍ଟାଲରେ ଆବେଦନ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_up_yuva_swarojgar",
+        5,
+        "Applicants applies directly from Directorate of Industries UPMSME portal"
+      ]
+    },
+    "portal": {
+      "value": "https://msme1connect.up.gov.in/scheme-list/mukhyamantri-yuva-swarojgar-yojana",
+      "evidence": [
+        "src_up_yuva_swarojgar",
+        2,
+        "Mukhyamantri Yuva Swarojgar Yojana"
+      ]
+    },
+    "documents": [
+      {
+        "doc_id": "gzb_swarojgar_high_school",
+        "evidence": [
+          "src_r3_up_ghaziabad_youth_papers_hi",
+          1,
+          "हाईस्कूल की मार्कशीट अथवा प्रमाणपत्र"
+        ]
+      },
+      {
+        "doc_id": "gzb_swarojgar_identity",
+        "evidence": [
+          "src_r3_up_ghaziabad_youth_papers_hi",
+          1,
+          "आधारकार्ड, निवास प्रमाण पत्र"
+        ]
+      },
+      {
+        "doc_id": "gzb_swarojgar_passbook",
+        "evidence": [
+          "src_r3_up_ghaziabad_youth_papers_hi",
+          1,
+          "बैंक पासबुक"
+        ]
+      },
+      {
+        "doc_id": "gzb_swarojgar_photo",
+        "evidence": [
+          "src_r3_up_ghaziabad_youth_papers_hi",
+          1,
+          "नवीनतम कलर्ड फोटो."
+        ]
+      },
+      {
+        "doc_id": "gzb_swarojgar_lease",
+        "evidence": [
+          "src_r3_up_ghaziabad_youth_papers_hi",
+          1,
+          "उपयुक्त भूमिकिराये पर ली जाती है, तो उक्त भूमि का रजिस्टर्ड लीज डीड"
+        ]
+      }
+    ],
+    "helpline": {
+      "value": {
+        "number": "1076",
+        "label": "UP Chief Minister Helpline"
+      },
+      "evidence": [
+        "src_r3c_up_help",
+        2,
+        "UP Chief Minister Helpline | 1076"
+      ]
+    }
+  },
+  "ct_saksham_suraksha": {
+    "eligibility": [
+      {
+        "text_en": "The district scheme page identifies widows living below the poverty line in Chhattisgarh as beneficiaries.",
+        "evidence": [
+          "src_ct_saksham_suraksha",
+          2,
+          "Widow women living below the poverty line of the beneficiary state"
+        ]
+      }
+    ],
+    "helpline": {
+      "value": {
+        "number": "1076",
+        "label": "Chhattisgarh CM Helpline"
+      },
+      "evidence": [
+        "src_r3c_ct_help",
+        1,
+        "The CM Helpline 1076"
+      ]
+    }
+  },
+  "or_mission_shakti_loan": {
+    "where_to_apply": {
+      "value": [
+        "Ask for the loan at a participating bank, regional rural bank or co-operative bank.",
+        "भाग लेने वाले बैंक, क्षेत्रीय ग्रामीण बैंक या सहकारी बैंक में लोन मांगें।",
+        "ଅଂଶଗ୍ରହଣକାରୀ ବ୍ୟାଙ୍କ, ଆଞ୍ଚଳିକ ଗ୍ରାମ୍ୟ ବ୍ୟାଙ୍କ ବା ସମବାୟ ବ୍ୟାଙ୍କରେ ଋଣ ମାଗନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r3c_or_shakti_loan_blis",
+        6,
+        "Scheduled Commercial Banks (Public Sector Banks, Private Sector Banks, and Regional Rural Banks) and Co-operative banks"
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "No interest on the group’s bank loan when it is repaid on time, up to a set limit. Ask the bank for today’s limit.",
+        "समय पर चुकाने पर समूह के बैंक लोन पर तय सीमा तक ब्याज नहीं। अभी की सीमा बैंक से पूछें।",
+        "ସମୟରେ ଶୁଝିଲେ ଗୋଷ୍ଠୀର ବ୍ୟାଙ୍କ ଋଣରେ ନିର୍ଦ୍ଧାରିତ ସୀମା ପର୍ଯ୍ୟନ୍ତ ସୁଧ ନାହିଁ। ବର୍ତ୍ତମାନର ସୀମା ବ୍ୟାଙ୍କକୁ ପଚାରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r3c_or_shakti_loan_blis",
+        3,
+        "0% interest per annum provided the loans are repaid on time"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "For women’s self-help groups in Odisha that repay on time.",
+        "evidence": [
+          "src_r3c_or_shakti_loan_blis",
+          5,
+          "the effective rate of interest to WSHGs"
+        ]
+      }
+    ]
+  },
+  "br_mahila_rojgar": {
+    "benefit_summary": {
+      "value": [
+        "₹10,000 to start work, and possibly up to ₹2 lakh more later.",
+        "काम शुरू करने के लिए ₹10,000, और बाद में ₹2 लाख तक और मिल सकते हैं।",
+        "କାମ ଆରମ୍ଭ ପାଇଁ ₹10,000, ପରେ ଆଉ ₹2 ଲକ୍ଷ ପର୍ଯ୍ୟନ୍ତ ମିଳିପାରେ।"
+      ],
+      "evidence": [
+        "src_r3c_br_mahila_rojgar_launch",
+        2,
+        "each beneficiary will receive an initial grant of Rs. 10,000 via Direct Benefit Transfer, with the possibility of additional financial support of up to Rs. 2 lakh"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "One woman from each family in Bihar.",
+        "evidence": [
+          "src_r3c_br_mahila_rojgar_launch",
+          2,
+          "It will provide financial assistance to one woman from each family in the state"
+        ]
+      }
+    ]
+  },
+  "ct_pauni_pasari": {
+    "helpline": {
+      "value": {
+        "number": "1076",
+        "label": "Chhattisgarh CM Helpline"
+      },
+      "evidence": [
+        "src_r3c_ct_help",
+        1,
+        "The CM Helpline 1076"
       ]
     }
   }

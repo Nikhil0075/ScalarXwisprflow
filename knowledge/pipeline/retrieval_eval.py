@@ -2,7 +2,7 @@ from collections import Counter, defaultdict
 import math
 import re
 
-from .common import BUILD, write
+from .common import BUILD, RAW, write
 from .sector import LEGACY
 
 TOKEN = re.compile(r"[^\W_]|[\u0900-\u097f\u0b00-\u0b7f]")
@@ -99,7 +99,9 @@ def report_retrieval(chunks, terms, questions, schemes=()):
         else:
             failures.append(q)
     before = {}
-    baseline = BUILD / "repair-baseline" / "retrieval.md"
+    baseline = RAW / "tooling" / "repair-baseline" / "retrieval.md"
+    if not baseline.is_file():
+        baseline = BUILD / "repair-baseline" / "retrieval.md"
     if baseline.exists():
         for line in baseline.read_text(encoding="utf8").splitlines():
             cells = [cell.strip() for cell in line.strip("|").split("|")]

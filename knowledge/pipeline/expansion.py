@@ -65,7 +65,9 @@ def write_exports(schemes, chunks, terms):
 
 
 def legacy_comparison(sources, schemes, chunks, terms):
-    baseline = BUILD / "expansion-baseline"
+    baseline = RAW / "tooling" / "expansion-baseline"
+    if not baseline.is_dir():
+        baseline = BUILD / "expansion-baseline"
     if not baseline.is_dir():
         return ["The legacy comparison snapshot is local to the development workspace."]
     output = ["| Output | Stable IDs before | After | Removed | Added | Legacy value changes |",

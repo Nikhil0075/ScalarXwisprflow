@@ -231,7 +231,7 @@ class Fetcher:
                 if sha(data) == previous["sha256"]:
                     return previous, data
             if self.offline:
-                previous_errors = read_json(BUILD / "fetch_errors.json", {})
+                previous_errors = read_json(RAW / "fetch_errors.json", read_json(BUILD / "fetch_errors.json", {}))
                 raise FetchError(previous_errors.get(url, "not available in offline cache"))
         elif available and not any((previous.get("etag"), previous.get("last_modified"))):
             return {**previous, "refresh_note": "cached copy retained; server gave no conditional validators"}, b"" if snapshot else blob_path.read_bytes()
@@ -280,7 +280,7 @@ class Fetcher:
 
 
 def load_exclusions():
-    return read_json(BUILD / "excluded.json", {})
+    return read_json(RAW / "excluded.json", read_json(BUILD / "excluded.json", {}))
 
 
 def link_records(tree, url):
@@ -446,12 +446,12 @@ def collect(fetcher, expand, only=None):
             })
     results = first + batch(fetcher, extra)
     if not fetcher.offline:
-        errors = read_json(BUILD / "fetch_errors.json", {})
+        errors = read_json(RAW / "fetch_errors.json", read_json(BUILD / "fetch_errors.json", {}))
         for seed, _, _, _, error in results:
             errors.pop(seed["url"], None)
             if error:
                 errors[seed["url"]] = error
-        json_file(BUILD / "fetch_errors.json", errors)
+        json_file(RAW / "fetch_errors.json", errors)
     return results
 
 

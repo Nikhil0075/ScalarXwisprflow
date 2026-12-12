@@ -808,5 +808,231 @@
     "native_only": true,
     "article_layout": true,
     "local_example": true
+  },
+  {
+    "id": "src_r3_nl_ddugky_documents",
+    "domain": "skills_employment",
+    "schemes": [
+      "ddu_gky"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://ddugky.nagaland.gov.in/faq/",
+    "publisher": "Rural Development Department, Nagaland",
+    "title": "DDU-GKY applicant identification and document checklist, Nagaland",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-NL",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_only": true
+  },
+  {
+    "id": "src_r3_ram_worker_faq_public",
+    "domain": "skills_employment",
+    "schemes": [
+      "vb_g_ram_g",
+      "mgnrega"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.pib.gov.in/FaqDetails.aspx?ModuleId=4&NoteId=158511&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official question and answer document on employment guarantee cards and job demand",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_ram_registration_guide_hi",
+    "domain": "skills_employment",
+    "schemes": [
+      "vb_g_ram_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2331400&lang=2&reg=48",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Hindi official Rural Employment Guarantee grievance rules and filing channels",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_ram_job_card_background_hi",
+    "domain": "skills_employment",
+    "schemes": [
+      "vb_g_ram_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=158526&lang=2&reg=3",
+    "publisher": "Press Information Bureau, Government of India",
+    "title": "Official Hindi rural worker registration and service background",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_naps_skill_cabinet_eligibility_hi",
+    "domain": "skills_employment",
+    "schemes": [
+      "naps"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2149468&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi official apprenticeship participation and allowance guidance",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      1
+    ],
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_pib_rural_jobs_transition_hi",
+    "domain": "skills_employment",
+    "schemes": [
+      "vb_g_ram_g"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259707&lang=2&reg=3",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi rural employment transition and application procedures",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      2
+    ],
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_odisha_dtet_apprentice_faq",
+    "domain": "skills_employment",
+    "schemes": [
+      "naps"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://dtet.odisha.gov.in/en/naps-faqs",
+    "publisher": "Odisha Directorate of Technical Education and Training",
+    "title": "National Apprenticeship Promotion Scheme FAQ",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-OR",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_pages": [
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  {
+    "id": "src_r3_pib_naps_job_roles_hi",
+    "domain": "skills_employment",
+    "schemes": [
+      "naps"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238700&lang=2&reg=3",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi rules for the National Apprenticeship Promotion Scheme",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "index_pages": [
+      1
+    ],
+    "article_layout": true
+  },
+  {
+    "id": "src_r3c_ddugky_faq_2022",
+    "domain": "skills_employment",
+    "schemes": [
+      "ddu_gky"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/jan/doc2022163601.pdf",
+    "title": "DDU-GKY questions and answers",
+    "doc_type": "guideline",
+    "priority": "P1",
+    "jurisdiction": "central",
+    "state": "IN",
+    "publisher": "Press Information Bureau",
+    "pdf": true,
+    "content_pattern": "DDU",
+    "native_only": true
+  },
+  {
+    "id": "src_r3c_br_self_help_allowance",
+    "domain": "skills_employment",
+    "schemes": [
+      "br_self_help_allowance"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://saran.nic.in/education/drcc/",
+    "title": "Bihar self-help allowance for job seekers",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-BR",
+    "publisher": "Saran District Administration",
+    "pdf": false,
+    "content_pattern": "Swayam"
   }
 ]

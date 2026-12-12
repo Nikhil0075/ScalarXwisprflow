@@ -211,5 +211,25 @@
     "jurisdiction": "state",
     "native_only": true,
     "local_example": true
+  },
+  {
+    "id": "src_r3c_mp_teerth_chhatarpur",
+    "domain": "tourism",
+    "schemes": [
+      "mp_senior_pilgrimage"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://chhatarpur.nic.in/en/dharmasva/",
+    "title": "Madhya Pradesh Mukhyamantri Teerth Darshan Yojana",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-MP",
+    "publisher": "Chhatarpur District Administration",
+    "pdf": false,
+    "content_pattern": "Teerth"
   }
 ]

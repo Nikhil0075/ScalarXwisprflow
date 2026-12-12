@@ -3,7 +3,7 @@
 import { pick } from "@/lib/core/i18n";
 import { openSectorName, REGIONS } from "@/lib/core/open";
 import type { Lang } from "@/lib/core/types";
-import { cardsFor, type OpenCard, type OpenCatalog } from "@/lib/ui/open-catalog";
+import { cardFor, cardsFor, type OpenCard, type OpenCatalog } from "@/lib/ui/open-catalog";
 
 const TILE_BG = ["bg-tile-yellow", "bg-tile-peach", "bg-tile-green", "bg-tile-lilac"];
 
@@ -87,6 +87,14 @@ function SchemeCard({ lang, card, onSpeak, onBack }: { lang: Lang; card: OpenCar
             </ul>
           </section>
         )}
+        {card.docs.length === 0 && (
+          <section>
+            <h3 className="text-sm font-bold text-ink-soft">📎 {L("कागज़", "Papers", "କାଗଜ")}</h3>
+            <p className="font-semibold">
+              {L("कौन से कागज़ लगेंगे, यह दफ़्तर में पूछ लीजिए।", "Ask the office which papers to bring.", "କେଉଁ କାଗଜ ଦରକାର, ଅଫିସରେ ପଚାରି ନିଅନ୍ତୁ।")}
+            </p>
+          </section>
+        )}
         {card.docs.length > 0 && (
           <section>
             <h3 className="text-sm font-bold text-ink-soft">📎 {L("ये कागज़ साथ ले जाएँ", "Papers to take", "ଏହି କାଗଜ ନେଇଯାଆନ୍ତୁ")}</h3>
@@ -148,7 +156,7 @@ export default function TopicPanel(props: {
   const { lang, sector, scheme, region, catalog } = props;
   const L = pick(lang);
   const cards = cardsFor(catalog, sector, region);
-  const card = scheme ? catalog?.schemes.find((s) => s.id === scheme) : undefined;
+  const card = cardFor(catalog, scheme, region);
   return (
     <section className="no-print" aria-label={openSectorName(sector, lang)}>
       {card ? (

@@ -918,7 +918,12 @@
     "id": "src_r2d_nsp_helpdesk",
     "domain": "education",
     "schemes": [
-      "nsp"
+      "nmms",
+      "nsp",
+      "pm_usp_csss",
+      "pm_yasasvi",
+      "sc_post_matric",
+      "sc_pre_matric"
     ],
     "categories": [
       "general"
@@ -993,5 +998,212 @@
         ]
       ]
     }
+  },
+  {
+    "id": "src_r3_nmms_raj_school",
+    "domain": "education",
+    "schemes": [
+      "nmms"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://rajshaladarpan.rajasthan.gov.in/sd1/NMMS/howtoapply.aspx",
+    "publisher": "School Education Department, Government of Rajasthan",
+    "title": "Rajasthan NMMS school application document checklist",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-RJ",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true
+  },
+  {
+    "id": "src_r3_tn_post_matric",
+    "domain": "education",
+    "schemes": [
+      "sc_post_matric"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://tnadw.tn.gov.in/scholarships/postmatric",
+    "publisher": "Adi Dravidar and Tribal Welfare Department, Tamil Nadu",
+    "title": "Tamil Nadu SC post-matric scholarship document checklist",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-TN",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_pages": [
+      2,
+      3,
+      5,
+      6
+    ]
+  },
+  {
+    "id": "src_r3_goa_scholarship_checklist",
+    "domain": "education",
+    "schemes": [
+      "sc_pre_matric",
+      "sc_post_matric"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://cmscholarship.goa.gov.in/flogin.aspx",
+    "publisher": "Government of Goa, CM Scholarship Portal",
+    "title": "Official Goa scholarship scheme checklists",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-GA",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_pages": [
+      17,
+      18,
+      19
+    ]
+  },
+  {
+    "id": "src_r3_poshan_school_safe_meals_hi",
+    "domain": "education",
+    "schemes": [
+      "pm_poshan"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "hi",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2082346&lang=2&reg=48",
+    "publisher": "Press Information Bureau",
+    "title": "Hindi official PM POSHAN school meal safety and guidelines",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN",
+    "jurisdiction": "central",
+    "native_only": true,
+    "article_layout": true
+  },
+  {
+    "id": "src_r3_tn_sc_pre_matric_papers",
+    "domain": "education",
+    "schemes": [
+      "sc_pre_matric"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://tnadw.tn.gov.in/scholarships/prematric",
+    "publisher": "Tamil Nadu Adi Dravidar and Tribal Welfare Department",
+    "title": "Tamil Nadu SC pre-matric scholarship document checklist",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-TN",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_pages": [
+      5,
+      6
+    ]
+  },
+  {
+    "id": "src_r3_jh_gscc_official_faq",
+    "domain": "education",
+    "schemes": [
+      "jh_guruji_credit_card"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://gscc.jharkhand.gov.in/Home/FAQViewAll",
+    "publisher": "Jharkhand Department of Higher and Technical Education",
+    "title": "Guruji Student Credit Card FAQ and applicant documents",
+    "priority": "P1",
+    "doc_type": "portal_page",
+    "pdf": false,
+    "state": "IN-JH",
+    "jurisdiction": "state",
+    "native_only": true,
+    "local_example": true,
+    "index_only": true
+  },
+  {
+    "id": "src_r3c_br_bscc_process",
+    "domain": "education",
+    "schemes": [
+      "br_student_credit_card"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://www.7nishchay-yuvaupmission.bihar.gov.in/resources/Process_Flow_for_BSCC.pdf",
+    "title": "Bihar Student Credit Card application process",
+    "doc_type": "guideline",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-BR",
+    "publisher": "Government of Bihar",
+    "pdf": true,
+    "content_pattern": "Student\\s+Credit",
+    "native_only": true
+  },
+  {
+    "id": "src_r3c_br_bscc_drcc",
+    "domain": "education",
+    "schemes": [
+      "br_student_credit_card"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://saran.nic.in/education/drcc/",
+    "title": "Bihar Student Credit Card at the DRCC",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-BR",
+    "publisher": "Saran District Administration",
+    "pdf": false,
+    "content_pattern": "Student Credit Card"
+  },
+  {
+    "id": "src_r3c_jh_guruji_help",
+    "domain": "education",
+    "schemes": [
+      "jh_guruji_credit_card"
+    ],
+    "categories": [
+      "general"
+    ],
+    "language": "en",
+    "url": "https://gscc.jharkhand.gov.in/",
+    "title": "Guruji Student Credit Card help",
+    "doc_type": "portal_page",
+    "priority": "P1",
+    "jurisdiction": "state",
+    "state": "IN-JH",
+    "publisher": "Department of Higher and Technical Education, Jharkhand",
+    "pdf": false,
+    "content_pattern": "GSCC",
+    "index_pages": [
+      9999
+    ]
   }
 ]

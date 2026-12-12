@@ -2,8 +2,8 @@
 
 import re
 
-KRUTI_FONT = re.compile(r"^KrutiDev", re.I)
-KRUTI_010_FONTS = {"KrutiDev010", "KrutiDev010Thin", "KrutiDev010Condensed", "KrutiDev010BoldItalic"}
+KRUTI_FONT = re.compile(r"^(?:KrutiDev|DevLys)", re.I)
+KRUTI_010_FONTS = {"KrutiDev010", "KrutiDev010Thin", "KrutiDev010Condensed", "KrutiDev010BoldItalic", "DevLys010"}  # DevLys 010 shares the Kruti Dev 010 layout
 # PDF character maps can emit typographer's quotes for the same legacy glyphs.
 LEGACY_QUOTES = str.maketrans({"‘": "'", "’": "'", "“": '"', "”": '"'})
 

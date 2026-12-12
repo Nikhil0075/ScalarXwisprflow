@@ -5,7 +5,7 @@ import re
 from .clean import clean_text
 from .common import INPUT, read_json
 
-LABEL = r"(?<!\w)(?:(?:national|scheme|public)\s+)?(?:toll[ -]free(?:\s+number)?|helpline(?:\s+number)?|helpdesk|टोल[ -]फ्री(?:\s+नंबर)?|हेल्पलाइन(?:\s+नंबर)?|ଟୋଲ[ -]ଫ୍ରି|ହେଲ୍ପଲାଇନ)"
+LABEL = r"(?<!\w)(?:(?:national|scheme|public)\s+)?(?:toll[ -]free(?:\s+(?:number|no\.?))?|helpline(?:\s+number)?(?:\s*\([^()\d]{1,40}\))?|call centre available|helpdesk|टोल[ -]फ्री(?:\s+नंबर)?|हेल्पलाइन(?:\s+नंबर)?|ଟୋଲ[ -]ଫ୍ରି|ହେଲ୍ପଲାଇନ)"
 TOLL_FREE = re.compile(r"1800[0-9]{6,8}\Z")
 
 
@@ -26,7 +26,7 @@ def extract_public_quotes(text, numbers):
         if not TOLL_FREE.fullmatch(number):
             continue
         printed = r"[ -]?".join(number)
-        pattern = rf"{LABEL}\s*[:–-]{{0,2}}\s*{printed}(?![0-9])"
+        pattern = rf"{LABEL}\s*[:–-]{{0,2}}[\s|]*{printed}(?![0-9])"
         for match in re.finditer(pattern, normalized, re.I):
             if match[0] not in quotes:
                 quotes.append(match[0])

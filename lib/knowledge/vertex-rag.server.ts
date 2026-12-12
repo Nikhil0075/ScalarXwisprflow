@@ -11,6 +11,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { accessToken, gcpProject, vertexBase } from "../gcp.server";
 import type { Hit } from "./search";
+import { stateAllowed, statesNamed } from "./states";
 
 const TIMEOUT_MS = Number(process.env.RAG_TIMEOUT_MS) || 3_000;
 
@@ -53,8 +54,8 @@ export const sourceIdOf = (uri: string) => uri.split("/").pop()?.replace(/\.[a-z
 type Context = { sourceUri?: string; sourceDisplayName?: string; text?: string; score?: number };
 
 /** Turn a retrieveContexts response into the same Hit shape the built-in search returns. */
-export function toHits(contexts: Context[], k: number, region?: string): Hit[] {
-  const only = region && region !== "IN" ? region : undefined;
+export function toHits(contexts: Context[], k: number, region?: string, query = ""): Hit[] {
+  const named = statesNamed(query);
   const seen = new Set<string>();
   const hits: Hit[] = [];
   for (const c of contexts) {
@@ -63,8 +64,8 @@ export function toHits(contexts: Context[], k: number, region?: string): Hit[] {
     seen.add(text);
     const id = sourceIdOf(c.sourceUri ?? c.sourceDisplayName ?? "");
     const src = sourceInfo(id);
-    // Another state's document (e.g. a Rajasthan rule for an Odisha user) is never shown.
-    if (only && src?.state && src.state !== "IN" && src.state !== only) continue;
+    // Another state's document (e.g. a Rajasthan rule for an Odisha user) is shown only if they asked about it.
+    if (!stateAllowed(src?.state, region, named)) continue;
     hits.push({
       id: `rag:${id}:${hits.length}`,
       scheme: src?.scheme_ids?.[0] ?? "",
@@ -108,10 +109,10 @@ export async function searchVertexRag(query: string, opts: { domain?: string; do
   if (!corpora.length && !opts.domain && Object.keys(all).length <= 3) corpora.push(...Object.values(all));
   if (!corpora.length || !query.trim()) return [];
   const token = await accessToken();
-  const fetchK = opts.region && opts.region !== "IN" ? k + 3 : k;
+  const fetchK = opts.region ? k + 3 : k;
   const results = await Promise.all(corpora.map((c) => retrieve(c, query, fetchK, token)));
   // One corpus: keep its order. Several: take the best of each in turn.
   const merged: Context[] = [];
   for (let i = 0; i < fetchK; i++) for (const r of results) if (r[i]) merged.push(r[i]);
-  return toHits(merged, k, opts.region);
+  return toHits(merged, k, opts.region, query);
 }

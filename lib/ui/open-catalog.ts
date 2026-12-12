@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import type { Lang } from "../core/types";
-import { openSectorName } from "../core/open";
+import { cardInRegion, openSectorName, type LocalLines } from "../core/open";
 
 /** One scheme card of an "ask about a scheme" sector (public/data/open-schemes.json). */
 export interface OpenCard {
@@ -20,6 +20,8 @@ export interface OpenCard {
   helpline: { number: string; label: string } | null;
   source_url: string;
   last_verified: string;
+  /** State-only lines of a national card, by state; read them through cardFor(). */
+  local?: Record<string, LocalLines>;
   img: string | null;
 }
 
@@ -55,6 +57,12 @@ export function cardsFor(cat: OpenCatalog | null, sector: string, region: string
   return cat.schemes.filter((s) => s.sector === sector && (s.state === "IN" || (region && region !== "IN" && s.state === region)));
 }
 
+/** One card as the person's state sees it (another state's papers or office are never shown). */
+export function cardFor(cat: OpenCatalog | null, id: string | undefined, region: string | undefined): OpenCard | undefined {
+  const c = id ? cat?.schemes.find((s) => s.id === id) : undefined;
+  return c && cardInRegion(c, region);
+}
+
 const t3 = (v: { en: string; hi: string; or: string } | null | undefined, lang: Lang) => (v ? v[lang] || v.en : "");
 
 /** What the app says when a card opens: name, what it gives, where to go. Only official card fields. */
@@ -63,6 +71,16 @@ export function cardSpeech(c: OpenCard, lang: Lang): string[] {
   const out = [name + "."];
   if (c.benefit) out.push(t3(c.benefit, lang));
   if (c.where) out.push(t3(c.where, lang));
+  if (!c.docs.length) {
+    out.push(
+      lang === "hi"
+        ? "कौन से कागज़ लगेंगे, यह दफ़्तर में पूछ लीजिए। कुछ भी पूछिए।"
+        : lang === "or"
+          ? "କେଉଁ କାଗଜ ଦରକାର, ଅଫିସରେ ପଚାରି ନିଅନ୍ତୁ। କିଛି ବି ପଚାରନ୍ତୁ।"
+          : "Ask the office which papers to bring. Ask me anything.",
+    );
+    return out;
+  }
   out.push(
     lang === "hi"
       ? "कागज़ों की सूची स्क्रीन पर है। कुछ भी पूछिए।"

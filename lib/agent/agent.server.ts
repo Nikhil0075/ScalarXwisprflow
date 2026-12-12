@@ -15,7 +15,7 @@ import { z } from "zod";
 import { headline, OUTCOME_STYLE, summarize as summarizeTemplate } from "../core/explain";
 import { loc } from "../core/i18n";
 import { incomeDisplay, evaluateAll } from "../core/rules";
-import { ageDisplay, applyInput, classDisplay, nextStep, promptFor, type Session } from "../core/session";
+import { ageDisplay, applyInput, defaultRegion, classDisplay, nextStep, promptFor, type Session } from "../core/session";
 import type { Fact, FieldId, Lang, Need } from "../core/types";
 import { guessDomains, searchKnowledge, type Hit } from "../knowledge/search";
 import { cardLines, isMinorScheme, openScheme, openSchemes } from "../knowledge/open-catalog.server";
@@ -337,9 +337,9 @@ function makeTools(state: TurnState, askedConfirm: FieldId | null) {
       if (state.session.needs.length) return { ok: false, note: "An eligibility check is running; answer instead of opening a card." };
       const card = adultSchemes().find((x) => x.id === scheme);
       if (!card) return { ok: false, note: "No such scheme id. Call find_schemes first." };
-      state.session = { ...state.session, topic: { sector: card.sector, scheme: card.id }, region: state.session.region ?? "IN" };
+      state.session = { ...state.session, topic: { sector: card.sector, scheme: card.id }, region: state.session.region ?? defaultRegion(state.session) };
       state.changed = true;
-      return { ok: true, opened: card.name[lang()] || card.name.en, card: cardLines(card, lang()) };
+      return { ok: true, opened: card.name[lang()] || card.name.en, card: cardLines(card, lang(), state.session.region) };
     },
   });
 
@@ -380,7 +380,7 @@ export async function runAgentTurn(input: { session: Session; text: string; hist
   const jump = schemeJump(det.session, input.text, adultSchemes());
   if (jump) {
     det.session.topic = jump;
-    det.session.region ??= "IN";
+    det.session.region ??= defaultRegion(det.session);
   }
   const state: TurnState = { session: det.session, sources: [], changed: false, used: [], ruleLines: [] };
   if (vertexRagEnabled() && input.text.trim().length > 8) {
@@ -418,7 +418,7 @@ export async function runAgentTurn(input: { session: Session; text: string; hist
   // On a scheme screen the agent sees the card the person sees (official fields only).
   const topic = nextStep(state.session).kind === "topic" ? state.session.topic : undefined;
   const card = topic?.scheme ? openScheme(topic.scheme) : undefined;
-  const cardText = card ? cardLines(card, lang) : [];
+  const cardText = card ? cardLines(card, lang, state.session.region) : [];
   state.ruleLines.push(...cardText);
   const message = [
     `LANGUAGE: ${LANG_NAME[lang]}`,

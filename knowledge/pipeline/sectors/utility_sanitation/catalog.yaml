@@ -7,8 +7,7 @@
         "ପ୍ରଧାନମନ୍ତ୍ରୀ ଉଜ୍ଜ୍ୱଳା ଯୋଜନା"
       ],
       "sources": [
-        "src_pmuy",
-        "src_ujjwala_2026_pib"
+        "src_pmuy"
       ],
       "portal": "https://pmuy.gov.in/faq.html",
       "status": "active",
@@ -31,7 +30,8 @@
       ],
       "sources": [
         "src_pm_surya_ghar",
-        "src_solar_2026_factsheet"
+        "src_solar_2026_factsheet",
+        "src_r3c_surya_status_2026"
       ],
       "portal": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/mar/doc2025313520001.pdf",
       "status": "active",
@@ -52,7 +52,8 @@
         "ସ୍ୱଚ୍ଛ ଭାରତ ମିଶନ ଗ୍ରାମୀଣ"
       ],
       "sources": [
-        "src_sbm_g"
+        "src_sbm_g",
+        "src_r3c_sbmg_toilets_2026"
       ],
       "portal": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc202611750301.pdf",
       "status": "active",

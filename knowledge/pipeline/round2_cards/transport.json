@@ -75,6 +75,40 @@
           "Total Blind Person lOOo/o 50o/o"
         ]
       }
+    ],
+    "documents": [
+      {
+        "doc_id": "od_bus_authorised_proof",
+        "evidence": [
+          "src_od_bus_concession",
+          2,
+          "on production of ldentity Card/authenticated proof from the competent authority"
+        ]
+      }
+    ],
+    "where_to_apply": {
+      "value": [
+        "Show the official identity card or authenticated proof to claim the concession on an eligible Odisha bus.",
+        "ओडिशा की पात्र बस में रियायत के लिए अधिकृत पहचान पत्र या सत्यापित प्रमाण दिखाएँ।",
+        "ଓଡ଼ିଶାର ଯୋଗ୍ୟ ବସ୍‌ରେ ରିହାତି ପାଇଁ ଅଧିକୃତ ପରିଚୟପତ୍ର ବା ପ୍ରମାଣିତ ଦଲିଲ ଦେଖାନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_od_bus_concession",
+        2,
+        "on production of ldentity Card/authenticated proof from the competent authority"
+      ]
+    }
+  },
+  "rail_concession_forms": {
+    "documents": [
+      {
+        "doc_id": "rail_vision_concession_form",
+        "evidence": [
+          "src_southern_rail_forms",
+          3,
+          "Concession Certificate Form for Persons - Person with visual impairment (blindness)"
+        ]
+      }
     ]
   }
 }

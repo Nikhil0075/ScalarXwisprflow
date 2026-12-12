@@ -1,0 +1,30 @@
+/** Which states' documents a question may use. Plain data, safe for the browser. */
+
+// Short forms (UP, MP) count only in capitals: "up" is an ordinary English word.
+const STATE_WORDS: [string, RegExp][] = [
+  ["IN-OR", /odisha|orissa|ओडिशा|ओड़िशा|उड़ीसा|ଓଡ଼ିଶା|ଓଡ଼ିଶା/i],
+  ["IN-UP", /uttar\s*pradesh|उत्तर\s*प्रदेश|यूपी|ଉତ୍ତର\s*ପ୍ରଦେଶ|ୟୁପି/i],
+  ["IN-BR", /\bbihar\b|बिहार|ବିହାର/i],
+  ["IN-MP", /madhya\s*pradesh|मध्य\s*प्रदेश|एमपी|ମଧ୍ୟ\s*ପ୍ରଦେଶ/i],
+  ["IN-RJ", /rajasthan|राजस्थान|ରାଜସ୍ଥାନ/i],
+  ["IN-JH", /jharkhand|झारखंड|झारखण्ड|ଝାଡ଼ଖଣ୍ଡ|ଝାଡ଼ଖଣ୍ଡ/i],
+  ["IN-CT", /chh?att?isgarh|छत्तीसगढ़|छत्तीसगढ़|ଛତିଶଗଡ଼|ଛତିଶଗଡ଼/i],
+  ["IN-HP", /himachal|हिमाचल|ହିମାଚଳ/i],
+  ["IN-TN", /tamil\s*nadu|तमिलनाडु|ତାମିଲନାଡୁ/i],
+  ["IN-DL", /\bdelhi\b|दिल्ली|ଦିଲ୍ଲୀ/i],
+];
+const SHORT: [string, RegExp][] = [["IN-UP", /\bU\.?P\b/], ["IN-MP", /\bM\.?P\b/]];
+
+/** The states a question names, e.g. "Bihar widow pension" → IN-BR. */
+export const statesNamed = (query: string): string[] => [
+  ...new Set([...STATE_WORDS, ...SHORT].filter(([, re]) => re.test(query)).map(([id]) => id)),
+];
+
+/**
+ * May a document from `state` answer this question? National documents always may. Another state's may only
+ * when the person lives there or asked about it by name. "IN" is the picker's "Other state": we hold no
+ * state documents for them, so they hear national rules only. No region yet = no filter.
+ */
+export function stateAllowed(state: string | undefined, region: string | undefined, named: string[]): boolean {
+  return !region || !state || state === "IN" || state === region || named.includes(state);
+}

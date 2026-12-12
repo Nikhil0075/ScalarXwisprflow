@@ -468,7 +468,41 @@
         4,
         "providing them with social security benefits, including medical assistance, education for their children, and financial support in case of accidents or death"
       ]
-    }
+    },
+    "documents": [
+      {
+        "doc_id": "bocw_jk_age_proof",
+        "evidence": [
+          "src_r3_bocw_jk_board_apply",
+          12,
+          "Age Certificate ( School Certificate/ Registrar of Birth Certificate/ Certificate issued by District Medical Board, if both unavailable)"
+        ]
+      },
+      {
+        "doc_id": "bocw_jk_identity_and_address",
+        "evidence": [
+          "src_r3_bocw_jk_board_apply",
+          12,
+          "Identity and Address Proof"
+        ]
+      },
+      {
+        "doc_id": "bocw_jk_bank_passbook",
+        "evidence": [
+          "src_r3_bocw_jk_board_apply",
+          12,
+          "Bank Passbook"
+        ]
+      },
+      {
+        "doc_id": "bocw_jk_employment_certificate",
+        "evidence": [
+          "src_r3_bocw_jk_board_apply",
+          13,
+          "duly attested employment certificate"
+        ]
+      }
+    ]
   },
   "esic_abvky": {
     "status": {
@@ -522,7 +556,18 @@
           "(Calcelled cheque enclosed)"
         ]
       }
-    ]
+    ],
+    "helpline": {
+      "value": {
+        "number": "1800-11-2526",
+        "label": "ESIC helpline"
+      },
+      "evidence": [
+        "src_r3c_esic_help",
+        5,
+        "Toll-Free: | 1800-11-2526"
+      ]
+    }
   },
   "or_worker_death_funeral": {
     "helpline": {
@@ -582,6 +627,146 @@
         "src_r2d_odisha_bocw_gazette",
         1,
         "LABOUR & E.S.I. DEPARTMENT"
+      ]
+    }
+  },
+  "rj_vishwakarma_pension": {
+    "where_to_apply": {
+      "value": [
+        "Register on the scheme’s own portal.",
+        "योजना के अपने पोर्टल पर पंजीकरण करें।",
+        "ଯୋଜନାର ନିଜ ପୋର୍ଟାଲରେ ପଞ୍ଜୀକରଣ କରନ୍ତୁ।"
+      ],
+      "evidence": [
+        "src_r3c_rj_vishwakarma_rules_hi",
+        2,
+        "योजना में रजिस्ट्रेशन हेतु MVPY के पोर्टल पर लाभार्थी द्वारा रजिस्ट्रेशन की कार्यवाही की जावेगी।"
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "₹3,000 a month after 60. You pay in a share until then.",
+        "60 साल के बाद हर महीने ₹3,000। तब तक आपको अपना हिस्सा जमा करना होता है।",
+        "60 ବର୍ଷ ପରେ ମାସକୁ ₹3,000। ସେପର୍ଯ୍ୟନ୍ତ ଆପଣଙ୍କୁ ନିଜ ଅଂଶ ଜମା କରିବାକୁ ପଡ଼ିବ।"
+      ],
+      "evidence": [
+        "src_r3c_rj_vishwakarma_rules_hi",
+        3,
+        "60 वर्ष की आयु प्राप्त करने के पश्चात सुनिश्चित न्यूनतम मासिक पेंशन तीन हजार रूपये प्राप्त करेगा"
+      ]
+    },
+    "helpline": {
+      "value": {
+        "number": "181",
+        "label": "Rajasthan Sampark helpline"
+      },
+      "evidence": [
+        "src_r3c_rj_help",
+        2,
+        "Sampark 181 Helpline"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "For unorganised workers, street vendors and folk artists from Rajasthan earning up to ₹15,000 a month.",
+        "evidence": [
+          "src_rj_vishwakarma_pension",
+          3,
+          "राजस्थान का मूल निवासी हो तथा जिसकी मासिक आय पन्द्रह हजार रूपये से अधिक न हो"
+        ]
+      },
+      {
+        "text_en": "You can join between 18 and 45.",
+        "evidence": [
+          "src_rj_vishwakarma_pension",
+          3,
+          "योजना में सम्मिलित होते समय अठारह वर्ष से कम तथा पैंतालीस वर्ष से अधिकआयु का नहीं हो"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "doc_id": "aadhaar",
+        "evidence": [
+          "src_rj_vishwakarma_pension",
+          3,
+          "बैंक में अपने नाम से बैंक बचत खाता एवं आधार संख्या हों"
+        ]
+      },
+      {
+        "doc_id": "ag_bank_account_details",
+        "evidence": [
+          "src_rj_vishwakarma_pension",
+          3,
+          "अपने नाम से बैंक बचत खाता"
+        ]
+      },
+      {
+        "doc_id": "eshram_uan",
+        "evidence": [
+          "src_rj_vishwakarma_pension",
+          3,
+          "ई-श्रम पोर्टल (e-Shram) से प्राप्त रजिस्ट्रेशन संख्या(UAN Number)"
+        ]
+      }
+    ]
+  },
+  "bonded_labour_rehab": {
+    "where_to_apply": {
+      "value": [
+        "Tell the District Magistrate or Sub-Divisional Magistrate. They handle the rescue and release certificate.",
+        "जिलाधिकारी या उप-मंडल मजिस्ट्रेट को बताएं। छुड़ाने और मुक्ति प्रमाण पत्र का काम वही करते हैं।",
+        "ଜିଲ୍ଲାପାଳ ବା ଉପଖଣ୍ଡ ମାଜିଷ୍ଟ୍ରେଟଙ୍କୁ ଜଣାନ୍ତୁ। ଉଦ୍ଧାର ଓ ମୁକ୍ତି ପ୍ରମାଣପତ୍ର କାମ ସେମାନେ କରନ୍ତି।"
+      ],
+      "evidence": [
+        "src_r3c_bonded_pib_2025",
+        1,
+        "the District Magistrates and Sub-Divisional Magistrates have been entrusted with certain duties/responsibilities"
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "Up to ₹30,000 at once, then ₹1 lakh, ₹2 lakh or ₹3 lakh once bondage is proved.",
+        "तुरंत ₹30,000 तक, फिर बंधुआ मज़दूरी साबित होने पर ₹1 लाख, ₹2 लाख या ₹3 लाख।",
+        "ତୁରନ୍ତ ₹30,000 ପର୍ଯ୍ୟନ୍ତ, ପରେ ବନ୍ଧୁଆ ଶ୍ରମ ପ୍ରମାଣିତ ହେଲେ ₹1 ଲକ୍ଷ, ₹2 ଲକ୍ଷ ବା ₹3 ଲକ୍ଷ।"
+      ],
+      "evidence": [
+        "src_r3c_bonded_pib_2025",
+        1,
+        "Rehabilitation assistance to the tune of Rs.1.00 lakh, Rs.2.00 lakh and Rs.3.00 lakh is provided to rescued bonded labourers"
+      ]
+    },
+    "eligibility": [
+      {
+        "text_en": "For people rescued from bonded labour. The amount depends on category and level of exploitation.",
+        "evidence": [
+          "src_r3c_bonded_pib_2025",
+          1,
+          "based on their category and level of exploitation upon proof of bondage"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "doc_id": "bonded_release_certificate",
+        "evidence": [
+          "src_r3c_bonded_scheme_rules",
+          5,
+          "Duly filled Release Certificate of the each rescued Bonded Labour"
+        ]
+      }
+    ]
+  },
+  "up_migrant_support": {
+    "helpline": {
+      "value": {
+        "number": "1076",
+        "label": "UP Chief Minister Helpline"
+      },
+      "evidence": [
+        "src_r3c_up_help",
+        2,
+        "UP Chief Minister Helpline | 1076"
       ]
     }
   }

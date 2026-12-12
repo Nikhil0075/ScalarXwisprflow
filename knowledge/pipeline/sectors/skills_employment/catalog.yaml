@@ -71,7 +71,8 @@
       ],
       "sources": [
         "src_ddu_gky",
-        "src_ddugky_guide"
+        "src_ddugky_guide",
+        "src_r3c_ddugky_faq_2022"
       ],
       "portal": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2314665&lang=1&reg=48",
       "status": "active",
@@ -140,6 +141,24 @@
       "audience": [
         "student",
         "worker"
+      ],
+      "life_events": [
+        "employment"
+      ]
+    },
+    "br_self_help_allowance": {
+      "name": [
+        "Bihar Mukhyamantri Nishchay Self-Help Allowance",
+        "बिहार मुख्यमंत्री निश्चय स्वयं सहायता भत्ता",
+        "ବିହାର ମୁଖ୍ୟମନ୍ତ୍ରୀ ନିଶ୍ଚୟ ସ୍ୱୟଂ ସହାୟତା ଭତ୍ତା"
+      ],
+      "sources": [
+        "src_r3c_br_self_help_allowance"
+      ],
+      "portal": "https://www.7nishchay-yuvaupmission.bihar.gov.in/",
+      "status": "unverified",
+      "audience": [
+        "any"
       ],
       "life_events": [
         "employment"
