@@ -117,13 +117,13 @@ Counts include all questions declared in scope. A missing expected source counts
 | Sector | Schemes | eligibility | documents | where_to_apply | portal | helpline | department | benefit_summary |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | social_welfare | 21 | 81% | 67% | 81% | 95% | 33% | 76% | 76% |
-| All expanded sectors | 125 | 78% | 73% | 81% | 86% | 45% | 44% | 67% |
+| All expanded sectors | 125 | 78% | 73% | 81% | 86% | 45% | 44% | 70% |
 | health | 10 | 100% | 60% | 70% | 100% | 50% | 10% | 80% |
 | food_security | 7 | 71% | 71% | 86% | 86% | 71% | 14% | 71% |
 | housing | 4 | 75% | 75% | 75% | 100% | 50% | 75% | 100% |
-| labour | 13 | 85% | 85% | 92% | 92% | 54% | 54% | 62% |
-| banking_insurance | 5 | 80% | 100% | 100% | 100% | 0% | 40% | 40% |
-| women_child | 10 | 90% | 80% | 80% | 70% | 100% | 50% | 70% |
+| labour | 13 | 85% | 85% | 92% | 92% | 54% | 54% | 69% |
+| banking_insurance | 5 | 80% | 100% | 100% | 100% | 0% | 40% | 80% |
+| women_child | 10 | 90% | 80% | 80% | 70% | 100% | 50% | 80% |
 | education | 11 | 73% | 73% | 64% | 91% | 64% | 64% | 55% |
 | skills_employment | 7 | 71% | 71% | 100% | 86% | 14% | 29% | 43% |
 | business | 11 | 91% | 55% | 73% | 73% | 55% | 36% | 64% |
@@ -210,7 +210,7 @@ Counts include all questions declared in scope. A missing expected source counts
 
 - `jh_abua_awas` · An applicable eligibility clause still needs a pinned source quote. The responsible department still needs a source citation.
 
-- `pm_sym` · The responsible department still needs a source citation. A short multilingual summary still needs a source citation.
+- `pm_sym` · The responsible department still needs a source citation.
 
 - `bocw` · An applicable eligibility clause still needs a pinned source quote. A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation.
 
@@ -236,9 +236,9 @@ Counts include all questions declared in scope. A missing expected source counts
 
 - `pmjdy` · A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation.
 
-- `pmjjby` · A number explicitly published for this scheme still needs verification. A short multilingual summary still needs a source citation.
+- `pmjjby` · A number explicitly published for this scheme still needs verification.
 
-- `pmsby` · A number explicitly published for this scheme still needs verification. A short multilingual summary still needs a source citation.
+- `pmsby` · A number explicitly published for this scheme still needs verification.
 
 - `apy` · A number explicitly published for this scheme still needs verification. The responsible department still needs a source citation.
 
@@ -255,8 +255,6 @@ Counts include all questions declared in scope. A missing expected source counts
 - `sukanya_samriddhi` · A scheme home or application URL still needs verification. The responsible department still needs a source citation.
 
 - `or_subhadra` · The public application channel still needs a pinned quote. The responsible department still needs a source citation.
-
-- `or_mamata_pmmvy` · A short multilingual summary still needs a source citation.
 
 - `rj_palanhar` · A scheme home or application URL still needs verification. The responsible department still needs a source citation.
 

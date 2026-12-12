@@ -58,6 +58,18 @@
         2,
         "Toll-Free number 1800-11-1979"
       ]
+    },
+    "benefit_summary": {
+      "value": [
+        "Loans for street vendors without collateral: first ₹15,000, then ₹25,000, then ₹50,000.",
+        "रेहड़ी-पटरी वालों को बिना गारंटी लोन: पहले ₹15,000, फिर ₹25,000, फिर ₹50,000।",
+        "ଉଠା ଦୋକାନୀଙ୍କୁ ବିନା ବନ୍ଧକରେ ଋଣ: ପ୍ରଥମେ ₹15,000, ତା'ପରେ ₹25,000, ତା'ପରେ ₹50,000।"
+      ],
+      "evidence": [
+        "src_r2_svanidhi_faq",
+        3,
+        "Street vendors receive collateral-free working capital loans of ₹15,000, ₹25,000 and ₹50,000 through progressive loan tranches."
+      ]
     }
   },
   "pm_vishwakarma": {
@@ -134,6 +146,18 @@
         "src_r2c_vishwakarma_help",
         2,
         "Helpline number 1800 267 7777"
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "Loans for craftspeople: first up to ₹1 lakh, then up to ₹2 lakh.",
+        "कारीगरों को लोन: पहले ₹1 लाख तक, फिर ₹2 लाख तक।",
+        "କାରିଗରଙ୍କୁ ଋଣ: ପ୍ରଥମେ ₹1 ଲକ୍ଷ ପର୍ଯ୍ୟନ୍ତ, ତା'ପରେ ₹2 ଲକ୍ଷ ପର୍ଯ୍ୟନ୍ତ।"
+      ],
+      "evidence": [
+        "src_pm_vishwakarma",
+        22,
+        "first loan tranche upto Rs. 1,00,000/- and second loan tranche upto Rs 2,00,000/-."
       ]
     }
   },
@@ -219,14 +243,14 @@
     ],
     "benefit_summary": {
       "value": [
-        "The scheme offers small-business loans for income-generating activities in manufacturing, trade, services and activities allied to agriculture.",
-        "योजना विनिर्माण, व्यापार, सेवाओं और कृषि से जुड़े छोटे आय वाले कामों के लिए ऋण देती है।",
-        "ଏହି ଯୋଜନା ଉତ୍ପାଦନ, ବାଣିଜ୍ୟ, ସେବା ଏବଂ କୃଷି ସହାୟକ ଛୋଟ ଆୟମୂଳକ କାମ ପାଇଁ ଋଣ ଦିଏ।"
+        "A loan for a small business, up to ₹10 lakh without collateral. Up to ₹20 lakh for those who took a Tarun loan and repaid it.",
+        "छोटे काम-धंधे के लिए बिना गारंटी ₹10 लाख तक का लोन। जिन्होंने तरुण लोन लेकर चुका दिया है, उन्हें ₹20 लाख तक।",
+        "ଛୋଟ ବ୍ୟବସାୟ ପାଇଁ ବିନା ବନ୍ଧକରେ ₹10 ଲକ୍ଷ ପର୍ଯ୍ୟନ୍ତ ଋଣ। ଯେଉଁମାନେ ତରୁଣ ଋଣ ନେଇ ସୁଝିଛନ୍ତି, ସେମାନଙ୍କୁ ₹20 ଲକ୍ଷ ପର୍ଯ୍ୟନ୍ତ।"
       ],
       "evidence": [
         "src_mudra",
         3,
-        "for income generating activities in the manufacturing, trading, service sectors including activities allied to agriculture"
+        "Tarun (loans above Rs. 5 lakh and upto Rs. 10 lakh) and Tarun Plus (loans above Rs. 10 lakh and upto Rs. 20 lakh for those entrepreneurs who have availed and successfully repaid previous loans under the ‘Tarun’ category"
       ]
     },
     "where_to_apply": {

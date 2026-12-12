@@ -26,6 +26,8 @@ export interface Extracted {
   sector?: Sector;
   /** An "ask about a scheme" sector (ration, health, housing…) named without disability or farming words. */
   openSector?: string;
+  /** Only "loan" was said, not what for: small business, unless they are already talking about farming. */
+  bareLoan?: boolean;
 }
 
 const NEED_WORDS: Partial<Record<Need, string[]>> = {
@@ -96,6 +98,7 @@ function window(tokens: string[], start: number, end: number, size = 3) {
 /** Words that name one help on their own, whatever screen the person is on. */
 const SPECIFIC_DEVICE = ["wheelchair", "whilchair", "व्हीलचेयर", "tricycle", "trycycle", "ट्राईसाइकिल", "hearing", "crutch", "crutches", "baisakhi", "बैसाखी", "kritrim", "कृत्रिम", "prosthetic", "prosthesis", "caliper", "calliper", "walker", "वॉकर", "ହୁଇଲଚେୟାର", "ହ୍ୱିଲଚେୟାର", "ଟ୍ରାଇସାଇକେଲ", "ଶ୍ରବଣ", "କ୍ରଚ", "କୃତ୍ରିମ", "ୱାକର"].map((w) => w.normalize("NFC"));
 const FEE_WORDS = ["fees", "fee", "फीस", "ଫି"].map((w) => w.normalize("NFC"));
+const FARM_CARD = ["credit", "क्रेडिट", "କ୍ରେଡିଟ"].map((w) => w.normalize("NFC"));
 const FARM_NAMES = ["kcc", "केसीसी", "pmfby", "pmkisan", "cmkisan", "kalia", "कालिया", "କାଳିଆ", "କେସିସି"].map((w) => w.normalize("NFC"));
 
 /**
@@ -128,11 +131,17 @@ export function extract(input: string): Extracted {
   // Farmer sector: "kisan pension" is the farmer pension, not the disability pension.
   const farm = farmNeeds(tokens);
   if (farm.farmerPension) out.needs = out.needs.filter((n) => n !== "pension");
-  for (const n of farm.needs) if (!out.needs.includes(n)) out.needs.push(n);
+  // "Loan" and "bima" are farm help only when farming is meant: "मुद्रा loan" and "jeevan bima" are not.
+  const farmSaid = farm.farmerContext || hasAny(FARM_NAMES) || hasAny(FARM_CARD);
+  const named = detectOpenSector(input);
+  if (!farmSaid && !named && farm.needs.length === 1 && farm.needs[0] === "farm_credit" && !out.needs.length && !hasAny(DISABILITY_CONTEXT)) out.bareLoan = true;
+  const elsewhere = farmSaid ? undefined : (named ?? (out.bareLoan ? "business" : undefined));
+  const farmNeedsSaid = farm.needs.filter((n) => !(elsewhere && (n === "farm_credit" || n === "crop_insurance")));
+  for (const n of farmNeedsSaid) if (!out.needs.includes(n)) out.needs.push(n);
   // "राशन कार्ड", "विधवा पेंशन", "आयुष्मान कार्ड": specific words of another sector beat the generic
   // disability words they contain ("card", "pension") — unless the person also says disability or farming.
-  const guidedContext = farm.farmerContext || farm.needs.length > 0 || hasAny(DISABILITY_CONTEXT);
-  const open = guidedContext ? undefined : detectOpenSector(input);
+  const guidedContext = farm.farmerContext || farmNeedsSaid.length > 0 || hasAny(DISABILITY_CONTEXT);
+  const open = guidedContext ? undefined : elsewhere ?? named;
   if (open) {
     out.openSector = open;
     out.needs = [];

@@ -155,6 +155,18 @@
         5,
         "toll free number 1800 2676 888"
       ]
+    },
+    "benefit_summary": {
+      "value": [
+        "A pension of ₹3,000 a month after age 60. You pay a small amount each month until then, and the government pays the same.",
+        "60 साल की उम्र के बाद हर महीने ₹3,000 पेंशन। तब तक आप हर महीने थोड़ी रकम जमा करते हैं, और उतनी ही सरकार भी।",
+        "60 ବର୍ଷ ବୟସ ପରେ ମାସକୁ ₹3,000 ପେନସନ। ସେ ପର୍ଯ୍ୟନ୍ତ ଆପଣ ମାସକୁ ଅଳ୍ପ ଟଙ୍କା ଜମା କରନ୍ତି, ସରକାର ମଧ୍ୟ ସେତିକି ଦିଅନ୍ତି।"
+      ],
+      "evidence": [
+        "src_pm_sym",
+        2,
+        "Minimum Assured Pension: ₹3,000 per month after 60 years of age. G Government Contribution: The Government of India matches the worker’s contribution on a 1:1 basis."
+      ]
     }
   },
   "mp_worker_tools": {

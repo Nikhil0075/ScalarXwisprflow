@@ -9,24 +9,30 @@ import DocPicture from "./DocPicture";
 
 interface Props {
   id: string;
-  info: DocumentInfo;
+  info: DocumentInfo | { icon: string; hi: string; en: string; or?: string };
+  /** Where this kind of paper is made, when known (scheme-card papers pass it separately). */
+  source?: DocumentInfo;
+  /** More pictures, when the card asks for two papers in one line. */
+  also?: string[];
   lang: Lang;
   band?: UdidBand;
-  have: boolean | undefined;
-  onHave: (v: boolean) => void;
+  have?: boolean;
+  /** Absent on a scheme card: there is no checklist to tick. */
+  onHave?: (v: boolean) => void;
   onSpeak: (text: string) => void;
   onClose: () => void;
 }
 
 /** "This is what the paper looks like" — big sample picture, spoken description, where to get it. */
-export default function DocSheet({ id, info, lang, band, have, onHave, onSpeak, onClose }: Props) {
+export default function DocSheet({ id, info, source, also = [], lang, band, have, onHave, onSpeak, onClose }: Props) {
   const L = pick(lang);
   const v = DOC_VISUALS[id];
-  const looks = v ? v.looks[lang] : tr(info, lang);
-  const where = loc<string>(info, "where", lang);
+  const looks = v ? [v, ...also.map((x) => DOC_VISUALS[x])].map((x) => x.looks[lang]).join(" ") : tr(info, lang);
+  const from = source ?? ("where_hi" in info ? info : undefined);
+  const where = from ? loc<string>(from, "where", lang) : "";
 
   useEffect(() => {
-    onSpeak(`${looks} ${L("कहाँ से मिलेगा:", "Where to get it:", "କେଉଁଠୁ ମିଳିବ:")} ${where}`);
+    onSpeak(where ? `${looks} ${L("कहाँ से मिलेगा:", "Where to get it:", "କେଉଁଠୁ ମିଳିବ:")} ${where}` : looks);
     const esc = (e: KeyboardEvent) => e.key === "Escape" && onClose();
     window.addEventListener("keydown", esc);
     return () => window.removeEventListener("keydown", esc);
@@ -45,6 +51,9 @@ export default function DocSheet({ id, info, lang, band, have, onHave, onSpeak, 
 
         <div className="mt-3 rounded-[24px] bg-white p-3 shadow-[0_10px_24px_-14px_rgba(122,90,69,0.5)]">
           <DocPicture id={id} lang={lang} band={band} className="mx-auto w-full max-w-[320px]" />
+          {also.map((x) => (
+            <DocPicture key={x} id={x} lang={lang} className="mx-auto mt-3 w-full max-w-[320px]" />
+          ))}
         </div>
 
         {id === "udid" && (
@@ -69,9 +78,11 @@ export default function DocSheet({ id, info, lang, band, have, onHave, onSpeak, 
           {looks} <span aria-hidden className="opacity-70">🔊</span>
         </button>
 
-        <p className="mt-3 rounded-[20px] bg-leaf-soft px-4 py-3 text-[16px] text-ink">
-          <b>{L("कहाँ से मिलेगा:", "Where to get it:", "କେଉଁଠୁ ମିଳିବ:")}</b> {where}
-        </p>
+        {where && (
+          <p className="mt-3 rounded-[20px] bg-leaf-soft px-4 py-3 text-[16px] text-ink">
+            <b>{L("कहाँ से मिलेगा:", "Where to get it:", "କେଉଁଠୁ ମିଳିବ:")}</b> {where}
+          </p>
+        )}
 
         {v?.official && (
           <a href={v.official.url} target="_blank" rel="noreferrer" className="mt-2 inline-block text-sm font-semibold text-ink-soft underline">
@@ -79,6 +90,7 @@ export default function DocSheet({ id, info, lang, band, have, onHave, onSpeak, 
           </a>
         )}
 
+        {onHave && (
         <div className="mt-4 grid grid-cols-2 gap-3">
           <button
             onClick={() => {
@@ -101,6 +113,7 @@ export default function DocSheet({ id, info, lang, band, have, onHave, onSpeak, 
             ✕ {L("नहीं है", "Don't have it", "ନାହିଁ")}
           </button>
         </div>
+        )}
 
         <p className="mt-3 text-center text-xs text-ink-soft">🧾 {SAMPLE_NOTE[lang]}</p>
       </div>

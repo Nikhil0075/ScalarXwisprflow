@@ -1,6 +1,7 @@
 import sectorsJson from "../../data/open-sectors.json";
 import { statesNamed } from "../knowledge/states";
 import { tokenize } from "./normalize";
+import { soundOf, soundsLike } from "./sound";
 import type { Lang } from "./types";
 
 /**
@@ -107,7 +108,21 @@ export interface SchemeNames {
   aliases: string[];
 }
 
-/** A scheme named in the words (by name or a known alias), optionally within one sector. */
+/** Every name of a scheme, by sound (worked out once per list of cards). */
+const SOUNDS = new WeakMap<SchemeNames[], { id: string; sector: string; sounds: string[][] }[]>();
+function soundsOf(schemes: SchemeNames[]) {
+  let list = SOUNDS.get(schemes);
+  if (!list) {
+    list = schemes.map((s) => ({ id: s.id, sector: s.sector, sounds: [s.name.en, s.name.hi, s.name.or, ...s.aliases].map((n) => phraseTokens(n ?? "").map(soundOf)) }));
+    SOUNDS.set(schemes, list);
+  }
+  return list;
+}
+
+/**
+ * A scheme named in the words (by name or a known alias), optionally within one sector. The written name
+ * first; else by sound, because speech recognition writes "मुद्रा loan" and hears "महतारी बंधन".
+ */
 export function detectOpenScheme(text: string, schemes: SchemeNames[], sector?: string): string | undefined {
   const tokens = tokenize(text.normalize("NFC"));
   let best: { id: string; len: number } | undefined;
@@ -119,6 +134,15 @@ export function detectOpenScheme(text: string, schemes: SchemeNames[], sector?: 
       if (!p.length || (p.length === 1 && p[0].length < 4 && tokens.length > 1)) continue;
       const len = p.join(" ").length;
       if ((!best || len > best.len) && containsPhrase(tokens, p)) best = { id: s.id, len };
+    }
+  }
+  if (best) return best.id;
+  const heard = tokens.map(soundOf);
+  for (const s of soundsOf(schemes)) {
+    if (sector && s.sector !== sector) continue;
+    for (const name of s.sounds) {
+      const len = name.join("").length;
+      if ((!best || len > best.len) && soundsLike(heard, name)) best = { id: s.id, len };
     }
   }
   return best?.id;
@@ -136,9 +160,17 @@ const NATIONAL_SAID = /\b(national|central|rashtriya|pradhan\s*mantri|pm|ignwps|
 
 /** The same two pensions in words that are no card's name ("old age pension", "widow pension"). */
 const PLAIN_PENSION: [string, RegExp][] = [
-  ["nsap_widow", /\bwidow('?s)?\s+pension|\bvidh?wa\s+pension|विधवा\s*पेंशन|ବିଧବା\s*(ପେନସନ|ପେନ୍ସନ୍?|ଭତ୍ତା)/i],
-  ["nsap_old_age", /\bold\s*-?\s*age\s+pension|\b(vridha?|vriddha|vridhavastha|vriddhavastha|budhapa)\s+pension|(वृद्धावस्था|वृद्धा|वृद्ध|वृद्धजन|बुढ़ापा)\s*पेंशन|(ବାର୍ଦ୍ଧକ୍ୟ|ବୃଦ୍ଧ)\s*(ପେନସନ|ପେନ୍ସନ୍?|ଭତ୍ତା)/i],
+  ["nsap_widow", /\bwidow('?s)?\s+pension|\bvidh?wa\s+pension|विधवा\s*(?:पेंशन|pension)|ବିଧବା\s*(pension|ପେନସନ|ପେନ୍ସନ୍?|ଭତ୍ତା)/i],
+  ["nsap_old_age", /\bold\s*-?\s*age\s+pension|\b(vridha?|vriddha|vridhavastha|vriddhavastha|budhapa)\s+pension|(वृद्धावस्था|वृद्धा|वृद्ध|वृद्धजन|बुढ़ापा)\s*(?:पेंशन|pension)|(ବାର୍ଦ୍ଧକ୍ୟ|ବୃଦ୍ଧ)\s*(pension|ପେନସନ|ପେନ୍ସନ୍?|ଭତ୍ତା)/i],
 ];
+
+/** Does this national pension differ by state? With `stateScheme`: is that one of its state versions? */
+export const defaultsByState = (id: string, stateScheme?: string): boolean =>
+  !!OWN_STATE[id] && (!stateScheme || Object.values(OWN_STATE[id]).includes(stateScheme));
+/** They asked for the national one by name. */
+export const namesNational = (text: string): boolean => NATIONAL_SAID.test(text.normalize("NFC"));
+/** The pension said in plain words ("widow pension", "विधवा pension"), as its national scheme. */
+export const pensionSaid = (text: string): string | undefined => PLAIN_PENSION.find(([, re]) => re.test(text.normalize("NFC")))?.[0];
 
 /** The state's own scheme for a national one, for the state named in the words, else the person's state. */
 function ownStateScheme(id: string, text: string, region: string | undefined, schemes: SchemeNames[]): string {
@@ -166,7 +198,7 @@ export function schemeJump(
   if (said && said === s.topic?.scheme) return undefined;
   let id = said && ownStateScheme(said, text, s.region, schemes);
   if (!id) {
-    const plain = PLAIN_PENSION.find(([, re]) => re.test(text.normalize("NFC")))?.[0];
+    const plain = pensionSaid(text);
     const own = plain && plain !== s.topic?.scheme ? ownStateScheme(plain, text, s.region, schemes) : undefined;
     if (own !== plain) id = own; // no card of the state's own: the list shows the choices, as before
   }

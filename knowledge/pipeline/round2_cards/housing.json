@@ -172,6 +172,18 @@
         3,
         "Helpline: 1800-11-6446"
       ]
+    },
+    "benefit_summary": {
+      "value": [
+        "₹1.20 lakh in plain areas, or ₹1.30 lakh in hill, north-eastern and difficult areas, to build a pucca house.",
+        "पक्का घर बनाने के लिए मैदानी इलाकों में ₹1.20 लाख; पहाड़ी, पूर्वोत्तर और कठिन इलाकों में ₹1.30 लाख।",
+        "ପକ୍କା ଘର ତିଆରି ପାଇଁ ସମତଳ ଅଞ୍ଚଳରେ ₹1.20 ଲକ୍ଷ; ପାହାଡ଼ିଆ, ଉତ୍ତର-ପୂର୍ବ ଓ କଷ୍ଟକର ଅଞ୍ଚଳରେ ₹1.30 ଲକ୍ଷ।"
+      ],
+      "evidence": [
+        "src_pmay_g",
+        31,
+        "the beneficiary is provided unit assistance of Rs.1.20 lakh in plain areas and 1.30 lakh in Hill states, North-Eastern States, Difficult Areas and IAP districts for construction of a pucca house."
+      ]
     }
   },
   "jh_abua_awas": {

@@ -3,7 +3,9 @@
 import { pick } from "@/lib/core/i18n";
 import { openSectorName, REGIONS } from "@/lib/core/open";
 import type { Lang } from "@/lib/core/types";
+import { cardTiles } from "@/lib/ui/doc-match";
 import { cardFor, cardsFor, type OpenCard, type OpenCatalog } from "@/lib/ui/open-catalog";
+import DocTiles from "./DocTiles";
 
 const TILE_BG = ["bg-tile-yellow", "bg-tile-peach", "bg-tile-green", "bg-tile-lilac"];
 
@@ -55,7 +57,7 @@ export function SchemeTiles({ lang, cards, onPick }: { lang: Lang; cards: OpenCa
 }
 
 /** One scheme's official card: only fields that have official evidence are shown. */
-function SchemeCard({ lang, card, onSpeak, onBack }: { lang: Lang; card: OpenCard; onSpeak: () => void; onBack: () => void }) {
+function SchemeCard({ lang, card, onSpeak, onSay, onBack }: { lang: Lang; card: OpenCard; onSpeak: () => void; onSay: (text: string) => void; onBack: () => void }) {
   const L = pick(lang);
   const host = (u: string) => u.replace(/^https?:\/\/(www\.)?/, "").split("/")[0];
   return (
@@ -98,13 +100,7 @@ function SchemeCard({ lang, card, onSpeak, onBack }: { lang: Lang; card: OpenCar
         {card.docs.length > 0 && (
           <section>
             <h3 className="text-sm font-bold text-ink-soft">📎 {L("ये कागज़ साथ ले जाएँ", "Papers to take", "ଏହି କାଗଜ ନେଇଯାଆନ୍ତୁ")}</h3>
-            <div className="mt-1 flex flex-wrap gap-1.5">
-              {card.docs.map((d) => (
-                <span key={d.en} className="rounded-2xl bg-leaf-soft px-3 py-1.5 text-[15px] font-semibold">
-                  {t3(d, lang)}
-                </span>
-              ))}
-            </div>
+            <DocTiles tiles={cardTiles(card.docs)} lang={lang} onSpeak={onSay} />
           </section>
         )}
         <section>
@@ -152,6 +148,7 @@ export default function TopicPanel(props: {
   onPick: (scheme: string | undefined) => void;
   onRegion: (region: string) => void;
   onSpeakCard: (card: OpenCard) => void;
+  onSay: (text: string) => void;
 }) {
   const { lang, sector, scheme, region, catalog } = props;
   const L = pick(lang);
@@ -160,7 +157,7 @@ export default function TopicPanel(props: {
   return (
     <section className="no-print" aria-label={openSectorName(sector, lang)}>
       {card ? (
-        <SchemeCard lang={lang} card={card} onSpeak={() => props.onSpeakCard(card)} onBack={() => props.onPick(undefined)} />
+        <SchemeCard lang={lang} card={card} onSpeak={() => props.onSpeakCard(card)} onSay={props.onSay} onBack={() => props.onPick(undefined)} />
       ) : (
         <>
           <RegionPicker lang={lang} region={region} onRegion={props.onRegion} />

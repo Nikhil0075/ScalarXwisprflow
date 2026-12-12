@@ -15,13 +15,13 @@
 | PASS | Verbatim chunk, eligibility and conflict quotes |  |
 | PASS | Verbatim scheme card field and document quotes |  |
 | GAP | scheme card completeness · social_welfare | eligibility 17/21 (81%), documents 14/21 (67%), where_to_apply 17/21 (81%), portal 20/21 (95%), helpline 7/21 (33%), department 16/21 (76%), benefit_summary 16/21 (76%) |
-| GAP | scheme card completeness | eligibility 98/125 (78%), documents 91/125 (73%), where_to_apply 101/125 (81%), portal 108/125 (86%), helpline 56/125 (45%), department 55/125 (44%), benefit_summary 84/125 (67%) |
+| GAP | scheme card completeness | eligibility 98/125 (78%), documents 91/125 (73%), where_to_apply 101/125 (81%), portal 108/125 (86%), helpline 56/125 (45%), department 55/125 (44%), benefit_summary 88/125 (70%) |
 | GAP | scheme card completeness · health | eligibility 10/10 (100%), documents 6/10 (60%), where_to_apply 7/10 (70%), portal 10/10 (100%), helpline 5/10 (50%), department 1/10 (10%), benefit_summary 8/10 (80%) |
 | GAP | scheme card completeness · food_security | eligibility 5/7 (71%), documents 5/7 (71%), where_to_apply 6/7 (86%), portal 6/7 (86%), helpline 5/7 (71%), department 1/7 (14%), benefit_summary 5/7 (71%) |
 | GAP | scheme card completeness · housing | eligibility 3/4 (75%), documents 3/4 (75%), where_to_apply 3/4 (75%), portal 4/4 (100%), helpline 2/4 (50%), department 3/4 (75%), benefit_summary 4/4 (100%) |
-| GAP | scheme card completeness · labour | eligibility 11/13 (85%), documents 11/13 (85%), where_to_apply 12/13 (92%), portal 12/13 (92%), helpline 7/13 (54%), department 7/13 (54%), benefit_summary 8/13 (62%) |
-| GAP | scheme card completeness · banking_insurance | eligibility 4/5 (80%), documents 5/5 (100%), where_to_apply 5/5 (100%), portal 5/5 (100%), helpline 0/5 (0%), department 2/5 (40%), benefit_summary 2/5 (40%) |
-| GAP | scheme card completeness · women_child | eligibility 9/10 (90%), documents 8/10 (80%), where_to_apply 8/10 (80%), portal 7/10 (70%), helpline 10/10 (100%), department 5/10 (50%), benefit_summary 7/10 (70%) |
+| GAP | scheme card completeness · labour | eligibility 11/13 (85%), documents 11/13 (85%), where_to_apply 12/13 (92%), portal 12/13 (92%), helpline 7/13 (54%), department 7/13 (54%), benefit_summary 9/13 (69%) |
+| GAP | scheme card completeness · banking_insurance | eligibility 4/5 (80%), documents 5/5 (100%), where_to_apply 5/5 (100%), portal 5/5 (100%), helpline 0/5 (0%), department 2/5 (40%), benefit_summary 4/5 (80%) |
+| GAP | scheme card completeness · women_child | eligibility 9/10 (90%), documents 8/10 (80%), where_to_apply 8/10 (80%), portal 7/10 (70%), helpline 10/10 (100%), department 5/10 (50%), benefit_summary 8/10 (80%) |
 | GAP | scheme card completeness · education | eligibility 8/11 (73%), documents 8/11 (73%), where_to_apply 7/11 (64%), portal 10/11 (91%), helpline 7/11 (64%), department 7/11 (64%), benefit_summary 6/11 (55%) |
 | GAP | scheme card completeness · skills_employment | eligibility 5/7 (71%), documents 5/7 (71%), where_to_apply 7/7 (100%), portal 6/7 (86%), helpline 1/7 (14%), department 2/7 (29%), benefit_summary 3/7 (43%) |
 | GAP | scheme card completeness · business | eligibility 10/11 (91%), documents 6/11 (55%), where_to_apply 8/11 (73%), portal 8/11 (73%), helpline 6/11 (55%), department 4/11 (36%), benefit_summary 7/11 (64%) |
@@ -148,4 +148,4 @@
 | PASS | 300 glossary concepts with all four language labels | 544 glossary concepts |
 | PASS | 120 questions, 30 per language, around 15 out of scope | 124 questions, 16 designed out of scope, 20 unanswerable in this build |
 | PASS | Answerable question references resolve |  |
-| PASS | Unpacked package size recorded | 407.30 MB |
+| PASS | Unpacked package size recorded | 407.34 MB |

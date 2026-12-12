@@ -31,6 +31,11 @@ export default function DocPicture({ id, lang, band, className = "" }: { id: str
               XXXX XXXX 0000
             </text>
           )}
+          {has("code") && (
+            <text x="70" y="112" fontSize="12" fontWeight="700" letterSpacing="1.5" fill="#3b1f0e" fontFamily="monospace">
+              ABCXX0000X
+            </text>
+          )}
           {has("qr") && <Qr x={150} y={70} s={32} />}
         </g>
       )}
@@ -61,8 +66,14 @@ export default function DocPicture({ id, lang, band, className = "" }: { id: str
             </text>
           )}
           {has("sprout") && <path d="M60 52c0-10 8-14 14-14-1 8-6 12-14 14zm0 0c0-8-6-12-12-12 1 7 5 10 12 12zm0 0v10" fill="#6b9e2e" stroke="#4d7a1f" strokeWidth="1.5" />}
-          {has("lines") && <Lines x={has("rx") || has("sprout") ? 78 : 52} y={36} widths={has("rx") || has("sprout") ? [66, 50, 60] : [94, 80, 88, 70]} />}
-          {has("table") && <Table x={52} y={has("lines") ? 72 : 36} w={96} rows={has("lines") ? 3 : 5} />}
+          {has("photo") && <Person x={126} y={32} w={24} h={28} />}
+          {has("number") && (
+            <text x="52" y="102" fontSize="10" fontWeight="700" letterSpacing="1" fill="#3b1f0e" fontFamily="monospace">
+              0000 XXXX 0000
+            </text>
+          )}
+          {has("lines") && <Lines x={has("rx") || has("sprout") ? 78 : 52} y={36} widths={has("rx") || has("sprout") ? [66, 50, 60] : has("photo") ? [66, 56, 64, 88] : [94, 80, 88, 70]} />}
+          {has("table") && <Table x={52} y={has("lines") ? 72 : has("photo") ? 68 : 36} w={96} rows={has("lines") ? 3 : 5} />}
           {has("stamp") && (
             <g>
               <circle cx="128" cy="112" r="13" fill="none" stroke={color} strokeWidth="2.5" strokeDasharray="3 2" opacity="0.8" />
@@ -75,6 +86,44 @@ export default function DocPicture({ id, lang, band, className = "" }: { id: str
               {v.features.includes("stamp") ? null : <path d="M108 118c6-8 10 4 16-3s7 2 12 0" />}
             </g>
           )}
+        </g>
+      )}
+
+      {v.shape === "cheque" && (
+        <g>
+          <text x="100" y="20" textAnchor="middle" fontSize="13" fontWeight="700" fill="#3b1f0e">
+            {title}
+          </text>
+          <rect x="8" y="30" width="184" height="84" rx="6" fill="#eef4fb" stroke="#b9cbe0" strokeWidth="2" />
+          <Lines x={20} y={42} widths={[70, 110, 90]} />
+          <rect x="144" y="62" width="38" height="16" fill="#fff" stroke="#b9cbe0" />
+          <text x="20" y="106" fontSize="10" fontWeight="700" letterSpacing="1.5" fill="#3b1f0e" fontFamily="monospace">
+            000000 XXXX0000
+          </text>
+          <g stroke={color} strokeWidth="2">
+            <line x1="28" y1="104" x2="148" y2="36" />
+            <line x1="52" y1="110" x2="172" y2="42" />
+          </g>
+          <text x="104" y="77" textAnchor="middle" fontSize="13" fontWeight="800" fill={color} transform="rotate(-29.5 104 73)">
+            CANCELLED
+          </text>
+        </g>
+      )}
+
+      {v.shape === "phone" && (
+        <g>
+          <rect x="68" y="6" width="64" height="108" rx="10" fill={color} />
+          <rect x="73" y="14" width="54" height="84" rx="4" fill="#fff" />
+          <text x="100" y="48" textAnchor="middle" fontSize="12" fontWeight="800" fill="#2e9e5b">
+            OTP
+          </text>
+          <text x="100" y="68" textAnchor="middle" fontSize="14" fontWeight="700" letterSpacing="2" fill="#3b1f0e">
+            ••••
+          </text>
+          <circle cx="100" cy="106" r="4" fill="#fff" opacity="0.6" />
+          <text x="100" y="132" textAnchor="middle" fontSize="12" fontWeight="700" fill="#3b1f0e">
+            {title}
+          </text>
         </g>
       )}
 

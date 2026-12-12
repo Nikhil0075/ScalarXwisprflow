@@ -11,7 +11,7 @@ const noop = () => {};
 /** The card's visible text, as a person from `region` sees it. */
 const shown = (scheme: string, region: string, lang: Lang = "en") =>
   renderToStaticMarkup(
-    createElement(TopicPanel, { lang, sector: catalog.schemes.find((s) => s.id === scheme)!.sector, scheme, region, catalog, onPick: noop, onRegion: noop, onSpeakCard: noop }),
+    createElement(TopicPanel, { lang, sector: catalog.schemes.find((s) => s.id === scheme)!.sector, scheme, region, catalog, onPick: noop, onRegion: noop, onSpeakCard: noop, onSay: noop }),
   )
     .replace(/<[^>]+>/g, " ")
     .replace(/\s+/g, " ");

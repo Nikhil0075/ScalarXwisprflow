@@ -19,7 +19,8 @@ import { ageDisplay, applyInput, defaultRegion, classDisplay, nextStep, promptFo
 import type { Fact, FieldId, Lang, Need } from "../core/types";
 import { guessDomains, searchKnowledge, type Hit } from "../knowledge/search";
 import { cardLines, isMinorScheme, openScheme, openSchemes } from "../knowledge/open-catalog.server";
-import { cardInRegion, detectOpenSector, isOpenSector, MINOR_SECTORS, openSectorName, papersReply, papersSources, schemeJump } from "../core/open";
+import { detectOpenScheme, detectOpenSector, isOpenSector, MINOR_SECTORS, openSectorName, schemeJump } from "../core/open";
+import { planTurn, stateKnown } from "../core/workflow";
 import { ensureCorpus } from "../knowledge/corpus.server";
 import { applyRouted, routeIntent, type Routed } from "./intent.server";
 import { parseLand } from "../core/farm";
@@ -332,7 +333,8 @@ function makeTools(state: TurnState, askedConfirm: FieldId | null) {
     execute: ({ sector }) => {
       state.used.push("find_schemes");
       if (!findable().includes(sector)) return { schemes: [], note: `Unknown sector. Use one of: ${findable().join(", ")}` };
-      const region = state.session.region;
+      // Until they tell us their state, the app's starting guess must not put one state's schemes forward.
+      const region = stateKnown(state.session) ? state.session.region : undefined;
       const list = adultSchemes().filter((x) => x.sector === sector && (x.state === "IN" || (region && region !== "IN" && x.state === region)));
       state.suggest = list.slice(0, 6).map((x) => x.id);
       return { schemes: list.slice(0, 8).map((x) => ({ id: x.id, name: x.name[lang()] || x.name.en, benefit: x.benefit ? x.benefit[lang()] || x.benefit.en : undefined })) };
@@ -382,6 +384,13 @@ export function mergeHits(local: Hit[], remote: Hit[], k: number): Hit[] {
   return out;
 }
 
+/** The one scheme an answer is about: named in the reply, and one of the pages it was read from is that scheme's. */
+export function answeredScheme(said: string, hits: Pick<Hit, "scheme" | "domain">[]): { id: string; sector: string } | undefined {
+  const id = detectOpenScheme(said, adultSchemes());
+  const card = id ? adultSchemes().find((x) => x.id === id) : undefined;
+  return card && hits.some((h) => h.scheme === card.id || h.domain === card.sector) ? { id: card.id, sector: card.sector } : undefined;
+}
+
 function withTimeout<T>(p: Promise<T>, ms: number): Promise<T> {
   return new Promise((resolve, reject) => {
     const t = setTimeout(() => reject(new Error("agent_timeout")), ms);
@@ -411,12 +420,11 @@ export async function runAgentTurn(input: { session: Session; text: string; hist
     det.session.topic = jump;
     det.session.region ??= defaultRegion(det.session);
   }
-  // "Which papers?" on a scheme card: the official list itself, complete and at once, not the AI's retelling.
-  const shown = nextStep(det.session).kind === "topic" ? openScheme(det.session.topic?.scheme) : undefined;
-  const local = shown && cardInRegion(shown, det.session.region);
-  const papersLine = local && papersReply(local, input.text, det.session.region, det.session.lang);
-  if (local && papersLine)
-    return { reply: papersLine, session: det.session, understood: true, sources: papersSources(local), tools: ["card:papers"], model: "none", ms: Date.now() - t0 };
+  // Papers, amounts and "which state?" need no AI: the same plan the phone makes, from the card's official lines.
+  const plan = det.session.needs.length ? undefined : planTurn(input.session, input.text, openSchemes());
+  // (Maternity and child cards included: nothing here reaches the AI model.)
+  if (plan?.reply)
+    return { reply: plan.reply, session: plan.session, understood: true, sources: plan.sources, tools: [`card:${plan.kind}`], model: "none", ms: Date.now() - t0 };
   const state: TurnState = { session: det.session, sources: [], changed: false, used: [], ruleLines: [] };
   if (vertexRagEnabled() && input.text.trim().length > 8) {
     const domain = searchDomain(det.session, input.text);
@@ -545,7 +553,17 @@ export async function runAgentTurn(input: { session: Session; text: string; hist
   // …and the app appends its own next question (exact read-back included), so nothing can be skipped or invented.
   // Natural wording only if it still targets the field the app needs next.
   const st = nextStep(state.session);
-  const next = st.kind === "ask" && state.phrased?.field === st.field ? state.phrased.question : nextQuestionText(state.session);
+  // They asked about one scheme and got the answer: open that scheme's card, instead of asking "what do you need?".
+  const answered = st.kind === "need" && state.sources.length > 0;
+  if (answered && said !== UNSURE[lang]) {
+    const about = answeredScheme(said, state.sources);
+    if (about) {
+      state.session = { ...state.session, topic: { sector: about.sector, scheme: about.id }, sector: undefined, region: state.session.region ?? defaultRegion(state.session) };
+      state.changed = true;
+      state.used.push("card:answered");
+    }
+  }
+  const next = answered ? "DONE" : st.kind === "ask" && state.phrased?.field === st.field ? state.phrased.question : nextQuestionText(state.session);
   // The model sometimes opens a card and says nothing: name the card's benefit, or say honestly we don't know.
   if (!said && next === "DONE") {
     const open = state.session.topic?.scheme ? openScheme(state.session.topic.scheme) : undefined;
