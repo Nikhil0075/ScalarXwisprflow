@@ -75,6 +75,7 @@ export function toHits(contexts: Context[], k: number, region?: string, query = 
       last_verified: "",
       score: typeof c.score === "number" ? Math.round(c.score * 1000) / 1000 : 0,
       domain: src?.domain,
+      state: src?.state,
     });
     if (hits.length >= k) break;
   }
