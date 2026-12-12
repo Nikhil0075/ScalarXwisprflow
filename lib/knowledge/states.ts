@@ -12,6 +12,18 @@ const STATE_WORDS: [string, RegExp][] = [
   ["IN-HP", /himachal|हिमाचल|ହିମାଚଳ/i],
   ["IN-TN", /tamil\s*nadu|तमिलनाडु|ତାମିଲନାଡୁ/i],
   ["IN-DL", /\bdelhi\b|दिल्ली|ଦିଲ୍ଲୀ/i],
+  ["IN-MH", /maharashtra|महाराष्ट्र|ମହାରାଷ୍ଟ୍ର/i],
+  ["IN-GJ", /gujarat|गुजरात|ଗୁଜରାଟ/i],
+  ["IN-WB", /west\s*bengal|पश्चिम\s*बंगाल|ପଶ୍ଚିମ\s*ବଙ୍ଗ/i],
+  // "Punjab National Bank" is not the state.
+  ["IN-PB", /\bpunjab\b(?!\s*(?:national|and|&))|पंजाब(?!\s*नेशनल)|ପଞ୍ଜାବ(?!\s*ନ୍ୟାସନାଲ)/i],
+  ["IN-HR", /haryana|हरियाणा|ହରିୟାଣା/i],
+  ["IN-UK", /uttarakhand|उत्तराखंड|उत्तराखण्ड|ଉତ୍ତରାଖଣ୍ଡ/i],
+  ["IN-AS", /\bassam\b|असम|ଆସାମ/i],
+  ["IN-KA", /karnataka|कर्नाटक|କର୍ଣ୍ଣାଟକ/i],
+  ["IN-KL", /\bkerala\b|केरल|କେରଳ/i],
+  ["IN-TG", /telangana|तेलंगाना|ତେଲେଙ୍ଗାନା/i],
+  ["IN-AP", /andhra|आंध्र|ଆନ୍ଧ୍ର/i],
 ];
 const SHORT: [string, RegExp][] = [["IN-UP", /\bU\.?P\b/], ["IN-MP", /\bM\.?P\b/]];
 

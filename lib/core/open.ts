@@ -125,17 +125,51 @@ export function detectOpenScheme(text: string, schemes: SchemeNames[], sector?: 
 }
 
 /**
+ * States that run their own version of a national scheme people name in plain words ("widow pension").
+ * Papers, income limit and office differ, so a person from that state needs the state's card.
+ */
+const OWN_STATE: Record<string, Record<string, string>> = {
+  nsap_widow: { "IN-UP": "up_widow_pension", "IN-BR": "br_laxmibai_pension" },
+  nsap_old_age: { "IN-UP": "up_old_age_pension", "IN-BR": "br_old_age_pension", "IN-RJ": "rj_old_age_pension" },
+};
+const NATIONAL_SAID = /\b(national|central|rashtriya|pradhan\s*mantri|pm|ignwps|ignoaps|nsap)\b|राष्ट्रीय|केंद्र|केन्द्र|प्रधानमंत्री|पीएम|ଜାତୀୟ|କେନ୍ଦ୍ର|ପ୍ରଧାନମନ୍ତ୍ରୀ/i;
+
+/** The same two pensions in words that are no card's name ("old age pension", "widow pension"). */
+const PLAIN_PENSION: [string, RegExp][] = [
+  ["nsap_widow", /\bwidow('?s)?\s+pension|\bvidh?wa\s+pension|विधवा\s*पेंशन|ବିଧବା\s*(ପେନସନ|ପେନ୍ସନ୍?|ଭତ୍ତା)/i],
+  ["nsap_old_age", /\bold\s*-?\s*age\s+pension|\b(vridha?|vriddha|vridhavastha|vriddhavastha|budhapa)\s+pension|(वृद्धावस्था|वृद्धा|वृद्ध|वृद्धजन|बुढ़ापा)\s*पेंशन|(ବାର୍ଦ୍ଧକ୍ୟ|ବୃଦ୍ଧ)\s*(ପେନସନ|ପେନ୍ସନ୍?|ଭତ୍ତା)/i],
+];
+
+/** The state's own scheme for a national one, for the state named in the words, else the person's state. */
+function ownStateScheme(id: string, text: string, region: string | undefined, schemes: SchemeNames[]): string {
+  const own = OWN_STATE[id];
+  if (!own || NATIONAL_SAID.test(text.normalize("NFC"))) return id;
+  const named = statesNamed(text);
+  const state = named.length ? named[0] : region;
+  const local = state ? own[state] : undefined;
+  return local && schemes.some((s) => s.id === local) ? local : id;
+}
+
+/**
  * A scheme the person named that should open now: on the home screen or a scheme screen (never in the
  * middle of an eligibility check), and not the card already open. The open sector is searched first, so
  * "gas connection" on the gas screen means that sector's scheme; any other sector after that.
  */
 export function schemeJump(
-  s: { needs: readonly string[]; topic?: { sector: string; scheme?: string } },
+  s: { needs: readonly string[]; topic?: { sector: string; scheme?: string }; region?: string },
   text: string,
   schemes: SchemeNames[],
 ): { sector: string; scheme: string } | undefined {
   if (s.needs.length) return undefined;
-  const id = (s.topic && detectOpenScheme(text, schemes, s.topic.sector)) || detectOpenScheme(text, schemes);
+  const said = (s.topic && detectOpenScheme(text, schemes, s.topic.sector)) || detectOpenScheme(text, schemes);
+  // Already on the card they name (also the national one, if they opened it themselves): stay there.
+  if (said && said === s.topic?.scheme) return undefined;
+  let id = said && ownStateScheme(said, text, s.region, schemes);
+  if (!id) {
+    const plain = PLAIN_PENSION.find(([, re]) => re.test(text.normalize("NFC")))?.[0];
+    const own = plain && plain !== s.topic?.scheme ? ownStateScheme(plain, text, s.region, schemes) : undefined;
+    if (own !== plain) id = own; // no card of the state's own: the list shows the choices, as before
+  }
   if (!id || id === s.topic?.scheme) return undefined;
   const hit = schemes.find((x) => x.id === id);
   return hit ? { sector: hit.sector, scheme: hit.id } : undefined;
@@ -143,14 +177,14 @@ export function schemeJump(
 
 /** Lines of a national card that hold in one state only (a state's own papers list, office or helpline). */
 export interface LocalLines {
-  docs?: { en: string; hi: string; or: string }[];
+  docs?: { en: string; hi: string; or: string; url?: string }[];
   where?: { en: string; hi: string; or: string };
   who_en?: string[];
   helpline?: { number: string; label: string };
 }
 
 /** The card as a person from `region` should see it: what holds across India plus their own state's lines. */
-export function cardInRegion<T extends { docs: { en: string; hi: string; or: string }[]; where: { en: string; hi: string; or: string } | null; who_en: string[]; helpline: { number: string; label: string } | null; local?: Record<string, LocalLines> }>(
+export function cardInRegion<T extends { docs: { en: string; hi: string; or: string; url?: string }[]; where: { en: string; hi: string; or: string } | null; who_en: string[]; helpline: { number: string; label: string } | null; local?: Record<string, LocalLines> }>(
   card: T,
   region: string | undefined,
 ): T {
@@ -163,4 +197,47 @@ export function cardInRegion<T extends { docs: { en: string; hi: string; or: str
     where: own.where ?? card.where,
     helpline: own.helpline ?? card.helpline,
   };
+}
+
+const PAPER_WORD = /kaa?ga[jz]|kaa?gz|dastave[jz]|\bdocuments?\b|\bpapers?\b|कागज|काग़ज|दस्तावेज|डॉक्यूमेंट|କାଗଜ|ଦଲିଲ|ଡକ୍ୟୁମେଣ୍ଟ/i;
+const WHICH = /\bkaun|\bkon\b|\bwhich\b|\bwhat\b|\bkya[\s-]+kya\b|chahiy?e|\blag(e|enge|ega|te|ta|ti)\b|zaruri|jaruri|\bneed(ed)?\b|\brequired?\b|\bbring\b|कौन|क्या-?\s*क्या|चाहिए|चाहिये|लगेंगे|लगेगा|लगते|लगता|ज़?रूरी|ज़?रूरत|କେଉଁ|ଦରକାର|ଲାଗିବ|ଆବଶ୍ୟକ/i;
+/** Papers are the subject, but the question is another one (lost, missing, where, why, how much…). */
+const OTHER_QUESTION =
+  /\bnah?ii?n?\b|\bnot?\b|n't\b|\bwithout\b|\bbina\b|\blost\b|\bkho\b|\bonline\b|\bjama\b|\bsubmit|\bwhere\b|\bkah?aa?n?\b|\bwhy\b|\bkyu|\bkyo|\bwho\b|\bhow\b|\bkitn|\bkise\b|नहीं|बिना|खो|गुम|ऑनलाइन|जमा|कहाँ|कहां|क्यों|कितन|किसे|कैसे|ନାହିଁ|ବିନା|ହଜି|ଅନଲାଇନ|ଜମା|କେଉଁଠି|କାହିଁକି|କେତେ|କିଏ|କେମିତି/i;
+
+/** "Which papers do I need?" and nothing else: the card's official list answers it, word for word. */
+export function asksPapers(text: string): boolean {
+  const t = text.normalize("NFC");
+  return PAPER_WORD.test(t.normalize("NFC")) && WHICH.test(t) && !OTHER_QUESTION.test(t);
+}
+
+/** The official pages the card's papers were read from (at most two), for the link under the answer. */
+export function papersSources(card: { source_url: string; docs: { url?: string }[] }): { title: string; url: string }[] {
+  return [...new Set(card.docs.map((d) => d.url ?? card.source_url))].filter(Boolean).slice(0, 2).map((url) => ({ title: url, url }));
+}
+
+/**
+ * The spoken answer to "which papers?": every paper on the card, nothing added or left out. Undefined when
+ * the card has no list, or when they ask about another state than the one the card (as shown) is for.
+ */
+export function papersReply(
+  card: { state: string; name: { en: string; hi: string; or: string }; docs: { en: string; hi: string; or: string }[] },
+  text: string,
+  region: string | undefined,
+  lang: Lang,
+): string | undefined {
+  if (!card.docs.length || !asksPapers(text)) return undefined;
+  if (statesNamed(text).some((st) => st !== card.state && st !== region)) return undefined;
+  const name = card.name[lang] || card.name.en;
+  const docs = [...new Set(card.docs.map((d) => d[lang] || d.en))];
+  const list = docs.join(", ");
+  // One or two papers is rarely the whole list: say what is confirmed, and that the office has the rest.
+  if (docs.length < 3) {
+    if (lang === "hi") return `${name} के लिए सरकारी पेज पर यह लिखा है: ${list}। पूरी सूची जाने से पहले दफ़्तर से पूछ लीजिए।`;
+    if (lang === "or") return `${name} ପାଇଁ ସରକାରୀ ପୃଷ୍ଠାରେ ଏହା ଲେଖାଅଛି: ${list}। ଯିବା ପୂର୍ବରୁ ପୂରା ତାଲିକା ଅଫିସରେ ପଚାରି ନିଅନ୍ତୁ।`;
+    return `For ${name}, the official page lists: ${list}. Ask the office for the full list before you go.`;
+  }
+  if (lang === "hi") return `${name} के लिए ये कागज़ चाहिए: ${list}। जाने से पहले दफ़्तर से पूछ लीजिए कि और कुछ तो नहीं चाहिए।`;
+  if (lang === "or") return `${name} ପାଇଁ ଏହି କାଗଜ ଦରକାର: ${list}। ଯିବା ପୂର୍ବରୁ ଆଉ କିଛି ଦରକାର କି ନାହିଁ, ଅଫିସରେ ପଚାରି ନିଅନ୍ତୁ।`;
+  return `For ${name} you need: ${list}. Before you go, check with the office if anything else is needed.`;
 }

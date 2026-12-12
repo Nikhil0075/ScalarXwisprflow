@@ -19,7 +19,7 @@ import { ageDisplay, applyInput, defaultRegion, classDisplay, nextStep, promptFo
 import type { Fact, FieldId, Lang, Need } from "../core/types";
 import { guessDomains, searchKnowledge, type Hit } from "../knowledge/search";
 import { cardLines, isMinorScheme, openScheme, openSchemes } from "../knowledge/open-catalog.server";
-import { detectOpenSector, isOpenSector, MINOR_SECTORS, openSectorName, schemeJump } from "../core/open";
+import { cardInRegion, detectOpenSector, isOpenSector, MINOR_SECTORS, openSectorName, papersReply, papersSources, schemeJump } from "../core/open";
 import { ensureCorpus } from "../knowledge/corpus.server";
 import { applyRouted, routeIntent, type Routed } from "./intent.server";
 import { parseLand } from "../core/farm";
@@ -398,7 +398,7 @@ export async function runAgentTurn(input: { session: Session; text: string; hist
   const det = applyInput(input.session, { type: "text", text: input.text });
   // "mudra loan ke kagaz": a scheme named in full beats the farm loan its words also sound like.
   if (!input.session.needs.length && det.session.needs.length) {
-    const named = schemeJump({ needs: [], topic: input.session.topic }, input.text, adultSchemes());
+    const named = schemeJump({ needs: [], topic: input.session.topic, region: det.session.region }, input.text, adultSchemes());
     if (named && !agentSkips(det.session.needs) && needsOnTopic(input.text, det.session.needs).length === 0) {
       det.session.needs = [];
       det.session.topic = named;
@@ -411,6 +411,12 @@ export async function runAgentTurn(input: { session: Session; text: string; hist
     det.session.topic = jump;
     det.session.region ??= defaultRegion(det.session);
   }
+  // "Which papers?" on a scheme card: the official list itself, complete and at once, not the AI's retelling.
+  const shown = nextStep(det.session).kind === "topic" ? openScheme(det.session.topic?.scheme) : undefined;
+  const local = shown && cardInRegion(shown, det.session.region);
+  const papersLine = local && papersReply(local, input.text, det.session.region, det.session.lang);
+  if (local && papersLine)
+    return { reply: papersLine, session: det.session, understood: true, sources: papersSources(local), tools: ["card:papers"], model: "none", ms: Date.now() - t0 };
   const state: TurnState = { session: det.session, sources: [], changed: false, used: [], ruleLines: [] };
   if (vertexRagEnabled() && input.text.trim().length > 8) {
     const domain = searchDomain(det.session, input.text);
