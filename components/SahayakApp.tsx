@@ -11,6 +11,7 @@ import { applyInput, applyScan, defaultRegion, newSession, nextStep, promptFor, 
 import type { Lang, Need } from "@/lib/core/types";
 import { askAgent, askSummary, detectAgent, LOCAL_ONLY_NEEDS, looksLikeQuestion, searchLocal, warmAgent, type HistoryItem } from "@/lib/agent/client";
 import { detectLang } from "@/lib/core/normalize";
+import { udidPapers } from "@/lib/core/udid-papers";
 import { fakePaperWarning } from "@/lib/safety/fake-papers";
 import { detectUrgent, liveWords, URGENT_HELP, type Urgent } from "@/lib/safety/urgent";
 import { hidePrivateNumbers } from "@/lib/safety/private-numbers";
@@ -420,7 +421,17 @@ export default function SahayakApp() {
       if (cmd) return runCommand(cmd);
       const replyLang = sessionRef.current.autoLang ? detectLang(input.text) : sessionRef.current.lang;
       const fake = fakePaperWarning(input.text, replyLang);
-      if (fake) return answerFixed(input.text, fake.reply, fake.sources, replyLang);
+      if (fake) {
+        voiceMode.current = false;
+        return answerFixed(input.text, fake.reply, fake.sources, replyLang);
+      }
+      const udid = udidPapers(input.text, replyLang);
+      if (udid) {
+        // Asked in the middle of our questions: answer, then ask the waiting question again.
+        const at = nextStep(sessionRef.current);
+        const again = at.kind === "ask" || at.kind === "confirm" ? ` ${promptFor({ ...sessionRef.current, lang: replyLang }, at)}` : "";
+        return answerFixed(input.text, udid.reply + again, udid.sources, replyLang, udid.papers);
+      }
       // The first question can beat the scheme cards on a slow phone: wait a moment for them, never guess without.
       if (!catalogRef.current && !waited) {
         const run = runId.current;
@@ -463,20 +474,20 @@ export default function SahayakApp() {
     handleLocal(input, isDemo);
   }
 
-  /** A fixed answer that changes nothing else: no AI, no card, no question after it. */
-  function answerFixed(text: string, reply: string, sources: { title: string; url: string }[], lng: Lang) {
+  /** A fixed answer that changes nothing else: no AI, no card opened. */
+  function answerFixed(text: string, reply: string, sources: { title: string; url: string }[], lng: Lang, papers?: PaperTile[]) {
     stopSpeaking();
     if (!started) setStarted(true);
     setSession({ ...sessionRef.current, lang: lng, pending: undefined });
     setHeard({ text });
     setHint(null);
     misses.current = 0;
-    voiceMode.current = false;
+    history.current = [...history.current, { role: "user" as const, text }, { role: "assistant" as const, text: reply }].slice(-10);
     const at = nextStep(sessionRef.current);
     if (at.kind === "done" || at.kind === "topic") {
       setAgentReply(null);
-      setThread((t) => [...t, { q: text, a: reply, sources }].slice(-12));
-    } else setAgentReply({ text: reply, key: stepKeyOf(sessionRef.current), sources });
+      setThread((t) => [...t, { q: text, a: reply, sources, papers }].slice(-12));
+    } else setAgentReply({ text: reply, key: stepKeyOf(sessionRef.current), sources, papers });
     say(reply);
   }
 
