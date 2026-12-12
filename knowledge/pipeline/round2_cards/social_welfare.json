@@ -405,7 +405,19 @@
           "କ୍ଷମତାପନ୍ନ ଅଧିକାରୀଙ୍କ ଦ୍ୱାରା ପ୍ରଦତ୍ତ ମୃତ୍ୟୁ ପ୍ରମାଣପତ୍ର"
         ]
       }
-    ]
+    ],
+    "benefit_summary": {
+      "value": [
+        "₹20,000 once, to the family, when the main earner aged 18 to 59 dies.",
+        "घर के मुख्य कमाने वाले (18 से 59 साल) की मृत्यु होने पर परिवार को एक बार ₹20,000।",
+        "ଘରର ମୁଖ୍ୟ ରୋଜଗାରିଆ (18 ରୁ 59 ବର୍ଷ)ଙ୍କ ମୃତ୍ୟୁ ହେଲେ ପରିବାରକୁ ଥରେ ₹20,000।"
+      ],
+      "evidence": [
+        "src_wave1_official_18",
+        15,
+        "Grants one-time financial assistance of ₹20,000 to bereaved families upon the death of the primary breadwinner aged between 18 and 59 years."
+      ]
+    }
   },
   "or_mbp_pension": {
     "eligibility": [

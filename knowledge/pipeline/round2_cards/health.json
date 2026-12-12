@@ -58,7 +58,19 @@
           "आधार-आधारित ई-केवाईसी पूरी करने"
         ]
       }
-    ]
+    ],
+    "benefit_summary": {
+      "value": [
+        "Hospital treatment without paying cash, up to ₹5 lakh a year for the whole family.",
+        "अस्पताल में भर्ती होने पर बिना नकद दिए इलाज, पूरे परिवार के लिए साल में ₹5 लाख तक।",
+        "ହସ୍ପିଟାଲରେ ଭର୍ତ୍ତି ହେଲେ ନଗଦ ନ ଦେଇ ଚିକିତ୍ସା, ପୂରା ପରିବାର ପାଇଁ ବର୍ଷକୁ ₹5 ଲକ୍ଷ ପର୍ଯ୍ୟନ୍ତ।"
+      ],
+      "evidence": [
+        "src_pmjay",
+        2,
+        "AB PM-JAY provides eligible beneficiaries with cashless health coverage of up to ₹5 lakh per family per year for secondary and tertiary care hospitalisation."
+      ]
+    }
   },
   "pmjay_vay_vandana": {
     "eligibility": [

@@ -57,7 +57,7 @@
  {
   "check": "scheme card completeness",
   "passed": false,
-  "detail": "eligibility 98/125 (78%), documents 91/125 (73%), where_to_apply 101/125 (81%), portal 108/125 (86%), helpline 56/125 (45%), department 55/125 (44%), benefit_summary 84/125 (67%)"
+  "detail": "eligibility 98/125 (78%), documents 91/125 (73%), where_to_apply 101/125 (81%), portal 108/125 (86%), helpline 56/125 (45%), department 55/125 (44%), benefit_summary 88/125 (70%)"
  },
  {
   "check": "scheme card completeness · health",
@@ -77,17 +77,17 @@
  {
   "check": "scheme card completeness · labour",
   "passed": false,
-  "detail": "eligibility 11/13 (85%), documents 11/13 (85%), where_to_apply 12/13 (92%), portal 12/13 (92%), helpline 7/13 (54%), department 7/13 (54%), benefit_summary 8/13 (62%)"
+  "detail": "eligibility 11/13 (85%), documents 11/13 (85%), where_to_apply 12/13 (92%), portal 12/13 (92%), helpline 7/13 (54%), department 7/13 (54%), benefit_summary 9/13 (69%)"
  },
  {
   "check": "scheme card completeness · banking_insurance",
   "passed": false,
-  "detail": "eligibility 4/5 (80%), documents 5/5 (100%), where_to_apply 5/5 (100%), portal 5/5 (100%), helpline 0/5 (0%), department 2/5 (40%), benefit_summary 2/5 (40%)"
+  "detail": "eligibility 4/5 (80%), documents 5/5 (100%), where_to_apply 5/5 (100%), portal 5/5 (100%), helpline 0/5 (0%), department 2/5 (40%), benefit_summary 4/5 (80%)"
  },
  {
   "check": "scheme card completeness · women_child",
   "passed": false,
-  "detail": "eligibility 9/10 (90%), documents 8/10 (80%), where_to_apply 8/10 (80%), portal 7/10 (70%), helpline 10/10 (100%), department 5/10 (50%), benefit_summary 7/10 (70%)"
+  "detail": "eligibility 9/10 (90%), documents 8/10 (80%), where_to_apply 8/10 (80%), portal 7/10 (70%), helpline 10/10 (100%), department 5/10 (50%), benefit_summary 8/10 (80%)"
  },
  {
   "check": "scheme card completeness · education",
@@ -722,6 +722,6 @@
  {
   "check": "Unpacked package size recorded",
   "passed": true,
-  "detail": "407.31 MB"
+  "detail": "407.34 MB"
  }
 ]

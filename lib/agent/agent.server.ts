@@ -20,7 +20,7 @@ import type { Fact, FieldId, Lang, Need } from "../core/types";
 import { guessDomains, searchKnowledge, type Hit } from "../knowledge/search";
 import { cardLines, isMinorScheme, openScheme, openSchemes } from "../knowledge/open-catalog.server";
 import { detectOpenScheme, detectOpenSector, isOpenSector, MINOR_SECTORS, openSectorName, schemeJump } from "../core/open";
-import { planTurn } from "../core/workflow";
+import { planTurn, stateKnown } from "../core/workflow";
 import { ensureCorpus } from "../knowledge/corpus.server";
 import { applyRouted, routeIntent, type Routed } from "./intent.server";
 import { parseLand } from "../core/farm";
@@ -333,7 +333,8 @@ function makeTools(state: TurnState, askedConfirm: FieldId | null) {
     execute: ({ sector }) => {
       state.used.push("find_schemes");
       if (!findable().includes(sector)) return { schemes: [], note: `Unknown sector. Use one of: ${findable().join(", ")}` };
-      const region = state.session.region;
+      // Until they tell us their state, the app's starting guess must not put one state's schemes forward.
+      const region = stateKnown(state.session) ? state.session.region : undefined;
       const list = adultSchemes().filter((x) => x.sector === sector && (x.state === "IN" || (region && region !== "IN" && x.state === region)));
       state.suggest = list.slice(0, 6).map((x) => x.id);
       return { schemes: list.slice(0, 8).map((x) => ({ id: x.id, name: x.name[lang()] || x.name.en, benefit: x.benefit ? x.benefit[lang()] || x.benefit.en : undefined })) };
@@ -420,7 +421,8 @@ export async function runAgentTurn(input: { session: Session; text: string; hist
     det.session.region ??= defaultRegion(det.session);
   }
   // Papers, amounts and "which state?" need no AI: the same plan the phone makes, from the card's official lines.
-  const plan = det.session.needs.length ? undefined : planTurn(input.session, input.text, adultSchemes());
+  const plan = det.session.needs.length ? undefined : planTurn(input.session, input.text, openSchemes());
+  // (Maternity and child cards included: nothing here reaches the AI model.)
   if (plan?.reply)
     return { reply: plan.reply, session: plan.session, understood: true, sources: plan.sources, tools: [`card:${plan.kind}`], model: "none", ms: Date.now() - t0 };
   const state: TurnState = { session: det.session, sources: [], changed: false, used: [], ruleLines: [] };

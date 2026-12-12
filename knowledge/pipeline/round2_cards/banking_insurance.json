@@ -187,7 +187,19 @@
           "from the designated individual bank / Post office account on the prescribed forms will be required"
         ]
       }
-    ]
+    ],
+    "benefit_summary": {
+      "value": [
+        "₹2 lakh to the family if the insured person dies, from any cause.",
+        "बीमा कराने वाले की किसी भी कारण से मृत्यु होने पर परिवार को ₹2 लाख।",
+        "ବୀମା କରିଥିବା ବ୍ୟକ୍ତିଙ୍କ ଯେକୌଣସି କାରଣରୁ ମୃତ୍ୟୁ ହେଲେ ପରିବାରକୁ ₹2 ଲକ୍ଷ।"
+      ],
+      "evidence": [
+        "src_wave1_official_02",
+        2,
+        "Rs.2 lakh is payable on subscriber’s death due to any cause."
+      ]
+    }
   },
   "pmsby": {
     "portal": {
@@ -244,6 +256,18 @@
         "src_r2_jansuraksha_2026",
         2,
         "three-social security (Jan Suraksha) schemes"
+      ]
+    },
+    "benefit_summary": {
+      "value": [
+        "₹2 lakh for death or full disability in an accident, and ₹1 lakh for partial disability.",
+        "दुर्घटना में मृत्यु या पूरी दिव्यांगता पर ₹2 लाख, और आंशिक दिव्यांगता पर ₹1 लाख।",
+        "ଦୁର୍ଘଟଣାରେ ମୃତ୍ୟୁ ବା ସମ୍ପୂର୍ଣ୍ଣ ଅକ୍ଷମତାରେ ₹2 ଲକ୍ଷ, ଆଂଶିକ ଅକ୍ଷମତାରେ ₹1 ଲକ୍ଷ।"
+      ],
+      "evidence": [
+        "src_wave1_official_02",
+        2,
+        "Total and irrecoverable loss of both eyes or loss of use of both hands or feet or loss of sight of one eye and loss of use of hand or foot | Rs. 2 Lakh c | Total and irrecoverable loss of sight of one eye or loss of use of one hand or foot | Rs. 1 Lakh"
       ]
     }
   }

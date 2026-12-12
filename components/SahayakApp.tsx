@@ -13,8 +13,9 @@ import { askAgent, askSummary, detectAgent, LOCAL_ONLY_NEEDS, looksLikeQuestion,
 import { detectLang } from "@/lib/core/normalize";
 import { detectUrgent, URGENT_HELP, type Urgent } from "@/lib/safety/urgent";
 import { hidePrivateNumbers } from "@/lib/safety/private-numbers";
-import { detectOpenScheme, isOpenSector, MINOR_SECTORS, OPEN_SECTORS, REGIONS } from "@/lib/core/open";
+import { asksPapers, detectOpenScheme, isOpenSector, MINOR_SECTORS, OPEN_SECTORS, REGIONS } from "@/lib/core/open";
 import { planTurn, type Plan } from "@/lib/core/workflow";
+import { cardTiles, tilesInAnswer, type PaperTile } from "@/lib/ui/doc-match";
 import { cardFor, cardQuestions, cardsFor, cardSpeech, loadOpenCatalog, useOpenCatalog, type OpenCatalog } from "@/lib/ui/open-catalog";
 import TopicPanel, { SchemeTiles } from "./TopicPanel";
 import { cue } from "@/lib/feedback";
@@ -28,6 +29,7 @@ import { factChips, isKeyword, progress } from "@/lib/ui/chips";
 import { followUpInvite, followUps } from "@/lib/core/followups";
 import AadhaarSheet from "./AadhaarSheet";
 import Logo from "./Logo";
+import DocTiles from "./DocTiles";
 import Orb, { type OrbStatus } from "./Orb";
 import ResultsPanel from "./ResultsPanel";
 import SectorGrid from "./SectorGrid";
@@ -123,7 +125,7 @@ export default function SahayakApp() {
   const [showConsent, setShowConsent] = useState(false);
   const [agentOn, setAgentOn] = useState(false);
   const [urgent, setUrgent] = useState<Urgent | null>(null);
-  const [agentReply, setAgentReply] = useState<{ text: string; key: string; sources: { title: string; url: string }[]; suggest?: string[] } | null>(null);
+  const [agentReply, setAgentReply] = useState<{ text: string; key: string; sources: { title: string; url: string }[]; suggest?: string[]; papers?: PaperTile[] } | null>(null);
 
   const sarvam = useRef(false);
   const slowRef = useRef(false);
@@ -141,7 +143,7 @@ export default function SahayakApp() {
   const agentFailures = useRef(0);
   const history = useRef<HistoryItem[]>([]);
   /** Questions asked on the results screen, shown as a conversation (newest last). */
-  const [thread, setThread] = useState<{ q: string; a: string; sources: { title: string; url: string }[] }[]>([]);
+  const [thread, setThread] = useState<{ q: string; a: string; sources: { title: string; url: string }[]; papers?: PaperTile[] }[]>([]);
   /** Asking by voice on the results screen: keep listening for follow-ups until the person goes quiet. */
   const followUp = useRef(false);
   // "Kisan yojana" said before a specific need: show that sector's pictures.
@@ -156,7 +158,7 @@ export default function SahayakApp() {
   const catalog = useOpenCatalog(started || isOpenSector(sectorTab) || !!session.topic);
   // A spoken turn starts before the cards have loaded and ends after: it must read them when it ends.
   const catalogRef = useRef(catalog);
-  catalogRef.current = catalog;
+  catalogRef.current = catalog ?? catalogRef.current;
 
   // Phone/browser Back: each screen (home, a sector's schemes, a scheme card, the questions, the results)
   // gets one history entry, and Back steps through them instead of leaving the app.
@@ -392,7 +394,7 @@ export default function SahayakApp() {
   }
 
   /** Speech/typing goes through the agent when it is on; taps and demos stay deterministic. */
-  function handle(input: Input, isDemo = false) {
+  function handle(input: Input, isDemo = false, waited = false) {
     setUrgent(null);
     if (input.type === "text" && !isDemo) {
       // Aadhaar, bank and phone numbers are never shown, sent or given to the AI.
@@ -401,6 +403,19 @@ export default function SahayakApp() {
       if (danger) return showUrgent(danger, input.text);
       const cmd = voiceCommand(input.text);
       if (cmd) return runCommand(cmd);
+      // The first question can beat the scheme cards on a slow phone: wait a moment for them, never guess without.
+      if (!catalogRef.current && !waited) {
+        const run = runId.current;
+        setHeard({ text: input.text });
+        setStatus("thinking");
+        void Promise.race([loadOpenCatalog(), new Promise<null>((r) => setTimeout(() => r(null), 4000))]).then((cat) => {
+          if (run !== runId.current) return;
+          catalogRef.current ??= cat;
+          setStatus("idle");
+          handle(input, isDemo, true);
+        });
+        return;
+      }
       // Which scheme, which state, and what the card itself can answer: planned first, no AI needed.
       const plan = catalogRef.current ? planTurn(sessionRef.current, input.text, catalogRef.current.schemes) : undefined;
       if (plan?.reply) return answerPlanned(input.text, plan, plan.reply);
@@ -440,7 +455,8 @@ export default function SahayakApp() {
     misses.current = 0;
     setSession(plan.session);
     if (plan.session.topic) setSectorTab(plan.session.topic.sector);
-    const line = { q: text, a: reply, sources: plan.sources };
+    const card = plan.kind === "papers" ? cardFor(catalogRef.current, plan.session.topic?.scheme, plan.session.region) : undefined;
+    const line = { q: text, a: reply, sources: plan.sources, papers: card && cardTiles(card.docs) };
     setThread((t) => [...t, line].slice(-12));
     history.current = [...history.current, { role: "user" as const, text }, { role: "assistant" as const, text: reply }].slice(-10);
     say(reply);
@@ -473,6 +489,10 @@ export default function SahayakApp() {
     const prevScheme = opened ? undefined : sessionRef.current.topic?.scheme;
     setSession(res.session);
     const st = nextStep(res.session);
+    // "Which papers?" answered by the agent (UDID, PM-KISAN…): show what the papers it named look like.
+    // The scheme's own list when its card is open (on the very first turn the cards may still be loading).
+    const listed = asksPapers(text) && res.session.topic?.scheme ? cardFor(catalogRef.current ?? (await loadOpenCatalog()), res.session.topic.scheme, res.session.region)?.docs : undefined;
+    const papers = listed?.length ? cardTiles(listed) : asksPapers(text) ? tilesInAnswer(res.reply) : undefined;
     if (st.kind === "topic" && res.session.topic?.scheme && res.session.topic.scheme !== prevScheme) {
       // The agent opened a scheme's card: show it and read it after the agent's short words.
       misses.current = 0;
@@ -480,7 +500,7 @@ export default function SahayakApp() {
       setAgentReply(null);
       if (looksLikeQuestion(text)) {
         // They asked and this is the answer: say only that. The card is on the screen with the rest.
-        setThread((t) => [...t, { q: text, a: res.reply, sources: res.sources }].slice(-12));
+        setThread((t) => [...t, { q: text, a: res.reply, sources: res.sources, papers }].slice(-12));
         say(res.reply);
         return;
       }
@@ -491,7 +511,7 @@ export default function SahayakApp() {
     if ((st.kind === "done" || (st.kind === "topic" && res.session.topic?.scheme === sessionRef.current.topic?.scheme)) && wasDone) {
       // A question asked on the results screen: show and speak the answer, keep the results.
       setAgentReply(null);
-      setThread((t) => [...t, { q: text, a: res.reply, sources: res.sources }].slice(-12));
+      setThread((t) => [...t, { q: text, a: res.reply, sources: res.sources, papers }].slice(-12));
       say(res.reply);
       return;
     }
@@ -506,7 +526,7 @@ export default function SahayakApp() {
       cue("error");
       setShakeKey((k) => k + 1);
     }
-    setAgentReply({ text: res.reply, key: stepKeyOf(res.session), sources: res.sources, suggest: res.suggest });
+    setAgentReply({ text: res.reply, key: stepKeyOf(res.session), sources: res.sources, suggest: res.suggest, papers });
     say(res.reply);
   }
 
@@ -870,6 +890,9 @@ export default function SahayakApp() {
     handle({ type: "text", text: t });
   }
 
+  /** Read something on the screen aloud, outside the conversation. */
+  const speakNow = (text: string) => void say(text, { record: false });
+
   const tap = (input: Input) => {
     cue("tap");
     demo.current = null;
@@ -914,6 +937,11 @@ export default function SahayakApp() {
                     )}
                   </div>
                 </div>
+                {!!m.papers?.length && (
+                  <div className="pop-in rounded-[22px] bg-white p-2.5 shadow-sm sm:ml-14">
+                    <DocTiles tiles={m.papers} lang={lang} onSpeak={speakNow} />
+                  </div>
+                )}
               </div>
             ))}
             {session.pending && (
@@ -1205,6 +1233,11 @@ export default function SahayakApp() {
                       ))}
                   </div>
                 )}
+                {currentQuestion && agentReply && agentReply.text === currentQuestion && !!agentReply.papers?.length && (
+                  <div className="pop-in rounded-[22px] bg-white p-2.5 shadow-sm sm:ml-[60px]">
+                    <DocTiles tiles={agentReply.papers} lang={lang} onSpeak={speakNow} />
+                  </div>
+                )}
                 {currentQuestion && agentReply && agentReply.text === currentQuestion && agentReply.sources.length > 0 && (
                   <p className="pop-in -mt-1 ml-[60px] flex flex-wrap gap-1.5 text-xs">
                     {agentReply.sources.map((src) => (
@@ -1283,6 +1316,7 @@ export default function SahayakApp() {
                       if (sessionRef.current.pending && name) return handle({ type: "text", text: name[lang] });
                       setSession({ ...sessionRef.current, region: r, regionKnown: true });
                     }}
+                    onSay={speakNow}
                     onSpeakCard={(card) => {
                       cue("tap");
                       say(cardSpeech(card, lang), { record: false });

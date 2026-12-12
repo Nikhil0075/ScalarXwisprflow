@@ -6,7 +6,7 @@
  *   1. scheme  - named in the words (in any script, see sound.ts), or the card that is open
  *   2. state   - widow and old-age pensions differ by state: if we don't know it, ask that and nothing else,
  *                and keep the question so it is answered as soon as they say the state
- *   3. answer  - papers and amounts are read from the card's official lines; anything else goes to the agent
+ *   3. answer  - papers, amounts and where to go are read from the card's official lines; anything else goes to the agent
  * Shared by the phone and the server, so both answer the same way.
  */
 import { statesNamed } from "../knowledge/states";
@@ -37,7 +37,7 @@ export interface Plan {
   /** Say this: complete, from official card lines only. Absent = open the card, or let the agent answer. */
   reply?: string;
   sources: { title: string; url: string }[];
-  kind: "papers" | "amount" | "ask_state" | "open" | "resume";
+  kind: "papers" | "amount" | "where" | "ask_state" | "open" | "resume";
 }
 
 const HOW_MUCH = /\bkitn[aeiy]+\b|\bhow\s+much\b|\bamount\b|कितन[ाेीि]|कितने|राशि|କେତେ/i;
@@ -51,6 +51,19 @@ export function asksAmount(text: string): boolean {
   const t = text.normalize("NFC");
   return HOW_MUCH.test(t) && MONEY.test(t) && !NOT_MONEY.test(t);
 }
+
+const PREGNANT = /\bpregnan\w*|\bgarbh\w*|\bexpecting\s+a\b|गर्भवती|गर्भ\s*से|प्रेग्नेंट|प्रेगनेंट|ଗର୍ଭବତୀ|ଗର୍ଭିଣୀ/i;
+const HELP = /\bmadad|\bhelp|\bscheme|\byojn?a|\bsahay|\bpais[ae]|\bmoney|\bbenefit|\bmil(eg|ti|ta|te|eng)|\bsupport|मदद|योजना|सहायता|पैस|लाभ|मिल|ସାହାଯ୍ୟ|ଯୋଜନା|ଟଙ୍କା|ମିଳ/i;
+/** Health worries are for a doctor, never answered with a money scheme. */
+const UNWELL = /\bpain|\bdard|\bblood|\bkhoon|\bbleed|\bbukha|\bfever|\bdawa|\bmedicine|दर्द|खून|ख़ून|बुखार|दवा|चक्कर|ଯନ୍ତ୍ରଣା|ରକ୍ତ|ଜ୍ୱର|ଔଷଧ/i;
+
+/** "I'm pregnant, will I get any help?" */
+export function asksMaternityHelp(text: string): boolean {
+  const t = text.normalize("NFC");
+  return PREGNANT.test(t) && HELP.test(t) && !UNWELL.test(t);
+}
+
+const benefitLine = (c: PlanCard, lang: Lang) => (c.benefit ? `${c.name[lang] || c.name.en}: ${c.benefit[lang] || c.benefit.en}` : undefined);
 
 /** The card's own line about the money, when it has one. */
 export function amountReply(card: PlanCard, text: string, region: string | undefined, lang: Lang): string | undefined {
@@ -80,7 +93,25 @@ export function stateAnswer(text: string): string | undefined {
   return !named.length && tokenize(t).length <= 5 && HEARD_BIHAR.test(t) ? "IN-BR" : undefined;
 }
 
-const stateKnown = (s: Session) => !!s.regionKnown || !!s.place?.state || !!s.facts.inOdisha?.confirmed;
+const WHERE_TO = /कहाँ|कहां|कहा\s+(जा|आवेदन)|किधर|\bkah?an?\b|\bwhere\b|କେଉଁଠି|କେଉଁଠାରେ|କୋଉଠି|କୁଆଡ଼େ/i;
+const GO_APPLY = /जान[ाीे]|जाऊ|जाए|आवेदन|अप्लाई|अप्लाय|फॉर्म\s+भर|बनेगा|बनवा|\bja(na|ana|un|au|ye|aye|aun)\w*|\bapply\b|\baavedan|\bgo\b|ଯିବ|ଯାଆ|ଆବେଦନ/i;
+/** "Where do I get the certificate / is the money stuck?" is not "where do I apply". */
+const NOT_APPLY = /कागज|काग़ज|दस्तावेज|प्रमाण|पैस|अटक|शिकायत|\bkagaz|\bdocument|\bcertificate|\bmoney|\bpais|\bcomplain|କାଗଜ|ପ୍ରମାଣ|ଟଙ୍କା|ଅଭିଯୋଗ/i;
+
+/** "Where do I go / apply?" and nothing else: the card's own line. */
+export function whereReply(card: PlanCard, text: string, region: string | undefined, lang: Lang): string | undefined {
+  const t = text.normalize("NFC");
+  if (!card.where || !WHERE_TO.test(t) || !GO_APPLY.test(t) || NOT_APPLY.test(t)) return undefined;
+  if (statesNamed(text).some((st) => st !== card.state && st !== region)) return undefined;
+  return `${card.name[lang] || card.name.en}: ${card.where[lang] || card.where.en}`;
+}
+
+/** "Awas yojana" said on its own is the village housing scheme; the reply says its full name. */
+const HOUSING = /आवास\s*योजना|\baa?wa+s\s*yoj|ଆବାସ\s*ଯୋଜନା/i;
+const URBAN = /शहर|नगर|\bshah(a)?r|\burban|\bcity|ସହର/i;
+
+/** The person said or picked their state (not the app's starting guess). */
+export const stateKnown = (s: Session) => !!s.regionKnown || !!s.place?.state || !!s.facts.inOdisha?.confirmed;
 
 export function planTurn(prev: Session, text: string, schemes: PlanCard[]): Plan | undefined {
   if (prev.needs.length) return undefined; // an eligibility check is running: its own questions come first
@@ -107,9 +138,14 @@ export function planTurn(prev: Session, text: string, schemes: PlanCard[]): Plan
   let target = resumed ? prev.pending!.scheme : (named?.scheme ?? open?.scheme ?? undefined);
   // "Old age pension" is no card's name; it still means one kind of pension.
   if (!resumed && !named && plain && plain !== open?.scheme && !(open?.scheme && sameKind(open.scheme, plain))) target = plain;
+  // "I'm pregnant, is there any help?" names no scheme: it means the maternity benefit (Odisha has its own).
+  // Said while another scheme is open, it is a new subject, unless that card is itself about mothers or health.
+  const away = (...sectors: string[]) => !resumed && !named && !(open?.scheme && sectors.includes(open.sector));
+  const maternity = away("women_child", "health") && asksMaternityHelp(question);
+  if (maternity) target = stateKnown(s) && s.region === "IN-OR" ? "or_mamata_pmmvy" : "pmmvy";
+  if (away("housing") && asksAmount(question) && HOUSING.test(question.normalize("NFC"))) target = URBAN.test(question) ? "pmay_u" : "pmay_g";
   if (!target) return undefined;
 
-  const asks = asksAmount(question) || asksPapers(question);
   const changesCard = target !== open?.scheme;
   const unsureState = defaultsByState(target) && !stateKnown(s) && !statesNamed(question).length && !namesNational(question);
   if (resumed) target = schemeJump({ needs: [], region: s.region }, resumeWords(target), schemes)?.scheme ?? target;
@@ -119,9 +155,10 @@ export function planTurn(prev: Session, text: string, schemes: PlanCard[]): Plan
   const shown = cardInRegion(card, s.region);
   const opened = target !== open?.scheme;
   const session: Session = { ...s, topic: { sector: card.sector, scheme: card.id }, sector: undefined, region: s.region ?? "IN-OR" };
-  const amount = amountReply(shown, question, s.region, s.lang);
+  const amount = amountReply(shown, question, s.region, s.lang) ?? (maternity ? benefitLine(shown, s.lang) : undefined);
 
-  if (unsureState && !resumed && (asks || changesCard)) {
+  const where = whereReply(shown, question, s.region, s.lang);
+  if (unsureState && !resumed && (asksAmount(question) || asksPapers(question) || where || changesCard)) {
     return {
       session: { ...session, pending: { question, scheme: target } },
       question,
@@ -134,6 +171,7 @@ export function planTurn(prev: Session, text: string, schemes: PlanCard[]): Plan
   const papers = papersReply(shown, question, s.region, s.lang);
   if (papers) return { session, question, opened, reply: papers, sources: papersSources(shown), kind: "papers" };
   if (amount) return { session, question, opened, reply: amount, sources: [pageOf(card)], kind: "amount" };
+  if (where) return { session, question, opened, reply: where, sources: [{ title: card.source_url, url: card.source_url }], kind: "where" };
   if (resumed) return { session, question, opened, sources: [], kind: "resume" };
   // A list of choices is better than the national card for "old age pension" in a state without its own.
   if (!named) return undefined;
