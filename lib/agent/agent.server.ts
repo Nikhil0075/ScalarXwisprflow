@@ -31,7 +31,8 @@ import { unsupportedPapers } from "../safety/papers";
 import { statesNamed } from "../knowledge/states";
 import { looksLikeQuestion } from "../conversation/fast-path";
 import { relationForPrompt } from "../core/relation";
-import { accessToken, ensureCredentials, gcpProject, geminiVertexLocation, vertexGeminiEnabled } from "../gcp.server";
+import { BackupGemini } from "./backup-gemini";
+import { accessToken, ensureCredentials, gcpProject, geminiBackupLocation, geminiVertexLocation, vertexGeminiEnabled } from "../gcp.server";
 import { searchVertexRag, vertexRagEnabled } from "../knowledge/vertex-rag.server";
 
 const apiKey = () => process.env.GEMINI_API_KEY?.trim() || process.env.GOOGLE_GENAI_API_KEY?.trim() || process.env.GOOGLE_API_KEY?.trim() || null;
@@ -51,9 +52,11 @@ export function thinkingConfig(): { thinkingConfig?: { thinkingLevel: ThinkingLe
 export const agentModel = () => process.env.GEMINI_MODEL?.trim() || "gemini-3.5-flash-lite";
 
 /** Gemini through Vertex AI when a GCP project is set (paid from the project's credits), else the API key. */
-export function agentLlm(model = agentModel()): string | Gemini {
+export function agentLlm(model = agentModel(), backupAfterMs?: number): string | Gemini {
   if (!vertexGeminiEnabled()) return model;
   ensureCredentials();
+  const backupLocation = geminiBackupLocation();
+  if (backupLocation) return new BackupGemini({ model, project: gcpProject()!, location: geminiVertexLocation(), backupLocation, afterMs: backupAfterMs });
   return new Gemini({ model, vertexai: true, project: gcpProject()!, location: geminiVertexLocation() });
 }
 
@@ -435,7 +438,8 @@ export async function runAgentTurn(input: { session: Session; text: string; hist
   // 2) Intent router: only when the word parser did not settle the turn (keeps clear turns fast).
   let routed: Routed | null = null;
   if (process.env.AGENT_ROUTER !== "0" && (!det.understood || (before.kind === "need" && !det.session.needs.length && !det.session.sector && !det.session.topic))) {
-    routed = await routeIntent(state.session, input.text, agentLlm(), { thinkingConfig: { thinkingLevel: ThinkingLevel.MINIMAL } });
+    // Dropped after 1.5 s anyway, so no backup for it unless the first region is known to be slow or fails.
+    routed = await routeIntent(state.session, input.text, agentLlm(undefined, Infinity), { thinkingConfig: { thinkingLevel: ThinkingLevel.MINIMAL } });
     if (routed) {
       // On a scheme screen "pension dila do" stays with that screen, whatever the router guessed.
       if (state.session.topic && routed.intent === "choose_help" && routed.needs.length) {
