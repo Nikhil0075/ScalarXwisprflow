@@ -85,8 +85,11 @@ Never show a real Aadhaar card or say a real Aadhaar, bank or OTP number in any 
 | 39 | Scroll down a card with many pictures | Nothing is cut off at the sides |
 | 40 | Tap the green phone button on a card | The dialler opens with the number. Do not call |
 | 41 | Tap 📄 under an answer | The official government page opens |
+| 42 | Press the mic and say a long sentence, watching the mic | Your words appear **under** the mic. The mic does not move while you speak |
+| 43 | Press the mic, say a few words, then press the small ✕ on its right | It stops at once, the words go away, nothing is answered. It stays off until you press the mic again |
+| 44 | Press ✕ while it is speaking an answer | The voice stops and the mic does not open by itself |
 
-**If you have only 10 minutes:** 1, 2, 9, 11, 16, 17, 21, 25, 31, 36.
+**If you have only 10 minutes:** 1, 2, 9, 11, 16, 17, 21, 25, 31, 36, 42, 43.
 
 ## Known limits (not bugs)
 

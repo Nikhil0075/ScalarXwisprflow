@@ -275,9 +275,12 @@ let activeRecorderStop: (() => void) | null = null;
 let activeFinish: (() => void) | null = null;
 /** True while the person holds the mic button: no automatic end at all. */
 let holding = false;
+/** Goes up on every cancel: a listen still connecting or uploading sees it and gives up instead of opening the mic. */
+let cancels = 0;
 
 /** Cancel listening: nothing that was said is used. */
 export function stopListening() {
+  cancels++;
   activeRecognition?.abort();
   activeRecognition = null;
   activeRecorderStop?.();
@@ -441,7 +444,12 @@ let micSilentStrikes = 0; // after a dead mic, the next turns use the phone's ow
 /** Record until the person stops (adaptive silence, see endpoint-policy.ts), then send to Sarvam. */
 async function recordUtterance(onLevel?: (level: number) => void, ep: Endpointing = DEFAULT_ENDPOINT): Promise<{ blob: Blob; peak: number }> {
   // (manual mode: the person ends the turn; a long pause is only a safety net, and never while holding)
+  const at = cancels;
   const m = await acquireMic();
+  if (at !== cancels) {
+    releaseMic();
+    throw new SpeechError("aborted");
+  }
   const mime = ["audio/webm;codecs=opus", "audio/webm", "audio/mp4", "audio/ogg"].find((t) => MediaRecorder.isTypeSupported(t));
   const recorder = new MediaRecorder(m.stream, mime ? { mimeType: mime } : undefined);
   const chunks: BlobPart[] = [];
@@ -577,6 +585,7 @@ async function liveListen(
   keyterms: string[] = [],
 ): Promise<string> {
   const t0 = performance.now();
+  const at = cancels;
   const ws = new WebSocket(url);
   ws.binaryType = "arraybuffer";
   try {
@@ -588,6 +597,10 @@ async function liveListen(
   } catch (e) {
     ws.close();
     throw e;
+  }
+  if (at !== cancels) {
+    ws.close();
+    throw new SpeechError("aborted");
   }
   // Sarvam closes short segments quickly; this side decides when the turn is over (grace / manual).
   ws.send(JSON.stringify({ type: "start", lang, silenceMs: SERVER_SILENCE_MS, keyterms }));
@@ -610,6 +623,11 @@ async function liveListen(
     } finally {
       URL.revokeObjectURL(moduleUrl);
     }
+  }
+  if (at !== cancels) {
+    ws.close();
+    releaseMic();
+    throw new SpeechError("aborted");
   }
   const node = new AudioWorkletNode(m.ctx, "pcm16");
   m.source.connect(node);
@@ -732,6 +750,7 @@ export async function listen(
   lang: Lang,
   opts: { sarvam: boolean; onLevel?: (l: number) => void; onInterim?: (text: string) => void; onProcessing?: () => void; endpoint?: Endpointing; keyterms?: string[] },
 ): Promise<string> {
+  const at = cancels;
   // After the mic delivered pure silence, use the phone's own recogniser (it opens the mic its own way).
   if (opts.sarvam && canRecordAudio() && !(micSilentStrikes > 0 && browserSttAvailable())) {
     try {
@@ -740,12 +759,14 @@ export async function listen(
         try {
           return await liveListen(url, lang, opts.onLevel, opts.onInterim, opts.onProcessing, opts.endpoint, opts.keyterms);
         } catch (e) {
+          if (at !== cancels) throw new SpeechError("aborted");
           if (!(e instanceof LiveUnavailable)) throw e;
           liveBroken = true; // fall back to record-then-upload for the rest of this visit
         }
       }
       return await sarvamListen(lang, opts.onLevel, opts.onProcessing, opts.endpoint, opts.keyterms);
     } catch (e) {
+      if (at !== cancels) throw new SpeechError("aborted"); // never reopen the mic after a cancel
       if (e instanceof SpeechError && e.code === "mic-silent") {
         micSilentStrikes++;
         releaseMic(); // re-open fresh next time

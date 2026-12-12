@@ -201,7 +201,10 @@ export default function SahayakApp() {
   const summary = useMemo(() => (step.kind === "done" ? summarize(session) : null), [session, step.kind]);
   const chips = factChips(session);
   const prog = progress(session);
-  const home = step.kind === "need" && !heard;
+  // Words still coming in don't change the screen: the greeting and the big mic stay until the sentence is done.
+  const fresh = useRef(true);
+  if (!heard?.live) fresh.current = !heard;
+  const home = step.kind === "need" && fresh.current;
 
   useEffect(() => {
     detectSarvam().then((on) => {
@@ -297,7 +300,9 @@ export default function SahayakApp() {
       void speakResults(s, aiSummary);
     } else if (st.kind === "topic" && s.topic?.scheme) {
       // A scheme card opened: say what it gives and where to go (official card fields only).
+      const run = runId.current;
       void loadOpenCatalog().then((cat) => {
+        if (run !== runId.current) return;
         const card = cardFor(cat, s.topic?.scheme, s.region);
         say(card ? cardSpeech(card, s.lang) : promptFor(s, st));
       });
@@ -347,11 +352,12 @@ export default function SahayakApp() {
     let playing: Promise<void> = Promise.resolve();
     let finished = false;
     const slow = slowRef.current;
+    const run = runId.current; // cancelled meanwhile: stay quiet
     const t1 = setTimeout(() => {
-      if (!finished) playing = playFiller(lng, first, { slow });
+      if (!finished && run === runId.current) playing = playFiller(lng, first, { slow });
     }, 700);
     const t2 = setTimeout(() => {
-      if (!finished) playing = playing.then(() => (finished ? undefined : playFiller(lng, "long", { slow })));
+      if (!finished && run === runId.current) playing = playing.then(() => (finished || run !== runId.current ? undefined : playFiller(lng, "long", { slow })));
     }, 4500);
     return {
       async done() {
@@ -614,6 +620,7 @@ export default function SahayakApp() {
       if (run !== runId.current) return;
       setStatus("idle");
       setLevel(0);
+      setHeard((h) => (h?.live ? null : h)); // half-heard words that led nowhere
       const code = e instanceof SpeechError ? e.code : "no-speech";
       if (code === "aborted") return;
       // The mic opened by itself after an answer and nothing more was asked: that is fine, not an error.
@@ -743,6 +750,24 @@ export default function SahayakApp() {
       return;
     }
     if (status !== "thinking") onOrb();
+  }
+
+  /** ✕ beside the mic: stop listening, thinking or speaking. What was being said is dropped, and the mic stays off until it is pressed again. */
+  function cancelMic() {
+    cue("tap");
+    runId.current++;
+    stopSpeaking();
+    stopListening();
+    releaseMic();
+    voiceMode.current = false;
+    followUp.current = false;
+    demo.current = null;
+    misses.current = 0;
+    press.current = null;
+    setHeard((h) => (h?.live ? null : h));
+    setHint(null);
+    setLevel(0);
+    setStatus("idle");
   }
 
   function reset() {
@@ -981,6 +1006,7 @@ export default function SahayakApp() {
                 </div>
               ) : null;
             })()}
+            <div className="flex items-center gap-2">
             <button
               onClick={() => {
                 if (status === "listening") {
@@ -993,7 +1019,7 @@ export default function SahayakApp() {
                 followUp.current = true; // keep listening after each answer until the person goes quiet
                 startListening({ asked: true });
               }}
-              className={`press flex items-center justify-center gap-2 rounded-full px-4 py-3 text-[17px] font-bold shadow-md ${status === "listening" ? "bg-coral text-white" : "bg-white text-ink"}`}
+              className={`press flex flex-1 items-center justify-center gap-2 rounded-full px-4 py-3 text-[17px] font-bold shadow-md ${status === "listening" ? "bg-coral text-white" : "bg-white text-ink"}`}
             >
               <span aria-hidden>{status === "listening" ? "●" : "🎤"}</span>
               {status === "listening"
@@ -1004,6 +1030,12 @@ export default function SahayakApp() {
                     ? L("और पूछिए — जैसे \"इसके बारे में और बताइए\"", "Ask more — e.g. \"tell me more about this\"", "ଆହୁରି ପଚାରନ୍ତୁ — ଯେପରି \"ଏହା ବିଷୟରେ ଆହୁରି କୁହନ୍ତୁ\"")
                     : L("और कुछ पूछना है? दबाकर पूछिए", "Anything else? Tap and ask", "ଆଉ କିଛି ପଚାରିବେ? ଦବାଇ ପଚାରନ୍ତୁ")}
             </button>
+            {status !== "idle" && (
+              <button type="button" onClick={cancelMic} aria-label={L("बंद करें", "Stop", "ବନ୍ଦ କରନ୍ତୁ")} className="press grid h-12 w-12 shrink-0 place-items-center rounded-full border-2 border-coral/40 bg-white text-[20px] font-bold text-coral shadow-md">
+                <span aria-hidden>✕</span>
+              </button>
+            )}
+            </div>
             <form onSubmit={submitTyped} className="flex gap-2">
               <input
                 value={typed}
@@ -1176,10 +1208,52 @@ export default function SahayakApp() {
                   {L("मैं आपकी मदद के लिए यहाँ हूँ। बोलिए या तस्वीर दबाइए।", "I'm here to help. Speak, or tap a picture.", "ମୁଁ ଆପଣଙ୍କ ସାହାଯ୍ୟ ପାଇଁ ଅଛି। କୁହନ୍ତୁ ବା ଛବି ଦବାନ୍ତୁ।")}
                 </p>
               </section>
-            ) : (
-              <section className="mt-4 flex flex-col gap-3">
-                {heard && (
-                  <div className={`rounded-[28px] bg-white px-4 py-3 shadow-[0_8px_30px_-12px_rgba(122,90,69,0.35)] ${heard.live ? "" : "pop-in"}`}>
+            ) : null}
+
+            {/* Orb */}
+            <div ref={orbRef} className="mt-2 flex flex-col items-center">
+              <div className="relative flex w-full justify-center">
+                <Orb status={status} level={level} size={home && !shortScreen ? "lg" : "md"} onClick={onOrb} onPressStart={onPressStart} onPressEnd={onPressEnd} label={statusText} />
+                {status !== "idle" && (
+                  <button
+                    type="button"
+                    onClick={cancelMic}
+                    aria-label={L("बंद करें", "Stop", "ବନ୍ଦ କରନ୍ତୁ")}
+                    className="press pop-in absolute top-1/2 -mt-6 grid h-12 w-12 place-items-center rounded-full border-2 border-coral/40 bg-white text-[20px] font-bold text-coral shadow-md"
+                    style={{ left: `min(calc(50% + ${home && !shortScreen ? 112 : 88}px), calc(100% - 48px))` }}
+                  >
+                    <span aria-hidden>✕</span>
+                  </button>
+                )}
+              </div>
+              <p className="-mt-4 text-[19px] font-bold text-ink" aria-live="polite">
+                {canListen || status !== "idle" ? statusText : L("लिखकर या बटन से बताइए", "Type or tap to answer", "ଲେଖି ବା ବଟନରେ ଜଣାନ୍ତୁ")}
+              </p>
+              {(sarvamOn || agentOn) && <p className="text-xs text-ink-soft">{[sarvamOn && "Sarvam AI", agentOn && "Gemini"].filter(Boolean).join(" · ")}</p>}
+              {canListen && (
+                <button
+                  onClick={() => {
+                    cue("tap");
+                    extendedTime.current = !extendedTime.current;
+                    setMoreTime(extendedTime.current);
+                  }}
+                  aria-pressed={moreTime}
+                  className={`press mt-2 rounded-full px-3.5 py-1.5 text-[14px] font-semibold shadow-sm ${moreTime ? "bg-ink text-white" : "bg-white/80 text-ink-soft"}`}
+                >
+                  ⏳ {moreTime ? L("आराम से बोलिए — मैं रुकी हूँ", "Take your time — I'm waiting", "ଆରାମରେ କୁହନ୍ତୁ — ମୁଁ ଅପେକ୍ଷା କରୁଛି") : L("मुझे बोलने में ज़्यादा समय चाहिए", "I need more time to speak", "ମୋତେ କହିବାକୁ ଅଧିକ ସମୟ ଦରକାର")}
+                </button>
+              )}
+            </div>
+
+            {hint && (
+              <p key={shakeKey} className="shake mt-3 rounded-2xl bg-coral/10 px-4 py-2 text-center text-[17px] font-semibold text-coral" role="status">
+                {hint}
+              </p>
+            )}
+
+            {/* What they said stays under the mic: the mic keeps its place while the words come in. */}
+            {heard && (
+                  <div className={`mt-4 rounded-[28px] bg-white px-4 py-3 shadow-[0_8px_30px_-12px_rgba(122,90,69,0.35)] ${heard.live ? "" : "pop-in"}`}>
                     <div className="flex items-center gap-2 text-xs font-semibold text-ink-soft">
                       <span className="text-coral" aria-hidden>
                         {heard.live ? "●" : "🗣"}
@@ -1187,7 +1261,12 @@ export default function SahayakApp() {
                       {heard.demo ? "DEMO · " : ""}
                       {L("आपने कहा", "You said", "ଆପଣ କହିଲେ")}
                     </div>
-                    <p className="mt-1 flex flex-wrap gap-1.5">
+                    <p
+                      ref={(el) => {
+                        if (el && heard.live) el.scrollTop = el.scrollHeight; // long speech: the newest words stay in view
+                      }}
+                      className={`mt-1 flex flex-wrap gap-1.5 ${heard.live ? "max-h-[124px] overflow-y-auto" : ""}`}
+                    >
                       {heard.text.split(/\s+/).map((w, i) => (
                         <span
                           key={`${i}-${w}`}
@@ -1200,6 +1279,9 @@ export default function SahayakApp() {
                     </p>
                   </div>
                 )}
+
+            {!home && (
+              <section className="mt-4 flex flex-col gap-3">
                 {currentQuestion && (
                   <div key={currentQuestion} className="rise-in flex items-start gap-3">
                     <img src="/illustrations/helper.svg" alt="" className="h-12 w-12 shrink-0 rounded-full bg-tile-peach object-cover" onError={(e) => (e.currentTarget.style.visibility = "hidden")} />
@@ -1249,34 +1331,6 @@ export default function SahayakApp() {
                 )}
               </section>
             )}
-
-            {hint && (
-              <p key={shakeKey} className="shake mt-3 rounded-2xl bg-coral/10 px-4 py-2 text-center text-[17px] font-semibold text-coral" role="status">
-                {hint}
-              </p>
-            )}
-
-            {/* Orb */}
-            <div ref={orbRef} className="mt-2 flex flex-col items-center">
-              <Orb status={status} level={level} size={home && !shortScreen ? "lg" : "md"} onClick={onOrb} onPressStart={onPressStart} onPressEnd={onPressEnd} label={statusText} />
-              <p className="-mt-4 text-[19px] font-bold text-ink" aria-live="polite">
-                {canListen || status !== "idle" ? statusText : L("लिखकर या बटन से बताइए", "Type or tap to answer", "ଲେଖି ବା ବଟନରେ ଜଣାନ୍ତୁ")}
-              </p>
-              {(sarvamOn || agentOn) && <p className="text-xs text-ink-soft">{[sarvamOn && "Sarvam AI", agentOn && "Gemini"].filter(Boolean).join(" · ")}</p>}
-              {canListen && (
-                <button
-                  onClick={() => {
-                    cue("tap");
-                    extendedTime.current = !extendedTime.current;
-                    setMoreTime(extendedTime.current);
-                  }}
-                  aria-pressed={moreTime}
-                  className={`press mt-2 rounded-full px-3.5 py-1.5 text-[14px] font-semibold shadow-sm ${moreTime ? "bg-ink text-white" : "bg-white/80 text-ink-soft"}`}
-                >
-                  ⏳ {moreTime ? L("आराम से बोलिए — मैं रुकी हूँ", "Take your time — I'm waiting", "ଆରାମରେ କୁହନ୍ତୁ — ମୁଁ ଅପେକ୍ଷା କରୁଛି") : L("मुझे बोलने में ज़्यादा समय चाहिए", "I need more time to speak", "ମୋତେ କହିବାକୁ ଅଧିକ ସମୟ ଦରକାର")}
-                </button>
-              )}
-            </div>
 
             </div>
 
@@ -1474,6 +1528,16 @@ export default function SahayakApp() {
         {bubble && <span className="sr-only" aria-live="polite">{bubble}</span>}
       </main>
 
+      {!summary && !orbVisible && status !== "idle" && (
+        <button
+          type="button"
+          onClick={cancelMic}
+          aria-label={L("बंद करें", "Stop", "ବନ୍ଦ କରନ୍ତୁ")}
+          className="press no-print fixed bottom-7 right-24 z-30 grid h-12 w-12 place-items-center rounded-full border-2 border-coral/40 bg-white text-[20px] font-bold text-coral shadow-lg lg:hidden"
+        >
+          <span aria-hidden>✕</span>
+        </button>
+      )}
       {!summary && !orbVisible && (canListen || status !== "idle") && (
         <button
           type="button"
