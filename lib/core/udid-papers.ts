@@ -32,6 +32,31 @@ const REPLY: Record<Lang, string> = {
   or: "UDID କାର୍ଡ ପାଇଁ ଏହି କାଗଜ ଦରକାର: ଆଧାର କାର୍ଡ, ଛଅ ମାସ ଭିତରର ଫଟୋ, ଏବଂ ଠିକଣା ପ୍ରମାଣ। ଆଧାରରେ ଏବର ଠିକଣା ଥିଲେ, ଠିକଣା ପାଇଁ ଅଲଗା କାଗଜ ଦରକାର ନାହିଁ। ଆଧାର କାର୍ଡ ହୋଇନଥିଲେ, ଆଧାର ପଞ୍ଜୀକରଣ ରସିଦ ଏବଂ ଅନ୍ୟ ଏକ ପରିଚୟ ପତ୍ର ଦିଅନ୍ତୁ।",
 };
 
+/**
+ * "I only have the enrolment slip" / "is my Aadhaar enough?": rule 17(2) takes the enrolment number in place of the
+ * Aadhaar number, with a proof of identity, a photo and a proof of residence.
+ */
+const AADHAAR = nfc(/आधार|\ba+dha+r\b|ଆଧାର/iu);
+const SLIP = nfc(/नामांकन|एनरोल|पर्ची|रसीद|\b(enrol\w*|slip|parchi|raseed|rasid|receipt)\b|ପଞ୍ଜୀକରଣ|ରସିଦ/iu);
+const ENOUGH = nfc(/काफी|काफ़ी|सिर्फ|सिर्फ़|केवल|\b(enough|sufficient|only|kaa?fi|sirf)\b|ଯଥେଷ୍ଟ|କେବଳ/iu);
+const SLIP_REPLY: Record<Lang, string> = {
+  hi: "हाँ, आवेदन कर सकते हैं। UDID के नियम में आधार नंबर की जगह आधार नामांकन नंबर भी चलता है। नामांकन की पर्ची के साथ कोई दूसरा पहचान पत्र, छह महीने के अंदर की फ़ोटो और पते का प्रमाण दीजिए।",
+  en: "Yes, you can apply. The UDID rules accept the Aadhaar enrolment number in place of the Aadhaar number. Along with the enrolment slip, give another identity card, a photo taken in the last six months, and proof of address.",
+  or: "ହଁ, ଆବେଦନ କରିପାରିବେ। UDID ନିୟମରେ ଆଧାର ନମ୍ବର ବଦଳରେ ଆଧାର ପଞ୍ଜୀକରଣ ନମ୍ବର ମଧ୍ୟ ଚଳେ। ପଞ୍ଜୀକରଣ ରସିଦ ସହ ଅନ୍ୟ ଏକ ପରିଚୟ ପତ୍ର, ଛଅ ମାସ ଭିତରର ଫଟୋ ଏବଂ ଠିକଣା ପ୍ରମାଣ ଦିଅନ୍ତୁ।",
+};
+const SLIP_LABELS = [
+  { en: "Aadhaar enrolment slip", hi: "आधार नामांकन पर्ची", or: "ଆଧାର ପଞ୍ଜୀକରଣ ରସିଦ" },
+  { en: "Identity proof", hi: "पहचान प्रमाण", or: "ପରିଚୟ ପ୍ରମାଣ" },
+  LABELS[1],
+  LABELS[2],
+];
+/** A number was said and hidden before this ran. */
+const KEEP_IT: Record<Lang, string> = {
+  hi: "अपना आधार नंबर यहाँ मत बताइए, उसकी ज़रूरत नहीं है। ",
+  en: "Please don't share your Aadhaar number here, it isn't needed. ",
+  or: "ନିଜ ଆଧାର ନମ୍ବର ଏଠାରେ କୁହନ୍ତୁ ନାହିଁ, ତାହା ଦରକାର ନାହିଁ। ",
+};
+
 export interface UdidPapers {
   reply: string;
   sources: { title: string; url: string }[];
@@ -40,8 +65,13 @@ export interface UdidPapers {
 
 export function udidPapers(text: string, lang: Lang): UdidPapers | undefined {
   const t = text.normalize("NFC");
+  const sources = [{ title: UDID_RULES_URL, url: UDID_RULES_URL }];
+  if (UDID.test(t) && AADHAAR.test(t) && !OTHER.test(t)) {
+    if (SLIP.test(t)) return { reply: SLIP_REPLY[lang], sources, papers: cardTiles(SLIP_LABELS) };
+    if (ENOUGH.test(t)) return { reply: (t.includes("••") ? KEEP_IT[lang] : "") + REPLY[lang], sources, papers: cardTiles(LABELS) };
+  }
   if (!asksPapers(t) || OTHER.test(t) || !(UDID.test(t) || (DISABILITY.test(t) && CERTIFICATE.test(t)))) return undefined;
   // "Which papers for the wheelchair, I have a UDID card": about the wheelchair.
   if (extract(t).needs.some((n) => n !== "udid")) return undefined;
-  return { reply: REPLY[lang], sources: [{ title: UDID_RULES_URL, url: UDID_RULES_URL }], papers: cardTiles(LABELS) };
+  return { reply: REPLY[lang], sources, papers: cardTiles(LABELS) };
 }

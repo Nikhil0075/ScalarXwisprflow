@@ -6,7 +6,7 @@ import { detectLang } from "@/lib/core/normalize";
 import { isOpenSector, REGIONS, schemeJump } from "@/lib/core/open";
 import { detectUrgent, URGENT_HELP } from "@/lib/safety/urgent";
 import { udidPapers } from "@/lib/core/udid-papers";
-import { fakePaperWarning } from "@/lib/safety/fake-papers";
+import { fakePaperWarning, toutWarning } from "@/lib/safety/fake-papers";
 import { hidePrivateNumbers } from "@/lib/safety/private-numbers";
 import { isMinorScheme, openScheme, openSchemes } from "@/lib/knowledge/open-catalog.server";
 
@@ -68,7 +68,7 @@ export async function POST(req: Request) {
     return Response.json({ reply: URGENT_HELP[urgent].say[urgentLang], session: { ...body.session, lang: urgentLang }, understood: true, sources: [], tools: [`urgent:${urgent}`], model: "none", ms: 0 });
   }
   const replyLang = body.session.autoLang ? detectLang(text) : body.session.lang;
-  const fake = fakePaperWarning(text, replyLang);
+  const fake = fakePaperWarning(text, replyLang) ?? toutWarning(text, replyLang);
   if (fake) return Response.json({ reply: fake.reply, session: { ...body.session, lang: replyLang }, understood: true, sources: fake.sources, tools: ["warn:fake_paper"], model: "none", ms: 0 });
   const udid = udidPapers(text, replyLang);
   if (udid) {

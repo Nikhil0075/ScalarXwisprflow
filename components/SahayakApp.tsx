@@ -12,7 +12,7 @@ import type { Lang, Need } from "@/lib/core/types";
 import { askAgent, askSummary, detectAgent, LOCAL_ONLY_NEEDS, looksLikeQuestion, searchLocal, warmAgent, type HistoryItem } from "@/lib/agent/client";
 import { detectLang } from "@/lib/core/normalize";
 import { udidPapers } from "@/lib/core/udid-papers";
-import { fakePaperWarning } from "@/lib/safety/fake-papers";
+import { fakePaperWarning, toutWarning } from "@/lib/safety/fake-papers";
 import { detectUrgent, liveWords, URGENT_HELP, type Urgent } from "@/lib/safety/urgent";
 import { hidePrivateNumbers } from "@/lib/safety/private-numbers";
 import { asksPapers, detectOpenScheme, isOpenSector, MINOR_SECTORS, OPEN_SECTORS, REGIONS } from "@/lib/core/open";
@@ -420,7 +420,7 @@ export default function SahayakApp() {
       const cmd = voiceCommand(input.text);
       if (cmd) return runCommand(cmd);
       const replyLang = sessionRef.current.autoLang ? detectLang(input.text) : sessionRef.current.lang;
-      const fake = fakePaperWarning(input.text, replyLang);
+      const fake = fakePaperWarning(input.text, replyLang) ?? toutWarning(input.text, replyLang);
       if (fake) {
         voiceMode.current = false;
         return answerFixed(input.text, fake.reply, fake.sources, replyLang);
@@ -643,6 +643,8 @@ export default function SahayakApp() {
     setHint(null);
     setMicOpen(false);
     setStatus("listening");
+    let sofar = "";
+    let alarm: ReturnType<typeof setTimeout> | undefined;
     try {
       const text = await listen(sessionRef.current.lang, {
         sarvam: sarvam.current,
@@ -655,12 +657,18 @@ export default function SahayakApp() {
         onInterim: (t) => {
           if (run !== runId.current) return;
           // Someone in danger gets help on the first words that say so, without waiting for the sentence to
-          // end and without it ever showing on the screen.
-          const danger = detectUrgent(t);
-          if (danger) {
-            stopListening();
-            releaseMic();
-            showUrgent(danger, t);
+          // end and without it ever showing on the screen. One second's wait first: "वो मुझे मारता…" may end "…नहीं है".
+          sofar = t;
+          if (detectUrgent(t)) {
+            setHeard({ text: "•••", live: true });
+            alarm ??= setTimeout(() => {
+              alarm = undefined;
+              const danger = run === runId.current && detectUrgent(sofar);
+              if (!danger) return;
+              stopListening();
+              releaseMic();
+              showUrgent(danger, sofar);
+            }, 1000);
             return;
           }
           setHeard({ text: liveWords(t), live: true });
@@ -669,15 +677,20 @@ export default function SahayakApp() {
         endpoint: endpointFor(nextStep(sessionRef.current), extendedTime.current, opts.manual),
         keyterms: keytermsFor(sessionRef.current.lang, nextStep(sessionRef.current)),
       });
+      clearTimeout(alarm);
       if (run !== runId.current) return;
       setStatus("idle");
       setLevel(0);
       cue("heard");
       handle({ type: "text", text });
     } catch (e) {
+      clearTimeout(alarm);
       if (run !== runId.current) return;
       setStatus("idle");
       setLevel(0);
+      // The connection broke after they said it: they still get the helpline.
+      const danger = !(e instanceof SpeechError && e.code === "aborted") && detectUrgent(sofar);
+      if (danger) return showUrgent(danger, sofar);
       setHeard((h) => (h?.live ? null : h)); // half-heard words that led nowhere
       const code = e instanceof SpeechError ? e.code : "no-speech";
       if (code === "aborted") return;
