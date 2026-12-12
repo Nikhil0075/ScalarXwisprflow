@@ -29,6 +29,7 @@ import AadhaarSheet from "./AadhaarSheet";
 import Logo from "./Logo";
 import Orb, { type OrbStatus } from "./Orb";
 import ResultsPanel from "./ResultsPanel";
+import SectorGrid from "./SectorGrid";
 
 const NEED_TILES: { id: Need; sector: Sector; img: string; emoji?: string; bg: string; hi: string; en: string; or: string; sub_hi: string; sub_en: string; sub_or: string; dot: string }[] = [
   { id: "udid", sector: "disability", img: "/illustrations/id-card.svg", bg: "bg-tile-yellow", dot: "bg-marigold", hi: "प्रमाण पत्र", en: "Certificate", or: "ପ୍ରମାଣପତ୍ର", sub_hi: "UDID / दिव्यांग कार्ड", sub_en: "UDID disability card", sub_or: "UDID / ଦିବ୍ୟାଙ୍ଗ କାର୍ଡ" },
@@ -1229,23 +1230,15 @@ export default function SahayakApp() {
             {/* Tap answers */}
             <div className="no-print mt-4 lg:col-start-2 lg:row-span-3 lg:row-start-1 lg:mt-6">
               {step.kind === "need" && (
-                <div className="-mx-4 mb-3 flex snap-x gap-2 overflow-x-auto px-4 pb-1.5 md:mx-0 md:flex-wrap md:overflow-visible md:px-0" role="tablist" aria-label={L("मदद का प्रकार", "Kind of help", "ସାହାଯ୍ୟର ପ୍ରକାର")}>
-                  {SECTOR_TABS.map((t) => (
-                    <button
-                      key={t.id}
-                      role="tab"
-                      aria-selected={sectorTab === t.id}
-                      onClick={() => {
-                        cue("tap");
-                        setSectorTab(t.id);
-                      }}
-                      className={`press flex w-[92px] shrink-0 snap-start flex-col items-center gap-1 rounded-[20px] px-1.5 py-2 text-center text-[13px] font-bold leading-tight ${sectorTab === t.id ? "bg-gradient-to-b from-saffron to-coral text-white shadow-md" : "bg-white/80 text-ink shadow-sm"}`}
-                    >
-                      <img src={t.img} alt="" className="h-12 w-12 rounded-xl bg-white/90 object-contain p-0.5" />
-                      {L(t.hi, t.en, t.or)}
-                    </button>
-                  ))}
-                </div>
+                <SectorGrid
+                  lang={lang}
+                  tiles={SECTOR_TABS}
+                  selected={sectorTab}
+                  onPick={(id) => {
+                    cue("tap");
+                    setSectorTab(id);
+                  }}
+                />
               )}
               {step.kind === "need" && isOpenSector(sectorTab) && (
                 <SchemeTiles
