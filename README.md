@@ -2,7 +2,7 @@
 
 [![Watch the 3-minute demo on YouTube](docs/images/cover.jpg)](https://youtu.be/06bWaGR5GQk)
 
-**▶ [Watch the demo (3 min)](https://youtu.be/06bWaGR5GQk)** · **🎤 [Try it live](https://sahayak-setu-six.vercel.app)** · **🔑 Runs with no API keys** · **Version 1.0.0** ([what changed](CHANGELOG.md))
+**▶ [Watch the demo (3 min)](https://youtu.be/06bWaGR5GQk)** · **🎤 [Try it live](https://sahayak-setu-six.vercel.app)** · **🔑 Runs with no API keys** · **Version 1.1.0** ([what changed](CHANGELOG.md))
 
 **A voice-first guide to Indian government benefits**, for people who can't read forms, type, or find their way through English portals. It covers **18 kinds of help**. Two have a full spoken eligibility check: **persons with disabilities and their caregivers**, and **farmers, sharecroppers and farm labourers**. Sixteen more (pensions, health, ration, housing, women and children, workers, loans…) have **123 official scheme cards** you can ask about. More plug in the same way (see [Adding a scheme or sector](#adding-a-scheme-or-a-whole-sector)).
 
@@ -19,6 +19,10 @@ Open the link → tap the mic → speak in **Hindi, Hinglish, English or Odia (�
 > → Opens Uttar Pradesh's own widow pension card, not the national one
 > → Reads out all 7 papers on the official list, with a sample picture of each
 > → 📍 Where to go · 📞 helpline · 📄 the government page it came from
+
+> *"Sitapur mein sabse nazdeeki aspatal kahan hai?"*
+>
+> → 📍 The nearest government hospitals and health centres, with distance and a button for the way
 
 Built hands-free with **[Wispr Flow](https://wisprflow.ai)** for the Scaler × Wispr Flow *India Runs on Voice* hackathon.
 
@@ -40,6 +44,7 @@ Built hands-free with **[Wispr Flow](https://wisprflow.ai)** for the Scaler × W
   - [9. Aadhaar QR quick start (on the phone)](#9-aadhaar-qr-quick-start-on-the-phone)
   - [10. Privacy: what leaves the phone](#10-privacy-what-leaves-the-phone)
   - [11. Keyless by design: what works with which keys](#11-keyless-by-design-what-works-with-which-keys)
+  - [Finding the nearest office](#finding-the-nearest-office)
   - [Adding a scheme or a whole sector](#adding-a-scheme-or-a-whole-sector)
 - [Optional AI layers](#optional-ai-layers)
 - [Schemes covered](#schemes-covered)
@@ -414,6 +419,7 @@ flowchart LR
         direction TB
         AUDIO["Audio → Sarvam<br/>(only with a Sarvam key)"]
         TEXT["Words + session → Gemini<br/>(only with a Gemini key, not for student journeys)"]
+        LOC["Rough location, about 1 km → our own server<br/>(only after you tap the button)"]
     end
     NEVER["Never asked:<br/>Aadhaar number · bank details · OTP"]
     FACTS --> TEXT
@@ -440,6 +446,19 @@ A short spoken notice on first mic use says not to say an Aadhaar number, bank d
 | Aadhaar QR, demo mode, print/save | ✅ | ✅ | ✅ |
 
 `/api/capabilities` tells the phone which layers are on; every layer falls back silently to the one before it.
+
+### Finding the nearest office
+
+The green **📍 nearest** button sits next to "Where to go" on every card, on the result and under a missing paper. You can also ask ("नज़दीकी बैंक कहाँ है?"). The app then needs a place: the phone's location, or a district or town said or typed in Hindi, Odia or English.
+
+- It shows up to five places, nearest first, with the distance, a 🔊 button and the way on Google Maps.
+- If no district hospital is near (Bengaluru has none by that name on the map), it shows the larger government hospitals and says to ask first whether they do this work.
+- It looks for the office the official card names: service centre, government hospital, bank, post office, block, tehsil, panchayat and others.
+- The places are the app's **own copy of OpenStreetMap** ([`knowledge/nearby.json`](knowledge/nearby.json)), so no map company is asked and no key is needed. The phone sends a rough location (about 1 km) to the app's own server, which does not store it.
+- The map is made by volunteers. Hospitals are well covered; **service centres, ration shops and block offices mostly are not**. The app then says "not on this map" and offers a Google Maps search. It never says there is none.
+- **17 states and territories so far:** Assam, Bihar, Chhattisgarh, Delhi, Gujarat, Haryana, Himachal Pradesh, Jharkhand, Karnataka, Madhya Pradesh, Maharashtra, Odisha, Punjab, Rajasthan, Uttar Pradesh, Uttarakhand and West Bengal. Elsewhere the app says "not on this map" and offers the Google Maps search.
+
+Rebuild: `python -X utf8 scripts/fetch-offices.py`, then `npm run nearby:build`. Districts and big cities come from Wikidata (`scripts/build-districts.py`).
 
 ### Adding a scheme or a whole sector
 
@@ -613,13 +632,13 @@ The helpline numbers come from official government pages. The Hindi and Odia wor
 ## Testing
 
 ```bash
-npm test             # 569 offline tests: rules, numbers, voice turns, safety, cards, search
+npm test             # 659 offline tests: rules, numbers, voice turns, safety, cards, search
 npm run typecheck
 npm run live:check -- https://your-deployment   # 17 checks against a running site, with real keys
 npm run test:agent   # live scenarios against Gemini (uses quota)
 ```
 
-- **By hand:** [docs/TEST-SHEET.md](docs/TEST-SHEET.md) has 55 checks to say or tap on a phone.
+- **By hand:** [docs/TEST-SHEET.md](docs/TEST-SHEET.md) has 61 checks to say or tap on a phone.
 - **Silent microphone:** 54 turns with a fully silent mic in Chrome showed and sent nothing, where the version before had answered words nobody said in 7 of 34. "हाँ", "नहीं" and "बिहार" were understood at normal and at very low volume.
 - **Not yet tested:** physical Android phones after this change, and use by an older person without help.
 
@@ -631,12 +650,14 @@ npm run test:agent   # live scenarios against Gemini (uses quota)
 app/                 page + API routes
   api/agent          ADK agent turn (stateless)
   api/capabilities   which optional layers are on
+  api/nearby         nearest offices to a rough location
   api/search         official passages without AI
   api/stt            record → Sarvam speech-to-text
   api/stt-live       WebSocket relay → Sarvam realtime STT
   api/tts            Sarvam Bulbul (whole file) · api/tts/stream (streamed)
   data/ · mic/       data status page · microphone check page
 components/          SahayakApp (the one screen), SectorGrid, TopicPanel (scheme card), ResultsPanel, AadhaarSheet, DocSheet, DocTiles, Orb
+lib/nearby*          nearest offices from our copy of the map
 lib/core/            session state machine, rules engine, question planner (workflow.ts), card conditions, name matching by sound, normaliser, fields
 lib/conversation/    fast path, acknowledgements, end-of-speech policy, next steps
 lib/speech/          listen / speak, live relay, barge-in, fallbacks
@@ -670,6 +691,7 @@ The [3-minute demo](https://youtu.be/06bWaGR5GQk) was recorded on the first vers
 
 ## Limitations (honest)
 
+- The nearest-office list comes from OpenStreetMap, not from a government list. It covers 17 states and territories so far and has gaps, distances are in a straight line, and it does not know opening hours.
 - Only disability and farming have an eligibility check. The other 16 sectors show official cards and answer questions.
 - State schemes are covered for some states only, and not completely. For other states the app uses national rules and says so.
 - 46 of the 123 cards have no confirmed papers list and 35 no confirmed benefit. The app does not guess them.
@@ -684,4 +706,4 @@ The [3-minute demo](https://youtu.be/06bWaGR5GQk) was recorded on the first vers
 
 ## License
 
-MIT
+The code is MIT. `knowledge/nearby.json` is made from OpenStreetMap: **© [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)**, under the [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/). `public/data/districts.json` is made from Wikidata (CC0).

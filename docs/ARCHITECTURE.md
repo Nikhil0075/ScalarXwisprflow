@@ -34,12 +34,13 @@ same order. The server repeats them because it must not trust the phone.
 | 2 | Someone in danger → helplines with call buttons | `lib/safety/urgent.ts` | no |
 | 3 | Voice command: repeat, slower, more time (phone only) | `lib/conversation/fast-path.ts` | no |
 | 4 | Fake papers or a tout → fixed warning | `lib/safety/fake-papers.ts` | no |
-| 5 | Papers for the UDID card → fixed answer from the rule | `lib/core/udid-papers.ts` | no |
-| 6 | Question planner: scheme, state, what is asked; answer from the card | `lib/core/workflow.ts`, `lib/core/conditions.ts` | no |
-| 7 | Short answer the parser fully understood | `lib/conversation/fast-path.ts` | no |
-| 8 | Scholarship and child schemes: rules, or official passages without AI | `/api/search` | no |
-| 9 | Everything else | `/api/agent` | yes |
-| 10 | The agent failed: the local flow takes the turn | `lib/core/session.ts` | no |
+| 5 | "Where is the nearest …?" → nearby offices (phone only) | `lib/core/nearby.ts` | no |
+| 6 | Papers for the UDID card → fixed answer from the rule | `lib/core/udid-papers.ts` | no |
+| 7 | Question planner: scheme, state, what is asked; answer from the card | `lib/core/workflow.ts`, `lib/core/conditions.ts` | no |
+| 8 | Short answer the parser fully understood | `lib/conversation/fast-path.ts` | no |
+| 9 | Scholarship and child schemes: rules, or official passages without AI | `/api/search` | no |
+| 10 | Everything else | `/api/agent` | yes |
+| 11 | The agent failed: the local flow takes the turn | `lib/core/session.ts` | no |
 
 The phone's planner needs the scheme cards. If the first question arrives before they have loaded, it waits up to
 4 seconds for them.
@@ -159,6 +160,19 @@ Google ADK with `gemini-3.5-flash-lite`, stateless, 9-second limit.
 
 ---
 
+### Nearest offices
+
+`scripts/fetch-offices.py` gets the named offices and towns of each state from OpenStreetMap, and `scripts/build-nearby.ts`
+sorts them into kinds with the rules in `lib/nearby-kinds.ts`. The rules leave a place out when its name is unclear: private,
+eye, dental and Ayurvedic hospitals are not "government hospital", and neither are ESI and CGHS ones, which serve members only.
+Office names differ by state (Karnataka: Taluk Office, Deputy Commissioner, Bangalore One), so `scripts/build-nearby.ts` lists the
+states whose names have been checked. `lib/nearby.server.ts` reads the file and returns the five
+nearest within 25 km, or 60 km if there is nothing closer. Offices that exist in every village or block have a shorter reach
+(8 to 40 km), because a far one only means the near one is missing from the map.
+
+A place name is matched by sound (`placeIn`), so "मुजफ्फरपुर", "Muzaffarpur" and a small mishearing all work. The user's own
+state comes first when two towns share a name.
+
 ## 8. API routes
 
 | Route | Does | Needs |
@@ -170,6 +184,7 @@ Google ADK with `gemini-3.5-flash-lite`, stateless, 9-second limit.
 | `POST /api/agent` | One agent turn, or the spoken summary | Gemini |
 | `GET /api/agent` | Wakes the server | Gemini |
 | `POST /api/search` | Official passages without AI | – |
+| `POST /api/nearby` | Nearest offices to a point, or where a town is | – |
 
 Pages: `/` (the app), `/data` (freshness of the official data), `/mic` (microphone check).
 
@@ -184,6 +199,7 @@ Pages: `/` (the app), `/data` (freshness of the official data), `/mic` (micropho
 | Voice consent | `sessionStorage`, for this visit |
 | Audio | Passes through to Sarvam, never stored by us |
 | Words | Pass through to Gemini when the agent is on, with long numbers hidden |
+| Location | Asked only after a tap. Rounded to about 1 km on the phone, sent to our own server, not stored; cleared on ↺ |
 | Server logs | Timing and tool names, never what was said |
 | Aadhaar number, bank details, OTP | **Never asked** |
 

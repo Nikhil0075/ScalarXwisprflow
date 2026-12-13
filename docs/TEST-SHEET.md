@@ -106,6 +106,12 @@ Added after the round of 12 December 2026:
 | 53 | मेरी बेटी 11 साल की है, सुकन्या समृद्धि खाता खुल सकता है? | A clear no: only for a girl under ten |
 | 54 | Press the mic, think for about 4 seconds, then say test 1 | It is still listening, and answers test 1 |
 | 55 | Switch off the phone's microphone access (Quick settings → Mic access), press the mic, wait until it stops, press again | After the second time it says no sound came from the microphone. Switch access back on and press again: it hears you, without reloading the page |
+| 56 | Open a card, tap the green 📍 button under "Where to go", then "use my location" and allow it | The nearest offices with distances. The first one is read out |
+| 57 | Tap 📍 and refuse the location, then say your district | It asks for the district, then shows the list |
+| 58 | सीतापुर में सबसे नज़दीकी अस्पताल कहाँ है? | Government hospitals in Sitapur, without asking for your location |
+| 59 | Tap the green button under a place | Google Maps opens with the way there |
+| 60 | नज़दीकी जन सेवा केंद्र कहाँ है? → your district | Often "not on this map", with a Google Maps button. It must not say there is none |
+| 61 | In Bengaluru: where is the nearest CSC? → use my location | Bangalore One centres near you |
 
 Short answers must still work after a silence: in test 9 say only "बिहार", in test 19 only "हाँ" or "नहीं".
 
@@ -113,6 +119,8 @@ Short answers must still work after a silence: in test 9 say only "बिहा�
 
 ## Known limits (not bugs)
 
+- The nearest-office list is OpenStreetMap, not a government list. Many service centres and block offices are missing from it.
+  Places are loaded for 17 states and territories; in the others the app offers Google Maps.
 - Some cards have no confirmed list of papers, for example Bihar's two pensions and the UP old-age pension. The app
   says to ask the office.
 - Some schemes have no confirmed amount. The app does not guess one.
