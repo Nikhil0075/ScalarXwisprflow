@@ -452,10 +452,11 @@ A short spoken notice on first mic use says not to say an Aadhaar number, bank d
 The green **📍 nearest** button sits next to "Where to go" on every card, on the result and under a missing paper. You can also ask ("नज़दीकी बैंक कहाँ है?"). The app then needs a place: the phone's location, or a district or town said or typed in Hindi, Odia or English.
 
 - It shows up to five places, nearest first, with the distance, a 🔊 button and the way on Google Maps.
+- If no district hospital is near (Bengaluru has none by that name on the map), it shows the larger government hospitals and says to ask first whether they do this work.
 - It looks for the office the official card names: service centre, government hospital, bank, post office, block, tehsil, panchayat and others.
 - The places are the app's **own copy of OpenStreetMap** ([`knowledge/nearby.json`](knowledge/nearby.json)), so no map company is asked and no key is needed. The phone sends a rough location (about 1 km) to the app's own server, which does not store it.
 - The map is made by volunteers. Hospitals are well covered; **service centres, ration shops and block offices mostly are not**. The app then says "not on this map" and offers a Google Maps search. It never says there is none.
-- **16 states and territories so far:** Assam, Bihar, Chhattisgarh, Delhi, Gujarat, Haryana, Himachal Pradesh, Jharkhand, Madhya Pradesh, Maharashtra, Odisha, Punjab, Rajasthan, Uttar Pradesh, Uttarakhand and West Bengal. Elsewhere the app says "not on this map" and offers the Google Maps search.
+- **17 states and territories so far:** Assam, Bihar, Chhattisgarh, Delhi, Gujarat, Haryana, Himachal Pradesh, Jharkhand, Karnataka, Madhya Pradesh, Maharashtra, Odisha, Punjab, Rajasthan, Uttar Pradesh, Uttarakhand and West Bengal. Elsewhere the app says "not on this map" and offers the Google Maps search.
 
 Rebuild: `python -X utf8 scripts/fetch-offices.py`, then `npm run nearby:build`. Districts and big cities come from Wikidata (`scripts/build-districts.py`).
 
@@ -631,13 +632,13 @@ The helpline numbers come from official government pages. The Hindi and Odia wor
 ## Testing
 
 ```bash
-npm test             # 641 offline tests: rules, numbers, voice turns, safety, cards, search
+npm test             # 659 offline tests: rules, numbers, voice turns, safety, cards, search
 npm run typecheck
 npm run live:check -- https://your-deployment   # 17 checks against a running site, with real keys
 npm run test:agent   # live scenarios against Gemini (uses quota)
 ```
 
-- **By hand:** [docs/TEST-SHEET.md](docs/TEST-SHEET.md) has 60 checks to say or tap on a phone.
+- **By hand:** [docs/TEST-SHEET.md](docs/TEST-SHEET.md) has 61 checks to say or tap on a phone.
 - **Silent microphone:** 54 turns with a fully silent mic in Chrome showed and sent nothing, where the version before had answered words nobody said in 7 of 34. "हाँ", "नहीं" and "बिहार" were understood at normal and at very low volume.
 - **Not yet tested:** physical Android phones after this change, and use by an older person without help.
 
@@ -690,7 +691,7 @@ The [3-minute demo](https://youtu.be/06bWaGR5GQk) was recorded on the first vers
 
 ## Limitations (honest)
 
-- The nearest-office list comes from OpenStreetMap, not from a government list. It covers 16 states and territories so far and has gaps, distances are in a straight line, and it does not know opening hours.
+- The nearest-office list comes from OpenStreetMap, not from a government list. It covers 17 states and territories so far and has gaps, distances are in a straight line, and it does not know opening hours.
 - Only disability and farming have an eligibility check. The other 16 sectors show official cards and answer questions.
 - State schemes are covered for some states only, and not completely. For other states the app uses national rules and says so.
 - 46 of the 123 cards have no confirmed papers list and 35 no confirmed benefit. The app does not guess them.

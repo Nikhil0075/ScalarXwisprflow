@@ -1,5 +1,5 @@
 import { inIndia, OFFICE_KINDS, type OfficeKind } from "@/lib/core/nearby";
-import { findNearby, findTown } from "@/lib/nearby.server";
+import { bigHospitals, findNearby, findTown } from "@/lib/nearby.server";
 
 export const runtime = "nodejs";
 
@@ -25,5 +25,8 @@ export async function POST(req: Request) {
   }
   const { kind, lat, lng } = b;
   if (!OFFICE_KINDS.includes(kind as OfficeKind) || typeof lat !== "number" || typeof lng !== "number" || !inIndia({ lat, lng })) return json({ error: "bad_request" }, 400);
-  return json({ places: findNearby(kind as OfficeKind, { lat, lng }) });
+  const at = { lat, lng };
+  const places = findNearby(kind as OfficeKind, at);
+  if (kind === "district_hospital" && !places.length) return json({ places: bigHospitals(at), instead: true });
+  return json({ places });
 }

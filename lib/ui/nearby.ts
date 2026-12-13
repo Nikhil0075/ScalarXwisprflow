@@ -24,9 +24,10 @@ async function post(body: unknown): Promise<Record<string, unknown> | null> {
 
 const near = (x: number) => Math.round(x * 100) / 100; // about 1 km: the exact spot stays on the phone
 
-/** null = could not be looked up (no network). */
-export async function fetchNearby(kind: OfficeKind, at: NearPlace): Promise<NearResult[] | null> {
-  return ((await post({ kind, lat: near(at.lat), lng: near(at.lng) }))?.places as NearResult[] | undefined) ?? null;
+/** null = could not be looked up (no network). `instead`: no district hospital near, these are other government hospitals. */
+export async function fetchNearby(kind: OfficeKind, at: NearPlace): Promise<{ places: NearResult[]; instead?: boolean } | null> {
+  const r = await post({ kind, lat: near(at.lat), lng: near(at.lng) });
+  return r?.places ? (r as { places: NearResult[]; instead?: boolean }) : null;
 }
 
 /** A smaller town, from the server's longer list. */

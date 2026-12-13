@@ -164,9 +164,11 @@ Google ADK with `gemini-3.5-flash-lite`, stateless, 9-second limit.
 
 `scripts/fetch-offices.py` gets the named offices and towns of each state from OpenStreetMap, and `scripts/build-nearby.ts`
 sorts them into kinds with the rules in `lib/nearby-kinds.ts`. The rules leave a place out when its name is unclear: private,
-eye, dental and Ayurvedic hospitals are not "government hospital". `lib/nearby.server.ts` reads the file and returns the five
+eye, dental and Ayurvedic hospitals are not "government hospital", and neither are ESI and CGHS ones, which serve members only.
+Office names differ by state (Karnataka: Taluk Office, Deputy Commissioner, Bangalore One), so `scripts/build-nearby.ts` lists the
+states whose names have been checked. `lib/nearby.server.ts` reads the file and returns the five
 nearest within 25 km, or 60 km if there is nothing closer. Offices that exist in every village or block have a shorter reach
-(8 to 25 km), because a far one only means the near one is missing from the map.
+(8 to 40 km), because a far one only means the near one is missing from the map.
 
 A place name is matched by sound (`placeIn`), so "मुजफ्फरपुर", "Muzaffarpur" and a small mishearing all work. The user's own
 state comes first when two towns share a name.

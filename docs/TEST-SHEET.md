@@ -111,6 +111,7 @@ Added after the round of 12 December 2026:
 | 58 | सीतापुर में सबसे नज़दीकी अस्पताल कहाँ है? | Government hospitals in Sitapur, without asking for your location |
 | 59 | Tap the green button under a place | Google Maps opens with the way there |
 | 60 | नज़दीकी जन सेवा केंद्र कहाँ है? → your district | Often "not on this map", with a Google Maps button. It must not say there is none |
+| 61 | In Bengaluru: where is the nearest CSC? → use my location | Bangalore One centres near you |
 
 Short answers must still work after a silence: in test 9 say only "बिहार", in test 19 only "हाँ" or "नहीं".
 
@@ -119,7 +120,7 @@ Short answers must still work after a silence: in test 9 say only "बिहा�
 ## Known limits (not bugs)
 
 - The nearest-office list is OpenStreetMap, not a government list. Many service centres and block offices are missing from it.
-  Places are loaded for 16 states and territories; in the others the app offers Google Maps.
+  Places are loaded for 17 states and territories; in the others the app offers Google Maps.
 - Some cards have no confirmed list of papers, for example Bihar's two pensions and the UP old-age pension. The app
   says to ask the office.
 - Some schemes have no confirmed amount. The app does not guess one.

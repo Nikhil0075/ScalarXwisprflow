@@ -11,8 +11,8 @@ Newest first. Numbers in brackets are pull requests.
 - Uses the phone's location, or a district or town said or typed in Hindi, Odia or English.
 - The places are the app's own copy of OpenStreetMap. No map service is asked, and the location is not stored.
 - Where the map has no such office, the app says so and offers a Google Maps search.
-- Places are loaded for 16 states and territories so far: Assam, Bihar, Chhattisgarh, Delhi, Gujarat, Haryana, Himachal Pradesh, Jharkhand, Madhya Pradesh, Maharashtra, Odisha, Punjab, Rajasthan, Uttar Pradesh, Uttarakhand and West Bengal.
-- 641 automatic tests.
+- Places are loaded for 17 states and territories so far: Assam, Bihar, Chhattisgarh, Delhi, Gujarat, Haryana, Himachal Pradesh, Jharkhand, Karnataka, Madhya Pradesh, Maharashtra, Odisha, Punjab, Rajasthan, Uttar Pradesh, Uttarakhand and West Bengal.
+- 659 automatic tests.
 
 ## 1.0.0 — 12 December 2026
 

@@ -38,7 +38,7 @@ export default function NearbySheet({ lang, kinds, kind, onKind, place, onPlace,
   const [typed, setTyped] = useState("");
   const [locating, setLocating] = useState(false);
   const [problem, setProblem] = useState<string | null>(null);
-  const [found, setFound] = useState<{ key: string; places: NearResult[] | null } | null>(null);
+  const [found, setFound] = useState<{ key: string; places: NearResult[] | null; instead?: boolean } | null>(null);
   const [again, setAgain] = useState(0);
   const key = place ? `${kind}:${place.lat}:${place.lng}:${again}` : "";
   const onSayRef = useRef(onSay);
@@ -55,19 +55,26 @@ export default function NearbySheet({ lang, kinds, kind, onKind, place, onPlace,
     };
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
+  const insteadNote = L(
+    "ज़िला अस्पताल पास के नक्शे पर नहीं मिला। ये सरकारी अस्पताल हैं। जाने से पहले पूछ लीजिए कि आपका काम यहाँ होता है या नहीं।",
+    "No district hospital on the map near you. These are government hospitals. Ask first whether they can do your work.",
+    "ପାଖ ମାନଚିତ୍ରରେ ଜିଲ୍ଲା ହସ୍ପିଟାଲ ମିଳିଲା ନାହିଁ। ଏଗୁଡ଼ିକ ସରକାରୀ ହସ୍ପିଟାଲ। ଯିବା ପୂର୍ବରୁ ପଚାରନ୍ତୁ ଆପଣଙ୍କ କାମ ଏଠାରେ ହୁଏ କି ନାହିଁ।",
+  );
   const line = (p: NearResult, at: NearPlace) => `${p.name}, ${distanceWords(kmBetween(at, p), lang)}`;
 
   useEffect(() => {
     if (!place) return;
     let live = true;
-    void fetchNearby(kind, place).then((places) => {
+    void fetchNearby(kind, place).then((res) => {
       if (!live) return;
       // Sorted again here: the phone knows the exact spot, the server only a rounded one.
-      const sorted = places?.slice().sort((a, b) => kmBetween(place, a) - kmBetween(place, b)) ?? null;
-      setFound({ key, places: sorted });
+      const sorted = res?.places.slice().sort((a, b) => kmBetween(place, a) - kmBetween(place, b)) ?? null;
+      setFound({ key, places: sorted, instead: res?.instead });
       const top = sorted?.[0];
       onSayRef.current(
-        top
+        top && res?.instead
+          ? `${insteadNote} ${L("सबसे पास", "Nearest", "ସବୁଠାରୁ ପାଖ")}: ${line(top, place)}.`
+          : top
           ? L(`नक्शे पर सबसे नज़दीक: ${line(top, place)} दूर। जाने से पहले पूछ लीजिए कि खुला है।`, `Nearest on the map: ${line(top, place)} away. Check that it is open before you go.`, `ମାନଚିତ୍ରରେ ସବୁଠାରୁ ପାଖ: ${line(top, place)} ଦୂର। ଯିବା ପୂର୍ବରୁ ଖୋଲା ଅଛି କି ପଚାରି ନିଅନ୍ତୁ।`)
           : L(`${name} इस नक्शे पर नहीं मिला। गूगल मैप्स वाला बटन दबाकर देखिए।`, `I couldn't find it on this map: ${name}. Tap the Google Maps button to look there.`, `${name} ଏହି ମାନଚିତ୍ରରେ ମିଳିଲା ନାହିଁ। ଗୁଗଲ ମ୍ୟାପ୍ସ ବଟନ ଦବାଇ ଦେଖନ୍ତୁ।`),
       );
@@ -195,6 +202,8 @@ export default function NearbySheet({ lang, kinds, kind, onKind, place, onPlace,
                 {L("ध्यान दें: काम आपके अपने इलाक़े के दफ़्तर में होगा।", "Note: your own area's office is the one that can help you.", "ଧ୍ୟାନ ଦିଅନ୍ତୁ: କାମ ଆପଣଙ୍କ ନିଜ ଅଞ୍ଚଳର ଅଫିସରେ ହେବ।")}
               </p>
             )}
+
+            {places && places.length > 0 && ready?.instead && <p className="rounded-2xl bg-tile-yellow px-4 py-2 text-[15px] font-semibold text-ink">{insteadNote}</p>}
 
             {places && places.length > 0 && (
               <ol className="flex flex-col gap-2.5">

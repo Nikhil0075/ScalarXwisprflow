@@ -36,7 +36,7 @@ export const OFFICES: Record<OfficeKind, Office> = {
   },
   csc: {
     icon: "💻", name: { hi: "जन सेवा केंद्र (CSC)", en: "Common Service Centre (CSC)", or: "ଜନ ସେବା କେନ୍ଦ୍ର (CSC)" }, maps: "Common Service Centre CSC",
-    written: /common service centre|\bcsc\b|lok seva kendra|e-mitra|service kiosk|state seva kendra/i, said: /\bcsc\b|\bcommon\s+service\b|\bjan\s*se[vw]a\b|\blok\s*se[vw]a\b|\be-?\s?mitra\b|सीएससी|जन\s*सेवा|लोक\s*सेवा|ई\s*-?\s*मित्र|ସିଏସସି|ଜନ\s*ସେବା|ସାଧାରଣ\s*ସେବା/i,
+    written: /common service centre|\bcsc\b|lok seva kendra|e-mitra|service kiosk|state seva kendra/i, said: /\bcsc\b|\bcommon\s+service\b|\bjan\s*se[vw]a\b|\blok\s*se[vw]a\b|\be-?\s?mitra\b|\b(bangalore|bengaluru|karnataka|grama?)\s*one\b|(बैंगलोर|बेंगलुरु|कर्नाटक)\s*(वन|one)|सीएससी|जन\s*सेवा|लोक\s*सेवा|ई\s*-?\s*मित्र|ସିଏସସି|ଜନ\s*ସେବା|ସାଧାରଣ\s*ସେବା/i,
   },
   bank: {
     icon: "🏦", name: { hi: "बैंक", en: "Bank", or: "ବ୍ୟାଙ୍କ" }, maps: "bank branch",
@@ -56,15 +56,15 @@ export const OFFICES: Record<OfficeKind, Office> = {
   },
   tehsil: {
     icon: "🏛", name: { hi: "तहसील", en: "Tehsil office", or: "ତହସିଲ ଅଫିସ" }, maps: "tehsil office",
-    written: /tehsil|subdivision officer|sub-divisional/i, said: /\bte?ha?sil\b|तहसील|अंचल\s*(कार्यालय|ऑफिस)|ତହସିଲ/i,
+    written: /tehsil|subdivision officer|sub-divisional/i, said: /\bte?ha?sil\b|\btaluka?\s*office\b|तालुका?\s*(ऑफिस|office|कार्यालय)|तहसील|अंचल\s*(कार्यालय|ऑफिस)|ତହସିଲ/i,
   },
   municipality: {
     icon: "🏛", name: { hi: "नगर पालिका", en: "Municipality office", or: "ପୌରପାଳିକା" }, maps: "municipal office",
-    written: /municipality(?! lists)|urban local body|urban body|ward office/i, said: /\bmunicipal|\bnagar\s*(nigam|palika|parishad)\b|नगर\s*(निगम|पालिका|परिषद)|ପୌର/i,
+    written: /municipality(?! lists)|urban local body|urban body|ward office/i, said: /\bmunicipal|\bbbmp\b|बीबीएमपी|\bnagar\s*(nigam|palika|parishad)\b|नगर\s*(निगम|पालिका|परिषद)|ପୌର/i,
   },
   collector: {
     icon: "🏛", name: { hi: "कलेक्टर ऑफ़िस", en: "Collector's office", or: "ଜିଲ୍ଲାପାଳ ଅଫିସ" }, maps: "district collector office",
-    written: /collector(?!ates)|district magistrate/i, said: /\bcollect(or|orate)\b|\bd\.?m\.?\s+office\b|कलेक्टर|कलेक्ट्रेट|डीएम\s*(ऑफिस|कार्यालय)|ଜିଲ୍ଲାପାଳ|କଲେକ୍ଟର/i,
+    written: /collector(?!ates)|district magistrate/i, said: /\bcollect(or|orate)\b|\bd\.?[mc]\.?\s+office\b|\bdeputy\s+commissioner\b|कलेक्टर|कलेक्ट्रेट|डीएम\s*(ऑफिस|कार्यालय)|ଜିଲ୍ଲାପାଳ|କଲେକ୍ଟର/i,
   },
   welfare: {
     icon: "🏛", name: { hi: "समाज कल्याण दफ़्तर", en: "Social welfare office", or: "ସମାଜ କଲ୍ୟାଣ ଅଫିସ" }, maps: "district social welfare office",

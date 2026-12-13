@@ -7,6 +7,8 @@ import { kmBetween, OFFICE_KINDS, type DistrictRow, type OfficeKind } from "../l
 import { kindsOf, toResult, type RawPlace } from "../lib/nearby-kinds";
 
 const DIR = "knowledge/raw/osm";
+/** The states in the app. A fetched state not named here stays out until its office names have been looked at. */
+const STATES = "IN-AS IN-BR IN-CG IN-DL IN-GJ IN-HP IN-HR IN-JH IN-KA IN-MH IN-MP IN-OD IN-PB IN-RJ IN-UK IN-UP IN-WB".split(" ");
 const CODES: Record<string, string> = { "IN-OD": "IN-OR", "IN-CG": "IN-CT" }; // the codes used in the rest of the app
 const offices = Object.fromEntries(OFFICE_KINDS.map((k) => [k, [] as [string, string, number, number][]])) as Record<OfficeKind, [string, string, number, number][]>;
 const towns: DistrictRow[] = [];
@@ -19,9 +21,8 @@ const plain = (s = "") => s.toLowerCase().replace(/\b(district|city)\b|[^a-z]/g,
 const seats = new Map((JSON.parse(fs.readFileSync("public/data/districts.json", "utf8")) as DistrictRow[]).map((d) => [`${d[0]}:${plain(d[1])}`, { lat: d[4], lng: d[5] }]));
 let misplaced = 0;
 
-for (const f of fs.readdirSync(DIR).sort()) {
-  const state = f.replace(".json", "");
-  for (const raw of JSON.parse(fs.readFileSync(`${DIR}/${f}`, "utf8")) as RawPlace[]) {
+for (const state of STATES) {
+  for (const raw of JSON.parse(fs.readFileSync(`${DIR}/${state}.json`, "utf8")) as RawPlace[]) {
     const r = toResult(raw);
     if (raw.t.place) {
       towns.push([CODES[state] ?? state, r.name, raw.t["name:hi"] ?? "", raw.t["name:or"] ?? "", Math.round(r.lat * 100) / 100, Math.round(r.lng * 100) / 100]);

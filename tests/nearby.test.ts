@@ -132,6 +132,20 @@ describe("which places on the map count", () => {
     ["Purani Tehsil", "office=government", []],
     ["Janpad Panchayat Geedam", "office=government", ["block"]],
     ["Ration Store", "shop=convenience", []],
+    ["Bangalore One Citizen Service Center", "office=government", ["csc"]],
+    ["One Stop Party Shop", "shop=toys", []],
+    ["Bengaluru North Taluk Office", "office=government", ["tehsil"]],
+    ["Deputy Commissioner's Office", "office=government", ["collector"]],
+    ["Commissioner of Railway Safety", "office=government", []],
+    ["Taluk Panchayat Samiti", "office=government", ["block"]],
+    ["Grama Panchayathi Hoovinahalli", "office=government", ["panchayat"]],
+    ["BBMP Ward Office", "office=government", ["municipality"]],
+    ["BJP Office Madiwala Ward", "office=political_party", []],
+    ["Namma Clinic", "amenity=clinic", ["hospital"]],
+    ["Sindhu Clinic", "amenity=clinic", []],
+    ["Taluk Hospital, Magadi", "amenity=hospital", ["hospital"]],
+    ["CGHS Dispensary No.1", "amenity=clinic", []],
+    ["ESI Hospital Peenya", "amenity=hospital", []],
     ["Swarnamoyee Indane GAS Godown", "shop=gas", []],
     ["Aident Social Welfare Organisation", "office=ngo", []],
     ["Aadhar Shila Vridha Ashram", "amenity=social_facility", []],
@@ -157,7 +171,7 @@ describe("which places on the map count", () => {
 describe("the nearest, from the app's own copy of the map", () => {
   const km = (k: OfficeKind, at: { lat: number; lng: number }) => findNearby(k, at).map((p) => kmBetween(at, p));
   it("finds hospitals, banks and post offices near towns in our states, nearest first", () => {
-    for (const town of ["Koraput", "Bhubaneswar", "Sitapur", "Muzaffarpur", "Ranchi", "Raipur", "Jaipur", "Bhopal", "Amethi", "Patiala", "Pune", "Kolkata", "Guwahati"]) {
+    for (const town of ["Koraput", "Bhubaneswar", "Sitapur", "Muzaffarpur", "Ranchi", "Raipur", "Jaipur", "Bhopal", "Amethi", "Patiala", "Pune", "Kolkata", "Guwahati", "Bangalore", "मैसूर"]) {
       const at = placeIn(town, rows, undefined, true)!;
       for (const k of ["hospital", "bank"] as const) {
         const d = km(k, at);
@@ -174,6 +188,29 @@ describe("the nearest, from the app's own copy of the map", () => {
   });
   it("finds nothing in the sea instead of something far away", () => expect(findNearby("hospital", { lat: 15, lng: 88 })).toEqual([]));
   it("knows smaller towns too", () => expect(findTown("जयपुर", "IN-OR")?.name?.en).toBe("Jeypore"));
+});
+
+describe("Bengaluru", () => {
+  const at = placeIn("बैंगलोर में", rows)!;
+  it("knows the city by its old and new names", () => {
+    for (const t of ["Bangalore", "Bengaluru", "बैंगलोर", "बंगलौर", "बेंगलुरु"]) expect(placeIn(t, rows, undefined, true)?.name?.en, t).toBe("Bengaluru");
+  });
+  it("finds Bangalore One, Aadhaar, taluk and BBMP offices", () => {
+    expect(findNearby("csc", at)[0].name).toMatch(/Bangalore One/);
+    for (const k of ["aadhaar", "tehsil", "municipality", "post_office", "gas"] as const) expect(findNearby(k, at).length, k).toBeGreaterThan(0);
+  });
+  it("does not send people to the next district's hospital or collector", async () => {
+    const r = await (await POST(new Request("http://x/api/nearby", { method: "POST", body: JSON.stringify({ kind: "district_hospital", lat: at.lat, lng: at.lng }) }))).json();
+    expect(r.instead).toBe(true);
+    expect(r.places.length).toBeGreaterThan(2);
+    for (const p of r.places) expect(p.name).not.toMatch(/Ramanagara|clinic|dispensary|matern/i);
+    expect(findNearby("collector", at)).toEqual([]);
+  });
+  it("understands the offices' local names", () => {
+    expect(nearbyAsked("बैंगलोर वन कहाँ है")?.kinds).toEqual(["csc"]);
+    expect(nearbyAsked("where is the nearest taluk office")?.kinds).toEqual(["tehsil"]);
+    expect(nearbyAsked("nearest BBMP office")?.kinds).toEqual(["municipality"]);
+  });
 });
 
 describe("/api/nearby", () => {
