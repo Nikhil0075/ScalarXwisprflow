@@ -9,6 +9,7 @@ import DocPicture from "./DocPicture";
 import DocSheet from "./DocSheet";
 import { checklist, officeScript } from "@/lib/conversation/next-steps";
 import type { Sector } from "@/lib/core/sectors";
+import { officesIn, type OfficeKind } from "@/lib/core/nearby";
 
 const TONE: Record<string, { card: string; badge: string }> = {
   green: { card: "bg-leaf-soft", badge: "bg-leaf text-white" },
@@ -34,6 +35,8 @@ interface Props {
   sector?: Sector;
   /** Start the other sector, keeping household facts (only on tap). */
   onOtherSector?: (s: Sector) => void;
+  /** Open the list of nearby offices of these kinds. */
+  onNearby: (kinds: OfficeKind[]) => void;
 }
 
 function Pin() {
@@ -45,12 +48,14 @@ function Pin() {
   );
 }
 
-export default function ResultsPanel({ summary, lang, docState, onToggleDoc, onSetDoc, udidBand, onSpeak, onRestart, speaking, sector, onOtherSector }: Props) {
+export default function ResultsPanel({ summary, lang, docState, onToggleDoc, onSetDoc, udidBand, onSpeak, onRestart, speaking, sector, onOtherSector, onNearby }: Props) {
   const [viewDoc, setViewDoc] = useState<string | null>(null);
   const hi = lang === "hi";
   const L = pick(lang);
   const missingDocs = summary.documents.filter((d) => docState[d.id] === false);
   const ready = summary.documents.filter((d) => docState[d.id] === true).length;
+  const nextOffices = officesIn(summary.results.find((r) => r.scheme.id === summary.nextStep?.schemeId)?.scheme.where_en);
+  const missingOffices = [...new Set(missingDocs.flatMap((d) => officesIn(d.info.where_en)))];
   const allGood = summary.results.some((r) => r.outcome === "potentially_eligible" || r.outcome === "have_it");
 
   return (
@@ -75,6 +80,11 @@ export default function ResultsPanel({ summary, lang, docState, onToggleDoc, onS
             </span>
             <p className="mt-3 text-[24px] font-bold leading-tight text-leaf">{summary.nextStep.where}</p>
             {summary.nextStep.place && <p className="mt-1 text-[17px] font-semibold text-ink">📍 {summary.nextStep.place}</p>}
+            {nextOffices.length > 0 && (
+            <button onClick={() => onNearby(nextOffices)} className="press no-print mt-2 rounded-full bg-leaf px-4 py-2.5 text-[16px] font-bold text-white shadow-sm">
+              📍 {L("सबसे नज़दीकी जगह दिखाइए", "Find the nearest one", "ସବୁଠାରୁ ପାଖ ସ୍ଥାନ ଦେଖାନ୍ତୁ")}
+            </button>
+            )}
             <div className="relative mt-3 h-28">
               <img src="/illustrations/village.svg" alt="" className="absolute inset-x-0 bottom-0 w-full rounded-2xl object-cover" onError={(e) => (e.currentTarget.style.display = "none")} />
               <div className="absolute left-1/2 top-0 -translate-x-1/2">
@@ -228,6 +238,11 @@ export default function ResultsPanel({ summary, lang, docState, onToggleDoc, onS
                   </li>
                 ))}
               </ul>
+              {missingOffices.length > 0 && (
+            <button onClick={() => onNearby(missingOffices)} className="press no-print mt-2 rounded-full bg-leaf px-4 py-2.5 text-[16px] font-bold text-white shadow-sm">
+              📍 {L("सबसे नज़दीकी जगह दिखाइए", "Find the nearest one", "ସବୁଠାରୁ ପାଖ ସ୍ଥାନ ଦେଖାନ୍ତୁ")}
+            </button>
+              )}
             </div>
           )}
         </section>

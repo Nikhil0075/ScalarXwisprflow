@@ -1,6 +1,6 @@
 {
   "name": "sahayak-setu",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "description": "Voice-first guide to Indian government benefits. Works with no API keys.",
   "scripts": {
@@ -18,6 +18,7 @@
     "live:check": "node --env-file=.env ./node_modules/jiti/lib/jiti-cli.mjs scripts/live-check.ts",
     "rag:setup": "node --env-file=.env ./node_modules/jiti/lib/jiti-cli.mjs scripts/rag-setup.ts",
     "sample:qr": "node ./node_modules/jiti/lib/jiti-cli.mjs scripts/sample-qr.ts",
+    "nearby:build": "node ./node_modules/jiti/lib/jiti-cli.mjs scripts/build-nearby.ts",
     "catalog:build": "python scripts/build_open_catalog.py"
   },
   "dependencies": {

@@ -2,6 +2,18 @@
 
 Newest first. Numbers in brackets are pull requests.
 
+## 1.1.0 — 13 December 2026
+
+### Find the nearest office
+- A green 📍 button on every card with a place to go, on the result and under a missing paper. It lists the nearest offices of the
+  kind the card names, with the distance and the way.
+- Works by voice too: "सीतापुर में सबसे नज़दीकी अस्पताल कहाँ है?"
+- Uses the phone's location, or a district or town said or typed in Hindi, Odia or English.
+- The places are the app's own copy of OpenStreetMap. No map service is asked, and the location is not stored.
+- Where the map has no such office, the app says so and offers a Google Maps search.
+- Places are loaded for 16 states and territories so far: Assam, Bihar, Chhattisgarh, Delhi, Gujarat, Haryana, Himachal Pradesh, Jharkhand, Madhya Pradesh, Maharashtra, Odisha, Punjab, Rajasthan, Uttar Pradesh, Uttarakhand and West Bengal.
+- 641 automatic tests.
+
 ## 1.0.0 — 12 December 2026
 
 The hackathon final. Eighteen kinds of help instead of two, and three rounds of testing on the live site.

@@ -29,7 +29,10 @@ import { detectSarvam, finishListening, holdListening, listen, playFiller, speak
 import { keytermsFor } from "@/lib/speech/keyterms";
 import { factChips, isKeyword, progress } from "@/lib/ui/chips";
 import { followUpInvite, followUps } from "@/lib/core/followups";
+import { nearbyAsked, officesForCard, officesIn, placeIn, type NearPlace, type OfficeKind } from "@/lib/core/nearby";
+import { fetchPlace, loadDistricts } from "@/lib/ui/nearby";
 import AadhaarSheet from "./AadhaarSheet";
+import NearbySheet from "./NearbySheet";
 import Logo from "./Logo";
 import DocTiles from "./DocTiles";
 import Orb, { type OrbStatus } from "./Orb";
@@ -132,6 +135,20 @@ export default function SahayakApp() {
   const [micOpen, setMicOpen] = useState(false);
   const [agentReply, setAgentReply] = useState<{ text: string; key: string; sources: { title: string; url: string }[]; suggest?: string[]; papers?: PaperTile[] } | null>(null);
 
+  /** The "nearest office" sheet, and the place they gave (kept only until the app starts over). */
+  const [near, setNearState] = useState<{ kinds: OfficeKind[]; kind: OfficeKind; note?: string; finding?: boolean } | null>(null);
+  const nearRef = useRef(near);
+  const setNear = (n: typeof near) => {
+    nearRef.current = n;
+    setNearState(n);
+  };
+  const [myPlace, setMyPlaceState] = useState<NearPlace | null>(null);
+  const myPlaceRef = useRef(myPlace);
+  const setMyPlace = (p: NearPlace | null) => {
+    myPlaceRef.current = p;
+    setMyPlaceState(p);
+  };
+
   const sarvam = useRef(false);
   const slowRef = useRef(false);
   const voiceMode = useRef(false);
@@ -182,6 +199,7 @@ export default function SahayakApp() {
   goBackRef.current = goBack;
   useEffect(() => {
     if (screen === lastScreen.current) return;
+    setNear(null);
     // After Back lands on an inner screen (a sector's list), one entry is put back so the next Back goes home.
     const wasPop = popping.current;
     popping.current = false;
@@ -397,6 +415,7 @@ export default function SahayakApp() {
   function showUrgent(kind: Urgent, text: string) {
     runId.current++;
     stopSpeaking();
+    setNear(null);
     demo.current = null;
     voiceMode.current = false; // don't push for an answer; they can tap the mic whenever they want
     if (sessionRef.current.autoLang) setSession({ ...sessionRef.current, lang: detectLang(text) });
@@ -426,6 +445,7 @@ export default function SahayakApp() {
         voiceMode.current = false;
         return answerFixed(input.text, fake.reply, fake.sources, replyLang);
       }
+      if (handleNearby(input.text, replyLang)) return;
       const udid = udidPapers(input.text, replyLang);
       if (udid) {
         // Asked in the middle of our questions: answer, then ask the waiting question again.
@@ -473,6 +493,93 @@ export default function SahayakApp() {
       }
     }
     handleLocal(input, isDemo);
+  }
+
+  /** The offices the open card, or the results on the screen, send them to. */
+  function officesHere(): OfficeKind[] {
+    const s = sessionRef.current;
+    const card = s.topic?.scheme ? cardFor(catalogRef.current, s.topic.scheme, s.region) : undefined;
+    if (card) return officesForCard(card.where?.en);
+    if (nextStep(s).kind !== "done") return [];
+    const sum = summarize(s);
+    return officesIn(sum.results.find((r) => r.scheme.id === sum.nextStep?.schemeId)?.scheme.where_en);
+  }
+
+  /** Open the sheet. The place is the one already given, or the district on a scanned Aadhaar card; else it is asked for. */
+  async function openNearby(kinds: OfficeKind[], said = "", first?: OfficeKind) {
+    const run = ++runId.current;
+    stopSpeaking();
+    setStatus("idle");
+    demo.current = null;
+    if (!started) setStarted(true);
+    setNear({ kinds, kind: first ?? kinds[0] });
+    const s = sessionRef.current;
+    const rows = await loadDistricts();
+    if (run !== runId.current || !nearRef.current) return;
+    const named = said ? placeIn(said, rows, s.region) : undefined;
+    const scanned = !named && !myPlaceRef.current && s.place?.district ? placeIn(s.place.district, rows, s.region, true) : undefined;
+    const place = named ?? scanned;
+    if (place) setMyPlace(place); // the sheet looks it up and says the nearest one
+    if (place || myPlaceRef.current) return;
+    askPlace(pick(s.lang)("लोकेशन वाला बटन दबाइए, या अपने ज़िले या शहर का नाम बोलिए।", "Tap the location button, or say your district or town.", "ଲୋକେସନ ବଟନ ଦବାନ୍ତୁ, କିମ୍ବା ଆପଣଙ୍କ ଜିଲ୍ଲା ବା ସହରର ନାମ କୁହନ୍ତୁ।"));
+  }
+
+  /** Ask for the place; in a spoken conversation the mic opens for the answer. */
+  function askPlace(text: string) {
+    const run = runId.current;
+    void say(text, { record: false }).then(() => {
+      if (run === runId.current && nearRef.current && !myPlaceRef.current && voiceMode.current && canListen) startListening();
+    });
+  }
+
+  /** A district or town, said or typed in the sheet. */
+  async function setPlaceFrom(text: string) {
+    const at = nearRef.current;
+    if (!at) return;
+    const run = ++runId.current;
+    stopSpeaking();
+    setStatus("idle");
+    setNear({ ...at, note: undefined, finding: true });
+    const s = sessionRef.current;
+    let place = placeIn(text, await loadDistricts(), s.region, true) ?? null;
+    // "जयपुर" is Jaipur, and also Jeypore in Odisha: a town of their own state comes first.
+    const home = !!s.regionKnown && !!s.region && s.region !== "IN";
+    if (!place || (home && place.state !== s.region)) {
+      const town = await fetchPlace(text, s.region);
+      if (town && (!place || town.state === s.region)) place = town;
+    }
+    if (run !== runId.current || !nearRef.current) return;
+    if (place) {
+      setNear({ ...nearRef.current, finding: false });
+      setMyPlace(place);
+      return;
+    }
+    const sorry = pick(s.lang)("यह जगह समझ नहीं आई। अपने ज़िले का नाम बताइए।", "I don't know that place. Tell me the name of your district.", "ଏହି ସ୍ଥାନ ବୁଝିପାରିଲି ନାହିଁ। ଆପଣଙ୍କ ଜିଲ୍ଲାର ନାମ କୁହନ୍ତୁ।");
+    setNear({ ...nearRef.current, finding: false, note: sorry });
+    if (++misses.current >= 2) voiceMode.current = false;
+    askPlace(sorry);
+  }
+
+  /** "Where is the nearest bank?" opens the sheet; while it is open, a place name answers it. No AI. */
+  function handleNearby(text: string, lng: Lang): boolean {
+    const asked = nearbyAsked(text);
+    const open = nearRef.current;
+    if (asked) {
+      setSession({ ...sessionRef.current, lang: lng });
+      setHeard({ text });
+      setHint(null);
+      misses.current = 0;
+      const here = officesHere();
+      const kinds = [...new Set([...asked.kinds, ...here, ...(asked.kinds.length || here.length ? [] : (["csc", "block"] as OfficeKind[]))])];
+      void openNearby(kinds, text, kinds[0]);
+      return true;
+    }
+    if (open && !myPlaceRef.current && text.trim().split(/\s+/).length <= 6 && !looksLikeQuestion(text)) {
+      void setPlaceFrom(text);
+      return true;
+    }
+    if (open) setNear(null); // they moved on to something else
+    return false;
   }
 
   /** A fixed answer that changes nothing else: no AI, no card opened. */
@@ -860,6 +967,8 @@ export default function SahayakApp() {
 
   function reset() {
     setUrgent(null);
+    setNear(null);
+    setMyPlace(null); // shared phones: the next person starts without it
     runId.current++;
     stopSpeaking();
     stopListening();
@@ -1278,6 +1387,7 @@ export default function SahayakApp() {
               cue("tap");
               say(t, { record: false });
             }}
+            onNearby={(k) => (cue("tap"), (voiceMode.current = false), void openNearby(k))}
             onRestart={restart}
             speaking={status === "speaking"}
           />
@@ -1465,6 +1575,7 @@ export default function SahayakApp() {
                       cue("tap");
                       say(cardSpeech(card, lang), { record: false });
                     }}
+                    onNearby={(k) => (cue("tap"), (voiceMode.current = false), void openNearby(k))}
                   />
                   <div className="mt-3">{askSection}</div>
                 </>
@@ -1637,6 +1748,47 @@ export default function SahayakApp() {
         >
           <span aria-hidden>{status === "listening" ? "●" : status === "speaking" ? "🔊" : status === "thinking" ? "…" : "🎤"}</span>
         </button>
+      )}
+
+      {near && (
+        <NearbySheet
+          lang={lang}
+          kinds={near.kinds}
+          kind={near.kind}
+          note={near.note ?? null}
+          finding={!!near.finding}
+          onKind={(kind) => setNear({ ...near, kind, note: undefined })}
+          place={myPlace}
+          onPlace={(p) => {
+            runId.current++;
+            stopSpeaking();
+            stopListening();
+            setStatus("idle");
+            voiceMode.current = false;
+            setNear({ ...near, note: undefined });
+            setMyPlace(p);
+          }}
+          onPlaceText={(t) => {
+            cue("tap");
+            voiceMode.current = false;
+            stopListening();
+            void setPlaceFrom(hidePrivateNumbers(t));
+          }}
+          listening={status === "listening"}
+          heard={heard?.live ? heard.text : undefined}
+          onMic={canListen ? onOrb : undefined}
+          onSay={speakNow}
+          onClose={() => {
+            cue("tap");
+            runId.current++;
+            stopSpeaking();
+            stopListening();
+            voiceMode.current = false;
+            setHeard((h) => (h?.live ? null : h));
+            setStatus("idle");
+            setNear(null);
+          }}
+        />
       )}
 
       {showConsent && (

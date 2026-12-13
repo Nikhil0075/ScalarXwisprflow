@@ -5,6 +5,7 @@ import { openSectorName, REGIONS } from "@/lib/core/open";
 import type { Lang } from "@/lib/core/types";
 import { cardTiles } from "@/lib/ui/doc-match";
 import { cardFor, cardsFor, type OpenCard, type OpenCatalog } from "@/lib/ui/open-catalog";
+import { officesForCard, type OfficeKind } from "@/lib/core/nearby";
 import DocTiles from "./DocTiles";
 
 const TILE_BG = ["bg-tile-yellow", "bg-tile-peach", "bg-tile-green", "bg-tile-lilac"];
@@ -57,8 +58,9 @@ export function SchemeTiles({ lang, cards, onPick }: { lang: Lang; cards: OpenCa
 }
 
 /** One scheme's official card: only fields that have official evidence are shown. */
-function SchemeCard({ lang, card, onSpeak, onSay, onBack }: { lang: Lang; card: OpenCard; onSpeak: () => void; onSay: (text: string) => void; onBack: () => void }) {
+function SchemeCard({ lang, card, onSpeak, onSay, onBack, onNearby }: { lang: Lang; card: OpenCard; onSpeak: () => void; onSay: (text: string) => void; onBack: () => void; onNearby: (kinds: OfficeKind[]) => void }) {
   const L = pick(lang);
+  const offices = officesForCard(card.where?.en);
   const host = (u: string) => u.replace(/^https?:\/\/(www\.)?/, "").split("/")[0];
   return (
     <article className="rise-in overflow-hidden rounded-[28px] bg-white shadow-[0_12px_30px_-14px_rgba(122,90,69,0.55)]">
@@ -110,6 +112,11 @@ function SchemeCard({ lang, card, onSpeak, onSay, onBack }: { lang: Lang; card: 
               ? t3(card.where, lang)
               : L("अपने ब्लॉक ऑफिस या नज़दीकी जन सेवा केंद्र (CSC) पर पूछिए।", "Ask at your block office or the nearest Common Service Centre (CSC).", "ଆପଣଙ୍କ ବ୍ଲକ ଅଫିସ କିମ୍ବା ନିକଟସ୍ଥ ସାଧାରଣ ସେବା କେନ୍ଦ୍ର (CSC)ରେ ପଚାରନ୍ତୁ।")}
           </p>
+          {offices.length > 0 && (
+            <button onClick={() => onNearby(offices)} className="press no-print mt-2 rounded-full bg-leaf px-4 py-2.5 text-[16px] font-bold text-white shadow-sm">
+              📍 {L("सबसे नज़दीकी जगह दिखाइए", "Find the nearest one", "ସବୁଠାରୁ ପାଖ ସ୍ଥାନ ଦେଖାନ୍ତୁ")}
+            </button>
+          )}
         </section>
         <div className="flex flex-wrap gap-2">
           {card.helpline && (
@@ -149,6 +156,8 @@ export default function TopicPanel(props: {
   onRegion: (region: string) => void;
   onSpeakCard: (card: OpenCard) => void;
   onSay: (text: string) => void;
+  /** Open the list of nearby offices of these kinds. */
+  onNearby: (kinds: OfficeKind[]) => void;
 }) {
   const { lang, sector, scheme, region, catalog } = props;
   const L = pick(lang);
@@ -157,7 +166,7 @@ export default function TopicPanel(props: {
   return (
     <section className="no-print" aria-label={openSectorName(sector, lang)}>
       {card ? (
-        <SchemeCard lang={lang} card={card} onSpeak={() => props.onSpeakCard(card)} onSay={props.onSay} onBack={() => props.onPick(undefined)} />
+        <SchemeCard lang={lang} card={card} onSpeak={() => props.onSpeakCard(card)} onSay={props.onSay} onBack={() => props.onPick(undefined)} onNearby={props.onNearby} />
       ) : (
         <>
           <RegionPicker lang={lang} region={region} onRegion={props.onRegion} />
